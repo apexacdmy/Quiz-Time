@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="dark scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Apex Academy | Interactive Clinical Cardiology Quiz Hub</title>
+    <title>Apex Academy Cardiology | Interactive Board &amp; Mastery Quiz Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,19 +21,106 @@
         }
     </script>
     <style>
+        /* Synced Theme Tokens (matches apex_quiz_theme across Braunwald Ch. 32–42 quizzes) */
+        :root {
+            --bg-page: #09090B;
+            --bg-header: rgba(9, 9, 11, 0.96);
+            --bg-hero: #111114;
+            --bg-card: #18181B;
+            --bg-card-header: #09090B;
+            --bg-card-footer: #111114;
+            --bg-inset: #09090B;
+            --bg-chip: #27272A;
+            --bg-hover: #27272A;
+            --border-main: #27272A;
+            --border-strong: #3F3F46;
+            --text-primary: #FAFAFA;
+            --text-secondary: #D4D4D8;
+            --text-muted: #A1A1AA;
+            --accent: #FACC15;
+            --crimson: #8B1122;
+            --btn-primary-bg: #FACC15;
+            --btn-primary-hover: #FDE047;
+            --btn-primary-text: #09090B;
+            --btn-sec-bg: #18181B;
+            --btn-sec-hover: #27272A;
+            --btn-sec-text: #E4E4E7;
+        }
+
+        html.daylight {
+            --bg-page: #F4F4F5;
+            --bg-header: rgba(9, 9, 11, 0.98);
+            --bg-hero: #09090B;
+            --bg-card: #FFFFFF;
+            --bg-card-header: #09090B;
+            --bg-card-footer: #F9FAFB;
+            --bg-inset: #F4F4F5;
+            --bg-chip: #F4F4F5;
+            --bg-hover: #E4E4E7;
+            --border-main: #D4D4D8;
+            --border-strong: #18181B;
+            --text-primary: #09090B;
+            --text-secondary: #3F3F46;
+            --text-muted: #52525B;
+            --accent: #FACC15;
+            --crimson: #7F1020;
+            --btn-primary-bg: #09090B;
+            --btn-primary-hover: #27272A;
+            --btn-primary-text: #FACC15;
+            --btn-sec-bg: #FFFFFF;
+            --btn-sec-hover: #F4F4F5;
+            --btn-sec-text: #18181B;
+        }
+
         html, body {
-            background-color: #f4f4f5;
-            color: #09090b;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
             -webkit-tap-highlight-color: transparent;
             overflow-x: hidden;
             max-width: 100vw;
+            transition: background-color 0.2s ease, color 0.2s ease;
         }
+
+        .theme-card {
+            background-color: var(--bg-card);
+            border-color: var(--border-strong);
+        }
+        .theme-card-footer {
+            background-color: var(--bg-card-footer);
+            border-color: var(--border-main);
+        }
+        .theme-chip {
+            background-color: var(--bg-chip);
+            border-color: var(--border-main);
+            color: var(--text-secondary);
+        }
+        .theme-text { color: var(--text-primary); }
+        .theme-subtext { color: var(--text-secondary); }
+        .theme-muted { color: var(--text-muted); }
+
+        .btn-launch {
+            background-color: var(--btn-primary-bg);
+            color: var(--btn-primary-text);
+        }
+        .btn-launch:hover {
+            background-color: var(--btn-primary-hover);
+        }
+        .btn-secondary {
+            background-color: var(--btn-sec-bg);
+            border-color: var(--border-main);
+            color: var(--btn-sec-text);
+        }
+        .btn-secondary:hover {
+            background-color: var(--btn-sec-hover);
+        }
+
         .quiz-card {
-            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s ease, border-color 0.2s ease;
         }
         .quiz-card:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 24px -8px rgba(9, 9, 11, 0.18);
+            box-shadow: 0 14px 28px -10px rgba(0, 0, 0, 0.35);
+            border-color: #FACC15;
         }
         .fade-in {
             animation: fadeIn 0.25s ease-out forwards;
@@ -42,382 +129,734 @@
             from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
         }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-yellow-400 selection:text-black">
 
+    <!-- Sticky Header -->
     <header class="bg-zinc-950 text-white sticky top-0 z-40 shadow-xl border-b-2 border-yellow-400 w-full">
         <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2">
-            <!-- Official Apex Academy Brand Emblem -->
+            <!-- Updated Official Apex Academy Cardiology Brand Emblem -->
             <div class="flex items-center space-x-2.5 sm:space-x-3.5 min-w-0">
-                <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-white flex flex-col items-center justify-center shadow-md shadow-yellow-400/20 flex-shrink-0 border-2 border-yellow-400 p-1">
-                    <svg class="w-8 h-8 sm:w-10 sm:h-10 text-zinc-950" viewBox="0 0 100 95" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <polygon points="50,6 15,22 50,38 85,22" fill="#09090B"/>
-                        <path d="M29,31.5 L50,41 L71,31.5 L71,41.5 C71,49.5 29,49.5 29,41.5 Z" fill="#09090B"/>
-                        <path d="M80,24.3 L80,38" stroke="#09090B" stroke-width="3.2" stroke-linecap="square"/>
-                        <path d="M77.5,37.5 L82.5,37.5 L83.5,45.5 L76.5,45.5 Z" fill="#09090B"/>
-                        <polygon points="50,51 12,89 29,89 50,58 71,89 88,89" fill="#09090B" stroke="#09090B" stroke-width="1.5" stroke-linejoin="round"/>
+                <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-white flex items-center justify-center shadow-md shadow-yellow-400/20 flex-shrink-0 border-2 border-yellow-400 p-1">
+                    <!-- Vector Recreation of Uploaded Cardiology_apex_logo.jpg Emblem -->
+                    <svg class="w-9 h-9 sm:w-11 sm:h-11" viewBox="0 0 120 112" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Apex Academy Cardiology Logo">
+                        <!-- Mortarboard Top Diamond -->
+                        <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+                        <!-- Golden-Yellow Under-Brim Accent -->
+                        <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+                        <!-- Cap Crown Base -->
+                        <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+                        <!-- Golden-Yellow Tassel Cord & Bell -->
+                        <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+                        <!-- Black Outer Apex Chevron -->
+                        <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+                        <!-- Golden-Yellow Inner Apex Chevron Accent -->
+                        <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
                     </svg>
                 </div>
                 <div class="min-w-0">
                     <div class="flex items-center gap-1.5 flex-wrap">
                         <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider px-2 py-0.5 rounded bg-yellow-400 text-zinc-950">APEX ACADEMY</span>
-                        <span class="text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700">QUIZ HUB</span>
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-[#7F1020] text-white border border-rose-900">CARDIOLOGY</span>
                     </div>
-                    <h1 class="text-sm sm:text-xl font-extrabold tracking-tight text-white truncate mt-0.5"> Quiz Portal</h1>
-                    <p class="text-[10px] font-semibold uppercase tracking-widest text-zinc-400 hidden sm:block">Medical Education at the Apex</p>
+                    <h1 class="text-sm sm:text-xl font-extrabold tracking-tight text-white truncate mt-0.5">Cardiology Mastery Hub</h1>
+                    <p class="text-[10px] font-semibold uppercase tracking-widest text-zinc-400 hidden sm:block">Textbooks • Clinical Guidelines • Board Cases</p>
                 </div>
             </div>
 
-            <!-- One-Tap Download Clean index.html Button (Automatically removed in downloaded file) -->
+            <!-- Right Controls: Synced Daylight / Nightlight Toggle -->
             <div class="flex items-center gap-2 flex-shrink-0">
-                <button id="download-menu-btn" onclick="downloadMenuHtml()" title="Download Clean index.html for GitHub" class="px-2.5 sm:px-3.5 py-2 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-zinc-950 border border-yellow-500 transition font-black text-[11px] sm:text-xs flex items-center gap-1 shadow-md active:scale-95">
-                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
-                    </svg>
-                    <span>Download index.html</span>
+                <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-900 border border-zinc-800 text-[11px] font-mono font-bold text-zinc-300">
+                    <span class="text-yellow-400 font-black">17</span>
+                    <span>Exams</span>
+                    <span class="text-zinc-600">•</span>
+                    <span class="text-yellow-400 font-black">710</span>
+                    <span>MCQs</span>
+                </div>
+                <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-3 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-yellow-400 text-zinc-100 text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm active:scale-95">
+                    <span id="themeIcon" class="text-sm leading-none">☀️</span>
+                    <span id="themeLabel">Day</span>
                 </button>
             </div>
         </div>
     </header>
 
     <main class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-8 space-y-5">
-        
+
         <!-- Hero Brand Banner -->
-        <div class="bg-zinc-950 text-white rounded-2xl p-5 sm:p-7 border-2 border-zinc-900 shadow-lg relative overflow-hidden">
-            <div class="flex flex-col sm:flex-row items-center sm:items-start justify-between gap-4 text-center sm:text-left">
-                <div class="space-y-2 max-w-xl">
+        <section class="bg-zinc-950 text-white rounded-2xl p-5 sm:p-7 border-2 border-zinc-800 shadow-lg relative overflow-hidden">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start justify-between gap-5 text-center sm:text-left">
+                <div class="space-y-2.5 max-w-xl">
                     <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-yellow-400/15 border border-yellow-400/40 text-yellow-400 text-[11px] font-black uppercase tracking-wider">
-                        <span>⚡ Interactive Case-Based Board Learning</span>
+                        <span>⚡ Comprehensive Cardiology Board Mastery</span>
                     </div>
                     <h2 class="text-xl sm:text-3xl font-black tracking-tight text-white leading-tight">
-                        Master Clinical Cardiology
+                        Master Clinical Cardiology from Textbooks to Guidelines
                     </h2>
                     <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-                        Select an exam below to launch 20–30 high-yield board-level clinical vignettes, interactive decision algorithms, evidence-based drug dosing tables, and rapid-fire resident pearls.
+                        Your interactive assessment hub for <strong>Braunwald's Heart Disease</strong> chapters, <strong>AHA/ACC &amp; ESC</strong> clinical guidelines, complex board-style clinical vignettes, decision algorithms, drug dosing tables, and high-yield resident pearls.
                     </p>
+                    <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1 text-[11px] font-bold">
+                        <span class="px-2.5 py-1 rounded-lg bg-[#7F1020]/30 border border-[#7F1020] text-rose-200">📚 Braunwald Part V (Ch. 32–42)</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-zinc-900 border border-zinc-700 text-yellow-300">📋 2024–2026 AHA/ACC &amp; ESC Guidelines</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-200">🩺 20–50 Case Vignettes / Exam</span>
+                    </div>
                 </div>
 
-                <!-- Standalone Full Logo Card -->
-                <div class="bg-white text-zinc-950 rounded-2xl p-3.5 border-2 border-yellow-400 shadow-md flex flex-col items-center justify-center w-36 sm:w-40 flex-shrink-0">
-                    <svg class="w-14 h-14 text-zinc-950" viewBox="0 0 100 95" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <polygon points="50,6 15,22 50,38 85,22" fill="#09090B"/>
-                        <path d="M29,31.5 L50,41 L71,31.5 L71,41.5 C71,49.5 29,49.5 29,41.5 Z" fill="#09090B"/>
-                        <path d="M80,24.3 L80,38" stroke="#09090B" stroke-width="3.2" stroke-linecap="square"/>
-                        <path d="M77.5,37.5 L82.5,37.5 L83.5,45.5 L76.5,45.5 Z" fill="#09090B"/>
-                        <polygon points="50,51 12,89 29,89 50,58 71,89 88,89" fill="#09090B" stroke="#09090B" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Standalone Full Brand Lockup Matching Uploaded Cardiology_apex_logo.jpg -->
+                <div class="bg-white text-zinc-950 rounded-2xl px-4 py-3.5 border-2 border-yellow-400 shadow-lg flex flex-col items-center justify-center w-44 sm:w-48 flex-shrink-0">
+                    <svg class="w-16 h-16" viewBox="0 0 120 112" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Apex Academy Cardiology Emblem">
+                        <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+                        <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+                        <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+                        <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+                        <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+                        <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
                     </svg>
-                    <div class="font-black text-sm tracking-wider leading-none mt-1.5">APEX</div>
-                    <div class="font-black text-xs tracking-wider leading-tight">ACADEMY</div>
-                    <div class="text-[7px] font-bold uppercase tracking-widest text-zinc-500 mt-0.5 text-center">Medical Education at the Apex</div>
+                    <div class="font-black text-lg tracking-wider leading-none mt-1 text-zinc-950">APEX</div>
+                    <div class="font-black text-sm tracking-wider leading-tight text-zinc-950">ACADEMY</div>
+                    <div class="w-full flex items-center gap-1 mt-1">
+                        <span class="h-[1.5px] flex-1 bg-[#F5C518]"></span>
+                        <span class="text-[6.2px] font-extrabold uppercase tracking-wider text-zinc-800 whitespace-nowrap">MEDICAL EDUCATION AT THE APEX</span>
+                        <span class="h-[1.5px] flex-1 bg-[#F5C518]"></span>
+                    </div>
+                    <div class="w-full flex items-center gap-1.5 mt-1">
+                        <span class="h-[1.5px] flex-1 bg-[#7F1020]"></span>
+                        <span class="text-[11px] font-black uppercase tracking-widest text-[#7F1020]">CARDIOLOGY</span>
+                        <span class="h-[1.5px] flex-1 bg-[#7F1020]"></span>
+                    </div>
                 </div>
             </div>
 
-            <!-- Search & Society Filter Bar -->
-            <div class="mt-5 pt-4 border-t border-zinc-800 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
-                <div class="relative flex-1">
-                    <input type="text" id="quiz-search" oninput="filterQuizzes()" placeholder="Search quizzes (e.g., ACS, PE, Hypertension, AF, Heart Failure, Perioperative)..." class="w-full bg-zinc-900 text-white placeholder-zinc-400 text-xs sm:text-sm rounded-xl px-3.5 py-2.5 border border-zinc-700 focus:outline-none focus:border-yellow-400 font-medium">
+            <!-- Search & Category Filter Bar -->
+            <div class="mt-5 pt-4 border-t border-zinc-800 space-y-3">
+                <div class="relative">
+                    <input type="text" id="quiz-search" oninput="filterQuizzes()" placeholder="Search exams by chapter, topic, trial, or guideline (e.g., Braunwald, STEMI, PCI, Aorta, PAD, Stroke, PE, AF, HF)..." class="w-full bg-zinc-900 text-white placeholder-zinc-400 text-xs sm:text-sm rounded-xl px-4 py-2.5 border border-zinc-700 focus:outline-none focus:border-yellow-400 font-medium">
                 </div>
-                <div class="flex items-center gap-1.5">
-                    <button onclick="setFilter('all')" id="filter-all" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition">All (6)</button>
-                    <button onclick="setFilter('ESC')" id="filter-ESC" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition">ESC (2)</button>
-                    <button onclick="setFilter('AHA')" id="filter-AHA" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition">AHA/ACC (4)</button>
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 w-full sm:w-auto">
+                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition shrink-0">All (17)</button>
+                        <button onclick="setFilter('BRAUNWALD')" id="filter-BRAUNWALD" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">Braunwald Textbook (11)</button>
+                        <button onclick="setFilter('AHA')" id="filter-AHA" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">AHA/ACC Guidelines (4)</button>
+                        <button onclick="setFilter('ESC')" id="filter-ESC" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">ESC Guidelines (2)</button>
+                    </div>
+                    <span id="visible-count" class="text-[11px] font-mono font-bold text-zinc-400">Showing 17 of 17 exams</span>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Quiz Grid -->
-        <div id="quiz-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 fade-in">
-
-            <!-- QUIZ CARD 6 (NEW): 2026 ACC/AHA Acute Pulmonary Embolism -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="AHA" data-title="2026 ACC/AHA Acute Pulmonary Embolism PE PERT VA-ECMO YEARS PERC CTEPH">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • QUIZ #06</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ACC/AHA 2026</span>
-                        </div>
-                        <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
-                    </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2026 ACC/AHA Multisociety Guideline for Acute Pulmonary Embolism
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Master the new A–E clinical severity categories (physiology over anatomy), normotensive shock (D2), PERC &amp; YEARS pathways, PERT activation thresholds (≥C3), catheter-directed &amp; mechanical thrombectomy, VA-ECMO in E2, pregnancy/cancer PE, and 1-year CTEPH surveillance.
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 30 Board Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ A–E Severity Matrix</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ PERT &amp; VA-ECMO</span>
-                        </div>
-                    </div>
+        <!-- SECTION 1: BRAUNWALD'S HEART DISEASE — PART V (CHAPTERS 32–42) -->
+        <section id="section-braunwald" class="space-y-3.5 fade-in">
+            <div class="flex items-center justify-between gap-2 px-1">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="px-2.5 py-1 rounded-lg bg-[#7F1020] text-white text-[10px] font-black uppercase tracking-widest">TEXTBOOK MASTERY</span>
+                    <h3 class="text-sm sm:text-base font-black theme-text">Braunwald's Heart Disease — Part V: Atherosclerotic Cardiovascular Disease</h3>
                 </div>
-
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="acc_2026_pe_quiz.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start ACC 2026 PE Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://doi.org/10.1016/j.jacc.2025.12.001" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
-                </div>
+                <span class="text-[11px] font-mono font-bold theme-muted shrink-0">11 Chapters • 550 MCQs</span>
             </div>
 
-            <!-- QUIZ CARD 5 (NEW): 2025 AHA/ACC Acute Coronary Syndromes -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="AHA" data-title="2025 AHA/ACC Acute Coronary Syndromes ACS STEMI NSTEMI PCI DAPT Impella IVUS OCT MINT">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • QUIZ #05</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2025</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+
+                <!-- BRAUNWALD CH 32 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 32 Approach to the Patient With Chest Pain hs-cTn HEART EDACS CCTA Stress CMR FFR-CT INOCA">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 32</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
                         </div>
-                        <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 32: Approach to the Patient With Chest Pain</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master chest pain likelihood ratios, pericardial/vascular/GI mimics, 0-hr &amp; 0/1-hr hs-cTn protocols, High-STEACS, HEART/EDACS/NOTR pathways, CCTA vs. stress imaging, T2-weighted CMR, FFR-CT, and 2021 AHA/ACC stable chest pain algorithms.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ hs-cTn &amp; CDPs</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ CCTA vs Stress</span>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2025 AHA/ACC Guideline for the Management of Acute Coronary Syndromes
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Challenge yourself on Class 1 IVUS/OCT complex PCI guidance, ≥1-month ticagrelor monotherapy (Class 1), DanGer Shock microaxial flow pumps (Class 2a), CULPRIT-SHOCK culprit-only PCI, MINT transfusion thresholds (Hb ≥10 g/dL), lipid intensification (&lt;70 / 55–69), and MINOCA CMR.
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 30 Board Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ DAPT &amp; Shock MCS</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ IVUS/OCT Class 1</span>
-                        </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch32_chest_pain_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 32 Quiz</span><span>&rarr;</span>
+                        </a>
                     </div>
                 </div>
 
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="aha_2025_acs_quiz.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start AHA 2025 ACS Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://doi.org/10.1161/CIR.0000000000001309" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
+                <!-- BRAUNWALD CH 33 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 33 Coronary Blood Flow Myocardial Ischemia Autoregulation FFR iFR CFR Collaterals Stunning Hibernation Microcirculation">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 33</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 33: Coronary Blood Flow &amp; Myocardial Ischemia</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Dive deep into subendocardial autoregulation, R1–R3 vascular resistance, endothelial NO/EDHF/endothelin control, FFR/iFR/CFR four-quadrant physiology, LVH vs. CMVD hemodynamics, collateral arteriogenesis, stunning, and chronic hibernation.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ FFR/iFR/CFR</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Stunning &amp; Viability</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch33_coronary_flow_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 33 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
                 </div>
+
+                <!-- BRAUNWALD CH 34 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 34 STEMI Pathophysiology Clinical Evolution UDMI Healing MINOCA SCAD Takotsubo Remodeling CMR">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 34</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 34: STEMI — Pathophysiology &amp; Clinical Evolution</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Conquer the 4th Universal Definition of MI, PROSPECT plaque biology, histologic healing timeline, cardiosplenic axis, reperfusion injury, RV &amp; atrial infarction, MINOCA, SCAD types, Takotsubo variants, remodeling, and CMR LGE/hemorrhage.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 4th UDMI &amp; Healing</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ MINOCA / SCAD</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch34_stemi_pathophys_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 34 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 35 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 35 STEMI Management Reperfusion Primary PCI Fibrinolysis Cardiogenic Shock Impella DanGer Shock Mechanical Complications Arrhythmias">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 35</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 35: ST-Elevation Myocardial Infarction — Management</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Test primary PCI vs. pharmacoinvasive timelines, COMPLETE vs. CULPRIT-SHOCK, DanGer Shock/ECLS-SHOCK/IABP-SHOCK II, RVMI, VSR vs. papillary muscle rupture, AV block pacing, Dressler syndrome, DINAMIT/VEST, and secondary prevention trials.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Shock &amp; MCS</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Mech &amp; Conduction</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch35_stemi_management_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 35 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 36 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 36 Non-ST Elevation ACS NSTE-ACS NSTEMI Unstable Angina Wellens de Winter DAPT P2Y12 Switching Cangrelor OAC PCI Vasospastic Angina">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 36</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 36: Non–ST Elevation Acute Coronary Syndromes</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master plaque erosion vs. rupture, Wellens &amp; de Winter patterns, 0/1-hr hs-cTn cutoffs, P2Y12 de-escalation &amp; cangrelor switching, uninterrupted OAC+PCI, GRACE invasive timing, cancer platelet cutoffs, CKD contrast ratios, and vasospastic angina.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ DAPT Switching</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Invasive Timing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch36_nste_acs_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 36 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 37 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 37 Stable Ischemic Heart Disease SIHD CCD Chronic Coronary Disease ISCHEMIA ORBITA-2 SELECT COMPASS AFIRE STICHES REVIVED INOCA">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 37</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 37: Stable Ischemic Heart Disease</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Review noninvasive accuracy (SCOT-HEART/MR-INFORM), hsTnI &amp; polygenic risk, SELECT semaglutide, LoDoCo2, AFIRE, tailored antianginals (ranolazine/BB/CCB), ISCHEMIA/ORBITA-2, STICHES vs. REVIVED-BCIS2, CABG conduits (RAPCO), and INOCA.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ GDMT &amp; Antianginals</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ PCI vs CABG</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch37_sihd_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 37 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 38 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 38 Percutaneous Coronary Intervention PCI DES DCB IVL ECLIPSE AGENT-IDE IVUS OCT FFR iFR QFR CTO Bifurcation Left Main BRIGHT-4 MCS">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 38</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 38: Percutaneous Coronary Intervention</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master Left Main DK-crush &amp; EXCEL/NOBLE, CTO &amp; SVG trials, ultrathin DES, IVL &amp; ECLIPSE atherectomy, AGENT-IDE &amp; BASKET-SMALL 2 DCBs, IVUS vs. OCT, 5-yr iFR vs. FFR, BRIGHT-4 bivalirudin, SCAI-CSWG shock MCS, and 2025 ACS PCI updates.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ IVUS vs OCT</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ DCB / IVL / MCS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch38_pci_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 38 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 39 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 39 Diseases of the Aorta TAA AAA EVAR TEVAR Marfan Loeys-Dietz vEDS BAV Turner Dissection IMH PAU Pregnancy Aortitis">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 39</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 39: Diseases of the Aorta</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master 2022 ACC/AHA Aortic Guidelines: AAA screening &amp; EVAR endoleaks, Marfan/Loeys-Dietz/vEDS/ACTA2/BAV/Turner size thresholds, Type A &amp; B dissection, IMH/PAU high-risk criteria, pregnancy protocols, BTAI, vasculitis, and mycotic aortitis.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ HTAD Thresholds</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Dissection &amp; IMH</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch39_aorta_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 39 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 40 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 40 Peripheral Artery Diseases PAD ABI TBI WIfI COMPASS VOYAGER PAD Cilostazol SET CLTI BEST-CLI BASIL-2 ALI Buerger Raynaud RAS Mesenteric">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 40</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 40: Peripheral Artery Diseases</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Conquer ABI/TBI &amp; WIfI staging, COMPASS &amp; VOYAGER PAD dual-pathway inhibition, SET/CLEVER, cilostazol HF contraindication, BEST-CLI vs. BASIL-2 in CLTI, Rutherford ALI &amp; compartment syndrome, popliteal aneurysm, Buerger, FMD, RAS, and mesenteric ischemia.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ COMPASS / VOYAGER</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ CLTI &amp; ALI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch40_pad_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 40 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 41 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 41 Treatment of Noncoronary Obstructive Vascular Disease Carotid CEA CAS TCAR CREST NASCET SAMMPRIS Renal Mesenteric CERAB Disrupt PAD III LIFE-BTK DVA May-Thurner CO2">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 41</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 41: Treatment of Noncoronary Obstructive Vascular Disease</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master carotid NASCET/CREST/TCAR, cerebral hyperperfusion &amp; baroreceptor reflex, SAMMPRIS, TOS &amp; MALS compression traps, renal/mesenteric stenting, COBEST/CERAB, Disrupt PAD III, LIFE-BTK, PROMISE II DVA, May-Thurner, IVUS, and CO₂ angiography.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ CEA / CAS / TCAR</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Endo &amp; Venous</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch41_noncoronary_revasc_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 41 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 42 -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 42 Prevention Management Ischemic Stroke IVT Alteplase Tenecteplase EVT DAWN DEFUSE 3 SELECT2 CHANCE POINT ELAN ESUS ARCADIA PFO CVST CAA">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 42</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 42: Prevention &amp; Management of Ischemic Stroke</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master acute IVT (alteplase/tenecteplase, WAKE-UP), EVT (0–24h DAWN/DEFUSE 3, large-core SELECT2, basilar ATTENTION/BAOCHE), post-EVT BP traps, CHANCE/POINT/THALES DAPT, ELAN AF restart, negative ESUS/ARCADIA trials, PFO closure, CVST, and CAA.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Acute IVT &amp; EVT</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ AF, ESUS &amp; PFO</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch42_ischemic_stroke_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 42 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 2: CLINICAL PRACTICE GUIDELINES (AHA/ACC & ESC) -->
+        <section id="section-guidelines" class="space-y-3.5 pt-2 fade-in">
+            <div class="flex items-center justify-between gap-2 px-1">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="px-2.5 py-1 rounded-lg bg-yellow-400 text-zinc-950 text-[10px] font-black uppercase tracking-widest">SOCIETY GUIDELINES</span>
+                    <h3 class="text-sm sm:text-base font-black theme-text">AHA/ACC &amp; ESC Clinical Practice Guideline Exams</h3>
+                </div>
+                <span class="text-[11px] font-mono font-bold theme-muted shrink-0">6 Guidelines • 160 MCQs</span>
             </div>
 
-            <!-- QUIZ CARD 4 (NEW): 2025 AHA/ACC High Blood Pressure / Hypertension -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="AHA" data-title="2025 AHA/ACC High Blood Pressure Hypertension HTN PREVENT Primary Aldosteronism Renal Denervation">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • QUIZ #04</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2025</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+
+                <!-- GUIDELINE QUIZ #06: 2026 ACC/AHA Acute Pulmonary Embolism -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="AHA" data-title="2026 ACC/AHA Acute Pulmonary Embolism PE PERT VA-ECMO YEARS PERC CTEPH Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #06</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ACC/AHA 2026</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
                         </div>
-                        <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2026 ACC/AHA Multisociety Guideline for Acute Pulmonary Embolism
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master the new A–E clinical severity categories (physiology over anatomy), normotensive shock (D2), PERC &amp; YEARS pathways, PERT activation thresholds (≥C3), catheter-directed &amp; mechanical thrombectomy, VA-ECMO in E2, pregnancy/cancer PE, and 1-year CTEPH surveillance.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 30 Board Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ A–E Severity Matrix</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ PERT &amp; VA-ECMO</span>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2025 AHA/ACC Multisociety High Blood Pressure Guideline
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Test race-free PREVENT ≥7.5% initiation thresholds, removal of race-based drug selection, expanded normokalemic primary aldosteronism screening, routine UACR, "severe hypertension" replacing urgency, renal denervation (Class 2b), CHAP pregnancy targets, and dementia prevention.
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 30 Board Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ PREVENT &amp; Targets</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ Resistant HTN &amp; PA</span>
-                        </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="acc_2026_pe_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start ACC 2026 PE Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://doi.org/10.1016/j.jacc.2025.12.001" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
                     </div>
                 </div>
 
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="aha_2025_htn_quiz.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start AHA 2025 HTN Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://doi.org/10.1161/CIR.0000000000001356" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
+                <!-- GUIDELINE QUIZ #05: 2025 AHA/ACC Acute Coronary Syndromes -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="AHA" data-title="2025 AHA/ACC Acute Coronary Syndromes ACS STEMI NSTEMI PCI DAPT Impella IVUS OCT MINT Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #05</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2025</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2025 AHA/ACC Guideline for the Management of Acute Coronary Syndromes
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Challenge yourself on Class 1 IVUS/OCT complex PCI guidance, ≥1-month ticagrelor monotherapy (Class 1), DanGer Shock microaxial flow pumps (Class 2a), CULPRIT-SHOCK culprit-only PCI, MINT transfusion thresholds (Hb ≥10 g/dL), lipid intensification (&lt;70 / 55–69), and MINOCA CMR.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 30 Board Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ DAPT &amp; Shock MCS</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ IVUS/OCT Class 1</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="aha_2025_acs_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start AHA 2025 ACS Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://doi.org/10.1161/CIR.0000000000001309" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
+                    </div>
                 </div>
+
+                <!-- GUIDELINE QUIZ #04: 2025 AHA/ACC High Blood Pressure -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="AHA" data-title="2025 AHA/ACC High Blood Pressure Hypertension HTN PREVENT Primary Aldosteronism Renal Denervation Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #04</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2025</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2025 AHA/ACC Multisociety High Blood Pressure Guideline
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Test race-free PREVENT ≥7.5% initiation thresholds, removal of race-based drug selection, expanded normokalemic primary aldosteronism screening, routine UACR, "severe hypertension" replacing urgency, renal denervation (Class 2b), CHAP pregnancy targets, and dementia prevention.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 30 Board Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ PREVENT &amp; Targets</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Resistant HTN &amp; PA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="aha_2025_htn_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start AHA 2025 HTN Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://doi.org/10.1161/CIR.0000000000001356" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- GUIDELINE QUIZ #03: 2024 ESC Atrial Fibrillation -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="ESC" data-title="2024 ESC/EACTS Guidelines for the Management of Atrial Fibrillation AF-CARE CHA2DS2-VA DOAC Ablation LAAOS Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #03</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ESC 2024</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2024 ESC/EACTS Guidelines for the Management of Atrial Fibrillation
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Assess mastery of the AF-CARE pathway, sex-neutral CHA₂DS₂-VA scoring, shortened ≤24-hour cardioversion window, first-line paroxysmal catheter ablation (Class I), LAAOS III surgical LAAO adjuncts, FRAIL-AF &amp; subclinical AHRE, and breakthrough stroke management.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 30 Board Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ AF-CARE &amp; CHA₂DS₂-VA</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ DOAC Dosing Table</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="esc_2024_af_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start ESC 2024 AF Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://doi.org/10.1093/eurheartj/ehae176" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- GUIDELINE QUIZ #02: 2026 ESC Heart Failure -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="ESC" data-title="2026 ESC Guidelines for the Management of Heart Failure HFrEF HFpEF Finerenone SGLT2i Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #02</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ESC 2026</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-zinc-400">20 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2026 ESC Guidelines for the Management of Heart Failure
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Test the landmark 2026 ESC paradigm shifts: elimination of HFmrEF (HFrEF &lt;50%, HFpEF &ge;50%), FMT/AMT/GDIT nomenclature, Class I Finerenone &amp; SGLT2-I across all LVEF, GLP-1/GIP agonists, Digitoxin (DIGIT-HF), Mitral TEER (Class I), DanGer Shock, and ATTR-CA silencers/stabilizers.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 20 Clinical Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Figs 1–4 &amp; 13–15</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Table 11 Drug Doses</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="esc2026_hf_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start ESC 2026 HF Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://doi.org/10.1093/eurheartj/ehag100" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- GUIDELINE QUIZ #01: 2026 AHA/ACC Perioperative CV Management -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="AHA" data-title="2026 AHA/ACC Perioperative Cardiovascular Management for Noncardiac Surgery MINS DOAC Guideline">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">GUIDELINE #01</span>
+                                <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2026</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-zinc-400">20 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">
+                                2026 AHA/ACC Perioperative Cardiovascular Management for Noncardiac Surgery
+                            </h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master the 2026 stepwise preoperative risk assessment (Figure 1), DASI &le;34 &amp; BNP/NT-proBNP gatekeepers, severe aortic stenosis (Figure 2), DOAC/Warfarin interruption &amp; bridging schedules (Tables 13 &amp; 14), SGLT2i hold rules, and postoperative MINS (Figure 6).
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 20 Clinical Vignettes</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Figs 1, 2 &amp; 6</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Tables 13 &amp; 14 DOAC</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex flex-col sm:flex-row gap-2">
+                        <a href="periop2026.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Perioperative CV Quiz</span><span>&rarr;</span>
+                        </a>
+                        <a href="https://www.ahajournals.org/doi/10.1161/CIR.0000000000001472" target="_blank" rel="noopener noreferrer" class="btn-secondary py-3 px-3.5 rounded-xl border-2 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
+                            <span>Guideline</span><span>&nearr;</span>
+                        </a>
+                    </div>
+                </div>
+
             </div>
-
-            <!-- QUIZ CARD 3 (NEW): 2024 ESC Atrial Fibrillation -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="ESC" data-title="2024 ESC/EACTS Guidelines for the Management of Atrial Fibrillation AF-CARE CHA2DS2-VA DOAC Ablation LAAOS">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • QUIZ #03</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ESC 2024</span>
-                        </div>
-                        <span class="text-[11px] font-mono font-bold text-yellow-400">30 MCQs</span>
-                    </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2024 ESC/EACTS Guidelines for the Management of Atrial Fibrillation
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Assess mastery of the AF-CARE pathway, sex-neutral CHA₂DS₂-VA scoring, shortened ≤24-hour cardioversion window, first-line paroxysmal catheter ablation (Class I), LAAOS III surgical LAAO adjuncts, FRAIL-AF &amp; subclinical AHRE, and breakthrough stroke management.
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 30 Board Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ AF-CARE &amp; CHA₂DS₂-VA</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ DOAC Dosing Table</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="esc_2024_af_quiz.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start ESC 2024 AF Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://doi.org/10.1093/eurheartj/ehae176" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- QUIZ CARD 2: 2026 ESC Heart Failure Guidelines -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="ESC" data-title="2026 ESC Guidelines for the Management of Heart Failure HFrEF HFpEF Finerenone SGLT2i">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">QUIZ #02</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">ESC 2026</span>
-                        </div>
-                        <span class="text-[11px] font-mono font-bold text-zinc-400">20 MCQs</span>
-                    </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2026 ESC Guidelines for the Management of Heart Failure
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Test the landmark 2026 ESC paradigm shifts: elimination of HFmrEF (HFrEF &lt;50%, HFpEF &ge;50%), FMT/AMT/GDIT nomenclature, Class I Finerenone &amp; SGLT2-I across all LVEF, GLP-1/GIP agonists, Digitoxin (DIGIT-HF), Mitral TEER (Class I), DanGer Shock, and ATTR-CA silencers/stabilizers.
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 20 Clinical Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ Figs 1–4 &amp; 13–15</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ Table 11 Drug Doses</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="esc2026_hf_quiz.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start ESC 2026 HF Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://doi.org/10.1093/eurheartj/ehag100" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- QUIZ CARD 1: 2026 AHA/ACC Perioperative CV Management -->
-            <div class="quiz-card bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden flex flex-col justify-between shadow-sm" data-society="AHA" data-title="2026 AHA/ACC Perioperative Cardiovascular Management for Noncardiac Surgery MINS DOAC">
-                <div>
-                    <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b-2 border-zinc-900 flex items-center justify-between gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">QUIZ #01</span>
-                            <span class="px-2 py-0.5 rounded bg-zinc-800 text-yellow-400 border border-zinc-700 font-mono font-bold text-[10px]">AHA/ACC 2026</span>
-                        </div>
-                        <span class="text-[11px] font-mono font-bold text-zinc-400">20 MCQs</span>
-                    </div>
-
-                    <div class="p-4 sm:p-5 space-y-3">
-                        <h3 class="text-base sm:text-lg font-black text-zinc-950 leading-snug">
-                            2026 AHA/ACC Perioperative Cardiovascular Management for Noncardiac Surgery
-                        </h3>
-                        <p class="text-xs text-zinc-600 leading-relaxed">
-                            Master the 2026 stepwise preoperative risk assessment (Figure 1), DASI &le;34 &amp; BNP/NT-proBNP gatekeepers, severe aortic stenosis (Figure 2), DOAC/Warfarin interruption &amp; bridging schedules (Tables 13 &amp; 14), SGLT2i hold rules, and postoperative MINS (Figure 6).
-                        </p>
-
-                        <!-- Feature Chips -->
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ 20 Clinical Vignettes</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ Figs 1, 2 &amp; 6</span>
-                            <span class="text-[10px] font-bold px-2 py-1 rounded-md bg-zinc-100 text-zinc-800 border border-zinc-300">✓ Tables 13 &amp; 14 DOAC</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-4 sm:p-5 pt-3 bg-zinc-50 border-t border-zinc-200 flex flex-col sm:flex-row gap-2">
-                    <a href="periop2026.html" class="flex-1 py-3 px-4 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-yellow-400 font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
-                        <span>Start Perioperative CV Quiz</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a href="https://www.ahajournals.org/doi/10.1161/CIR.0000000000001472" target="_blank" rel="noopener noreferrer" class="py-3 px-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-zinc-300 font-bold text-xs text-center flex items-center justify-center gap-1 transition">
-                        <span>Guideline</span>
-                        <span>&nearr;</span>
-                    </a>
-                </div>
-            </div>
-
-        </div>
+        </section>
 
         <!-- Empty Search State -->
-        <div id="empty-state" class="hidden bg-white rounded-2xl border-2 border-zinc-900 p-8 text-center shadow-sm">
-            <p class="text-sm font-black text-zinc-950">No matching guideline quizzes found.</p>
-            <p class="text-xs text-zinc-600 mt-1">Try clearing your search or switching back to "All (6)".</p>
-            <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-zinc-950 text-yellow-400 text-xs font-black hover:bg-zinc-800 transition">Show All Quizzes</button>
+        <div id="empty-state" class="hidden theme-card rounded-2xl border-2 p-8 text-center shadow-sm">
+            <p class="text-sm font-black theme-text">No matching cardiology exams found.</p>
+            <p class="text-xs theme-muted mt-1">Try clearing your search or switching back to "All (17)".</p>
+            <button onclick="resetFilters()" class="btn-launch mt-3 px-4 py-2 rounded-xl text-xs font-black transition">Show All Exams</button>
         </div>
 
         <!-- Value Proposition Banner -->
-        <div class="bg-white rounded-2xl border-2 border-zinc-900 p-4 sm:p-5 shadow-sm">
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-bold text-zinc-900">
+        <div class="theme-card rounded-2xl border-2 p-4 sm:p-5 shadow-sm">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-bold theme-text">
                 <div class="flex items-center gap-2">
                     <span class="w-6 h-6 rounded-full bg-yellow-400 text-zinc-950 flex items-center justify-center font-black text-xs flex-shrink-0">✓</span>
-                    <span>Case-based learning</span>
+                    <span>Textbook &amp; guideline mastery</span>
                 </div>
                 <div class="flex items-center gap-2">
                     <span class="w-6 h-6 rounded-full bg-yellow-400 text-zinc-950 flex items-center justify-center font-black text-xs flex-shrink-0">✓</span>
-                    <span>Evidence-based medicine</span>
+                    <span>Board-level clinical cases</span>
                 </div>
                 <div class="flex items-center gap-2">
                     <span class="w-6 h-6 rounded-full bg-yellow-400 text-zinc-950 flex items-center justify-center font-black text-xs flex-shrink-0">✓</span>
-                    <span>Self-study &amp; assessment</span>
+                    <span>Algorithms &amp; landmark trials</span>
                 </div>
                 <div class="flex items-center gap-2">
                     <span class="w-6 h-6 rounded-full bg-yellow-400 text-zinc-950 flex items-center justify-center font-black text-xs flex-shrink-0">✓</span>
-                    <span>AI-based active learning</span>
+                    <span>Active self-assessment</span>
                 </div>
             </div>
         </div>
 
     </main>
 
+    <!-- Footer -->
     <footer class="bg-zinc-950 text-white border-t-2 border-yellow-400 mt-auto">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
             <div class="flex items-center gap-3">
                 <div class="w-8 h-8 rounded-lg bg-white border border-yellow-400 flex items-center justify-center flex-shrink-0 p-0.5">
-                    <svg class="w-6 h-6 text-zinc-950" viewBox="0 0 100 95" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <polygon points="50,6 15,22 50,38 85,22" fill="#09090B"/>
-                        <path d="M29,31.5 L50,41 L71,31.5 L71,41.5 C71,49.5 29,49.5 29,41.5 Z" fill="#09090B"/>
-                        <path d="M80,24.3 L80,38" stroke="#09090B" stroke-width="3.2" stroke-linecap="square"/>
-                        <path d="M77.5,37.5 L82.5,37.5 L83.5,45.5 L76.5,45.5 Z" fill="#09090B"/>
-                        <polygon points="50,51 12,89 29,89 50,58 71,89 88,89" fill="#09090B" stroke="#09090B" stroke-width="1.5" stroke-linejoin="round"/>
+                    <svg class="w-6 h-6" viewBox="0 0 120 112" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+                        <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+                        <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+                        <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+                        <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+                        <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
                     </svg>
                 </div>
-                <span class="font-extrabold tracking-wide text-xs sm:text-sm text-yellow-400">Apex Academy - Medical Education at the Apex</span>
+                <div>
+                    <span class="font-extrabold tracking-wide text-xs sm:text-sm text-yellow-400">Apex Academy Cardiology</span>
+                    <span class="hidden sm:inline text-zinc-500 mx-1.5">•</span>
+                    <span class="block sm:inline text-[11px] font-semibold text-zinc-300">Medical Education at the Apex</span>
+                </div>
             </div>
             <div class="text-[11px] text-zinc-400 font-mono">
-                Interactive Clinical Cardiology Quiz Portal
+                Textbooks • Guidelines • Board Cases
             </div>
         </div>
     </footer>
@@ -425,14 +864,45 @@
     <script>
         let currentFilter = 'all';
 
-        function setFilter(society) {
-            currentFilter = society;
-            ['all', 'ESC', 'AHA'].forEach(id => {
+        // Synced Daylight / Nightlight Theme Engine (shares 'apex_quiz_theme' with all Braunwald quizzes)
+        function applyTheme(theme) {
+            const htmlEl = document.documentElement;
+            const iconEl = document.getElementById('themeIcon');
+            const labelEl = document.getElementById('themeLabel');
+            if (theme === 'daylight') {
+                htmlEl.classList.add('daylight');
+                htmlEl.classList.remove('dark');
+                if (iconEl) iconEl.textContent = '🌙';
+                if (labelEl) labelEl.textContent = 'Night';
+            } else {
+                htmlEl.classList.remove('daylight');
+                htmlEl.classList.add('dark');
+                if (iconEl) iconEl.textContent = '☀️';
+                if (labelEl) labelEl.textContent = 'Day';
+            }
+            try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+        }
+
+        function toggleTheme() {
+            const isDay = document.documentElement.classList.contains('daylight');
+            applyTheme(isDay ? 'nightlight' : 'daylight');
+        }
+
+        function initTheme() {
+            let saved = 'nightlight';
+            try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+            applyTheme(saved);
+        }
+
+        function setFilter(category) {
+            currentFilter = category;
+            ['all', 'BRAUNWALD', 'AHA', 'ESC'].forEach(id => {
                 const btn = document.getElementById(`filter-${id}`);
-                if (id === society) {
-                    btn.className = 'filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition';
+                if (!btn) return;
+                if (id === category) {
+                    btn.className = 'filter-btn px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition shrink-0';
                 } else {
-                    btn.className = 'filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition';
+                    btn.className = 'filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0';
                 }
             });
             filterQuizzes();
@@ -441,22 +911,34 @@
         function filterQuizzes() {
             const query = document.getElementById('quiz-search').value.toLowerCase().trim();
             const cards = document.querySelectorAll('.quiz-card');
-            let visibleCount = 0;
+            let totalVisible = 0;
+            let braunwaldVisible = 0;
+            let guidelineVisible = 0;
 
             cards.forEach(card => {
-                const society = card.getAttribute('data-society');
+                const cat = card.getAttribute('data-category');
                 const title = card.getAttribute('data-title').toLowerCase();
-                const matchesSociety = (currentFilter === 'all' || society === currentFilter);
+                const matchesCat = (currentFilter === 'all' || cat === currentFilter);
                 const matchesQuery = (!query || title.includes(query));
-                const show = matchesSociety && matchesQuery;
+                const show = matchesCat && matchesQuery;
                 card.style.display = show ? 'flex' : 'none';
-                if (show) visibleCount++;
+                if (show) {
+                    totalVisible++;
+                    if (cat === 'BRAUNWALD') braunwaldVisible++;
+                    else guidelineVisible++;
+                }
             });
 
+            const secBraunwald = document.getElementById('section-braunwald');
+            const secGuidelines = document.getElementById('section-guidelines');
+            if (secBraunwald) secBraunwald.classList.toggle('hidden', braunwaldVisible === 0);
+            if (secGuidelines) secGuidelines.classList.toggle('hidden', guidelineVisible === 0);
+
+            const countEl = document.getElementById('visible-count');
+            if (countEl) countEl.textContent = `Showing ${totalVisible} of ${cards.length} exams`;
+
             const emptyState = document.getElementById('empty-state');
-            if (emptyState) {
-                emptyState.classList.toggle('hidden', visibleCount > 0);
-            }
+            if (emptyState) emptyState.classList.toggle('hidden', totalVisible > 0);
         }
 
         function resetFilters() {
@@ -464,25 +946,10 @@
             setFilter('all');
         }
 
-        function downloadMenuHtml() {
-            try {
-                const clone = document.documentElement.cloneNode(true);
-                const dlBtn = clone.querySelector('#download-menu-btn');
-                if (dlBtn) dlBtn.remove();
-                const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
-                const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
-                const url = URL.createObjectURL(blob);
-                const a = document.createElement('a');
-                a.href = url;
-                a.download = 'index.html';
-                document.body.appendChild(a);
-                a.click();
-                document.body.removeChild(a);
-                URL.revokeObjectURL(url);
-            } catch (err) {
-                console.error('Download failed:', err);
-            }
-        }
+        window.onload = function () {
+            initTheme();
+            filterQuizzes();
+        };
     </script>
 </body>
 </html>

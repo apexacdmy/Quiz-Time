@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 37: Stable Ischemic Heart Disease (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 37</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Stable Ischemic Heart Disease</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 37: Stable Ischemic Heart Disease (Marston, Morrow &amp; de Lemos)</div>
+            <div class="text-xs theme-muted mt-0.5">Noninvasive Testing, GDMT, Antianginals, PCI vs. CABG, INOCA &amp; Ischemic CMP</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('testing')" id="algoBtn-testing" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">Testing Accuracy</button>
+        <button onclick="switchAlgoSub('gdmt')" id="algoBtn-gdmt" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">GDMT &amp; Antianginals</button>
+        <button onclick="switchAlgoSub('revasc')" id="algoBtn-revasc" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">PCI vs. CABG &amp; INOCA</button>
+      </div>
+
+      <div id="algo-testing" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Noninvasive Test Sensitivity &amp; Specificity (Table 37.2)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Modality</th>
+                <th class="py-2 pr-3">Sensitivity</th>
+                <th class="py-2 pr-3">Specificity</th>
+                <th class="py-2">Key Clinical Niche</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">CCTA</td><td class="py-2 pr-3">97%</td><td class="py-2 pr-3">78%</td><td class="py-2">Highest NPV; preferred &lt;65 yr, no known CAD; detects nonobstructive plaque (SCOT-HEART).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Stress CMR</td><td class="py-2 pr-3">88%</td><td class="py-2 pr-3">89%</td><td class="py-2">No radiation; viability/scar + noninferior to invasive FFR (MR-INFORM).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Stress PET</td><td class="py-2 pr-3">83%</td><td class="py-2 pr-3">89%</td><td class="py-2">Higher specificity &amp; lower radiation than SPECT; measures quantitative CFR.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Stress SPECT</td><td class="py-2 pr-3">87%</td><td class="py-2 pr-3">70%</td><td class="py-2">Wide availability; high-risk if ≥10% ischemic myocardium or TID.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Stress Echo</td><td class="py-2 pr-3">85%</td><td class="py-2 pr-3">82%</td><td class="py-2">No radiation; high-risk if ≥2 segments/beds or WMA at dobutamine ≤10 µg/kg/min.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Exercise ECG</td><td class="py-2 pr-3">58%</td><td class="py-2 pr-3">62%</td><td class="py-2">Low-risk optional; peak METs is strongest mortality predictor.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-gdmt" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Secondary Prevention &amp; Antianginal Selection (Table 37.10)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Mortality/MACE-Reducing GDMT:</strong> ASA (75–162 mg) or clopidogrel (CAPRIE); high-intensity statin → ezetimibe → PCSK9i (LDL &lt;55 very high risk); ACEi/ARB (LVEF ≤40%, HTN, DM, CKD); SGLT2i/GLP-1RA (semaglutide in obesity without DM — SELECT HR 0.80); colchicine 0.5 mg (LoDoCo2); rivaroxaban 2.5 mg BID + ASA (COMPASS).</li>
+          <li><strong class="theme-text">First-Line Antianginals (2023 AHA/ACC):</strong> Either Beta-Blocker OR CCB. Use BB in prior MI (&lt;1 yr), LVEF ≤50%, tachyarrhythmia. Use DHP-CCB (amlodipine/nifedipine) in bradycardia, AV block, asthma/COPD, Raynaud, or Prinzmetal spasm.</li>
+          <li><strong class="theme-text">Ranolazine (500–1000 mg BID):</strong> Inhibits late INa without changing HR/BP; CYP3A4 substrate (max simvastatin 20 mg); avoid in QT prolongation or hepatic impairment.</li>
+          <li><strong class="theme-text">AF + Stable CAD (&gt;1 yr post-PCI):</strong> DOAC monotherapy alone (AFIRE: adding SAPT ↑bleeding, ischemia, and death).</li>
+        </ul>
+      </div>
+
+      <div id="algo-revasc" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Revascularization Landmarks &amp; INOCA Endotyping</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">PCI vs. OMT:</strong> COURAGE, ISCHEMIA, and REVIVED-BCIS2 showed NO mortality reduction from routine PCI in SIHD (even with severe ischemia or EF ≤35%). ORBITA-2 proved PCI genuinely improves angina symptoms off antianginals.</li>
+          <li><strong class="theme-text">CABG Survival Indications:</strong> Significant Left Main (≥50%), 3VD with complex anatomy (SYNTAX ≥33, SYNTAX 10-yr), Diabetes + MVD (FREEDOM), and Ischemic CMP with LVEF ≤35% (STICHES 10-yr HR 0.84).</li>
+          <li><strong class="theme-text">Conduit Standard:</strong> LIMA to LAD + <strong>Radial Artery</strong> as preferred 2nd arterial conduit (Class I; RAPCO-RITA/SV 10-yr superiority over RITA &amp; SVG).</li>
+          <li><strong class="theme-text">INOCA / ANOCA:</strong> Up to 50% of women &amp; 30% of men at cath have no obstructive CAD; integrated testing (FFR/iFR → CFR/IMR → ACh) stratifies endotypes (CorMicA).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 37 Landmark Trials &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • hsTnI Reclassification in SIHD</span>
+          <p class="theme-subtext">In stable ASCVD (Fig. 37.4), <strong>hsTnI &gt;6 ng/L</strong> reclassifies lower-risk patients into very-high-risk (deriving same evolocumab benefit), whereas <strong>hsTnI &lt;2 ng/L</strong> downclassifies very-high-risk patients.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • SELECT Trial Paradigm Shift</span>
+          <p class="theme-subtext">In overweight/obese patients with established ASCVD and <strong>NO diabetes</strong>, semaglutide 2.4 mg weekly reduced CV death/MI/stroke by <strong>20% (HR 0.80)</strong>, establishing obesity as a directly modifiable risk factor in SIHD.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • ISCHEMIA-CKD &amp; REVIVED-BCIS2</span>
+          <p class="theme-subtext">In advanced CKD (eGFR &lt;30, ISCHEMIA-CKD), routine invasive therapy did NOT cut death/MI or improve angina, and significantly increased <strong>stroke (HR 3.76)</strong> and <strong>death/new dialysis (HR 1.48)</strong>. In ischemic HFrEF (REVIVED-BCIS2), PCI did NOT reduce death/HF or improve EF, and viability testing failed to predict benefit (also STICH &amp; PARR-2).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Ivabradine, Trimetazidine &amp; Vitamins</span>
+          <p class="theme-subtext">Ivabradine (SIGNIFY) showed NO MACE reduction and possible harm in activity-limiting angina without HF. Trimetazidine (ATPCI) was neutral post-PCI. Antioxidant vitamins, folate, B6/B12, vitamin D, niacin, and fibrates do NOT reduce MACE in SIHD.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 37 (Stable Ischemic Heart Disease)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Angina Phenotypes & Warm-Up",
+        stem: "A 62-year-old man with stable CAD notes that he develops mild chest tightness 5 minutes into his morning walk, rests for 3 minutes, and is then able to walk uphill for 30 minutes at higher intensity without any angina. He also occasionally has angina after heavy meals. What mechanisms explain these two phenomena?",
+        options: [
+          "Warm-up angina (ischemic preconditioning) and postprandial angina (splanchnic blood redistribution, a marker of severe IHD)",
+          "Variable-threshold vasospasm (enhanced nocturnal vagal tone) and gastroesophageal reflux mimicking angina",
+          "Tachyphylaxis to endogenous catecholamines and acute insulin-mediated coronary vasoconstriction",
+          "Silent myocardial ischemia from thalamic gating and benign musculoskeletal chest wall fatigue"
+        ],
+        answer: 0,
+        rationale: "Warm-up angina (ability to exercise harder without angina after an initial episode and brief rest) is attributed to ischemic preconditioning. Postprandial angina (redistribution of blood flow to the splanchnic bed) is a clinical marker of severe IHD. Nocturnal angina should also prompt suspicion for sleep apnea or unstable angina."
+      },
+      {
+        domain: "Angina Assessment & SAQ",
+        stem: "Why has the Seattle Angina Questionnaire (SAQ, or its 7-item clinical version) emerged as the preferred tool over Canadian Cardiovascular Society (CCS) grading for assessing angina-related health status in clinical trials and shared decision-making?",
+        options: [
+          "CCS grading has only moderate reproducibility and poor correlation with objective exercise performance, whereas SAQ quantifies 5 validated domains",
+          "CCS grading cannot be applied to female patients whereas the SAQ directly measures epicardial stenosis percentage",
+          "SAQ replaces invasive coronary angiography in determining left main stenosis severity without stress testing",
+          "CCS grading requires a 6-minute walk test whereas the SAQ is completed exclusively by an interventional cardiologist"
+        ],
+        answer: 0,
+        rationale: "CCS functional class has only moderate reproducibility and correlates poorly with objective exercise performance. The SAQ (19 items, or 7-item short form) is a validated self-administered instrument assessing anginal frequency, stability, physical limitation, treatment satisfaction, and disease perception."
+      },
+      {
+        domain: "Lipoprotein(a) & Secondary Lipid Targets",
+        stem: "A 51-year-old man with premature CAD has LDL-C 54 mg/dL on rosuvastatin 40 mg and ezetimibe 10 mg, triglycerides 240 mg/dL, and Lp(a) 185 nmol/L. Which statement accurately reflects Chapter 37 guidance on Lp(a), non-HDL-C, and homocysteine?",
+        options: [
+          "Measure Lp(a) at least once in a lifetime (PCSK9i cuts Lp(a) 20%–25%; avoid niacin); use non-HDL-C if TG >200; do NOT screen homocysteine",
+          "Prescribe extended-release niacin 2 g daily as first-line therapy to lower Lp(a) and reduce MACE by 30%",
+          "Screen all SIHD patients for serum homocysteine and treat elevations with folic acid, B6, and B12 to prevent MI",
+          "Lipoprotein(a) fluctuates markedly with fasting meals and must be remeasured every 3 months to guide statin dosing"
+        ],
+        answer: 0,
+        rationale: "Lp(a) is highly heritable and should be measured at least once in a lifetime (especially premature CAD/family history); PCSK9i lowers Lp(a) by 20%–25% (niacin lowers Lp(a) but lacks clinical benefit and should not be used; siRNA/ASO therapies are in Phase III). Non-HDL-C captures atherogenic particles when TG >200. Homocysteine screening/treatment is NOT recommended."
+      },
+      {
+        domain: "High-Sensitivity Troponin & Biomarkers in SIHD",
+        stem: "A 64-year-old man with stable CAD (clinically deemed 'not very high risk' ASCVD) has an outpatient hsTnI of 9 ng/L. Based on the FOURIER biomarker analyses (Fig. 37.4), what prognostic and therapeutic reclassification does hsTnI >6 ng/L provide?",
+        options: [
+          "Reclassifies lower-risk ASCVD patients to very-high-risk event rates who derive similar benefit from evolocumab (hsTnI <2 downclassifies)",
+          "Diagnoses acute Type 1 NSTEMI requiring immediate emergency department admission and urgent coronary stenting",
+          "Indicates benign skeletal muscle turnover with zero correlation to future CV death or heart failure",
+          "Should trigger immediate noninvasive ischemia stress testing rather than echocardiography or preventive intensification"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 37.4, hsTnI >6 ng/L reclassifies clinically 'lower-risk' ASCVD patients to very-high-risk event rates who derive substantial benefit from evolocumab (ARR 2.0%), while hsTnI <2 ng/L downclassifies very-high-risk patients. Persistent/rising hsTn or NT-proBNP warrants considering echocardiography (structural remodeling) rather than routine ischemia testing."
+      },
+      {
+        domain: "Polygenic Risk Scores in SIHD",
+        stem: "In analyses of the FOURIER and WOSCOPS trials cited in Chapter 37 (Fig. 37.5), how does a high coronary artery disease polygenic risk score (combining >240 GWAS variants) interact with lifestyle and lipid-lowering therapy?",
+        options: [
+          "Genetic risk is modifiable by healthy lifestyle, and high-GRS patients derive greater relative and absolute benefit from statins and PCSK9i",
+          "High polygenic risk scores indicate nonmodifiable inherited disease completely resistant to statins and lifestyle changes",
+          "Low-GRS patients derive threefold greater absolute risk reduction from evolocumab than high-GRS patients",
+          "Polygenic risk scores are already equally calibrated across all global ancestries without any ancestry limitations"
+        ],
+        answer: 0,
+        rationale: "High CAD polygenic risk scores are modifiable through healthy lifestyle adherence, and patients in the highest genetic risk quintile derive greater relative and absolute benefit from statins (WOSCOPS: 44% vs 24% RRR) and PCSK9i (FOURIER: ARR 4.0% vs 0.7%). Cross-ancestry calibration remains an active requirement."
+      },
+      {
+        domain: "Resting ECG & Echocardiography Guidelines",
+        stem: "A 61-year-old man with newly diagnosed stable angina has a completely normal resting 12-lead ECG, no pathologic Q waves, no HF symptoms, no murmur, and no complex arrhythmias. How do US (AHA/ACC) and European (ESC) guidelines differ regarding routine resting echocardiography?",
+        options: [
+          "ESC recommends routine echocardiography (Class I B) in SIHD; US reserves it for Q waves, HF, complex arrhythmias, murmur, or elevated biomarkers",
+          "US mandates routine echocardiography in every stable angina patient; ESC restricts it strictly to post-MI patients",
+          "Both US and ESC guidelines classify resting echocardiography as Class III Not Recommended in stable angina",
+          "A normal resting ECG rules out multivessel CAD with 95% specificity, making any further testing unnecessary"
+        ],
+        answer: 0,
+        rationale: "About half of SIHD patients (even with severe CAD) have a normal resting ECG (which does suggest normal resting LV function). ESC recommends routine resting echo (Class I B) in SIHD, whereas US guidelines reserve it for intermediate-high risk with Q waves, HF, complex ventricular arrhythmias, or unexplained murmur (Class I B)."
+      },
+      {
+        domain: "Exercise ECG & Antianginal Hold Rules",
+        stem: "A 56-year-old man taking metoprolol succinate and amlodipine is referred for an exercise treadmill test specifically to DIAGNOSE whether his exertional chest pain is ischemic. What is the strongest single exercise predictor of mortality, and how should antianginals be handled beforehand?",
+        options: [
+          "Peak exercise capacity (METs) is strongest mortality predictor; hold long-acting beta-blockers 2–3 days and CCBs/nitrates 1 day prior",
+          "Peak heart rate recovery at 5 minutes is strongest predictor; never hold beta-blockers before diagnostic exercise testing",
+          "Exercise testing is recommended routinely in all asymptomatic healthy adults before starting moderate walking",
+          "Hold long-acting beta-blockers for 14 days before risk-stratification testing in patients with known obstructive CAD"
+        ],
+        answer: 0,
+        rationale: "Age-adjusted peak exercise capacity (METs) is among the strongest predictors of mortality. For DIAGNOSIS of ischemia, antianginals reduce sensitivity—omit long-acting beta-blockers for 2–3 days and long-acting nitrates/CCBs/short-acting BBs the day before. (For risk stratification in KNOWN CAD, do not stop meds)."
+      },
+      {
+        domain: "High-Risk Noninvasive Findings (Table 37.3)",
+        stem: "According to Table 37.3, which noninvasive test result places a patient with SIHD in the HIGH-RISK category (>3% annual risk for death or MI)?",
+        options: [
+          "Stress-induced perfusion defect ≥10% of myocardium, stress-induced LV dilation, or wall motion abnormality at dobutamine ≤10 µg/kg/min",
+          "Resting LVEF 42% with a small 6% perfusion defect confined to a single vascular territory without LV dilation",
+          "1 mm horizontal ST-segment depression occurring at Bruce stage 4 with exertional chest tightness",
+          "Single-vessel 70% mid-RCA stenosis on CCTA with normal resting and peak exercise LV ejection fraction"
+        ],
+        answer: 0,
+        rationale: "High-risk (>3%/yr) findings (Table 37.3) include: resting LVEF ≤35%, resting or stress perfusion defect ≥10% or multivessel territories, stress LV dilation, peak exercise LVEF ≤45% (or ≥10% drop), ≥2 mm STD at low workload/recovery, exercise STE or VT/VF, inducible WMA ≥2 segments/2 beds or at dobutamine ≤10 µg/kg/min / HR ≤120, or LM ≥50% / multivessel ≥70% on CCTA."
+      },
+      {
+        domain: "CCTA Trials: PROMISE & SCOT-HEART",
+        stem: "Synthesizing the PROMISE (n=10,003) and SCOT-HEART randomized trials of CCTA versus functional stress testing in stable chest pain, why did CCTA demonstrate a long-term clinical benefit in SCOT-HEART despite equivalent 2-year outcomes in PROMISE?",
+        options: [
+          "CCTA detects nonobstructive coronary plaque (responsible for >50% of events in PROMISE), prompting earlier preventive therapy escalation",
+          "CCTA eliminated all invasive coronary angiography referrals in both PROMISE and SCOT-HEART",
+          "CCTA directly measures subendocardial capillary rarefaction better than stress PET or CMR",
+          "CCTA has superior diagnostic accuracy over stress testing in heavily calcified vessels and prior stents"
+        ],
+        answer: 0,
+        rationale: "In PROMISE, 2-year clinical outcomes were similar (Fig. 37.7), with fewer normal invasive angiograms after CCTA and >50% of events occurring in patients with <70% stenosis. In SCOT-HEART, detecting nonobstructive CAD on CCTA prompted greater preventive therapy use (statins/ASA), contributing to long-term MI reduction. Note: CCTA is limited by uncontrolled tachycardia, heavy calcium, and stents."
+      },
+      {
+        domain: "Stress CMR vs Invasive FFR (MR-INFORM)",
+        stem: "In the randomized clinical-effectiveness trial (MR-INFORM, n=918) comparing stress CMR myocardial perfusion imaging versus invasive FFR in patients with suspected CAD, what were the revascularization and MACE outcomes?",
+        options: [
+          "Stress CMR led to significantly fewer revascularizations (35.7% vs 45.0%, P=.005) and was noninferior to invasive FFR for MACE (3.6% vs 3.7%)",
+          "Stress CMR led to twice as many urgent revascularizations and higher MACE than invasive FFR",
+          "MR coronary angiography proved superior to CCTA for quantifying intermediate epicardial luminal stenoses",
+          "Stress CMR failed to correlate with PET for myocardial viability and is Class III in chronic coronary disease"
+        ],
+        answer: 0,
+        rationale: "In MR-INFORM (Nagel et al.), CMR-guided care reduced coronary revascularizations (35.7% vs 45.0%) while proving noninferior to invasive FFR for MACE (3.6% vs 3.7%). Note: MR coronary angiography lacks accuracy for CAD (reserved for congenital coronary anomalies)."
+      },
+      {
+        domain: "IVUS vs OCT & Nonobstructive Angiograms",
+        stem: "In the NCDR registry of ~400,000 patients without known CAD undergoing elective coronary angiography for angina, what proportion had NO obstructive CAD, and how do IVUS and OCT differ in resolution and penetration?",
+        options: [
+          "Approaching 50% had no obstructive CAD; OCT offers 10–15 µm resolution (1–3 mm depth) vs IVUS 100–150 µm (deeper penetration)",
+          "Fewer than 5% had no obstructive CAD; IVUS offers 10-fold higher axial resolution than light-based OCT",
+          "Over 85% of acute MIs arise from antecedent coronary stenoses exceeding 80% luminal diameter reduction",
+          "OCT is preferred over IVUS for deep vessel-wall remodeling in large aorto-ostial left main trunks"
+        ],
+        answer: 0,
+        rationale: "Nearly 50% of patients in NCDR undergoing angiography for angina had no obstructive CAD (and most acute MIs arise from <50% stenoses). OCT has 10–15 µm resolution (1–3 mm depth, ideal for fibrous cap thickness, stent strut coverage, occult plaque rupture/SCAD in MINOCA), whereas IVUS has 100–150 µm resolution with deeper penetration (left main, bifurcation, stent optimization)."
+      },
+      {
+        domain: "Risk Scores in SIHD (TRS 2°P, DAPT, PRECISE-DAPT)",
+        stem: "A 68-year-old man with prior MI, diabetes, hypertension, CKD, and peripheral artery disease is on simvastatin 40 mg. Which 9-variable risk score validated in IMPROVE-IT (eFig. 37.4) identifies patients deriving the largest absolute risk reduction from adding ezetimibe?",
+        options: [
+          "TIMI Risk Score for Secondary Prevention (TRS 2°P: age, DM, HTN, smoking, PAD, stroke, CABG, HF, CKD)",
+          "PRECISE-DAPT score (5 variables predicting out-of-hospital bleeding risk during dual antiplatelet therapy)",
+          "PARIS thrombotic score (exclusively measuring post-CABG saphenous vein graft patency at 1 year)",
+          "Diamond-Forrester score (3-variable score for acute emergency department chest pain triage)"
+        ],
+        answer: 0,
+        rationale: "TRS 2°P uses 9 routine clinical variables (age ≥75, DM, HTN, smoking, PAD, prior stroke, prior CABG, HF, eGFR <60) and identified a steep gradient of benefit from adding ezetimibe in IMPROVE-IT (and vorapaxar). PRECISE-DAPT (age, CrCl, Hb, WBC, prior bleed) predicts DAPT bleeding."
+      },
+      {
+        domain: "BP Control & DBP J-Curve in SIHD",
+        stem: "A 76-year-old man with multivessel SIHD and residual exertional ischemia has BP 152/66 mmHg. What is the recommended BP goal in SIHD, and what diastolic blood pressure threshold should be avoided in older CAD patients?",
+        options: [
+          "Goal <130/80 mmHg lowered slowly; avoid lowering diastolic BP below 60 mmHg in elderly patients with ischemic CAD (J-curve)",
+          "Goal <110/55 mmHg aggressively; lower diastolic BP linearly improves subendocardial coronary perfusion",
+          "Goal <150/90 mmHg in all SIHD patients over age 65 to prevent cerebral hypoperfusion and stroke",
+          "Systolic BP doubling of IHD risk begins only above 160 mmHg in adults aged 40 to 70 years"
+        ],
+        answer: 0,
+        rationale: "IHD risk doubles for every 20 mmHg SBP increment from 115–185 mmHg. Target BP in SIHD is <130/80 mmHg, but because of the DBP J-curve (diastolic coronary perfusion), BP should be lowered slowly and DBP <60 mmHg avoided in elderly patients with myocardial ischemia."
+      },
+      {
+        domain: "Smoking & E-Cigarettes in SIHD",
+        stem: "A 58-year-old man with stable angina asks whether switching from combustible cigarettes to electronic cigarettes (vaping) is recommended as a safe smoking-cessation tool in CAD. How does Chapter 37 answer?",
+        options: [
+          "E-cigarettes are NOT considered CV-safe and are NOT recommended for smoking cessation; passive smoke nearly equals active risk",
+          "E-cigarettes are Class I recommended as the safest first-line smoking cessation therapy in established CAD",
+          "Passive secondhand cigarette smoke carries zero measurable cardiovascular risk compared with active smoking",
+          "Smoking aggravates angina purely through beta₂-mediated coronary vasodilation rather than α-vasoconstriction"
+        ],
+        answer: 0,
+        rationale: "Smoking acutely aggravates angina via α-adrenergically mediated coronary vasoconstriction + ↑MVO₂, and passive smoke has CV risks nearly as large as active smoking. Although e-cigarettes may be modestly safer than combustible tobacco, they are NOT safe from a CV perspective and are NOT recommended for smoking cessation."
+      },
+      {
+        domain: "PCSK9i, FOURIER-OLE & Neurocognitive Safety",
+        stem: "In the FOURIER Open Label Extension (FOURIER-OLE, Fig. 37.9) and ODYSSEY OUTCOMES trials of PCSK9 monoclonal antibodies added to statins, what long-term mortality and safety findings were established?",
+        options: [
+          "Early evolocumab cut CV death 23% in FOURIER-OLE (HR 0.77); alirocumab cut all-cause death 15%; zero adverse neurocognitive effects",
+          "Neither evolocumab nor alirocumab lowered CV death or mortality in any trial or extension study",
+          "Very low LDL-C (<30 mg/dL) with PCSK9i doubled cognitive decline and hemorrhagic stroke over 5 years",
+          "Patients with elevated Lp(a) derived less benefit from PCSK9i than patients with normal Lp(a)"
+        ],
+        answer: 0,
+        rationale: "In FOURIER-OLE (median 5 yr extension), earlier evolocumab initiation reduced CV death by 23% (HR 0.77, P=.04). ODYSSEY OUTCOMES reduced MACE and all-cause death by 15%. Long-term follow-up confirmed no neurocognitive adverse effects. Patients with high Lp(a) derived even greater risk reduction."
+      },
+      {
+        domain: "HDL-C & Triglyceride Trials (REDUCE-IT vs STRENGTH/PROMINENT)",
+        stem: "A 63-year-old man with SIHD on atorvastatin 80 mg has LDL-C 58 mg/dL, HDL-C 32 mg/dL, and triglycerides 260 mg/dL. Based on AIM-HIGH/HPS2-THRIVE, CETP trials, REDUCE-IT, STRENGTH, and PROMINENT, which statement is accurate?",
+        options: [
+          "Niacin, fibrates (pemafibrate), and EPA+DHA fish oil failed to cut MACE (apoB unchanged); purified EPA 4 g/d (REDUCE-IT) cut MACE 25%",
+          "Adding extended-release niacin or fenofibrate to statin therapy reduces MACE by 25% when HDL-C is <35 mg/dL",
+          "Over-the-counter fish oil supplements (1 g/d) are Class I recommended for all SIHD patients with TG >150 mg/dL",
+          "Fibrates are contraindicated even when triglycerides exceed 500 mg/dL with recurrent acute pancreatitis"
+        ],
+        answer: 0,
+        rationale: "Niacin, fibrates (including pemafibrate in PROMINENT), older CETP inhibitors, and combined EPA+DHA (STRENGTH) did NOT cut MACE on statins (apoB was not meaningfully lowered; obicetrapib is a newer LDL-lowering CETP inhibitor under study). Purified EPA 4 g/d (REDUCE-IT) cut MACE 25% (caveat: mineral oil comparator raised hsCRP/lipids). Fibrates are reserved for TG ≥500 mg/dL to prevent pancreatitis."
+      },
+      {
+        domain: "Diabetes, SGLT2i & GLP-1RA in SIHD",
+        stem: "A 65-year-old man with SIHD and type 2 diabetes (HbA1c 7.6%, no HF) is currently on diet alone. Based on ACCORD, EMPA-REG OUTCOME, LEADER, and updated ADA/ESC guidelines, what glycemic target and first-line pharmacotherapy are recommended?",
+        options: [
+          "Avoid overly tight HbA1c (<6.5% ↑mortality in ACCORD; target <8% in older/CVD); prioritize SGLT2i or GLP-1RA as first-line over metformin",
+          "Target strict HbA1c <6.0% with intensive sulfonylurea/insulin therapy to reduce macrovascular MI and stroke",
+          "Metformin remains strictly mandatory as sole first-line monotherapy before SGLT2i or GLP-1RA can be considered",
+          "SGLT2 inhibitors reduce ASCVD events robustly in primary prevention but have no effect on HF hospitalization"
+        ],
+        answer: 0,
+        rationale: "Intensive glycemic control failed to reduce macrovascular events (ACCORD halted for ↑mortality); a less stringent HbA1c <8% is recommended in older patients with CVD. Both ADA and ESC now prioritize SGLT2i (↓CV death 38% in EMPA-REG, ↓HF/renal progression) or GLP-1RA (↓MACE 13%, ↓CV death 22% in LEADER) as first-line therapy in T2DM with ASCVD."
+      },
+      {
+        domain: "Obesity & SELECT Trial",
+        stem: "A 59-year-old man with prior MI (2 years ago), BMI 33 kg/m², and NO diabetes (HbA1c 5.6%) is on optimal aspirin, high-intensity statin, and ACE inhibitor. Based on the SELECT trial (Fig. 37.10), what is the CV impact of weekly semaglutide 2.4 mg?",
+        options: [
+          "Reduced CV death, MI, or stroke by 20% (HR 0.80, P<.001), along with reductions in HF, revascularization, and all-cause mortality",
+          "Produced 15% weight loss but had zero effect on major adverse cardiovascular events in the absence of diabetes",
+          "Reduced MACE only when combined with bariatric surgery, while causing a 2-fold increase in heart failure",
+          "Is contraindicated in patients with established SIHD unless HbA1c exceeds 6.5%"
+        ],
+        answer: 0,
+        rationale: "SELECT (n=17,604 overweight/obese patients with ASCVD and NO diabetes) showed semaglutide 2.4 mg weekly reduced CV death/MI/stroke by 20% (HR 0.80) as well as MI, revascularization, HF, and all-cause death—solidifying obesity as a directly treatable risk factor in SIHD."
+      },
+      {
+        domain: "Antiinflammatory Therapy: CANTOS, CIRT, COLCOT, LoDoCo2",
+        stem: "Compare the outcomes and safety trade-offs of the major antiinflammatory atherosclerosis trials in SIHD (CANTOS, CIRT, COLCOT, LoDoCo2, Fig. 37.11):",
+        options: [
+          "Canakinumab (↑fatal infection) and colchicine 0.5 mg/d (LoDoCo2 HR 0.69, ↑non-CV death; COLCOT ↑pneumonia) cut MACE without ↓all-cause death; methotrexate failed",
+          "Low-dose methotrexate (CIRT) lowered hsCRP by 50% and reduced cardiovascular and all-cause mortality by 25%",
+          "Colchicine 0.5 mg daily significantly reduced all-cause mortality by 30% in LoDoCo2 with zero non-CV death signal",
+          "Canakinumab received widespread FDA approval for routine SIHD because it had zero infectious side effects"
+        ],
+        answer: 0,
+        rationale: "CANTOS (canakinumab, IL-1β mAb) cut MACE but ↑fatal infections (not developed clinically). CIRT (methotrexate) failed (did not lower hsCRP). COLCOT and LoDoCo2 (colchicine 0.5 mg/d) cut MACE (HR 0.77 and 0.69), but none lowered all-cause mortality and colchicine showed signals of ↑pneumonia (COLCOT) / ↑non-CV death (LoDoCo2). Low-dose colchicine may be considered in high-risk SIHD on maximal GDMT."
+      },
+      {
+        domain: "Antithrombotic Therapy: CAPRIE, COMPASS & AFIRE",
+        stem: "A 71-year-old man with atrial fibrillation and stable CAD underwent uncomplicated DES PCI 18 months ago. He currently takes rivaroxaban 20 mg daily plus aspirin 81 mg daily. Based on the AFIRE trial and 2023 AHA/ACC CCD Guidelines (Fig. 37.12), what adjustment is recommended?",
+        options: [
+          "Discontinue aspirin and continue DOAC monotherapy alone (AFIRE showed OAC + SAPT ↑bleeding, ischemia, and mortality)",
+          "Switch aspirin to clopidogrel 75 mg daily and continue dual antithrombotic therapy lifelong",
+          "Add clopidogrel to resume triple therapy because AF patients require lifelong DAPT after stenting",
+          "Discontinue rivaroxaban and switch to aspirin 81 mg plus low-dose rivaroxaban 2.5 mg BID (COMPASS)"
+        ],
+        answer: 0,
+        rationale: "In AFIRE (AF + stable CAD >1 yr post-revascularization), rivaroxaban monotherapy was superior to rivaroxaban + SAPT (combination had higher bleeding, ischemic events, AND mortality). Per Fig. 37.12, discontinue antiplatelet therapy and use DOAC monotherapy alone >12 months post-PCI (and no PCI)."
+      },
+      {
+        domain: "Extended DAPT & Vascular-Dose Rivaroxaban",
+        stem: "A 64-year-old man with stable multivessel CAD, diabetes, and prior MI (2 years ago) has no AF and low bleeding risk. Compare THEMIS, PEGASUS-TIMI 54, and COMPASS for intensifying antithrombotic therapy beyond aspirin alone:",
+        options: [
+          "Rivaroxaban 2.5 mg BID + ASA (COMPASS: 26% ↓MACE, ↓all-cause death HR 0.77, Class IIa) OR ticagrelor 60 mg BID + ASA (PEGASUS/THEMIS) both cut MACE with ↑bleeding",
+          "Rivaroxaban 5 mg BID monotherapy (COMPASS) eliminated all major bleeding while cutting all-cause death by 30%",
+          "Adding clopidogrel to aspirin (CHARISMA) reduced MACE by 25% in asymptomatic primary-prevention patients with risk factors",
+          "Short-term DAPT (1–3 mo) followed by P2Y12 monotherapy increases major bleeding compared with 12-month DAPT"
+        ],
+        answer: 0,
+        rationale: "In COMPASS (stable CAD, no P2Y12i), rivaroxaban 2.5 mg BID + ASA reduced CV death/MI/stroke by 26% and all-cause death (HR 0.77) with ↑major bleeding (Class IIa in ESC & AHA/ACC; rivaroxaban 5 mg alone did NOT beat ASA). PEGASUS-TIMI 54 (prior MI) and THEMIS (DM + CAD, no MI) showed ticagrelor 60 mg BID + ASA cuts MACE at the cost of ↑bleeding."
+      },
+      {
+        domain: "Beta-Blockers & ACEi in Preserved-EF SIHD",
+        stem: "A 61-year-old man with stable CAD (no prior MI, LVEF 60%, BP 118/74 mmHg, no diabetes, no CKD, LDL-C 52 mg/dL, no angina) asks if beta-blockers and ACE inhibitors prolong his life. Based on CLARIFY (Fig. 37.13) and HOPE/EUROPA/PEACE (Fig. 37.14), what is the evidence?",
+        options: [
+          "Beta-blockers have no proven survival benefit in SIHD without prior MI/LV dysfunction; ACEi benefited HOPE/EUROPA but was neutral in well-treated PEACE (optional)",
+          "Both beta-blockers and ACE inhibitors reduce all-cause mortality by 35% in low-risk SIHD with LVEF 60% and no prior MI",
+          "Combining an ACE inhibitor with an ARB provides additive 20% mortality reduction in normotensive SIHD patients",
+          "Beta-blockers are Class III contraindicated in SIHD unless LVEF is below 35%"
+        ],
+        answer: 0,
+        rationale: "In CLARIFY, beta-blockers showed no mortality benefit in SIHD without prior MI (or >1 yr post-MI with preserved EF); reserve for angina, arrhythmias, HTN, prior MI (<1 yr), or LVEF ≤50%. ACEi reduced events in HOPE/EUROPA but was neutral in intensively treated PEACE (Class I if LVEF ≤40%, HTN, DM, CKD; optional otherwise; never combine ACEi+ARB)."
+      },
+      {
+        domain: "Beta-Blocker Pharmacology (Table 37.6)",
+        stem: "A 69-year-old man with stable angina and Stage 4 CKD (eGFR 22 mL/min) requires a cardioselective beta-blocker that will NOT accumulate in renal failure, while a second patient has severe hypertension + angina and needs additional α₁-vasodilation. Which pair of beta-blockers best fits these two patients?",
+        options: [
+          "Metoprolol (lipophilic, hepatic metabolism, no renal accumulation) for CKD; carvedilol (1:10 α₁:β ratio) for severe HTN + angina",
+          "Atenolol (hydrophilic, hepatic metabolism) for CKD; propranolol (selective α₁-blocker) for severe HTN + angina",
+          "Nadolol (hepatic metabolism, short 3-hr half-life) for CKD; pindolol (strong ISA) for post-MI heart failure",
+          "Sotalol (non-renally cleared, zero QT effect) for CKD; atenolol (strong vasodilator) for severe HTN + angina"
+        ],
+        answer: 0,
+        rationale: "Per Table 37.6 & online supplement: lipophilic beta-blockers (metoprolol, propranolol, carvedilol) are hepatically cleared and do NOT accumulate in renal disease (unlike hydrophilic atenolol, nadolol, sotalol). Carvedilol (α₁:β ~1:10) and labetalol add α₁-blockade for severe HTN + angina; nebivolol stimulates eNOS. Avoid abrupt BB withdrawal (taper over 2–3 wk)."
+      },
+      {
+        domain: "Calcium Channel Blockers in Angina (Table 37.8)",
+        stem: "A 67-year-old man with stable angina, LVEF 34%, and PR interval 250 ms needs an additional antianginal agent on top of carvedilol and nitrates. Which calcium channel blocker is safe, and which statin interaction must be watched?",
+        options: [
+          "Amlodipine (minimal negative inotropy, safe in LV dysfunction/AV block); avoid co-administration with simvastatin (↑myopathy risk)",
+          "Verapamil (improves LV contractility in HFrEF and shortens PR interval); safe with high-dose simvastatin 80 mg",
+          "Diltiazem (no CYP3A4 or AV nodal interactions); preferred over amlodipine in patients with HFrEF and 1st-degree AV block",
+          "Immediate-release nifedipine (zero reflex tachycardia); safe monotherapy in severe aortic stenosis and hypotension"
+        ],
+        answer: 0,
+        rationale: "Amlodipine has minimal negative inotropy and no AV nodal depression, making it the CCB of choice in LV dysfunction or conduction disease (avoid verapamil/diltiazem in HFrEF or AV block). Do NOT co-administer amlodipine with simvastatin (raises simvastatin levels → myopathy). Diltiazem also raises CYP3A4 substrates (apixaban, simvastatin, atorvastatin, ranolazine, ivabradine)."
+      },
+      {
+        domain: "Nitrate Tolerance & Drug Interactions",
+        stem: "A 64-year-old man on transdermal nitroglycerin 0.6 mg/hr wears the patch continuously 24 hours/day and reports his angina has returned. What is the central cellular mechanism of nitrate tolerance, how is it prevented, and what happens with abrupt large-dose withdrawal?",
+        options: [
+          "Vascular superoxide (•O₂⁻) generation and eNOS uncoupling; prevent with 10–14 hr nitrate-free interval; abrupt withdrawal causes rebound angina",
+          "Complete hepatic depletion of cytochrome P450; prevent by wearing two patches simultaneously; zero rebound on abrupt stop",
+          "Endothelial cell denudation blocking NO synthesis; nitrates require an intact endothelium to dilate vascular smooth muscle",
+          "Safe to combine sublingual nitroglycerin with sildenafil provided the patch was removed 2 hours earlier"
+        ],
+        answer: 0,
+        rationale: "Nitrates dilate smooth muscle independently of the endothelium (converted via mitochondrial aldehyde reductase to NO → ↑cGMP). Tolerance is driven by vascular superoxide (•O₂⁻) generation / eNOS uncoupling and prevented by a 10–14 hr nitrate-free interval (eccentric ISDN/ISMN or once-daily Imdur, patch off at bedtime). Abrupt withdrawal causes rebound angina; PDE-5 inhibitors are absolutely contraindicated within 24h (48h tadalafil)."
+      },
+      {
+        domain: "Ranolazine Pharmacology & Precautions",
+        stem: "A 68-year-old man with diabetes, stable angina, resting HR 54 bpm, and BP 106/64 mmHg on metoprolol and amlodipine still has weekly angina. Ranolazine 500 mg BID is initiated. Which statement accurately describes ranolazine's mechanism, trials, and contraindications?",
+        options: [
+          "Inhibits late INa (↓Ca²⁺ overload) without altering HR/BP; cuts angina (CARISA/ERICA/MERLIN) but not MACE; avoid in QT prolongation/liver disease, cap simvastatin ≤20 mg",
+          "Inhibits sinoatrial If channels to lower HR by 20 bpm; reduced CV death by 25% in MERLIN-TIMI 36 and RIVER-PCI",
+          "Causes severe torsades de pointes via 80-ms QTc prolongation and worsens HbA1c in patients with type 2 diabetes",
+          "Strongly reduces myocardial contractility and is contraindicated in HFrEF and in patients with resting bradycardia"
+        ],
+        answer: 0,
+        rationale: "Ranolazine inhibits late inward Na⁺ current (INa) → ↓intracellular Ca²⁺ overload without changing HR, BP, or contractility (and modestly lowers HbA1c). It reduces angina (CARISA, ERICA, MERLIN-TIMI 36) without reducing MACE (MERLIN/RIVER-PCI neutral). QTc rises only 2–5 ms, yet it is contraindicated in preexisting QT prolongation, QT-prolonging drugs, or hepatic impairment; CYP3A4 substrate (cap simvastatin ≤20 mg)."
+      },
+      {
+        domain: "Other Antianginals: Ivabradine, Nicorandil, Trimetazidine",
+        stem: "A cardiology resident reviews non-first-line antianginal agents used globally. Which trial-based statement accurately summarizes ivabradine, nicorandil, and trimetazidine in SIHD?",
+        options: [
+          "Ivabradine (SIGNIFY) had no MACE benefit (possible harm in limiting angina without HF); trimetazidine (ATPCI) was neutral post-PCI; nicorandil (IONA) cut cardiac events but risks GI ulcers",
+          "Ivabradine reduced CV death by 30% in SIHD patients without heart failure and is FDA-approved as first-line angina monotherapy",
+          "Trimetazidine reduced post-PCI MACE by 22% in the 6007-patient ATPCI trial and is FDA-approved in the United States",
+          "Nicorandil acts purely as a beta₁-blocker without potassium-channel or nitrate activity and causes zero GI toxicity"
+        ],
+        answer: 0,
+        rationale: "In SIGNIFY (19,102 SIHD patients without HF, HR ≥70), ivabradine did not reduce CV death/MI and signaled possible harm in activity-limiting angina (no current role in SIHD without HF). ATPCI (6007 post-PCI patients) showed trimetazidine was neutral (HR 0.98). Nicorandil (KATP opener + nitrate, not US-approved) cut events in IONA (HR 0.83) but causes GI ulcerations."
+      },
+      {
+        domain: "Antianginal Selection by Comorbidity (Table 37.10)",
+        stem: "Match the optimal antianginal drug selection to four distinct SIHD patients per Table 37.10: (1) sinus bradycardia/AV block, (2) severe depression + claudication, (3) hyperthyroidism + migraines, and (4) Prinzmetal variant angina.",
+        options: [
+          "(1) Amlodipine/nifedipine; (2) Calcium antagonist; (3) Beta-blocker; (4) Calcium antagonist or long-acting nitrate (avoid BB)",
+          "(1) Verapamil + beta-blocker; (2) Propranolol; (3) Nifedipine; (4) Nonselective beta-blocker monotherapy",
+          "(1) Diltiazem; (2) Metoprolol; (3) Ranolazine alone; (4) High-dose aspirin plus propranolol",
+          "(1) Pindolol + verapamil; (2) Carvedilol; (3) Amlodipine; (4) Immediate-release nifedipine plus propranolol"
+        ],
+        answer: 0,
+        rationale: "Per Table 37.10: (1) Sinus bradycardia/AV block → DHP-CCB (amlodipine/nifedipine); (2) Severe depression or claudication/Raynaud → CCB (avoid BB); (3) Hyperthyroidism/migraines/LV dysfunction/tachyarrhythmia → Beta-blocker; (4) Prinzmetal vasospasm → CCB or long-acting nitrate (BB may aggravate spasm)."
+      },
+      {
+        domain: "ISCHEMIA Trial & Meta-Analysis",
+        stem: "A 63-year-old man with stable angina, LVEF 58%, moderate-to-severe anterior ischemia on stress PET, and 3-vessel CAD (left main excluded on screening CCTA) asks whether upfront PCI/CABG will prevent death or MI compared with optimal medical therapy. What did ISCHEMIA (n=5179) show?",
+        options: [
+          "No difference in 5-yr primary MACE (16.4% vs 18.2%) or all-cause death (HR 1.05); early ↑procedural MI offset late ↓spontaneous MI; improved angina QoL",
+          "Upfront invasive strategy reduced 5-year all-cause mortality by 35% across all subgroups with moderate-to-severe ischemia",
+          "Conservative medical therapy yielded superior Seattle Angina Questionnaire scores even in patients with daily angina",
+          "Patients with severe ischemia or proximal LAD stenosis derived a massive 50% survival benefit from upfront PCI"
+        ],
+        answer: 0,
+        rationale: "ISCHEMIA (5179 patients, LM >50% excluded by blinded CCTA) found NO difference in 5-yr primary composite (16.4% vs 18.2%) or all-cause death (HR 1.05), including in severe ischemia or proximal LAD subgroups. Invasive care caused more early procedural MIs and fewer late spontaneous MIs (neutral total MI), while improving angina QoL (greatest benefit when baseline angina was frequent)."
+      },
+      {
+        domain: "ORBITA vs ORBITA-2 Sham-Controlled PCI",
+        stem: "How do the findings of the sham-controlled ORBITA (2018) and ORBITA-2 (2023, Fig. 37.16) trials complement each other in defining the antianginal role of PCI in stable angina?",
+        options: [
+          "ORBITA (on intensive antianginals) showed no exercise-time gain vs sham; ORBITA-2 (off antianginals) proved PCI significantly reduces angina vs sham",
+          "Both ORBITA and ORBITA-2 proved PCI has zero placebo-controlled effect on angina symptoms even off all medications",
+          "ORBITA-2 proved PCI reduces all-cause mortality by 40% compared with sham procedure over 12 weeks",
+          "ORBITA proved antianginal medications are completely ineffective compared with sham PCI in single-vessel CAD"
+        ],
+        answer: 0,
+        rationale: "ORBITA (patients maximized on antianginal meds) showed no statistically significant exercise-time increment with PCI vs sham (though secondary ischemia-stratified analysis favored PCI). ORBITA-2 stopped antianginal meds before randomization and proved PCI genuinely improves angina symptoms (mean CCS 0.9 vs 1.7), showing PCI and antianginals offer complementary symptom-relief options."
+      },
+      {
+        domain: "FFR-Guided PCI: FAME 2 & FAME 3",
+        stem: "Compare the key outcomes of FAME 2 (FFR ≤0.80 PCI + OMT vs OMT alone, Fig. 37.17) and FAME 3 (FFR-guided PCI vs CABG for 3-vessel CAD):",
+        options: [
+          "FAME 2 cut primary endpoint solely via ↓urgent revascularization (1.6% vs 11.1%, no ↓death/MI); FAME 3 showed ↑MI with FFR-PCI vs CABG (no diff death/stroke)",
+          "FAME 2 cut 5-year all-cause mortality by 50%; FAME 3 proved FFR-guided PCI is superior to CABG for 3-vessel disease",
+          "FAME 2 showed lesions with FFR >0.80 still require prophylactic stenting; FAME 3 had lower MI with PCI than CABG",
+          "DEFINE-FLAIR and iFR-SWEDEHEART showed iFR required more PCIs and caused more adenosine side effects than FFR"
+        ],
+        answer: 0,
+        rationale: "FAME 2 (FFR ≤0.80) was halted early for ↓MACE (4.3% vs 12.7%), driven ENTIRELY by ↓urgent revascularization (1.6% vs 11.1%) with no difference in death or MI. FAME 3 (3VD) found FFR-guided PCI failed noninferiority vs CABG with higher MI (similar death/stroke). DEFINE-FLAIR/iFR-SWEDEHEART showed iFR ≤0.89 was noninferior to FFR at 1 yr with fewer PCIs and shorter time."
+      },
+      {
+        domain: "Advanced CKD & ISCHEMIA-CKD Trial",
+        stem: "A 67-year-old man with Stage 5 CKD (eGFR 19 mL/min/1.73 m²) and moderate-to-severe ischemia on stress imaging has mild CCS Class I angina. Based on ISCHEMIA-CKD (n=777), what were the clinical and quality-of-life outcomes of initial invasive therapy vs. medical therapy?",
+        options: [
+          "No difference in 3-yr death/MI (36.4% vs 36.7%) or angina QoL, but significantly higher stroke (HR 3.76) and death/new dialysis (HR 1.48) with invasive care",
+          "Initial invasive therapy cut 3-year death or MI by 30% and prevented progression to hemodialysis",
+          "Initial invasive therapy markedly improved Seattle Angina Questionnaire scores despite zero mortality benefit",
+          "Nonobstructive CAD was absent (<1%) in ISCHEMIA-CKD because all CKD patients have severe 3-vessel CAD"
+        ],
+        answer: 0,
+        rationale: "In ISCHEMIA-CKD (eGFR <30, mod-severe ischemia; 26% had nonobstructive CAD!), initial invasive care did NOT reduce 3-yr death/MI (36.4% vs 36.7%) and did NOT improve SAQ QoL, while significantly increasing stroke (HR 3.76) and death or new dialysis (HR 1.48). Reserve revascularization in severe CKD for ACS, refractory symptoms, or possibly LV dysfunction."
+      },
+      {
+        domain: "Ischemic Cardiomyopathy: STICHES vs REVIVED-BCIS2",
+        stem: "A 61-year-old man with ischemic cardiomyopathy (LVEF 28%, extensive 3-vessel CAD, minimal angina) is evaluated for revascularization. Contrast the randomized evidence from STICH/STICHES (CABG vs OMT, Fig. 37.18) and REVIVED-BCIS2 (PCI vs OMT), and the role of viability testing:",
+        options: [
+          "STICHES proved 10-yr survival benefit for CABG (58.9% vs 66.1%, HR 0.84); REVIVED-BCIS2 showed NO benefit of PCI on death/HF/EF; viability did NOT predict benefit in either",
+          "REVIVED-BCIS2 proved PCI equals CABG in reducing 10-year mortality in LVEF ≤35%; viability testing is Class I mandatory before CABG",
+          "STICH showed CABG reduced 5-year all-cause mortality dramatically only when PET viability exceeded 50% of LV mass",
+          "Both STICHES and REVIVED-BCIS2 proved medical therapy alone is superior to any form of coronary revascularization"
+        ],
+        answer: 0,
+        rationale: "In STICHES (10-yr follow-up of STICH, LVEF ≤35%), CABG + OMT significantly reduced all-cause death (58.9% vs 66.1%, HR 0.84, P=.02) and death/CV hospitalization. In REVIVED-BCIS2 (n=700, LVEF ≤35%), PCI + OMT did NOT reduce death/HF hospitalization or improve EF. Importantly, viability testing failed to predict revascularization benefit in STICH, PARR-2, and REVIVED-BCIS2."
+      },
+      {
+        domain: "CABG Conduits: LIMA, Radial Artery & RAPCO",
+        stem: "A 62-year-old man with 3-vessel CAD is scheduled for CABG. Beyond grafting the LIMA to the LAD, which second conduit carries a Class I recommendation for non-LAD vessels, and what did the 10-year RAPCO-RITA and RAPCO-SV trials (eFig. 37.8) demonstrate?",
+        options: [
+          "Radial artery is Class I preferred second conduit; RAPCO showed superior 10-yr patency vs RITA (89% vs 80%) and vs SVG (85% vs 71%), plus better survival vs RITA",
+          "Saphenous vein graft is Class I preferred over radial artery because arterial grafts have 30% occlusion by 1 year",
+          "Bilateral IMA grafting reduced 10-year mortality in the intention-to-treat ART trial with zero increase in sternal wound infection",
+          "Arterial grafts are immune to competitive flow and are preferred for bypassing mild 35% borderline native stenoses"
+        ],
+        answer: 0,
+        rationale: "LIMA to LAD + radial artery as preferred second arterial conduit for non-LAD targets is Class I. In 10-yr RAPCO trials (eFig. 37.8), radial artery had significantly lower graft failure than both free RITA (HR 0.45, plus better survival HR 0.53) and SVG (HR 0.40). SVG occlusion is 8%–12% early and 15%–30% by 1 yr. Arterial grafts are MORE susceptible to competitive flow (avoid in borderline lesions)."
+      },
+      {
+        domain: "Off-Pump vs On-Pump CABG (ROOBY & CORONARY)",
+        stem: "What consistent technical trade-off emerged across major randomized trials comparing off-pump CABG (OPCAB) versus traditional on-pump CABG (ROOBY, CORONARY)?",
+        options: [
+          "OPCAB had higher incomplete revascularization and repeat revascularization (and higher 5-yr death in ROOBY: 15.2% vs 11.9%; neutral in CORONARY)",
+          "OPCAB achieved more complete revascularization and superior 5-year graft patency in all three major RCTs",
+          "OPCAB eliminated perioperative atrial fibrillation and stroke completely while cutting 5-year mortality by 40%",
+          "On-pump CABG had twice the 5-year mortality of off-pump CABG in both ROOBY and CORONARY"
+        ],
+        answer: 0,
+        rationale: "Three major trials showed higher incomplete revascularization and repeat revascularization with OPCAB. ROOBY showed worse 1-yr graft patency/MACE and higher 5-yr mortality (15.2% vs 11.9%, P=.02), whereas CORONARY showed similar 5-yr outcomes (likely reflecting surgeon experience). OPCAB may lower perioperative stroke/AF in selected centers."
+      },
+      {
+        domain: "Post-CABG Antiplatelet & Lipid Therapy",
+        stem: "A 65-year-old man undergoes elective CABG for stable 3-vessel CAD (no ACS). When should aspirin be started postoperatively to preserve early vein graft patency, and is routine DAPT with ticagrelor + aspirin clearly supported in elective SIHD CABG?",
+        options: [
+          "Start ASA 100–325 mg within 6 hours post-op (benefit lost if >48h); routine DAPT after elective SIHD CABG is NOT compellingly supported (POPular CABG neutral)",
+          "Delay aspirin until postoperative day 5 to prevent mediastinal bleeding; DAPT for 24 months is Class I for all elective CABG",
+          "Substitute oral warfarin (INR 2.5–3.5) for aspirin after CABG to prevent late saphenous vein graft atherosclerosis",
+          "Withhold statins for 6 months after CABG because lipid-lowering agents do not affect vein graft failure"
+        ],
+        answer: 0,
+        rationale: "Aspirin 100–325 mg started within 6 hours post-op (benefit lost if delayed >48h) maintains early graft patency. While DAPT is indicated after CABG for ACS, results in elective SIHD CABG are mixed (DACAB positive vs POPular CABG neutral) — no compelling support for routine DAPT. High-intensity statins (and PCSK9i in FOURIER subgroup) reduce graft failure."
+      },
+      {
+        domain: "CABG Perioperative Complications (STS Database)",
+        stem: "In contemporary STS database outcomes for isolated CABG (eTable/online supplement), which perioperative complication occurs most frequently (~27%–40%), and what is its long-term stroke implication?",
+        options: [
+          "Postoperative atrial fibrillation (peaks days 2–3); increases 10-year adjusted stroke risk (HR 1.53), prevented by prophylactic beta-blockers",
+          "Mediastinitis (25% incidence); N-acetylcysteine and fenoldopam prevent postoperative acute kidney injury",
+          "Dialysis-requiring acute kidney failure (18% incidence); rhythm control is superior to rate control for post-op AF",
+          "Type I major stroke (15% incidence); postoperative AF is completely benign with zero long-term thromboembolic risk"
+        ],
+        answer: 0,
+        rationale: "In STS isolated CABG data: in-hospital mortality 1.2%, stroke 1.4%, renal failure 2.2%, mediastinitis 0.3%, and AF 27.4% (up to 40%, days 2–3). Prophylactic beta-blockers (and amiodarone if high risk) reduce post-op AF; rate control = rhythm control acutely, but post-op AF increases 10-yr stroke risk (HR 1.53). NAC, fenoldopam, and statins do NOT prevent post-CABG AKI."
+      },
+      {
+        domain: "PCI vs CABG: SYNTAX, FREEDOM & Left Main",
+        stem: "Match the optimal revascularization strategy to three SIHD patients with preserved LVEF: (1) 3-vessel CAD + SYNTAX score 36, (2) Diabetes + 3-vessel CAD (SYNTAX 24), and (3) Unprotected Left Main + low SYNTAX score (18) with high surgical risk.",
+        options: [
+          "(1) CABG (SYNTAX ≥33); (2) CABG (FREEDOM ↓all-cause mortality regardless of SYNTAX); (3) PCI is a reasonable alternative (EXCEL/NOBLE/meta-analysis)",
+          "(1) PCI (equal 10-yr survival in MVD); (2) PCI (FREEDOM favored DES); (3) Medical therapy alone",
+          "(1) CABG; (2) PCI because SYNTAX is <33 in diabetes; (3) CABG mandatory even if STS surgical mortality is >8%",
+          "(1) Medical therapy alone; (2) CABG only if LVEF <30%; (3) PCI carries higher early stroke risk than CABG"
+        ],
+        answer: 0,
+        rationale: "SYNTAX 5- and 10-yr: CABG is standard for complex MVD (SYNTAX ≥33; 10-yr MVD mortality 21% vs 28%, HR 1.42). FREEDOM: CABG significantly cuts all-cause death and death/MI in diabetics with MVD irrespective of SYNTAX score. Left Main (4-trial IPD meta-analysis: SYNTAX/PRECOMBAT/NOBLE/EXCEL): similar 5-yr mortality, lower early stroke with PCI, lower spontaneous MI/repeat revasc with CABG → PCI is a reasonable alternative in favorable anatomy/low-mod complexity."
+      },
+      {
+        domain: "Redo CABG vs Native PCI",
+        stem: "A 72-year-old man who underwent CABG 11 years ago presents with recurrent severe angina due to an occluded saphenous vein graft to the RCA and a severe 85% native RCA stenosis. Why is PCI of the native vessel preferred over both redo CABG and SVG PCI?",
+        options: [
+          "Redo CABG carries markedly higher operative mortality (7.4%–13.5%), and native-vessel PCI has lower complications and better patency than SVG PCI",
+          "SVG PCI has 99% 5-year patency with zero distal atheroembolism risk, whereas redo CABG has <0.5% mortality",
+          "Native coronary arteries never develop chronic total occlusions after prior bypass grafting",
+          "Bypassing a mildly diseased native vessel slows native atherosclerosis progression sixfold"
+        ],
+        answer: 0,
+        rationale: "Redo CABG carries much higher mortality (7.4% urgent, 13.5% emergency vs 2.6%/6% first CABG). Thus, PCI is increasingly first-line for SVG failure, and PCI of the NATIVE coronary artery is preferred over SVG PCI due to lower periprocedural complications and superior long-term patency. (Also note: native disease progresses 3–6× faster in grafted arteries)."
+      },
+      {
+        domain: "INOCA / Microvascular Angina (COVADIS & CorMicA)",
+        stem: "A 52-year-old woman with severe exertional angina and abnormal stress CMR perfusion has no obstructive CAD (<50%, FFR 0.91). Integrated invasive coronary function testing reveals CFR 1.6 and IMR 34 (normal <25) with normal ACh response. What are the two endotypes of coronary microvascular dysfunction (CMD), and what did CorMicA show?",
+        options: [
+          "Functional CMD (normal resting tone, more common) vs Structural CMD (high resting tone, capillary rarefaction/LVH/HTN/DM); CorMicA endotype-guided care improved SAQ QoL",
+          "Structural CMD never occurs in hypertensive or diabetic patients; CorMicA showed stratified medical therapy worsened angina",
+          "Microvascular angina is defined by FFR <0.75 with normal CFR >3.0; WISE showed zero excess CV events in persistent symptoms",
+          "Ranolazine proved superior to placebo in the 128-woman randomized CMD trial and is Class I curative for INOCA"
+        ],
+        answer: 0,
+        rationale: "COVADIS microvascular angina criteria: ischemic symptoms + objective ischemia + no obstructive CAD (<50%, FFR >0.80) + reduced CFR/IMR or microvascular spasm. Functional CMD (normal resting tone, more common) vs Structural CMD (high resting tone, HTN/DM/LVH/↑NT-proBNP). CorMicA showed endotype-guided therapy improved SAQ at 6–12 mo (note: subsequent 231-patient CCTA-endotyping RCT improved diagnosis/satisfaction but not angina burden). Ranolazine was neutral in the 128-woman CMD RCT."
+      },
+      {
+        domain: "Ischemic Mitral Regurgitation & COAPT",
+        stem: "Compare the randomized trial evidence for managing (1) severe chronic ischemic MR at CABG (CTSN repair vs replacement), (2) moderate ischemic MR at CABG (CTSN CABG vs CABG+repair), and (3) severe ischemic MR in high-surgical-risk HFrEF (COAPT):",
+        options: [
+          "(1) Replacement gave similar reverse remodeling and more durable MR correction; (2) Adding repair cut residual MR without ↑survival/↓LVESVI; (3) TEER (COAPT) benefited ischemic CMP",
+          "(1) Repair was far more durable than replacement with 0% recurrence; (2) Adding repair halved 2-year mortality in moderate MR",
+          "(3) Transcatheter edge-to-edge repair (COAPT) showed benefit exclusively in nonischemic dilated cardiomyopathy",
+          "Ischemic MR results from symmetric anterior annular dilation without posterior leaflet tethering"
+        ],
+        answer: 0,
+        rationale: "In CTSN severe ischemic MR, MV replacement achieved equivalent reverse remodeling and more durable MR elimination than repair. In moderate ischemic MR (n=301), adding MV repair to CABG lowered residual MR (11.2% vs 32.3%) without improving LVESVI or 2-yr survival (HR 0.90). In high-risk HFrEF + severe MR, COAPT subgroup analysis confirmed TEER benefit in ischemic CMP."
+      },
+      {
+        domain: "Nonatheromatous CAD: Anomalies, Bridging & SCAD",
+        stem: "Which pairing of nonatheromatous coronary artery conditions and their high-yield clinical facts from Chapter 37 is completely accurate?",
+        options: [
+          "Anomalous LCA/RCA between aorta & PA causes 12%–19% of athlete deaths; myocardial bridging delays diastolic reopening on IVUS; SCAD heals spontaneously in 95% >30d (screen renal arteries for FMD)",
+          "Myocardial bridging affects the RCA most commonly and causes ischemia because 85% of coronary flow occurs in systole",
+          "Spontaneous coronary artery dissection requires immediate emergency PCI in 95% of cases due to zero spontaneous healing",
+          "Radiation-induced CAD causes acute myocardial infarction within 2 weeks of mediastinal radiotherapy even at doses <20 Gy"
+        ],
+        answer: 0,
+        rationale: "Interarterial anomalous coronaries cause 12%–19% of US athlete sports deaths. Myocardial bridging (usually LAD, <5% angiograms) causes systolic compression with delayed diastolic vessel opening on IVUS. SCAD (strongly linked to fibromuscular dysplasia → screen renal arteries with CTA/angiography) heals spontaneously on repeat angiography >30d in 95% of conservatively managed patients (high PCI failure/dissection rate)."
+      },
+      {
+        domain: "True vs False LV Aneurysm & Silent Ischemia",
+        stem: "Which statement accurately differentiates true versus false (pseudo) chronic LV aneurysms and characterizes silent myocardial ischemia (online supplement, eFig. 37.15)?",
+        options: [
+          "True aneurysm (wide mouth, fibrous/myocardial wall, rarely ruptures, low late embolic rate 0.35/100 pt-yr) vs False (narrow mouth, pericardial wall, ruptures); 85% of ambulant ischemic episodes are silent",
+          "True LV aneurysms rupture in 40% of chronic cases whereas false pseudoaneurysms have a wide neck and never rupture",
+          "Ambulatory ECG screening for silent ischemia is Class I recommended in all asymptomatic adults over age 50",
+          "In STICH, routine surgical ventricular restoration (SVR) significantly reduced death and HF hospitalization in ischemic CMP"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 37.15: True LV aneurysm (>80% anterolateral apex) has a wide mouth, wall of fibrous/myocardial tissue, almost never ruptures once healed, and has low late embolic rate (>1 mo post-MI: 0.35/100 pt-yr). False (pseudo) aneurysm has a narrow mouth, pericardial wall, almost always contains thrombus, and frequently ruptures. 85% of ambulant ischemic episodes on Holter are silent (thalamic gating/diabetic dysautonomia), but routine Holter/stress screening in stable asymptomatic SIHD is not indicated."
+      },
+      {
+        domain: "Differential Diagnosis of Chest Pain",
+        stem: "A 54-year-old man presents with localized anterior chest wall pain over the 3rd costochondral junction accompanied by visible tender swelling of the costal cartilage; another patient has steady right upper abdominal/epigastric pain lasting 3 hours radiating to the scapula. Which diagnoses and clinical caveats apply?",
+        options: [
+          "Tietze syndrome (costochondritis WITH tender swelling; palpation tenderness does NOT exclude CAD) and biliary colic (steady 2–4 hr pain)",
+          "Simple costochondritis (defined by swelling; chest wall tenderness definitively rules out CAD) and esophageal spasm",
+          "Precordial catch syndrome (3-hour steady scapular pain) and postherpetic neuralgia (always requires active vesicular rash)",
+          "Cervical radiculopathy (relieved by neck movement) and acute pericarditis (relieved by lying supine and deep inspiration)"
+        ],
+        answer: 0,
+        rationale: "Full-blown Tietze syndrome is uncommon and features tender SWELLING of the costochondral junctions (unlike common costochondritis without swelling); crucially, chest wall tenderness does NOT exclude symptomatic CAD. Biliary colic is steady, lasts 2–4 hours, and often refers to the scapula."
+      },
+      {
+        domain: "Neural Mechanisms of Anginal Pain",
+        stem: "A 66-year-old man with inferior ischemia experiences jaw pain and nausea without substernal chest pressure. According to the neural pathways of anginal pain described in Chapter 37, which afferent pathway mediates referred jaw/neck pain and emesis versus thoracic chest pain?",
+        options: [
+          "Cardiac vagal afferents (synapsing in nucleus tractus solitarius → upper cervical spinothalamic tract & efferent emesis) vs T1–T5 sympathetic afferents (chest)",
+          "Phrenic motor efferents (C3–C5) exclusively mediate jaw pain, while lumbar sympathetic ganglia mediate substernal pressure",
+          "Direct stimulation of somatic intercostal nerves by epicardial adenosine mediates emesis and neck discomfort",
+          "Silent myocardial ischemia results purely from hyperactive frontal cortical amplification of thalamic afferent signals"
+        ],
+        answer: 0,
+        rationale: "Cardiac sympathetic afferents traverse T1–T5 thoracic sympathetic ganglia/roots (converging with somatic thoracic afferents → referred chest pain). Cardiac vagal afferents synapse in the nucleus tractus solitarius, exciting upper cervical spinothalamic cells (neck/jaw pain) and autonomic efferents (nausea/emesis). Brain PET suggests overactive thalamic gating impairs cortical pain perception in silent ischemia."
+      },
+      {
+        domain: "Multimarker Risk Stratification (IMPROVE-IT)",
+        stem: "In the 7195-patient IMPROVE-IT biomarker substudy (Fig. 37.3) evaluating four biomarkers (hsTnT, NT-proBNP, GDF-15, and hsCRP) in stabilized IHD, how did elevated biomarker count stratify the 7-year absolute risk reduction from adding ezetimibe?",
+        options: [
+          "High risk (3–4 elevated biomarkers) had ARR 7.3% (NNT 14, HR 0.75) vs no significant benefit in low risk (0 elevated biomarkers)",
+          "Low risk (0 elevated biomarkers) derived the largest absolute benefit (ARR 9.0%) because baseline plaque was reversible",
+          "Only hsCRP predicted CV death/MI/stroke while hsTnT, NT-proBNP, and GDF-15 showed flat event curves across quartiles",
+          "All biomarker strata had an identical NNT of 50 regardless of baseline biomarker elevation count"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 37.3, each of the 4 biomarkers (hsTnT, NT-proBNP, GDF-15, hsCRP) showed a graded association with MACE, and patients with 3–4 elevated biomarkers achieved a large 7.3% ARR (NNT 14, HR 0.75) from ezetimibe vs intermediate (1–2 elevated, ARR 4.4%, NNT 23) and low risk (0 elevated, HR 1.12)."
+      },
+      {
+        domain: "Advanced CCTA: PLATFORM, CT Perfusion & FAI",
+        stem: "Which pairing accurately matches emerging coronary CT technologies reviewed in Chapter 37—(1) CTA + CTA-FFR (PLATFORM), (2) stress myocardial CT perfusion, and (3) Fat Attenuation Index (CRISP-CT)—with their clinical evidence?",
+        options: [
+          "(1) Cut unnecessary normal invasive angiograms; (2) Higher diagnostic accuracy than SPECT (0.74 vs 0.64); (3) Measures perivascular coronary inflammation",
+          "(1) Increased normal invasive angiograms twofold; (2) Inferior sensitivity to SPECT; (3) Quantifies epicardial calcium Agatston score",
+          "(1) Eliminated all radiation exposure; (2) Replaced invasive FFR as Class I gold standard; (3) Detects acute myocardial hemorrhage",
+          "(1) Validated exclusively in prior CABG grafts; (2) Requires gadolinium infusion; (3) Measures left atrial appendage emptying velocity"
+        ],
+        answer: 0,
+        rationale: "In PLATFORM, CTA + CTA-FFR markedly reduced finding no obstructive CAD at invasive angiography. Stress myocardial CT perfusion showed higher overall accuracy than SPECT (0.74 vs 0.64, P=.001). Perivascular Fat Attenuation Index (FAI, CRISP-CT) measures coronary inflammation and stratifies risk beyond high-risk plaques."
+      },
+      {
+        domain: "Coronary Ectasia & Discrete Aneurysms",
+        stem: "During coronary angiography for stable angina, a 64-year-old man is found to have a discrete 8-mm coronary artery aneurysm in the proximal LAD adjacent to an 80% atherosclerotic stenosis. How do coronary ectasia and discrete atherosclerotic aneurysms behave clinically?",
+        options: [
+          "Atherosclerosis causes 50% (LAD most common); discrete atherosclerotic aneurysms almost always coexist with severe stenosis, rarely rupture, and do NOT warrant resection",
+          "Kawasaki disease causes 90% of adult coronary aneurysms; discrete atherosclerotic aneurysms carry a 40% annual rupture risk requiring urgent excision",
+          "Multivessel fusiform coronary ectasia never causes myocardial ischemia in the absence of ≥70% focal luminal obstruction",
+          "Discrete coronary artery aneurysms occur exclusively in normal arteries without stenosis and mandate lifelong warfarin (INR 3.0–4.0)"
+        ],
+        answer: 0,
+        rationale: "Coronary ectasia/aneurysms occur in 1%–3% of CAD patients (~50% atherosclerotic; rest congenital/inflammatory like Kawasaki). Multivessel fusiform ectasia shows ischemia in 70% despite no overt obstruction. Discrete atherosclerotic aneurysms almost always accompany severe stenosis, favor the LAD, do NOT rupture, and do NOT warrant surgical resection."
+      },
+      {
+        domain: "Counseling, Depression & Sexual Activity",
+        stem: "A 61-year-old man with stable CCS Class II angina and comorbid major depression asks about resuming sexual activity, shoveling snow, and taking an antidepressant. What evidence-based counseling does Chapter 37 provide?",
+        options: [
+          "Sexual activity (~1 flight of stairs / HR ~120) is generally safe (never combine PDE-5i with nitrates); avoid snow shoveling/isometrics; SSRIs are safe and effective",
+          "Sexual activity requires 12 METs and is contraindicated in all stable angina; SSRIs are contraindicated due to sudden cardiac death risk",
+          "Snow shoveling and heavy isometric weightlifting are preferred over walking because cold air dilates epicardial coronary arteries",
+          "Depressive symptoms have no independent relationship with angina burden or quality of life once LVEF is preserved"
+        ],
+        answer: 0,
+        rationale: "Sexual intercourse approximates climbing 1 flight of stairs (HR ~120 bpm) and is safe for most stable angina patients (strictly avoid PDE-5i within 24h of any nitrate). Avoid isometric weightlifting and snow shoveling (60%–65% peak VO₂ + cold-induced vasoconstriction). Depression independently worsens health status; SSRIs + counseling + exercise are safe and effective."
+      },
+      {
+        domain: "Refractory Angina & Takayasu Arteritis",
+        stem: "A 69-year-old man has refractory CCS Class III angina despite 3 maximal antianginals and non-revascularizable diffuse CAD; meanwhile, a 26-year-old woman presents with angina from Takayasu arteritis. Which facts from Chapter 37 apply to these two scenarios?",
+        options: [
+          "EECP (35 1-hr sessions/7 wk) or spinal cord stimulation (gate theory) are last-resort options for refractory angina; Takayasu involves coronary ostia/proximal segments (sparing distal)",
+          "EECP reduces mortality by 30% and is first-line before beta-blockers; Takayasu arteritis selectively involves distal apical coronary branches in men >70",
+          "Spinal cord stimulation cures epicardial stenoses via angiogenesis; Takayasu arteritis has a 99% 10-year event-free survival without therapy",
+          "Radiation-induced CAD manifests immediately within 30 days of mediastinal therapy and spares the coronary ostia completely"
+        ],
+        answer: 0,
+        rationale: "EECP (35 1-hr treatments over 7 wk) and epidural spinal cord stimulation (gate theory) are reserved for refractory angina after failing maximal medical therapy and revascularization. Takayasu arteritis (avg onset age 24 yr, 10-yr event-free survival ~60%) involves coronary ostia/proximal segments while sparing distal segments."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 37.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['testing', 'gdmt', 'revasc'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch37_sihd_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 35: STEMI Management (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 35</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">ST-Elevation Myocardial Infarction: Management</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 35: ST-Elevation Myocardial Infarction: Management (Bohula &amp; Morrow)</div>
+            <div class="text-xs theme-muted mt-0.5">Reperfusion Benchmarks, Antithrombotics, Shock/MCS, Mechanical Complications &amp; Arrhythmias</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('reperfusion')" id="algoBtn-reperfusion" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">Reperfusion Timelines</button>
+        <button onclick="switchAlgoSub('shock')" id="algoBtn-shock" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Shock &amp; Hemodynamics</button>
+        <button onclick="switchAlgoSub('mech')" id="algoBtn-mech" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Mechanical &amp; Conduction</button>
+      </div>
+
+      <div id="algo-reperfusion" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">STEMI Reperfusion Strategy &amp; System Benchmarks (Figs. 35.3 &amp; 35.4)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">ECG &amp; Primary PCI Goals:</strong> 12-lead ECG ≤10 min; PCI center FMC-to-wire ≤60 min; transfer to PCI center ≤90 min (max cutoff ≤120 min).</li>
+          <li><strong class="theme-text">Fibrinolysis (&gt;120 min delay, &lt;12h onset):</strong> Bolus ≤10 min post-diagnosis (ESC) or FMC-to-needle ≤30 min (US). Half-dose TNK in age ≥75 yr (Class IIa, STREAM).</li>
+          <li><strong class="theme-text">Post-Fibrinolysis Transfer:</strong> Immediate rescue PCI if failed (&lt;50% ST resolution at 60–90 min) or shock/HF (Class I); routine pharmacoinvasive angiography 2–24 hr (Class I).</li>
+          <li><strong class="theme-text">Multivessel STEMI:</strong> Staged PCI of non-culprit lesions is Class I (COMPLETE) in stable STEMI; routine immediate non-culprit PCI in cardiogenic shock is Class III Harm (CULPRIT-SHOCK).</li>
+        </ul>
+      </div>
+
+      <div id="algo-shock" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Hemodynamic Profiles (Table 35.8) &amp; MCS Trials</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Condition</th>
+                <th class="py-2 pr-3">RA / PCWP</th>
+                <th class="py-2 pr-3">PAPi / CI</th>
+                <th class="py-2">Key Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">AMI + LV Failure</td><td class="py-2 pr-3">0–6 / &gt;18</td><td class="py-2 pr-3">&gt;1 / may be &lt;2.0</td><td class="py-2">Diuretics/vasodilators; keep PCWP ≥18.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">RV Infarction</td><td class="py-2 pr-3">12–20 / &lt;12</td><td class="py-2 pr-3">Often &lt;1 / &lt;2.0</td><td class="py-2">Volume (up to 1L), avoid nitrates/diuretics, AV pacing.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Tamponade</td><td class="py-2 pr-3">12–16 / 12–16</td><td class="py-2 pr-3">Often &lt;1 / &lt;2.0</td><td class="py-2">Equalized diastolic pressures; urgent drainage/surgery.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">MCS Evidence</td><td class="py-2 pr-3" colspan="3"><strong>DanGer Shock:</strong> Impella cut 180-d death (HR 0.74, ↑bleeding/RRT). <strong>IABP-SHOCK II &amp; ECLS-SHOCK:</strong> Neutral for routine IABP / VA-ECMO.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-mech" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Mechanical Complications (Table 35.10) &amp; AV Block (Table 35.12)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">VSR vs. Acute MR:</strong> Both peak &lt;24h and days 3–5. VSR has harsh holosystolic murmur + thrill + O₂ step-up RA→RV. PMR (posteromedial &gt; anterolateral) may have soft/absent murmur, hypercontractile LV, huge c-v waves in PCWP, NO O₂ step-up.</li>
+          <li><strong class="theme-text">Free Wall Rupture vs. Pseudoaneurysm:</strong> FWR causes PEA/tamponade; contained rupture forms pseudoaneurysm (narrow neck, pericardium/thrombus wall, high rupture risk → urgent surgery).</li>
+          <li><strong class="theme-text">Proximal (Inferior) vs. Distal (Anterior) AV Block:</strong> Inferior = intranodal (RCA 90%), Mobitz I, narrow junctional escape 45–60, transient (2–3d). Anterior = infranodal (LAD septal), Mobitz II, wide unstable escape &lt;30–40, high mortality → temporary pacing / consider early CRT-D if HF.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 35 Landmark Trials &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • COMMIT Beta-Blocker Shock Risk</span>
+          <p class="theme-subtext">Early IV/oral beta-blockers cut reinfarction and VF, but precipitate cardiogenic shock in patients with <strong>age &gt;70, SBP &lt;120, HR &gt;110, Killip ≥II, or late presentation</strong>. Withhold in first 24h and reassess.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Neutral Post-MI Trials (Don't Fall for Traps!)</span>
+          <p class="theme-subtext"><strong>PARADISE-MI</strong> (ARNi vs enalapril acutely post-MI), <strong>DAPA-MI &amp; EMPACT-MI</strong> (early SGLT2i post-MI), <strong>REDUCE-AMI</strong> (beta-blockers in preserved LVEF), <strong>CONDI2/ERIC-PPCI</strong> (RIC), and <strong>VEST</strong> (wearable defibrillator arrhythmic death) were all neutral for their primary endpoints.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • DINAMIT &amp; Primary Prevention ICD</span>
+          <p class="theme-subtext">Do NOT implant primary prevention ICD within 40 days of MI (DINAMIT showed arrhythmic death reduction offset by non-arrhythmic death). Reassess LVEF ≥40 days post-STEMI (ICD if LVEF ≤35% NYHA II–III or ≤30% NYHA I).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Post-MI Pericarditis &amp; Dressler</span>
+          <p class="theme-subtext">Treat with high-dose aspirin (650 mg q4h + PPI) and colchicine. Strictly <strong>avoid NSAIDs and corticosteroids</strong> within 4 weeks of STEMI because they impair infarct healing and increase ventricular rupture risk.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 35 (STEMI: Management)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Time-Dependent Salvage Curve",
+        stem: "A 56-year-old man develops acute anterior STEMI and calls EMS 45 minutes after symptom onset. Based on the Gersh mortality-reduction curve (Fig. 35.2), why is a 90-minute transfer delay far more harmful in this early presenter than in a patient presenting at 8 hours?",
+        options: [
+          "The first 2–3 hours lie on the steep time-dependent salvage slope; after 6 hours the curve flattens",
+          "Fibrinolytic resistance peaks at 45 minutes and completely disappears after 8 hours of occlusion",
+          "Spontaneous recanalization occurs in 90% of patients by 2 hours, making early PCI unnecessary",
+          "Reperfusion injury only occurs during the first 60 minutes and is absent after 6 hours of ischemia"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 35.2, the critical time-dependent period for myocardial salvage is the first 2–3 hours after symptom onset (steep slope). Delaying reperfusion from 1.5h to 3–6h causes major harm, whereas on the flat portion (>6–12h) the incremental benefit of saving 1–2 hours is much smaller."
+      },
+      {
+        domain: "Prehospital & System Benchmarks",
+        stem: "A 61-year-old man presents directly to a PCI-capable hospital with acute STEMI, while another patient presents to a non-PCI rural hospital requiring interhospital transfer. What are the target FMC-to-PCI (wire crossing) benchmarks for these two pathways (Fig. 35.3 & eFig. 35G.1)?",
+        options: [
+          "≤60 minutes at a PCI-capable center and ≤90 minutes (maximum ≤120 minutes) for interhospital transfer",
+          "≤90 minutes at a PCI-capable center and ≤180 minutes for interhospital transfer without fibrinolysis",
+          "≤30 minutes at a PCI-capable center and ≤60 minutes for interhospital transfer from rural centers",
+          "≤120 minutes at a PCI-capable center and ≤240 minutes for interhospital transfer if pain is mild"
+        ],
+        answer: 0,
+        rationale: "Contemporary system benchmarks (Fig. 35.3 & 2023 ESC Guidelines Highlight) target 12-lead ECG ≤10 min, FMC-to-PCI ≤60 min at a PCI center, and ≤90 min (and <120 min maximum before choosing fibrinolysis) for transferred patients. Fibrinolysis goal is ≤10 min post-diagnosis (ESC) or ≤30 min FMC-to-needle (US)."
+      },
+      {
+        domain: "STEMI Diagnostic ECG Cutoffs",
+        stem: "A 36-year-old man presents with 40 minutes of crushing substernal chest pain. His 12-lead ECG shows 2.0 mm of new ST-segment elevation at the J-point in leads V2–V3 without LVH or LBBB. Under 2023 ESC STEMI ECG criteria (Guidelines Highlight), does this meet the V2–V3 threshold?",
+        options: [
+          "No; males <40 years require ≥2.5 mm in V2–V3 (vs ≥2.0 mm in males ≥40 and ≥1.5 mm in all females)",
+          "Yes; any ST elevation ≥1.0 mm in leads V2–V3 meets STEMI criteria regardless of age or sex",
+          "Yes; males <40 years require ≥1.5 mm in V2–V3 whereas females require ≥2.5 mm across all ages",
+          "No; leads V2–V3 require ≥3.0 mm of ST elevation in all adult males regardless of age"
+        ],
+        answer: 0,
+        rationale: "Per 2023 ESC Guidelines Highlight, new J-point ST elevation in ≥2 contiguous leads requires: ≥2.5 mm in males <40 yr, ≥2.0 mm in males ≥40 yr, or ≥1.5 mm in females of any age in leads V2–V3, and/or ≥1.0 mm in all other leads (absent LVH/LBBB)."
+      },
+      {
+        domain: "Late Presentation STEMI Reperfusion",
+        stem: "An asymptomatic, hemodynamically stable 68-year-old man presents 60 hours after an unrecognized anterior STEMI with Q waves in V1–V4 and no ongoing ischemia or arrhythmias. Angiography shows a totally occluded mid-LAD. What is the recommendation for PCI (Fig. 35.4)?",
+        options: [
+          "Routine PCI of an occluded infarct artery >24–48 hours without ongoing ischemia is Class III (No Benefit)",
+          "Primary PCI is Class I mandatory up to 72 hours after symptom onset to prevent late LV remodeling",
+          "Intravenous tenecteplase is Class I preferred over PCI when symptom onset exceeds 48 hours",
+          "Emergent CABG is Class I recommended for all asymptomatic late-presenting single-vessel occlusions"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 35.4 & eFig. 35G.3: STEMI <12h = Primary PCI (Class I); 12–24h stable = PCI reasonable (Class IIa; 12–48h in ESC); >12h with shock/HF/ongoing ischemia/electrical instability = PCI (Class I/IIa); asymptomatic stable totally occluded IRA >24h (ACC/AHA) or >48h (ESC) without ischemia = Class III (No Benefit)."
+      },
+      {
+        domain: "Initial ED Measures: Oxygen & Morphine",
+        stem: "A 59-year-old man with uncomplicated anterior STEMI has SpO₂ 96% on room air and severe chest pain. Based on Chapter 35 randomized trial data, how should supplemental oxygen and IV morphine be approached?",
+        options: [
+          "Omit routine O₂ if SpO₂ ≥90% (may ↑SVR/infarct size); use IV morphine cautiously as it delays oral P2Y12 absorption",
+          "Give 8 L/min O₂ routinely for 24 hr to shrink infarct size; morphine enhances oral ticagrelor bioavailability",
+          "Withhold O₂ until SpO₂ falls below 82%; routine IV morphine is Class I mandatory for all STEMI patients",
+          "Give 100% FiO₂ via non-rebreather to reduce oxidative stress; avoid aspirin if IV morphine is administered"
+        ],
+        answer: 0,
+        rationale: "In normoxemic STEMI (SpO₂ ≥90%), routine O₂ does not increase delivery and may raise SVR, promote coronary vasoconstriction, and increase infarct size (Class III in ESC; give O₂ only if SpO₂ <90%). Morphine relieves pain/preload but slows GI absorption of oral P2Y12 inhibitors."
+      },
+      {
+        domain: "Nitrates & Contraindications",
+        stem: "A 64-year-old man presents with acute inferior STEMI (BP 112/72 mmHg, HR 64 bpm) and mentions taking tadalafil 20 mg yesterday evening. Which statement regarding nitroglycerin in STEMI is accurate?",
+        options: [
+          "Strictly avoid nitrates (PDE-5 inhibitor within 24–48h, suspected RV MI, severe AS, or SBP <90); routine nitrates do not cut mortality",
+          "Give sublingual nitroglycerin freely because tadalafil only contraindicates nitrates within 6 hours of ingestion",
+          "Infuse IV nitroglycerin routinely for 48 hours in all STEMI patients because GISSI-3 and ISIS-4 proved 25% mortality reduction",
+          "Long-acting oral isosorbide mononitrate is preferred over IV nitroglycerin during the first hour of evolving STEMI"
+        ],
+        answer: 0,
+        rationale: "Avoid nitrates in suspected RV infarction, severe AS, hypotension (SBP <90), or PDE-5 inhibitor use within 24–48h. GISSI-3 and ISIS-4 showed NO survival benefit from routine nitrates in the reperfusion era; reserve for persistent pain, LV failure, or hypertension."
+      },
+      {
+        domain: "TIMI Flow, TMP Grade & No-Reflow",
+        stem: "A 62-year-old man undergoes primary PCI of an occluded LAD, achieving brisk epicardial TIMI grade 3 flow, yet his post-PCI ECG shows persistent ST-segment elevation (<50% resolution) and angiographic TIMI myocardial perfusion (TMP) grade 0. What does this signify (eFigs. 35.1–35.2)?",
+        options: [
+          "Microvascular obstruction ('no-reflow') portending high LV dysfunction and mortality despite open epicardial artery",
+          "Guaranteed full myocardial salvage because epicardial TIMI grade 3 flow completely excludes tissue injury",
+          "Inaccurate ECG lead placement because persistent STE has a 99% negative predictive value for epicardial patency",
+          "Benign electrical stunning with a 2.0% mortality rate identical to TMP grade 3 normal ground-glass blush"
+        ],
+        answer: 0,
+        rationale: "Even with TIMI 3 epicardial flow, microvascular obstruction (no-reflow) impairs tissue perfusion. TMP grade 0 carries 6.2% mortality vs 2.0% for TMP grade 3 (eFig. 35.2), and persistent ST elevation after TIMI 3 PCI strongly predicts LV dysfunction and mortality."
+      },
+      {
+        domain: "Reperfusion Injury & Conditioning Trials",
+        stem: "An interventional fellow proposes performing 4 cycles of upper-arm blood pressure cuff inflation/deflation (remote ischemic conditioning) or repetitive balloon occlusion-reperfusion (postconditioning) during primary PCI to reduce heart failure and death. What did CONDI2/ERIC-PPCI (n=5401) and postconditioning RCTs show?",
+        options: [
+          "Neither remote ischemic conditioning nor ischemic postconditioning reduced death or HF hospitalization; not recommended routinely",
+          "Remote ischemic conditioning reduced cardiovascular mortality by 28% and is now a Class I STEMI recommendation",
+          "Ischemic postconditioning reduced infarct size and 1-year mortality by 40% in patients with TIMI 0–1 flow",
+          "Cyclosporine A administered 90 minutes post-reperfusion eliminated lethal reperfusion injury in Phase III trials"
+        ],
+        answer: 0,
+        rationale: "Despite strong preclinical data, CONDI2/ERIC-PPCI (5401 STEMI patients) showed remote ischemic conditioning did NOT reduce CV death or HF hospitalization, and the 1234-patient postconditioning RCT was similarly neutral. Neither is recommended in routine practice."
+      },
+      {
+        domain: "Reperfusion Arrhythmias",
+        stem: "Immediately after wiring and stenting an occluded RCA in a 58-year-old man with inferior STEMI, he develops transient sinus bradycardia (46 bpm) with BP 86/54 mmHg, followed by a 20-second run of wide-complex rhythm at 82 bpm (accelerated idioventricular rhythm) with stable BP 116/74 mmHg. How should AIVR be managed?",
+        options: [
+          "Observe without specific antiarrhythmic therapy unless hemodynamic compromise occurs; AIVR does not worsen prognosis",
+          "Administer immediate synchronized DC cardioversion followed by a 24-hour IV lidocaine infusion",
+          "Initiate prophylactic IV amiodarone for 48 hours and plan primary prevention ICD implantation before discharge",
+          "Return immediately to the cath lab because AIVR is 100% specific for acute stent thrombosis"
+        ],
+        answer: 0,
+        rationale: "Transient bradycardia/hypotension upon inferior reperfusion reflects the Bezold-Jarisch reflex. Accelerated idioventricular rhythm (AIVR) often accompanies reperfusion, does NOT adversely affect prognosis, and requires only observation unless hemodynamically compromising (Table 35.11)."
+      },
+      {
+        domain: "Multivessel PCI: COMPLETE vs CULPRIT-SHOCK",
+        stem: "Compare the guideline recommendations for nonculprit vessel PCI in two STEMI patients with severe multivessel disease: Patient A is hemodynamically stable (Killip I); Patient B is in cardiogenic shock (Killip IV).",
+        options: [
+          "Patient A: staged (or select index) complete revascularization (Class I, COMPLETE); Patient B: avoid routine index nonculprit PCI (Class III, CULPRIT-SHOCK)",
+          "Patient A: culprit-only PCI permanently (Class III for nonculprit); Patient B: mandatory immediate 3-vessel PCI (Class I)",
+          "Both Patient A and Patient B should undergo immediate simultaneous multivessel PCI at index catheterization (Class I)",
+          "Both Patient A and Patient B should defer all nonculprit revascularization unless refractory angina occurs at 1 year"
+        ],
+        answer: 0,
+        rationale: "COMPLETE (Fig. 35.7) proved complete revascularization in stable STEMI cuts CV death/MI (HR 0.74) and CV death/MI/IDR (HR 0.51) → Class I. Conversely, CULPRIT-SHOCK (Fig. 35.26) proved immediate multivessel PCI in cardiogenic shock worsens 30-d death/RRT (RR 0.83 favoring culprit-only) → Class III Harm."
+      },
+      {
+        domain: "Primary PCI Technical Standards",
+        stem: "Which combination of technical practices during primary PCI for STEMI aligns with contemporary Class I and Class III recommendations in Chapter 35?",
+        options: [
+          "Radial access (Class I, MATRIX) and new-generation DES (Class I); avoid routine aspiration thrombectomy (Class III, ↑stroke)",
+          "Femoral access (Class I) and bare-metal stents (Class I); perform routine manual aspiration thrombectomy (Class I)",
+          "Radial access (Class IIb) and routine aspiration thrombectomy (Class I) to eliminate microvascular no-reflow",
+          "New-generation DES only in anterior STEMI; bare-metal stents preferred in inferior STEMI to allow 2-week DAPT"
+        ],
+        answer: 0,
+        rationale: "Radial access reduces bleeding and mortality (MATRIX, Class I); new-generation DES are superior to BMS for repeat revascularization and stent thrombosis (Class I); routine aspiration thrombectomy has no CV benefit and increases stroke risk (Class III)."
+      },
+      {
+        domain: "Fibrinolytic Contraindications (Table 35.3)",
+        stem: "A 67-year-old man presents to a remote non-PCI hospital (anticipated FMC-to-PCI 180 min) with anterior STEMI. Which of the following is an ABSOLUTE contraindication to fibrinolytic therapy per Table 35.3?",
+        options: [
+          "Ischemic stroke 6 weeks ago (within 3 months) or any prior intracranial hemorrhage",
+          "History of ischemic stroke 14 months ago (>3 months) with full neurologic recovery",
+          "Initial blood pressure 188/112 mmHg that lowers smoothly to 156/88 mmHg with IV nitroglycerin",
+          "Current oral anticoagulation with apixaban or active uncomplicated peptic ulcer disease"
+        ],
+        answer: 0,
+        rationale: "Per Table 35.3, ABSOLUTE contraindications include: any prior ICH, structural cerebral vascular lesion, malignant intracranial neoplasm, ischemic stroke within 3 months (except acute within 4.5h), suspected aortic dissection, active bleeding, significant closed-head/facial trauma <3 mo, intracranial/intraspinal surgery <2 mo, severe uncontrolled HTN unresponsive to emergency therapy, and prior streptokinase <6 mo. Stroke >3 mo, OAC, pregnancy, and active PUD are relative."
+      },
+      {
+        domain: "Fibrinolytic Selection & Elderly Dosing",
+        stem: "A 79-year-old woman (weight 64 kg) presents 90 minutes after anterior STEMI onset to a remote center where primary PCI will take >150 minutes. She has no contraindications to fibrinolysis. Based on STREAM and STREAM-2, what fibrinolytic regimen is recommended?",
+        options: [
+          "Half-dose weight-based tenecteplase (Class IIa in age ≥75 yr) to lower ICH while preserving efficacy, plus clopidogrel",
+          "Full-dose streptokinase 1.5 million units over 60 minutes because it has the highest 90-minute patency (85%)",
+          "Full-dose tenecteplase combined with intravenous abciximab for synergistic pharmacologic reperfusion",
+          "Withhold all fibrinolytic therapy solely because age exceeds 75 years and manage conservatively with aspirin"
+        ],
+        answer: 0,
+        rationale: "In STREAM and STREAM-2, half-dose tenecteplase in elderly patients (≥75 yr) achieved efficacy comparable to primary PCI with markedly lower intracranial hemorrhage rates (Class IIa). Fibrin-specific bolus agents (TNK, r-PA) have 84–85% 90-min patency vs 60–68% for streptokinase; GP IIb/IIIa + lytic is not recommended."
+      },
+      {
+        domain: "Rescue PCI vs Pharmacoinvasive Strategy",
+        stem: "A 61-year-old man receives tenecteplase at a rural hospital for anterior STEMI. Ninety minutes later, his chest pain persists and ST-segment elevation has resolved by only 25%. Based on the REACT and TRANSFER-AMI trials (Fig. 35.11), what is the Class I management?",
+        options: [
+          "Emergent transfer for immediate rescue PCI (if lysis had succeeded, transfer for routine angiography at 2–24 hours)",
+          "Administer a second full weight-based bolus of tenecteplase immediately before considering hospital transfer",
+          "Continue conservative medical therapy for 48 hours and perform catheterization only if cardiogenic shock develops",
+          "Perform immediate angiography within 30 minutes even when fibrinolysis succeeds completely to prevent reocclusion"
+        ],
+        answer: 0,
+        rationale: "Failed fibrinolysis (<50% ST resolution at 60–90 min, ongoing pain/ischemia, or shock/HF) mandates immediate rescue PCI (Class I, superior to conservative care or repeat lysis in REACT). After successful lysis, transfer for routine angiography at 2–24 hr (Class I, TRANSFER-AMI; avoid <2 hr unless rescue due to bleeding)."
+      },
+      {
+        domain: "Anticoagulation in Primary PCI",
+        stem: "Compare the guideline roles of unfractionated heparin (UFH), enoxaparin, bivalirudin, and fondaparinux in STEMI patients undergoing primary PCI:",
+        options: [
+          "UFH (70–100 IU/kg) is Class I standard; enoxaparin or bivalirudin are Class IIa alternatives; fondaparinux is NOT recommended",
+          "Fondaparinux 2.5 mg SC is Class I preferred over UFH to eliminate acute catheter thrombosis during primary PCI",
+          "Bivalirudin reduces both major bleeding and acute stent thrombosis by 50% compared with UFH monotherapy",
+          "Parenteral anticoagulation should be continued for 7 days after uncomplicated primary PCI in all STEMI patients"
+        ],
+        answer: 0,
+        rationale: "UFH (70–100 IU/kg) is Class I standard during primary PCI (discontinued post-PCI unless another indication like AF/LV thrombus). Enoxaparin (ATOLL) or bivalirudin (lower bleeding but ↑acute stent thrombosis, Fig. 35.12) are Class IIa. Fondaparinux caused catheter thrombosis in OASIS-6 and is NOT recommended for primary PCI."
+      },
+      {
+        domain: "Anticoagulation With Fibrinolysis",
+        stem: "A 63-year-old man with STEMI (normal renal function) is treated with tenecteplase at a non-PCI hospital. Based on ExTRACT-TIMI 25 (Fig. 35.13), which parenteral anticoagulant and duration are preferred with fibrinolysis?",
+        options: [
+          "Enoxaparin (IV bolus followed by SC dosing for hospital stay up to 8 days or until revascularization) preferred over UFH",
+          "UFH infusion for 12 hours only, as enoxaparin increases 30-day death and reinfarction rates compared with UFH",
+          "Bivalirudin infusion for 48 hours because it lowers major bleeding and mortality compared with UFH after lysis",
+          "No parenteral anticoagulant is needed when fibrin-specific tenecteplase is combined with aspirin and clopidogrel"
+        ],
+        answer: 0,
+        rationale: "In ExTRACT-TIMI 25, enoxaparin (adjusted for age, weight, CrCl; given for hospital stay up to 8 days or until PCI) significantly reduced 30-day death/MI (9.9% vs 12.0%, RR 0.83) compared with 48h UFH, with modest ↑major bleeding. Enoxaparin is preferred (Class I); UFH (aPTT 50–70s) is an alternative."
+      },
+      {
+        domain: "Antiplatelet Therapy in STEMI",
+        stem: "A 57-year-old man with STEMI treated with fibrinolysis receives aspirin and clopidogrel. Based on ISIS-2, CLARITY-TIMI 28, and COMMIT (Fig. 35.14), what mechanism explained clopidogrel's benefit in CLARITY-TIMI 28, and what is the clopidogrel loading rule for patients >75 years receiving full-dose fibrinolysis?",
+        options: [
+          "Clopidogrel prevented reocclusion of initially reperfused arteries; omit the 300 mg loading dose in age >75 with full-dose lysis",
+          "Clopidogrel doubled complete 90-minute ST resolution; administer 600 mg loading dose to all patients >75 with full-dose lysis",
+          "Aspirin mortality benefit disappears after 4 hours of symptom onset; prasugrel 60 mg is preferred with fibrinolysis",
+          "Clopidogrel significantly increased intracranial hemorrhage in COMMIT; limit DAPT to 14 days after fibrinolysis"
+        ],
+        answer: 0,
+        rationale: "In ISIS-2, aspirin reduced mortality ~23% even when given 13–24h after onset (additive to streptokinase → 42% RRR). In CLARITY-TIMI 28, clopidogrel did not boost 90-min ST resolution (38.4% vs 36.6%) but prevented reocclusion of opened arteries. Omit the 300-mg clopidogrel loading dose in patients >75 yr receiving full-dose fibrinolysis (may load 300 mg if half-dose lytic)."
+      },
+      {
+        domain: "P2Y12 Inhibitors in Primary PCI",
+        stem: "A 60-year-old man with STEMI is brought directly to the cath lab for primary PCI and has not received an oral P2Y12 inhibitor. Which statement correctly summarizes TRITON-TIMI 38, PLATO, and CHAMPION-PHOENIX?",
+        options: [
+          "Prasugrel (60/10 mg) or ticagrelor (180/90 BID) is preferred over clopidogrel; IV cangrelor is an option in P2Y12-naive PCI",
+          "Clopidogrel 300 mg is superior to both prasugrel and ticagrelor for preventing stent thrombosis in primary PCI",
+          "Prasugrel is preferred in patients with prior TIA and body weight <55 kg because bleeding rates are identical to clopidogrel",
+          "Prehospital ambulance ticagrelor (ATLANTIC) doubled pre-PCI TIMI 3 flow and cut 30-day mortality by 30%"
+        ],
+        answer: 0,
+        rationale: "Prasugrel (TRITON-TIMI 38: 21% RRR CV death/MI/stroke, 42% ↓ST in STEMI; contraindicated in prior stroke/TIA) and ticagrelor (PLATO: 26% ↓ST, 18% ↓all-cause death) are preferred over clopidogrel. IV cangrelor (CHAMPION-PHOENIX) is an option for P2Y12-naive PCI. ATLANTIC showed no pre-PCI reperfusion gain with ambulance ticagrelor, though stent thrombosis was lower."
+      },
+      {
+        domain: "Anemia & MINT Trial",
+        stem: "A 73-year-old woman hospitalized for STEMI has chronic anemia with hemoglobin 8.3 g/dL and intermittent chest tightness. What did the Myocardial Ischemia and Transfusion (MINT) trial (n=3506) show comparing a liberal (Hb <10 g/dL) versus restrictive (Hb 7–8 g/dL) transfusion strategy?",
+        options: [
+          "A nonsignificant numerical trend toward lower death/MI (14.5% vs 16.9%, P=.07) with liberal transfusion and no ↑HF",
+          "A statistically significant 30% increase in heart failure and mortality with the liberal Hb <10 g/dL strategy",
+          "Complete elimination of recurrent myocardial infarction with liberal transfusion (P<.001), making Hb ≥12 mandatory",
+          "Restrictive transfusion (<7 g/dL) reduced 30-day cardiovascular death by 25% compared with liberal transfusion"
+        ],
+        answer: 0,
+        rationale: "In MINT (3506 ACS patients), liberal transfusion (Hb threshold <10 g/dL) yielded a numerically lower rate of death or MI (14.5% vs 16.9%, P=.07) with no increase in heart failure, supporting consideration of a more liberal threshold (10 g/dL) in anemic MI patients."
+      },
+      {
+        domain: "Early Beta-Blockers & COMMIT Trial",
+        stem: "A 74-year-old man presents 10 hours after anterior STEMI onset with HR 116 bpm, BP 112/70 mmHg, and bibasilar rales (Killip II). Based on the COMMIT trial (Table 35.5), what is the appropriate beta-blocker strategy during the first 24 hours?",
+        options: [
+          "Withhold beta-blockers in the first 24 hours due to shock risk factors (age >70, SBP <120, HR >110, HF), then reassess",
+          "Administer three 5-mg IV metoprolol boluses immediately to prevent ventricular fibrillation and limit infarct size",
+          "Initiate oral pindolol 10 mg BID because intrinsic sympathomimetic activity protects against cardiogenic shock",
+          "Permanently contraindicate beta-blockers even after heart failure resolves and LVEF is documented at 35%"
+        ],
+        answer: 0,
+        rationale: "In COMMIT (45,852 patients), early IV/oral metoprolol cut reinfarction and VF but increased cardiogenic shock—specifically in patients with age >70, SBP <120, HR >110, Killip ≥II, or late presentation. Withhold in the first 24h and reassess eligibility later (Class I). Avoid ISA beta-blockers."
+      },
+      {
+        domain: "Long-Term Beta-Blockers & REDUCE-AMI",
+        stem: "A 61-year-old man undergoes prompt primary PCI for an uncomplicated inferior STEMI; predischarge LVEF is 58% with no residual CAD or arrhythmias. How did the REDUCE-AMI trial (n=5020) inform the debate on chronic beta-blockers in preserved LVEF?",
+        options: [
+          "Found no difference in death or new MI with long-term beta-blockers in preserved LVEF, though Class IIa persists pending trials",
+          "Demonstrated a 35% reduction in all-cause mortality in preserved LVEF, upgrading chronic beta-blockers to Class I indefinitely",
+          "Showed a 2-fold increase in sudden cardiac death in the beta-blocker arm, leading to immediate Class III Harm",
+          "Enrolled exclusively patients with LVEF ≤35% and confirmed the mortality benefit previously seen in CAPRICORN"
+        ],
+        answer: 0,
+        rationale: "Beta-blockers are Class I indefinitely post-MI when LVEF ≤40% (CAPRICORN). In preserved LVEF, REDUCE-AMI (5020 patients) found no difference in death or new MI with open-label beta-blocker vs none; pending ongoing trials (REBOOT, BETAMI, ABYSS), a Class IIa recommendation currently remains."
+      },
+      {
+        domain: "RAAS Inhibition: ACEi, ARB, ARNi",
+        stem: "A 64-year-old man with anterior STEMI and acute LVEF 36% plus pulmonary congestion is stabilized 48 hours post-PCI. Comparing VALIANT and PARADISE-MI (Chapter 35), which statement regarding RAAS inhibition is accurate?",
+        options: [
+          "ACEi/ARB should start orally within 24h (avoid IV ACEi, CONSENSUS II; never combine ACEi+ARB); PARADISE-MI was neutral for ARNi vs enalapril",
+          "Combining valsartan plus captopril (VALIANT) lowered mortality by 22% compared with either agent alone",
+          "PARADISE-MI proved sacubitril/valsartan reduced CV death or HF hospitalization by 30% over enalapril acutely post-MI",
+          "Oral ACE inhibitors should be delayed for 30 days after anterior STEMI to avoid impairing early scar formation"
+        ],
+        answer: 0,
+        rationale: "Oral ACEi (or ARB if intolerant; VALIANT showed valsartan = captopril, combination = more adverse events) started within 24h improves survival (avoid IV enalaprilat per CONSENSUS II). PARADISE-MI (ARNi vs enalapril 12h–7d post-MI) was neutral (HR 0.90, 95% CI 0.78–1.04), though ARNi is reasonable for chronic symptomatic HFrEF."
+      },
+      {
+        domain: "Aldosterone Blockade: EPHESUS vs ALBATROSS",
+        stem: "A 62-year-old woman post-anterior STEMI has LVEF 35% and clinical HF on ramipril and carvedilol (K⁺ 4.2 mEq/L, normal creatinine). What did EPHESUS demonstrate, and how did ALBATROSS differ?",
+        options: [
+          "EPHESUS cut mortality 15% with eplerenone in LVEF ≤40% + HF/DM; ALBATROSS was neutral overall in MI without HF/LV dysfunction",
+          "EPHESUS showed no survival benefit with eplerenone; ALBATROSS proved Class I benefit in all NSTEMI patients with normal LVEF",
+          "EPHESUS reduced serious hyperkalemia (K⁺ ≥6) compared with placebo; ALBATROSS was stopped early for excess STEMI mortality",
+          "Both EPHESUS and ALBATROSS proved spironolactone should replace ACE inhibitors as monotherapy after STEMI"
+        ],
+        answer: 0,
+        rationale: "EPHESUS (LVEF ≤40% + HF or DM) showed a 15% mortality reduction with eplerenone (serious hyperkalemia K⁺ ≥6 in 5.5% vs 3.9%). ALBATROSS (broad MI without HF/LV dysfunction) was neutral overall (HR 0.97), though exploratory STEMI subgroup suggested lower death (Fig. 35.18)."
+      },
+      {
+        domain: "SGLT2i & GLP-1RA Early Post-MI",
+        stem: "A 58-year-old nondiabetic man with anterior STEMI and LVEF 42% (no chronic HF) asks on hospital day 3 whether starting empagliflozin or dapagliflozin right now reduces death or HF hospitalization. What did DAPA-MI and EMPACT-MI show?",
+        options: [
+          "Both DAPA-MI and EMPACT-MI were neutral for their primary composite of HF/death acutely post-MI (SGLT2i proven in chronic HF)",
+          "Both DAPA-MI and EMPACT-MI reduced 1-year all-cause mortality by 35% when initiated within 24 hours of STEMI",
+          "ELIXA proved lixisenatide cut recurrent MI by 25% when initiated within 14 days of acute coronary syndrome",
+          "DAPA-MI showed a 3-fold increase in ketoacidosis and amputations, contraindicating SGLT2i after any myocardial infarction"
+        ],
+        answer: 0,
+        rationale: "While SGLT2i are proven in chronic HF post-MI, both acute post-MI trials—DAPA-MI (dapagliflozin) and EMPACT-MI (empagliflozin within 14d)—were neutral for their primary composite endpoints of HF/CV or all-cause death. Similarly, ELIXA (lixisenatide post-ACS) was neutral."
+      },
+      {
+        domain: "Antiinflammatory Therapy & Glucose/Mg",
+        stem: "Which combination of adjunctive hospital therapies after STEMI is supported by randomized trial evidence in Chapter 35?",
+        options: [
+          "Low-dose colchicine (COLCOT HR 0.77), glucose <180 mg/dL avoiding hypoglycemia, and Mg repletion to ~2 mEq/L if deficient",
+          "Routine IV glucose-insulin-potassium (CREATE-ECLA), routine IV magnesium bolus, and losmapimod p38 MAPK inhibition",
+          "Strict intensive insulin targeting glucose 70–90 mg/dL, routine pexelizumab C5 blockade, and darapladib Lp-PLA2 inhibition",
+          "Routine high-dose IV magnesium for 48 hours combined with immediate-release nifedipine to limit reperfusion injury"
+        ],
+        answer: 0,
+        rationale: "COLCOT showed colchicine 0.5 mg/day within 30d of MI cut CV death/arrest/MI/stroke/urgent revasc (HR 0.77). Maintain glucose <180 mg/dL avoiding hypoglycemia; replete Mg deficits to ~2 mEq/L (especially with hypokalemia), but NO routine IV Mg and NO routine GIK (CREATE-ECLA neutral)."
+      },
+      {
+        domain: "PA Catheter & Hemodynamic Subsets",
+        stem: "A 69-year-old man with anterior STEMI has cool extremities, urine output 15 mL/hr, clear lungs, and invasive hemodynamics showing PCWP 11 mmHg and cardiac index 1.9 L/min/m². Which Forrester subset is this (Table 35.7) and what is the initial intervention?",
+        options: [
+          "Forrester Subset III (hypoperfusion, PCWP <18, CI <2.2); administer cautious IV fluids targeting optimal PCWP ~18 mmHg",
+          "Forrester Subset IV (congestion + hypoperfusion, PCWP >18, CI <2.2); give IV furosemide 80 mg and nitroprusside",
+          "Forrester Subset II (isolated pulmonary congestion); initiate IV metoprolol and avoid all intravenous fluid boluses",
+          "Forrester Subset I (normal hemodynamics); transfer immediately out of the ICU to an unmonitored floor bed"
+        ],
+        answer: 0,
+        rationale: "Forrester Subset III is peripheral hypoperfusion without pulmonary congestion (PCWP <18, CI <2.2)—often due to relative hypovolemia or RV infarction. Because peak LV stroke volume in STEMI is reached around PCWP ~18 mmHg, cautious fluid expansion is indicated (and LV filling pressure shouldn't be diuresed much below 18 mmHg)."
+      },
+      {
+        domain: "Hemodynamic Patterns (Table 35.8)",
+        stem: "A 66-year-old man with acute inferior STEMI and shock undergoes right heart catheterization: RA 18 mmHg, RV 30/18 mmHg, PA 30/18 mmHg, PCWP 10 mmHg, CI 1.7 L/min/m², and PAPi = (30 − 18) / 18 = 0.67. Which diagnosis matches this exact profile (Table 35.8)?",
+        options: [
+          "Right ventricular myocardial infarction (RVMI: high RA 12–20, low PCWP <12, PAPi <1.0)",
+          "Cardiac tamponade (equalized RA, RV diastolic, PA diastolic, and PCWP all 12–16 mmHg)",
+          "Isolated left ventricular failure (normal RA 0–6 mmHg, high PCWP >18 mmHg, PAPi >1.0)",
+          "Biventricular failure (elevated RA >6 mmHg, high PA 50–60/25 mmHg, high PCWP 18–25 mmHg)"
+        ],
+        answer: 0,
+        rationale: "Per Table 35.8, RVMI classically shows elevated RA (12–20), low/normal PCWP (<12), low CI (<2.0), and PAPi ([PASP − PADP]/RA) often <1.0. Unlike tamponade, PCWP is NOT equalized with RA; unlike acute PE, PA systolic pressure is not markedly elevated (30 vs 30–50)."
+      },
+      {
+        domain: "SHARC Definition of Cardiogenic Shock",
+        stem: "Under the Shock Academic Research Consortium (SHARC) clinical practice definition cited in Chapter 35, what defines cardiogenic shock, and which biochemical/clinical thresholds define end-organ hypoperfusion?",
+        options: [
+          "Any cardiac disorder with clinical + biochemical sustained hypoperfusion (lactate >2, Cr >2x ULN or UOP <0.5 mL/kg/h, ALT >3x, cool/mottled, AMS)",
+          "Strict requirement for SBP <70 mmHg for >4 hours regardless of normal lactate, urine output, or mental status",
+          "Elevated cardiac power output >1.2 W paired with systemic vascular resistance >2000 dynes/s/cm⁵",
+          "Presence of Killip Class II rales on lung exam without any requirement for hypoperfusion markers"
+        ],
+        answer: 0,
+        rationale: "SHARC defines cardiogenic shock as any cardiac disorder causing clinical and biochemical evidence of sustained tissue hypoperfusion: ≥1 of arterial lactate >2 mmol/L, AKI (Cr >2× ULN) or oliguria (<0.5 mL/kg/hr), acute hepatic injury (ALT >3× ULN), cool/mottled extremities, or altered mental status."
+      },
+      {
+        domain: "Vasopressors in Cardiogenic Shock",
+        stem: "A 70-year-old man with anterior STEMI and cardiogenic shock (BP 76/48 mmHg, HR 108 bpm, lactate 4.6 mmol/L) requires a first-line vasopressor. Based on SOAP-II and randomized epinephrine vs. norepinephrine data, which agent is preferred?",
+        options: [
+          "Norepinephrine (lower arrhythmias and mortality trend vs dopamine in SOAP-II; less refractory shock vs epinephrine)",
+          "Dopamine up to 20 µg/kg/min (superior renal protection and lower arrhythmia rates than norepinephrine in SOAP-II)",
+          "Epinephrine infusion first-line (significantly lower refractory shock and lactic acidosis than norepinephrine)",
+          "Phenylephrine infusion first-line (pure α₁-agonist that improves cardiac output without raising LV afterload)"
+        ],
+        answer: 0,
+        rationale: "In SOAP-II, dopamine caused far more tachyarrhythmias (24.1% vs 12.4%) and higher 28-day mortality in the cardiogenic shock subgroup (~50% vs 40%, P=.03). A small AMI-CS RCT also showed higher refractory shock with epinephrine vs norepinephrine. Thus, norepinephrine is generally preferred first-line."
+      },
+      {
+        domain: "MCS Trials: IABP-SHOCK II, ECLS-SHOCK & DanGer Shock",
+        stem: "A 61-year-old non-comatose man with anterior STEMI, cardiogenic shock (lactate 3.8 mmol/L, LVEF 30%), and culprit LAD PCI is evaluated for mechanical circulatory support. Which RCT demonstrated a survival benefit for early MCS in AMI-CS, and what were its key safety trade-offs?",
+        options: [
+          "DanGer Shock (microaxial flow pump/Impella): 12.7% absolute 180-day mortality reduction (HR 0.74), but ↑bleeding, limb ischemia, and RRT",
+          "IABP-SHOCK II (intra-aortic balloon pump): 15% absolute 30-day mortality reduction with zero increase in vascular complications",
+          "ECLS-SHOCK (VA-ECMO): 18% absolute 30-day mortality reduction (P<.001) with lower bleeding than standard medical care",
+          "No randomized trial has ever demonstrated a mortality benefit for any temporary MCS device in STEMI cardiogenic shock"
+        ],
+        answer: 0,
+        rationale: "IABP-SHOCK II (Fig. 35.22) and ECLS-SHOCK + 4-trial VA-ECMO meta-analysis (Fig. 35.24) were neutral for mortality. DanGer Shock (Fig. 35.23, n=355 STEMI-CS, EF <45%, lactate ≥2.5, excluding comatose OHCA) is the ONLY RCT showing mortality benefit (HR 0.74, 12.7% ARR at 180d), at the cost of higher composite safety events (RR 4.74) and RRT (RR 1.98)."
+      },
+      {
+        domain: "SHOCK Trial Long-Term Survival",
+        stem: "In the landmark SHOCK trial of early revascularization vs. initial medical stabilization for AMI cardiogenic shock (Fig. 35.25), how did 30-day versus 6-year survival compare?",
+        options: [
+          "30-day mortality was neutral (46.7% vs 56%, P=.11), but 6-year survival was significantly higher (32.8% vs 19.6%, P=.03)",
+          "30-day mortality fell by 50%, but all survival advantage disappeared completely by 6 months of follow-up",
+          "Early revascularization improved survival only in patients aged >75 years presenting >12 hours after MI onset",
+          "Initial medical stabilization with IABP alone produced superior 6-year survival compared with urgent PCI/CABG"
+        ],
+        answer: 0,
+        rationale: "In SHOCK, the 30-day primary endpoint did not reach significance (46.7% vs 56%, P=.11), but 6-month and 6-year survival were significantly improved with early revascularization (6-year survival 32.8% vs 19.6%; among hospital survivors 62.4% vs 44.4%, P=.03)."
+      },
+      {
+        domain: "Right Ventricular Infarction ECG & Exam",
+        stem: "A 65-year-old man with inferior STEMI has ST-segment elevation in V1–V3 in addition to II, III, aVF, plus Kussmaul sign (↑JVP on inspiration). How do right-sided leads and the frontal ST vector distinguish RV infarction from anteroseptal MI (Fig. 35.27)?",
+        options: [
+          "STE ≥0.1 mV in V4R–V6R indicates proximal RCA occlusion/RV MI; frontal ST vector points rightward (~+120° vs −30° anteroseptal)",
+          "STE in V4R indicates isolated left circumflex occlusion; frontal ST vector points leftward (−60°) in RV infarction",
+          "Kussmaul sign is specific for anteroseptal MI and excludes right ventricular involvement in inferior STEMI",
+          "RV infarction causes severe pulmonary edema with normal JVP and dramatic blood pressure improvement after nitroglycerin"
+        ],
+        answer: 0,
+        rationale: "STE ≥0.1 mV in V4R (or V5R–V6R) indicates proximal RCA occlusion and RV MI. While RV MI can elevate V1–V4, its frontal ST vector points rightward (+120°) vs leftward (−30°) in anteroseptal MI. Kussmaul sign in inferior STEMI is highly predictive of RV involvement."
+      },
+      {
+        domain: "Right Ventricular Infarction Management",
+        stem: "A 63-year-old man with inferior and RV STEMI (BP 78/50 mmHg, clear lungs, JVP 18 cm, complete AV block at 38 bpm) remains hypotensive after 1 L of normal saline. Which two targeted interventions are indicated per Chapter 35?",
+        options: [
+          "AV sequential pacing (to restore atrial kick), RCA reperfusion, and PA catheter/inotropes (avoid excess fluid >1L and nitrates)",
+          "Ventricular-only VVI pacing at 110 bpm, IV nitroglycerin infusion, and 3 additional liters of rapid crystalloid",
+          "IV furosemide 80 mg bolus, high-PEEP mechanical ventilation (16 cmH₂O), and IV morphine sulfate",
+          "Immediate discontinuation of aspirin and urgent surgical tricuspid valve replacement prior to RCA PCI"
+        ],
+        answer: 0,
+        rationale: "In RV MI, avoid preload-reducing drugs (nitrates, morphine, diuretics) and excessive PEEP. Give brisk volume up to ~1 L; if still hypotensive, consider PA catheter (excess fluid worsens septal shift/congestion), inotropes/arterial vasodilators, AV sequential pacing (atrial kick boosts SV by ~35% in STEMI), and urgent RCA reperfusion."
+      },
+      {
+        domain: "Free Wall Rupture vs Pseudoaneurysm",
+        stem: "Five days after a first anterior STEMI treated with fibrinolysis, a 75-year-old hypertensive woman has transient pericardial pain and hypotension. Contrast CT shows a contained LV outpouching with a narrow neck whose wall consists of thrombus and pericardium without myocardium (eFig. 35.7). What is the diagnosis and management?",
+        options: [
+          "LV pseudoaneurysm (contained free wall rupture); carries high rupture risk and requires prompt surgical repair",
+          "True LV aneurysm; wall contains fibrous scar/myocardium with broad base and very low risk of rupture (observe)",
+          "Dressler syndrome; treat with high-dose oral aspirin and colchicine for 3 months without surgical consultation",
+          "Ventricular septal rupture; confirm left-to-right shunt with right heart catheterization before medical therapy"
+        ],
+        answer: 0,
+        rationale: "Unlike true LV aneurysms (broad base, wall of thinned myocardium/scar, rarely rupture), pseudoaneurysms result from contained myocardial free wall rupture (narrow neck, wall of organized thrombus and pericardium, high risk of fatal rupture) and require prompt surgical repair."
+      },
+      {
+        domain: "VSR vs Papillary Muscle Rupture",
+        stem: "Four days after an inferior STEMI, a 71-year-old man develops abrupt pulmonary edema and cardiogenic shock with a soft systolic murmur and no palpable thrill. Right heart catheterization shows PCWP 34 mmHg with giant c-v waves and NO O₂ saturation step-up from RA to RV (Table 35.10). What is the diagnosis and why is inferior MI predisposed?",
+        options: [
+          "Posteromedial papillary muscle rupture (single blood supply from PDA); urgent surgical repair/replacement (+ vasodilator/MCS bridge)",
+          "Apical ventricular septal rupture (dual LAD supply); confirm with RA-to-RV O₂ step-up and defer surgery for 6 weeks",
+          "Anterolateral papillary muscle rupture (single blood supply from RCA); treat with IV beta-blocker and fluid boluses",
+          "Acute free wall rupture with cardiac tamponade; perform immediate large-volume pericardiocentesis as definitive cure"
+        ],
+        answer: 0,
+        rationale: "Posteromedial papillary muscle has a single blood supply (usually PDA/inferior MI) and ruptures more often than the dual-supplied anterolateral muscle—often with a relatively small infarct. Torrential acute MR can have a soft/absent murmur (rapid LA-LV equalization), giant PCWP c-v waves, NO RA→RV O₂ step-up (unlike VSR), and hypercontractile LV; TEE helps if TTE misses eccentric jets."
+      },
+      {
+        domain: "Basal vs Apical Ventricular Septal Rupture",
+        stem: "Comparing ventricular septal rupture (VSR) complicating an inferior STEMI versus an anterior STEMI, which anatomic location and prognostic difference is described in Chapter 35?",
+        options: [
+          "Inferior MI causes basal septal perforation with a worse prognosis; anterior MI causes apical septal perforation",
+          "Anterior MI causes basal septal perforation with a worse prognosis; inferior MI causes apical perforation",
+          "Inferior MI VSR always closes spontaneously within 2 weeks without needing surgical or transcatheter repair",
+          "Both locations carry <10% mortality when treated with medical afterload reduction alone without surgery"
+        ],
+        answer: 0,
+        rationale: "VSR carries 40%–75% mortality; anterior MI tends to cause apical septal rupture, whereas inferior MI causes basal septal perforation (often complex/serpiginous) which carries a worse prognosis. Prompt repair (usually surgical; transcatheter if inoperable/bridge) is indicated."
+      },
+      {
+        domain: "PVCs, Late VT/VF & Secondary Prevention ICD",
+        stem: "A 64-year-old man had primary VF 15 minutes after anterior STEMI onset (defibrillated before primary PCI), while another 64-year-old man develops sustained monomorphic VT on hospital day 4 (96 hours post-PCI) without recurrent ischemia or electrolyte derangement. How do their management and prognosis differ?",
+        options: [
+          "Early pre-reperfusion VF needs only beta-blocker (no prophylactic lidocaine/ICD); late VT (>48h, 6x 90-d mortality) warrants ICD before discharge",
+          "Both patients require routine prophylactic IV lidocaine infusions and mandatory ICD implantation prior to discharge",
+          "Early VF carries a 6-fold higher mortality than late VT and requires lifelong oral flecainide suppression",
+          "Frequent PVCs (>5/min) and R-on-T beats reliably predict primary VF and mandate Class IC antiarrhythmic therapy"
+        ],
+        answer: 0,
+        rationale: "Warning arrhythmias (PVCs/R-on-T) have poor sensitivity/specificity and prophylactic lidocaine/Class IC drugs (CAST) increase mortality. Early VF (<48h/pre-reperfusion) does NOT require an ICD (2x 90-d mortality). Late sustained VT/VF (>48h without reversible cause) carries 6x 90-d mortality and warrants amiodarone + secondary prevention ICD before discharge."
+      },
+      {
+        domain: "AV Block in Inferior vs Anterior STEMI",
+        stem: "Compare complete (third-degree) AV block occurring in inferior STEMI versus anterior STEMI (Table 35.12):",
+        options: [
+          "Inferior = intranodal (RCA 90%), narrow escape 45–60, transient (2–3d), rarely needs permanent pacer; Anterior = infranodal (LAD), wide unstable escape <40, high mortality",
+          "Inferior = infranodal (LCx 90%), wide escape <30, permanent pacing mandatory; Anterior = intranodal, narrow escape, low mortality",
+          "Atropine reliably resolves complete AV block occurring >24 hours after anterior STEMI by reversing His-Purkinje necrosis",
+          "Isolated left anterior fascicular block in inferior STEMI progresses to complete heart block in >75% of patients"
+        ],
+        answer: 0,
+        rationale: "Per Table 35.12, inferior MI AV block is proximal/intranodal (RCA 90%), preceded by 1st-degree/Mobitz I, has a stable narrow junctional escape (45–60/min), is transient (2–3d, may respond to atropine if <6h or methylxanthines), and rarely needs permanent pacing. Anterior MI AV block is distal/infranodal (LAD septal), preceded by BBB/Mobitz II, has an unstable wide escape (<30–40/min, high asystole/shock mortality), and warrants temporary pacing (and permanent pacing if persistent ≥5 days, or early CRT-P/CRT-D if anterior MI + acute HF)."
+      },
+      {
+        domain: "Intraventricular Conduction & Temporary Pacing",
+        stem: "Which new intraventricular conduction abnormality developing during an acute anterior STEMI carries the highest risk of sudden progression to complete AV block and justifies temporary pacemaker placement?",
+        options: [
+          "New bifascicular block (RBBB + LAFB/LPFB or alternating RBBB/LBBB), especially with first-degree AV block",
+          "Preexisting chronic isolated left anterior fascicular block with a normal PR interval of 160 ms",
+          "Isolated new first-degree AV block (PR 210 ms) in a hemodynamically stable inferior STEMI",
+          "Transient sinus bradycardia at 52 bpm without hypotension or ventricular ectopy"
+        ],
+        answer: 0,
+        rationale: "New bilateral/bifascicular block (RBBB + LAFB/LPFB, or alternating RBBB/LBBB)—especially with PR prolongation (indicating disease of the third fascicle)—entails a high risk of complete heart block and warrants temporary pacing. Isolated new single-fascicle block or preexisting bifascicular block with normal PR can be monitored closely."
+      },
+      {
+        domain: "Atrial Fibrillation in STEMI",
+        stem: "A 70-year-old man with anterior STEMI and LVEF 38% develops new-onset atrial fibrillation with ventricular rate 142 bpm and BP 84/54 mmHg with worsening angina. What is the immediate management, and what is recommended at discharge if AF recurs?",
+        options: [
+          "Urgent electrical cardioversion for hemodynamic instability/ischemia; long-term OAC for recurrent AF even if in sinus rhythm at discharge",
+          "Immediate IV verapamil 5 mg bolus to slow ventricular rate; omit OAC if sinus rhythm returns before hospital discharge",
+          "Observe without rate or rhythm control because AF in STEMI is benign and never affects mortality or stroke risk",
+          "Administer oral flecainide 300 mg pill-in-the-pocket and discharge on aspirin monotherapy alone"
+        ],
+        answer: 0,
+        rationale: "AF in STEMI increases mortality and stroke (especially in anterior MI). Cardioversion is indicated for hypotension, ongoing ischemia, or HF. In stabilized patients with LV dysfunction, beta-blockers, digoxin, or amiodarone are used (avoid verapamil/diltiazem in LV dysfunction/HF). Recurrent AF warrants OAC even if in sinus rhythm at discharge."
+      },
+      {
+        domain: "Cardiac Arrest & Targeted Temperature",
+        stem: "Two comatose survivors of out-of-hospital cardiac arrest (OHCA) achieve ROSC: Patient A has persistent anterior ST elevations; Patient B has a normal ECG and stable hemodynamics. Based on COACT, TOMAHAWK, and EMERGE cited in Chapter 35, how should angiography be triaged?",
+        options: [
+          "Patient A: immediate coronary angiography/primary PCI (Class I); Patient B: routine immediate angiography is NOT recommended",
+          "Both Patient A and Patient B require mandatory immediate coronary angiography within 60 minutes (Class I)",
+          "Patient A: defer angiography for 72 hours until neurologic prognosis is established; Patient B: immediate PCI",
+          "Targeted temperature control should be omitted in both patients to avoid delaying oral antiplatelet absorption"
+        ],
+        answer: 0,
+        rationale: "Resuscitated OHCA with persistent STEMI requires immediate angiography/PCI (Class I). In contrast, COACT, TOMAHAWK, and EMERGE showed NO benefit to routine early angiography in OHCA WITHOUT ST elevation or hemodynamic instability. Comatose survivors receive targeted temperature control (active fever prevention or 33–36°C for 24h)."
+      },
+      {
+        domain: "Post-MI Pericarditis & Dressler Syndrome",
+        stem: "A 61-year-old man develops pleuritic chest pain radiating to the left trapezius ridge, relieved by leaning forward, 3 weeks after a large anterior STEMI, with fever, leukocytosis, elevated ESR, and a 1.3 cm pericardial effusion. What is the diagnosis, treatment, and anticoagulation caveat?",
+        options: [
+          "Dressler syndrome; treat with high-dose aspirin (650 mg q4h + PPI) + colchicine (avoid NSAIDs/steroids); hold OAC if effusion >1 cm",
+          "Pericarditis epistenocardica; treat with oral prednisone 60 mg daily and ibuprofen 800 mg TID for 14 days",
+          "Acute stent thrombosis; initiate full-dose IV unfractionated heparin immediately despite the 1.3 cm pericardial effusion",
+          "Contained free wall rupture; administer IV streptokinase and discharge on oral indomethacin"
+        ],
+        answer: 0,
+        rationale: "Trapezius ridge radiation is almost pathognomonic for pericarditis. Late post-MI pericarditis (1–8 weeks) with fever, malaise, ↑ESR, and effusion is Dressler syndrome (vs early fibrinous pericarditis epistenocardica <4d). Treat with high-dose ASA + colchicine (≥3 mo for late pericarditis). Avoid NSAIDs/steroids within 4 weeks (impair healing, ↑rupture). Pericardial effusion >1 cm or enlarging should prompt discontinuing anticoagulation."
+      },
+      {
+        domain: "LV Aneurysm & Surgical Reconstruction",
+        stem: "A 66-year-old man with a prior anterior STEMI (LVEF 30%) has a large apical true LV aneurysm without intractable HF, large thrombus, or refractory arrhythmias, and is referred for 3-vessel CABG. What does Chapter 35 state about adding routine surgical ventricular reconstruction (SVR)?",
+        options: [
+          "Adding SVR reduces LV volume but does NOT improve symptoms, exercise tolerance, or death/cardiac hospitalization (reserve for intractable HF/thrombus/VT)",
+          "Adding routine SVR to CABG reduces 5-year all-cause mortality by 35% in all patients with LVEF ≤35%",
+          "True LV aneurysms carry a 50% annual rupture risk and mandate emergent surgical aneurysmectomy regardless of symptoms",
+          "Persistent ST-segment elevation 2 weeks post-STEMI is 100% specific for a discrete calcified true LV aneurysm"
+        ],
+        answer: 0,
+        rationale: "True LV aneurysms (<5% of STEMIs, 4× more common at apex/anterior wall, rarely rupture) carry ↑mortality/VT. Adding routine SVR to CABG for LVEF ≤35% reduced LV volume without improving symptoms or death/hospitalization; consider SVR at CABG only for intractable HF, large thrombus, or persistent arrhythmias from aneurysmal scar."
+      },
+      {
+        domain: "LV Mural Thrombus Management",
+        stem: "An anterior STEMI patient with apical akinesis undergoes contrast CMR showing a protruding, mobile apical LV thrombus. Using contemporary CMR, what is the incidence of LV thrombus in anterior MI, what is the embolic risk increase, and what is the recommended anticoagulation duration?",
+        options: [
+          "Up to 25% in anterior MI (15% all STEMI); ~4-fold increased embolic risk; anticoagulate for 3–6 months",
+          "Less than 1% in anterior MI; identical embolic risk to controls; treat with DAPT alone without anticoagulation",
+          "Up to 50% in inferior MI; anticoagulate for 14 days only because mural thrombi never embolize after 2 weeks",
+          "Early thrombus (<72h) causes mortality primarily from massive cerebral emboli rather than large infarct complications"
+        ],
+        answer: 0,
+        rationale: "On contemporary CMR, LV thrombus occurs in up to 15% of STEMI and 25% of anterior MI, conferring a 4-fold ↑embolic risk (especially mobile, protruding thrombi adjacent to hyperkinetic segments). Anticoagulation for 3–6 months is reasonable. Early thrombus (<48–72h) portends high early mortality mainly from the massive infarct itself."
+      },
+      {
+        domain: "Primary Prevention ICD: DINAMIT & VEST",
+        stem: "A 62-year-old man is discharged 4 days after primary PCI for an anterior STEMI with LVEF 28% (NYHA class II) and no late (>48h) sustained VT/VF. Based on DINAMIT (Fig. 35.34) and VEST (Fig. 35.35), what is the recommended SCD prevention strategy?",
+        options: [
+          "Defer ICD implantation and reassess LVEF ≥40 days post-MI (DINAMIT neutral); VEST showed no significant reduction in arrhythmic death with WCD",
+          "Implant a dual-chamber ICD prior to hospital discharge because sudden death peaks during the first 30 days (VALIANT)",
+          "Prescribe prophylactic oral amiodarone or d-sotalol for 6 months (EMIAT/SWORD proved all-cause mortality reduction)",
+          "Withhold ICD permanently even if LVEF remains 28% at 60 days unless inducible VT is demonstrated on EP study"
+        ],
+        answer: 0,
+        rationale: "Although SCD risk is highest in the first 30 days (VALIANT, Fig. 35.19), DINAMIT showed early ICD (6–40d) cut arrhythmic death but was offset by non-arrhythmic death. Reassess LVEF ≥40 days post-STEMI (ICD if LVEF ≤35% NYHA II–III or ≤30% NYHA I). In VEST, wearable defibrillators did NOT significantly reduce the primary endpoint of arrhythmic death (P=.18, though all-cause death P=.04). Routine antiarrhythmics (CAST/SWORD/EMIAT) are not recommended."
+      },
+      {
+        domain: "Lipid-Lowering Secondary Prevention",
+        stem: "A 60-year-old man post-STEMI has LDL-C 74 mg/dL on atorvastatin 80 mg daily and ezetimibe 10 mg daily, with fasting triglycerides 240 mg/dL. Which evidence-based lipid therapies are supported by IMPROVE-IT, FOURIER/ODYSSEY, CLEAR OUTCOMES, and REDUCE-IT vs. STRENGTH?",
+        options: [
+          "Target LDL-C <55 mg/dL (add PCSK9i; bempedoic acid if statin-intolerant); purified high-dose EPA (REDUCE-IT) cut MACE unlike EPA+DHA (STRENGTH)",
+          "Target LDL-C <100 mg/dL; combined EPA+DHA fish oil (STRENGTH) reduced MACE by 25% whereas pure EPA was neutral",
+          "Stop atorvastatin and switch to bempedoic acid monotherapy because CLEAR OUTCOMES proved superiority over high-intensity statins",
+          "PCSK9 inhibitors are contraindicated within 12 months of STEMI and should only be added if LDL-C exceeds 130 mg/dL"
+        ],
+        answer: 0,
+        rationale: "Target LDL-C <55 mg/dL post-ACS: high-intensity statin → ezetimibe (IMPROVE-IT) → PCSK9i (FOURIER/ODYSSEY); bempedoic acid for statin intolerance (CLEAR OUTCOMES). For hypertriglyceridemia, purified high-dose EPA (REDUCE-IT/JELIS) reduced MACE, whereas combined EPA+DHA (STRENGTH) was neutral."
+      },
+      {
+        domain: "Extended DAPT & Low-Dose Rivaroxaban",
+        stem: "A 64-year-old man with prior STEMI (14 months ago) and multivessel CAD has low bleeding risk and no indication for full-dose anticoagulation. Which two extended antithrombotic options have Phase III RCT support (PEGASUS-TIMI 54, DAPT, COMPASS)?",
+        options: [
+          "Extended DAPT (e.g., ticagrelor 60 mg BID + ASA) OR low-dose rivaroxaban 2.5 mg BID + ASA (Class IIa, COMPASS; not with ADP blocker)",
+          "Full-dose apixaban 5 mg BID + DAPT (APPRAISE-2 proved 30% mortality reduction with zero excess bleeding)",
+          "Rivaroxaban 5 mg BID monotherapy without aspirin (COMPASS proved superiority over aspirin alone without bleeding)",
+          "Triple therapy with warfarin (INR 2.5–3.5) + aspirin 325 mg + prasugrel 10 mg indefinitely after STEMI"
+        ],
+        answer: 0,
+        rationale: "In high-ischemic/low-bleeding-risk post-MI patients: extended DAPT >12 mo (PEGASUS-TIMI 54, DAPT) OR adding vascular-dose rivaroxaban 2.5 mg BID to aspirin (COMPASS: 24% RRR CV death/MI/stroke and ↓all-cause death HR 0.82, Class IIa—note COMPASS did NOT include P2Y12 inhibitors, and rivaroxaban 5 mg alone was not superior). APPRAISE-2 (apixaban post-ACS) was halted for bleeding."
+      },
+      {
+        domain: "Early Discharge & Counseling",
+        stem: "A 55-year-old man with an uncomplicated inferior STEMI undergoes successful primary PCI with LVEF 58% and no arrhythmias, hypotension, or HF. When can he safely be discharged, and what counseling applies to exercise, hormone therapy, and NSAIDs?",
+        options: [
+          "Discharge in ≤3 days is safe (most complications occur within 3 days); walk at home (avoid isometric lifting), cardiac rehab, avoid NSAIDs and estrogen+progestin",
+          "Mandatory 7-day CCU bed rest before ambulation; isometric weightlifting is encouraged immediately upon hospital discharge",
+          "Discharge at 24 hours with routine estrogen+progestin initiation in postmenopausal women for secondary CV protection",
+          "Discharge at 5 days with routine celecoxib 200 mg BID for post-MI chest wall discomfort and antiinflammatory benefit"
+        ],
+        answer: 0,
+        rationale: "Uncomplicated primary-PCI STEMI patients with preserved LVEF can safely be discharged in ≤3 days (most complications occur within 3 days; bed rest ≤12h). Counsel graded walking (avoid isometric lifting), cardiac rehab referral, smoking cessation, depression screening, strict avoidance of NSAIDs, and avoid/stop estrogen+progestin HRT."
+      },
+      {
+        domain: "Calcium Channel Blockers & Digitalis in STEMI",
+        stem: "Which statement accurately summarizes the acute and secondary-prevention roles of calcium channel blockers and digitalis in STEMI per Chapter 35?",
+        options: [
+          "Short-acting dihydropyridines may ↑mortality; non-DHP CCBs/digoxin reserved for AF RVR (avoid non-DHP in LV dysfunction/Killip ≥II)",
+          "Immediate-release nifedipine is Class I recommended acutely to limit infarct size and prevent coronary vasospasm",
+          "Digoxin is first-line inotropic therapy in the first 6 hours of acute STEMI regardless of serum potassium levels",
+          "Diltiazem is Class I superior to beta-blockers for long-term mortality reduction in post-STEMI patients with LVEF 30%"
+        ],
+        answer: 0,
+        rationale: "CCBs are not helpful acutely (short-acting DHPs may ↑mortality) and not recommended routinely for secondary prevention (rate-slowing diltiazem/verapamil only if BB contraindicated with preserved LV function; strictly avoid in LV dysfunction/Killip ≥II). Digoxin is reserved for refractory AF/flutter RVR in poor LV function/HF (avoid early post-MI with hypokalemia)."
+      },
+      {
+        domain: "ACTION-GWTG Risk & Discharge Prognosis",
+        stem: "At hospital discharge after STEMI, what are the three major determinants of short- and long-term survival, and which single determinant is the most important?",
+        options: [
+          "Resting LV function (most important), residual potentially ischemic myocardium/CAD extent, and susceptibility to serious ventricular arrhythmias",
+          "Peak admission white blood cell count (most important), total stent length, and baseline serum triglyceride concentration",
+          "Duration of CCU stay (most important), radial vs femoral access site, and admission serum magnesium level",
+          "Signal-averaged ECG late potentials (most important), QT dispersion, and heart rate variability on Holter"
+        ],
+        answer: 0,
+        rationale: "Survival after STEMI depends on 3 major factors: (1) resting LV function (most important), (2) residual jeopardized/ischemic myocardium (extent of CAD), and (3) susceptibility to serious ventricular arrhythmias. Noninvasive electrical instability tests (QT dispersion, SAECG, HRV) have low PPV (<30%) and are not routinely recommended."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 35.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['reperfusion', 'shock', 'mech'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch35_stemi_management_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

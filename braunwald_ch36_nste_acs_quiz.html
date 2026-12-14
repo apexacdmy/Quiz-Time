@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 36: Non-ST Elevation ACS (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 36</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Non–ST Elevation Acute Coronary Syndromes</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 36: Non–ST Elevation ACS (Giugliano &amp; Braunwald)</div>
+            <div class="text-xs theme-muted mt-0.5">hs-cTn 0/1h, DAPT Modulation &amp; Switching, OAC+PCI, Invasive Timing &amp; Vasospastic Angina</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('dapt')" id="algoBtn-dapt" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">DAPT &amp; Switching</button>
+        <button onclick="switchAlgoSub('invasive')" id="algoBtn-invasive" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Invasive Timing</button>
+        <button onclick="switchAlgoSub('special')" id="algoBtn-special" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">OAC, Lipids &amp; Special</button>
+      </div>
+
+      <div id="algo-dapt" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">P2Y12 Pretreatment, De-escalation &amp; Switching (Figs. 36.5–36.7)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">No Routine Pretreatment:</strong> Class III in NSTE-ACS planned for early angiography (&lt;24h) with unknown anatomy (ACCOAST). Prasugrel preferred over ticagrelor in PCI (Class IIa, ISAR-REACT 5).</li>
+          <li><strong class="theme-text">De-escalation Rule:</strong> Never de-escalate in the first 30 days after ACS (Class III) unless guided by PFT/CYP2C19 genotyping. Abbreviated DAPT (1–3 mo) → P2Y12 monotherapy cuts bleeding (MASTER DAPT).</li>
+          <li><strong class="theme-text">Switching Cangrelor → Oral P2Y12:</strong> Ticagrelor may be given <em>during</em> cangrelor infusion; clopidogrel/prasugrel MUST wait until <em>after</em> cangrelor stops (receptor competition).</li>
+          <li><strong class="theme-text">Surgery Hold Times:</strong> Prasugrel 7 days; Clopidogrel 5 days; Ticagrelor 3–5 days; Cangrelor 1–6 hours.</li>
+        </ul>
+      </div>
+
+      <div id="algo-invasive" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">NSTE-ACS Invasive Strategy Timing (Fig. 36.8 &amp; Guideline Table)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Strategy</th>
+                <th class="py-2 pr-3">Window</th>
+                <th class="py-2">Key Qualifying Criteria</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Immediate (Class I)</td><td class="py-2 pr-3">&lt;2 hr</td><td class="py-2">Cardiogenic shock, refractory angina, acute HF, life-threatening arrhythmias, mechanical complications, recurrent dynamic ECG.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Early (Class IIa)</td><td class="py-2 pr-3">&lt;24 hr</td><td class="py-2">Confirmed NSTEMI (hs-cTn), GRACE &gt;140, dynamic ST/T changes, transient ST elevation.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Delayed / In-Hospital</td><td class="py-2 pr-3">25–72 hr</td><td class="py-2">DM, CKD, LVEF &lt;40%, prior PCI &lt;6 mo / CABG, GRACE 109–140, TIMI ≥2 (ACC/AHA).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Selective / Ischemia</td><td class="py-2 pr-3">Noninvasive</td><td class="py-2">Low-risk score (TIMI 0–1, GRACE &lt;109), low index of suspicion, negative hs-cTn.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-special" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">OAC + PCI, Lipids, Cancer &amp; Vasospastic Angina</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">OAC + ACS PCI (eFig. 36G.2):</strong> Triple therapy (NOAC + ASA + clopidogrel) ≤1 week (up to 30d if high ischemic/low bleed risk) → NOAC + clopidogrel to 12 mo (6 mo if HBR) → NOAC alone. Target INR 2.0–2.5 if VKA; lower dabigatran (110 BID) / rivaroxaban (15 QD).</li>
+          <li><strong class="theme-text">Lipid Targets (Fig. 36.10):</strong> High-intensity statin for ≥50% LDL-C drop and &lt;55 mg/dL (&lt;40 mg/dL if recurrent event &lt;2 yr in ESC). Add ezetimibe → PCSK9 mAb (FOURIER/ODYSSEY).</li>
+          <li><strong class="theme-text">Cancer Platelet Cutoffs (2023 ESC Class III):</strong> Avoid ASA if Plt &lt;10,000/µL; clopidogrel if &lt;30,000/µL; prasugrel/ticagrelor if &lt;50,000/µL.</li>
+          <li><strong class="theme-text">Vasospastic Angina &amp; Stimulants:</strong> Mainstay = CCBs + SL/IV NTG + smoking cessation. Avoid nonselective beta-blockers (unopposed α-vasoconstriction) and avoid ASA in isolated spasm without fixed stenosis.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 36 Key Concepts &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • High-Risk NSTE-ACS ECG Equivalents</span>
+          <p class="theme-subtext"><strong>Wellens sign</strong> (Type A biphasic T or Type B deep symmetric TWI in V2–V3) signals critical proximal LAD stenosis; <strong>de Winter pattern</strong> (1–3 mm upsloping J-point STD in V1–V6 with tall symmetric T waves) is a proximal LAD occlusion STEMI equivalent.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • NSTEMI vs STEMI Long-Term Mortality</span>
+          <p class="theme-subtext">STEMI has higher early mortality, whereas <strong>long-term mortality is worse in NSTE-ACS</strong> (older age, multivessel CAD, DM, CKD). In 14 TIMI trials, 85% of &lt;30d NSTEMI deaths were CV (MI/HF), while after 30d <strong>sudden cardiac death (46%)</strong> was the #1 CV mode.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • PCI on Uninterrupted OAC (Table 36.5)</span>
+          <p class="theme-subtext">Perform PCI without interrupting VKA or NOAC: on VKA, do <strong>NOT</strong> add UFH if INR &gt;2.5; on NOAC, ALWAYS add low-dose parenteral anticoagulation (UFH 60 IU/kg or enoxaparin 0.5 mg/kg IV) regardless of last NOAC dose timing.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Elderly Renal Follow-Up &amp; CKD Contrast Limit</span>
+          <p class="theme-subtext">Reassess renal function in months equal to <strong>CrCl ÷ 10</strong> (e.g., CrCl 30 → every 3 months). To prevent contrast-induced nephropathy in CKD, keep <strong>contrast volume (mL) / eGFR ≤3.7</strong> plus isotonic saline hydration.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 36 (Non-ST Elevation ACS)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Pathophysiology: Plaque Erosion vs Rupture",
+        stem: "Optical coherence tomography (OCT) in a 57-year-old man with NSTEMI on high-intensity statin reveals an intact fibrous cap with endothelial denudation, rich extracellular matrix, few macrophages, and a white platelet-rich thrombus. How does this mechanism contrast with classic plaque rupture?",
+        options: [
+          "Plaque erosion (lipid-poor, matrix-rich, white platelet-rich thrombus) is rising in the statin era vs fibrin-rich red thrombus in rupture",
+          "Plaque erosion occurs exclusively in lipid-rich thin-cap fibroatheromas producing red fibrin-rich occlusive thrombi",
+          "Calcified nodules carry the most benign prognosis of all NSTE-ACS mechanisms with minimal target-lesion revascularization",
+          "High-intensity statin therapy accelerates fibrous cap rupture while completely preventing superficial plaque erosion"
+        ],
+        answer: 0,
+        rationale: "Plaque rupture (large lipid core, foam cells, thin fibrous cap) typically yields fibrin-rich red thrombi, whereas plaque erosion (lipid-poor, few macrophages, matrix-rich) yields white platelet-rich thrombi and is rising in the statin era. Calcified nodules carry high MACE and TLR rates."
+      },
+      {
+        domain: "Epidemiology & Natural History",
+        stem: "In a pooled analysis of 66,252 NSTEMI patients across 14 TIMI trials cited in Chapter 36, how do the early (<30 days) and late (>30 days) modes of cardiovascular death differ, and how does NSTE-ACS long-term mortality compare with STEMI?",
+        options: [
+          "Early CV deaths are mainly recurrent MI/HF, whereas sudden cardiac death (46%) dominates >30d; long-term mortality is worse in NSTE-ACS than STEMI",
+          "Sudden cardiac death dominates the first 30 days, whereas mechanical rupture dominates >30d; STEMI has worse long-term mortality",
+          "Noncardiovascular deaths account for 85% of mortality in the first 30 days after NSTEMI across all TIMI trials",
+          "Unstable angina carries higher 30-day and 5-year mortality than NSTEMI because it is less frequently revascularized"
+        ],
+        answer: 0,
+        rationale: "While STEMI has higher early mortality, NSTE-ACS has worse long-term mortality and nonfatal events (older age, multivessel CAD, DM, CKD). In 14 TIMI trials, 85% of <30d deaths were CV (MI/HF); after 30d, 70% were CV with sudden cardiac death (46%) more than twice as common as any other CV cause."
+      },
+      {
+        domain: "High-Risk ECG Patterns",
+        stem: "A 61-year-old man presents with ongoing substernal pressure. His 12-lead ECG shows 2 mm upsloping ST-segment depression at the J-point in leads V1–V6 continuing into tall, positive, symmetric T waves, without classic ST elevation. What is this pattern and its clinical significance?",
+        options: [
+          "de Winter ST-T pattern indicating proximal LAD occlusion/severe stenosis, often treated as a STEMI equivalent",
+          "Wellens Type A syndrome indicating chronic healed inferior myocardial infarction without acute ischemia",
+          "Benign early repolarization variant common in middle-aged males requiring no urgent coronary evaluation",
+          "Isolated left circumflex obtuse marginal branch ischemia best confirmed with right-sided V4R leads"
+        ],
+        answer: 0,
+        rationale: "The de Winter pattern (1–3 mm upsloping J-point STD in V1–V6 with tall, positive symmetric T waves) signals acute proximal LAD occlusion/severe stenosis ('STEMI equivalent'). Wellens sign (Type A biphasic T or Type B deep TWI in V2–V3) also predicts critical proximal LAD stenosis."
+      },
+      {
+        domain: "Extra ECG Leads & Circumflex Culprit",
+        stem: "A 64-year-old man with classic ischemic chest pain has a completely normal standard 12-lead ECG. In high-risk NSTE-ACS, what proportion of culprit lesions involve the left circumflex artery, and what supplemental leads and gain setting are recommended?",
+        options: [
+          "One-third involve LCx; obtain posterior leads V7–V9 (gain increased to 20 mm/mV) and V3R–V4R for acute marginal RCA",
+          "Fewer than 5% involve LCx; repeat standard 12-lead ECG only once at 6 hours without additional leads",
+          "Two-thirds involve LCx; obtain esophageal leads because V7–V9 cannot detect posterior wall ischemia",
+          "One-third involve the left main; posterior leads V7–V9 are Class III not recommended in NSTE-ACS"
+        ],
+        answer: 0,
+        rationale: "Over half of NSTE-ACS patients may have normal/nondiagnostic initial ECGs; repeat every 20–30 min. Because LCx accounts for ~1/3 of high-risk NSTE-ACS culprits and is poorly seen on standard leads, obtain posterior V7–V9 (gain 20 mm/mV; Class I in 2023 ESC) and V3R–V4R."
+      },
+      {
+        domain: "hs-cTn Rapid Rule-Out & Rule-In (Table 36.2)",
+        stem: "A 56-year-old woman presents 2 hours after chest pain onset with a nonischemic ECG. Using the ESC 0/1-hour hs-cTnT algorithm (Table 36.2), which baseline and 1-hour delta values rule OUT versus rule IN myocardial infarction?",
+        options: [
+          "Rule-out: hs-cTnT <12 ng/L at 0h AND 1h Δ <3 ng/L; Rule-in: hs-cTnT ≥52 ng/L at 0h OR 1h Δ ≥5 ng/L",
+          "Rule-out: hs-cTnT <26 ng/L at 0h AND 1h Δ <10 ng/L; Rule-in: hs-cTnT ≥100 ng/L at 0h OR 1h Δ ≥20 ng/L",
+          "Rule-out: single hs-cTnT <14 ng/L at 0h regardless of symptom onset time; Rule-in: any value >14 ng/L",
+          "Rule-out: hs-cTnT <52 ng/L with GRACE <140; Rule-in: 1h Δ ≥15 ng/L exclusively in male patients"
+        ],
+        answer: 0,
+        rationale: "Per Table 36.2 (0/1h hs-cTnT): Rule-out = <12 ng/L at 0h and 1h Δ <3 ng/L (or single <5 ng/L if >3h onset); Rule-in = ≥52 ng/L at 0h or 1h Δ ≥5 ng/L. In RAPID-TnT, the 0/1h protocol reduced CV tests and shortened ED stay vs 0/3h."
+      },
+      {
+        domain: "Factors Raising Baseline hs-cTn",
+        stem: "Which four clinical variables are specifically highlighted in Chapter 36 as being associated with higher baseline hs-cTn concentrations, making evaluation of serial delta changes particularly important?",
+        options: [
+          "Older age, renal dysfunction, longer time from symptom onset, and male sex",
+          "Female sex, obesity, active cigarette smoking, and hypertriglyceridemia",
+          "Young age, low body weight, chronic aspirin use, and gastroesophageal reflux",
+          "Hypothyroidism, beta-blocker use, hyperkalemia, and elevated HDL cholesterol"
+        ],
+        answer: 0,
+        rationale: "Four clinical variables associate with higher baseline hs-cTn: older age, renal dysfunction, longer time from symptom onset, and male sex—making serial kinetic changes essential in these groups."
+      },
+      {
+        domain: "Type 1 vs Type 2 vs Myocardial Injury",
+        stem: "A 68-year-old woman with sepsis and pneumonia has a dynamic rise and fall of hs-cTnI (>99th% URL) with transient 1 mm ST depressions during tachycardia (140 bpm) and hypoxia, and subsequent CCTA shows no obstructive CAD. Under the systematic approach in Fig. 36.3, how is this classified and managed?",
+        options: [
+          "Type 2 MI (supply-demand mismatch); identify/treat underlying insult and initiate CAD prevention",
+          "Type 1 MI; perform immediate coronary stenting of nonobstructive plaque plus 12 months of prasugrel",
+          "Chronic myocardial injury because dynamic troponin rise occurs only in atherothrombotic Type 1 MI",
+          "Acute nonischemic myocardial injury because sepsis never produces ischemic supply-demand mismatch"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 36.3, dynamic cTn elevation with compelling supply/demand mismatch (and no culprit atherothrombotic lesion) is Type 2 MI (note: UDMI also classifies spasm, dissection, or embolism as Type 2)—managed by treating the underlying insult and addressing CAD prevention."
+      },
+      {
+        domain: "Prognostic Biomarkers & Residual Risk",
+        stem: "Beyond cardiac troponin, which five domains comprise the contemporary conceptual framework of 'residual atherosclerotic risk' after ACS, and which biomarker independently predicted 5-year death/CV events beyond clinical factors and LVEF?",
+        options: [
+          "Lipoproteins, inflammation, obesity/glucose metabolism, platelets, and coagulation; GDF-15 (plus BNP and hsCRP)",
+          "Blood pressure, homocysteine, vitamin D, fibrinogen, and uric acid; serum myoglobin alone",
+          "Coronary calcium, HDL cholesterol, heart rate, serum magnesium, and D-dimer; CK-MB alone",
+          "Platelet count, erythrocyte sedimentation rate, serum iron, bilirubin, and TSH; copeptin alone"
+        ],
+        answer: 0,
+        rationale: "Residual ASCVD risk spans 5 domains: lipoproteins, inflammation, obesity/glucose metabolism, platelets, and coagulation. Multimarker prognostication using hsTn, BNP/NT-proBNP, hsCRP, GDF-15 (independent predictor through 5 yr), and cystatin-C refines risk stratification."
+      },
+      {
+        domain: "CCTA in Acute Chest Pain (SCCT Table 36.3)",
+        stem: "According to the 2023 SCCT Expert Consensus Document (Table 36.3), in which emergency department acute chest pain scenario is coronary CT angiography (CCTA) rated 'usually NOT appropriate' (red)?",
+        options: [
+          "Leading diagnosis of NSTE-ACS (ischemic ST changes + hs-cTn >99th% URL) or STEMI",
+          "Low-to-intermediate risk for ACS with normal/nonischemic ECG and normal/equivocal cTn",
+          "Prior CABG with normal/nonischemic ECG and normal or equivocal hs-cTn",
+          "Prior PCI with proximal stent ≥3 mm, normal/nonischemic ECG, and normal/equivocal hs-cTn"
+        ],
+        answer: 0,
+        rationale: "Per Table 36.3, CCTA is usually NOT appropriate in STEMI or definite NSTE-ACS (ischemic ST changes + elevated cTn >99th% → go to invasive angiography). It is usually appropriate in low-to-intermediate risk (most effective to rule out ACS), prior CABG, and prior large proximal stent (≥3 mm) with nonischemic ECG/equivocal cTn."
+      },
+      {
+        domain: "Angiographic Anatomy in NSTE-ACS",
+        stem: "Among patients with a clinical diagnosis of NSTE-ACS undergoing invasive coronary angiography, what is the approximate distribution of left main, 3-vessel, 2-vessel, 1-vessel, and nonobstructive (<50%) coronary disease?",
+        options: [
+          "~10% left main, ~35% 3-vessel, ~25% 2-vessel, ~20% 1-vessel, and ~10% no significant obstruction",
+          "~40% left main, ~30% 3-vessel, ~20% 2-vessel, ~10% 1-vessel, and <1% nonobstructive CAD",
+          "~2% left main, ~10% 3-vessel, ~15% 2-vessel, ~65% 1-vessel, and ~8% nonobstructive CAD",
+          "~25% left main, ~25% 3-vessel, ~25% 2-vessel, ~25% 1-vessel, and 0% nonobstructive CAD"
+        ],
+        answer: 0,
+        rationale: "In NSTE-ACS: ~10% have left main CAD; among those without LM, ~35% have 3VD, ~25% 2VD, ~20% 1VD, and ~10% have no significant obstruction (>50%)—the latter being more common in females and minorities."
+      },
+      {
+        domain: "Morphine–P2Y12 Interaction (MonAMI)",
+        stem: "A 63-year-old man with NSTEMI has persistent chest pain despite IV nitroglycerin and beta-blocker, and receives IV morphine 4 mg shortly after loading with oral ticagrelor. What pharmacologic interaction occurs, and what co-administered agent mitigated this in the randomized MonAMI trial?",
+        options: [
+          "Morphine slows GI absorption and blunts P2Y12 platelet inhibition; co-administering metoclopramide mitigated this effect",
+          "Morphine accelerates CYP2C19 conversion of ticagrelor causing major hemorrhage; reversed by IV proton pump inhibitor",
+          "Morphine directly blocks platelet P2Y12 receptors; completely reversed by doubling the oral aspirin loading dose",
+          "Morphine has zero effect on oral ticagrelor absorption and improves 30-day ischemic outcomes in NSTE-ACS"
+        ],
+        answer: 0,
+        rationale: "Morphine slows gastric emptying and intestinal absorption of oral P2Y12 inhibitors, blunting platelet inhibition and associating with ↑ischemic events. In the randomized MonAMI trial, co-administration of metoclopramide mitigated this blunting."
+      },
+      {
+        domain: "Antiischemic Therapy & CCBs",
+        stem: "A 66-year-old man with NSTEMI has severe active asthma (contraindicating beta-blockers) and recurrent ischemia despite IV nitroglycerin. His LVEF is 60% and PR interval is 170 ms. Which calcium channel blocker is recommended, and which formulation causes harm without a beta-blocker?",
+        options: [
+          "Nondihydropyridine CCB (diltiazem or verapamil) is Class I recommended; immediate-release nifedipine alone causes harm (Class III)",
+          "Immediate-release nifedipine 10 mg TID is Class I preferred; diltiazem is strictly contraindicated in preserved LVEF",
+          "Long-acting amlodipine is contraindicated in LV dysfunction whereas verapamil is Class I preferred in LVEF <35%",
+          "Intravenous beta-blockade with propranolol is preferred over all calcium channel blockers in active bronchospasm"
+        ],
+        answer: 0,
+        rationale: "For NSTE-ACS with recurrent ischemia and BB contraindication (absent LV dysfunction, shock risk, PR >240 ms, or high-degree AV block), heart-rate-slowing nondihydropyridine CCBs (diltiazem/verapamil) are Class I. Short-acting nifedipine without a BB causes reflex tachycardia and harm (Class III). Long-acting amlodipine/felodipine are safe in LV dysfunction."
+      },
+      {
+        domain: "Aspirin Dosing & Resistance",
+        stem: "A 58-year-old aspirin-naive man presents with NSTEMI. What is the recommended initial loading formulation/dose, long-term maintenance dose, and which concomitant medication class competitively blocks COX-1 acetylation by aspirin?",
+        options: [
+          "150–325 mg non-enteric-coated chewed ASA (or 75–250 mg IV), then 75–100 mg daily; NSAIDs (e.g., ibuprofen) block COX-1 binding",
+          "325 mg enteric-coated ASA swallowed whole, then 325 mg daily indefinitely; proton pump inhibitors block COX-1 binding",
+          "81 mg enteric-coated ASA loading dose, then 500 mg daily; statins competitively antagonize platelet COX-1",
+          "650 mg oral ASA loading dose, then 325 mg daily with ticagrelor; beta-blockers induce aspirin resistance"
+        ],
+        answer: 0,
+        rationale: "Initial loading is 150–325 mg non-enteric-coated ASA (enteric-coated delays/reduces absorption), followed by low-dose 75–100 mg daily (higher maintenance doses ↑GI bleeding without ↑efficacy, and FDA specifically mandates ≤100 mg ASA with ticagrelor). NSAIDs reversibly bind COX-1, blocking irreversible ASA acetylation."
+      },
+      {
+        domain: "Prasugrel: TRITON, TRILOGY & ACCOAST",
+        stem: "Synthesizing the three pivotal prasugrel trials in NSTE-ACS (TRITON-TIMI 38, TRILOGY ACS, and ACCOAST), which patient is the ideal candidate for prasugrel 60 mg load / 10 mg daily?",
+        options: [
+          "A 62-year-old diabetic man (82 kg, no prior stroke/TIA) undergoing PCI AFTER coronary anatomy is defined on angiography",
+          "A 78-year-old woman (54 kg) managed medically with an ischemia-guided strategy without coronary angiography",
+          "A 66-year-old man with prior TIA receiving upstream prasugrel in the ED 12 hours before coronary angiography",
+          "A 59-year-old man with NSTEMI planned for urgent CABG within 48 hours after diagnostic angiography"
+        ],
+        answer: 0,
+        rationale: "TRITON-TIMI 38 showed prasugrel ↓CV death/MI/stroke (30% RRR in DM, 52% ↓ST) in PCI patients, but caused net harm in prior stroke/TIA (contraindicated) and high bleeding in age ≥75 or weight <60 kg (use 5 mg if needed). TRILOGY ACS showed no benefit in medically managed NSTE-ACS. ACCOAST showed pretreatment before angiography ↑bleeding without benefit."
+      },
+      {
+        domain: "Ticagrelor vs Prasugrel (PLATO & ISAR-REACT 5)",
+        stem: "A 61-year-old man with NSTEMI (no prior stroke/TIA, weight 80 kg) undergoes early angiography and proceeds to PCI of the proximal LCx. Based on ISAR-REACT 5 and the 2023 ESC ACS Guidelines, how do prasugrel and ticagrelor compare?",
+        options: [
+          "ISAR-REACT 5 showed lower 1-yr death/MI/stroke with prasugrel vs ticagrelor (~40% RRR in NSTE-ACS) with similar bleeding → ESC Class IIa preference for prasugrel in PCI",
+          "ISAR-REACT 5 showed ticagrelor reduced 1-yr death/MI/stroke by 40% over prasugrel with half the bleeding rate",
+          "Ticagrelor requires two hepatic CYP2C19 oxidation steps and is ineffective in carriers of the *2 loss-of-function allele",
+          "Ticagrelor is contraindicated in patients managed noninvasively, whereas prasugrel is Class I for medical management"
+        ],
+        answer: 0,
+        rationale: "In ISAR-REACT 5 (open-label RCT), prasugrel-based strategy beat ticagrelor-based strategy for 1-yr death/MI/stroke (~40% RRR in NSTE-ACS) with similar bleeding, leading to an ESC Class IIa recommendation preferring prasugrel over ticagrelor in patients proceeding to PCI. Ticagrelor does not require CYP2C19 activation and works in noninvasive NSTE-ACS (PLATO)."
+      },
+      {
+        domain: "Ticagrelor Adverse Effects & Surgery Hold",
+        stem: "Four days after starting ticagrelor 90 mg BID for NSTEMI, a 64-year-old man reports mild exertional dyspnea (normal lungs/BNP) and telemetry records a 3.4-second asymptomatic sinus pause. He also requires elective noncardiac surgery next month. Which statement is accurate?",
+        options: [
+          "Dyspnea and >3-sec sinus pauses in week 1 are known ticagrelor effects (adenosine reuptake inhibition); hold ticagrelor 3–5 days before surgery",
+          "Sinus pauses >3 seconds mandate immediate permanent pacemaker implantation and permanent switch to warfarin",
+          "Because ticagrelor is a reversible inhibitor, it only needs to be discontinued 6 hours before major surgery",
+          "Ticagrelor-associated dyspnea indicates acute severe pulmonary fibrosis requiring immediate high-dose corticosteroids"
+        ],
+        answer: 0,
+        rationale: "Three safety events are more common with ticagrelor than clopidogrel: non-CABG major bleeding, dyspnea, and ventricular/sinus pauses >3 sec in the first week. Despite being reversible (t½ ~12h), potent inhibition requires holding ticagrelor 3–5 days before major surgery (Fig. 36.7 / text: 5 days)."
+      },
+      {
+        domain: "Clopidogrel CYP2C19 & PPI Interaction",
+        stem: "A 67-year-old Asian man with NSTEMI and high bleeding risk is prescribed clopidogrel 75 mg daily. Approximately what proportion of Asian versus White patients carry CYP2C19 reduced-function (*2) alleles, and what did randomized trial data show regarding PPI co-administration with clopidogrel?",
+        options: [
+          "~50% of Asians and ~33% of Whites carry CYP2C19 variants; a double-blind RCT showed PPIs cut upper GI bleeding without ↑CV events",
+          "Fewer than 5% of Asians carry CYP2C19 variants; PPIs tripled stent thrombosis and mortality in double-blind RCTs",
+          "CYP2C19 variants cause excessive activation of clopidogrel resulting in fatal intracranial hemorrhage",
+          "Routine platelet function testing before and after stenting is Class I recommended for all clopidogrel patients"
+        ],
+        answer: 0,
+        rationale: "CYP2C19 reduced-function alleles occur in ~1/3 of Whites and up to 1/2 of Asians, lowering clopidogrel active metabolite. While PPIs modestly reduce clopidogrel's pharmacodynamic effect via CYP competition, a randomized double-blind trial (COGENT) showed no ↑CV events and ↓upper GI bleeding."
+      },
+      {
+        domain: "DAPT De-Escalation Trials",
+        stem: "A 70-year-old man with NSTEMI undergoing complex DES PCI has high bleeding risk (HBR). Which evidence-based de-escalation or abbreviation strategies are supported by MASTER DAPT, TALOS-AMI, HOST-REDUCE-POLYTECH-ACS, and 2023 ESC Guidelines?",
+        options: [
+          "Abbreviated 1-mo DAPT in HBR (MASTER DAPT), unguided switch to clopidogrel (TALOS-AMI) or prasugrel 5 mg (HOST-REDUCE) at 1 mo—never de-escalate <30d unguided (Class III)",
+          "Unguided de-escalation from prasugrel to clopidogrel on hospital day 3 is Class I recommended in all STEMI/NSTEMI patients",
+          "Stopping all antiplatelet therapy completely at 1 month after complex DES PCI is noninferior to 12-month DAPT",
+          "Guided de-escalation using CYP2C19 genotyping or platelet function testing increased major bleeding in network meta-analyses"
+        ],
+        answer: 0,
+        rationale: "MASTER DAPT validated 1-mo DAPT in HBR (even in complex PCI). Unguided de-escalation to clopidogrel (TOPIC/TALOS-AMI) or prasugrel 5 mg (HOST-REDUCE-POLYTECH-ACS) at 1 month cut bleeding without ↑ischemia. Guided de-escalation (TROPICAL-ACS/POPular Genetics) allows earlier switching, but routine unguided de-escalation within the first 30 days is Class III (2023 ESC)."
+      },
+      {
+        domain: "Switching Between P2Y12 Inhibitors (Fig. 36.7)",
+        stem: "A 65-year-old man on chronic ticagrelor 90 mg BID (6 months post-NSTEMI, late phase) needs to switch to clopidogrel because of intolerable dyspnea. What is the correct loading and timing protocol per Fig. 36.7?",
+        options: [
+          "Wait 24 hours after the last ticagrelor dose, then administer a 600 mg loading dose of clopidogrel",
+          "Wait 24 hours after the last ticagrelor dose, then start clopidogrel 75 mg daily with NO loading dose",
+          "Administer clopidogrel 75 mg immediately (within 2 hours) alongside the last dose of ticagrelor",
+          "Bridge with intravenous cangrelor for 72 hours before administering clopidogrel 300 mg orally"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 36.7, in the late phase (>30 days post-ACS), ONLY switching FROM ticagrelor TO a thienopyridine (clopidogrel 600 mg LD or prasugrel 60 mg LD) still requires a loading dose (24 hr after last ticagrelor dose), because ticagrelor's rapid offset leaves a gap before irreversible thienopyridine blockade builds up."
+      },
+      {
+        domain: "Cangrelor Transition & Drug Interaction",
+        stem: "A 62-year-old P2Y12-naive man with NSTEMI receives an IV cangrelor infusion during PCI. The interventionalist plans to transition him to an oral P2Y12 inhibitor. How do ticagrelor and prasugrel/clopidogrel differ in timing relative to stopping cangrelor (Fig. 36.7)?",
+        options: [
+          "Ticagrelor (180 mg) can be given at ANY time during cangrelor infusion; clopidogrel/prasugrel MUST be given AFTER stopping cangrelor",
+          "Clopidogrel (600 mg) and prasugrel (60 mg) must be given 30 minutes BEFORE stopping cangrelor; ticagrelor waits 6 hours after",
+          "All three oral P2Y12 inhibitors must be delayed 12 hours after stopping cangrelor due to irreversible receptor occupancy",
+          "Cangrelor cannot be transitioned to oral thienopyridines and must be bridged with eptifibatide for 24 hours"
+        ],
+        answer: 0,
+        rationale: "Cangrelor occupies the ADP-binding site on P2Y12, blocking the active metabolites of clopidogrel and prasugrel if given during infusion (so give them immediately AFTER stopping cangrelor). Ticagrelor binds a distinct site, so it can be given at any time during or right after cangrelor."
+      },
+      {
+        domain: "Glycoprotein IIb/IIIa Inhibitors",
+        stem: "A 60-year-old man with NSTEMI on aspirin and heparin is planned for early coronary angiography tomorrow. How do the 2023 ESC Guidelines grade routine upstream pretreatment with GP IIb/IIIa inhibitors versus intraprocedural 'bail-out' use?",
+        options: [
+          "Upstream pretreatment is Class III (Not Recommended); bail-out use for no-reflow or thrombotic PCI complications is Class IIa",
+          "Upstream GP IIb/IIIa pretreatment is Class I mandatory for all troponin-positive NSTE-ACS patients",
+          "Both upstream and bail-out GP IIb/IIIa inhibitors are Class III Harm in the modern stent era",
+          "Oral GP IIb/IIIa inhibitors are Class IIa preferred over IV tirofiban during complex NSTEMI PCI"
+        ],
+        answer: 0,
+        rationale: "Routine triple antiplatelet therapy (upstream GP IIb/IIIa + DAPT) offers no ischemic benefit and increases bleeding/thrombocytopenia → Class III in 2023 ESC. Selective intraprocedural bail-out use for large thrombus or no-reflow is Class IIa."
+      },
+      {
+        domain: "Parenteral Anticoagulation: Fondaparinux & Enoxaparin",
+        stem: "A 71-year-old woman with NSTEMI (CrCl 24 mL/min) is managed initially conservatively (not early invasive) and has elevated bleeding risk. Compare fondaparinux (OASIS-5) and enoxaparin dosing/caveats in this setting:",
+        options: [
+          "Fondaparinux 2.5 mg SC QD cuts major bleeding by ~50% (ESC Class I if not early invasive, needs UFH if PCI); enoxaparin reduces to 1 mg/kg q24h if CrCl <30",
+          "Fondaparinux monotherapy during PCI eliminates catheter thrombosis without needing supplemental unfractionated heparin",
+          "Enoxaparin is dosed at 1 mg/kg SC every 12 hours regardless of renal function down to CrCl 10 mL/min",
+          "LMWH is preferred over bivalirudin in patients with a documented history of heparin-induced thrombocytopenia (HIT)"
+        ],
+        answer: 0,
+        rationale: "In OASIS-5, fondaparinux 2.5 mg SC QD had equivalent 9d ischemia and cut major bleeding by nearly half (ESC Class I if not early invasive), but caused >3-fold catheter thrombosis during PCI (mandating supplemental UFH 85 U/kg, or 60 U/kg with GPI). Enoxaparin is reduced to 1 mg/kg q24h if CrCl <30; avoid UFH/LMWH in HIT (use bivalirudin)."
+      },
+      {
+        domain: "Oral Factor Xa Post-ACS: ATLAS vs APPRAISE-2",
+        stem: "Why was very-low-dose rivaroxaban (2.5 mg BID) approved in Europe after ACS (ATLAS ACS 2-TIMI 51) whereas apixaban (5 mg BID, APPRAISE-2) is NOT recommended in ACS patients without another OAC indication?",
+        options: [
+          "Rivaroxaban 2.5 mg BID cut CV death/MI/stroke and mortality (↑bleeding); apixaban 5 mg BID ↑bleeding with no efficacy gain",
+          "Rivaroxaban 2.5 mg BID caused zero increase in major bleeding; apixaban 5 mg BID was not tested in NSTE-ACS",
+          "Apixaban 5 mg BID was approved by the FDA for all NSTE-ACS patients whereas rivaroxaban failed all endpoints",
+          "Both rivaroxaban 2.5 mg BID and apixaban 5 mg BID reduced fatal intracranial hemorrhage by 40%"
+        ],
+        answer: 0,
+        rationale: "In ATLAS ACS 2-TIMI 51, rivaroxaban 2.5 mg BID added to DAPT reduced death/MI/stroke and CV death (with ↑major bleeding/ICH; EMA-approved, not FDA-approved for ACS). APPRAISE-2 (full-dose apixaban 5 mg BID, including prior stroke/TIA) was halted early for excess bleeding without efficacy."
+      },
+      {
+        domain: "AF + NSTE-ACS: Triple & Dual Antithrombotic Therapy",
+        stem: "A 73-year-old man with atrial fibrillation undergoes uncomplicated NSTEMI PCI (average ischemic and bleeding risk). Based on the 4 NOAC-PCI trials and 2023 ESC Guidelines (eFig. 36G.2), what is the default antithrombotic sequence and NOAC dosing?",
+        options: [
+          "Triple therapy (NOAC + ASA + clopidogrel) up to 1 wk → NOAC + clopidogrel to 12 mo → NOAC alone; use dabigatran 110 BID or rivaroxaban 15 QD if chosen",
+          "Triple therapy (warfarin INR 2.5–3.5 + ASA + prasugrel) for 6 months → warfarin + ticagrelor for 6 months → aspirin alone",
+          "Immediate NOAC + aspirin (omitting clopidogrel) for 12 months → dual antiplatelet therapy indefinitely after 1 year",
+          "Triple therapy with full-dose rivaroxaban 20 mg + ASA + ticagrelor for 12 months followed by permanent dual therapy"
+        ],
+        answer: 0,
+        rationale: "Default strategy (eFig. 36G.2): brief triple therapy (NOAC + ASA + clopidogrel, avoid prasugrel/ticagrelor) for ≤1 week (up to 30d if high ischemic/low bleed risk), then NOAC + clopidogrel to 12 mo (6 mo if HBR), then NOAC alone >12 mo. Use standard apixaban/edoxaban, or reduced dabigatran 110 BID / rivaroxaban 15 QD (target INR 2.0–2.5 if VKA)."
+      },
+      {
+        domain: "PCI on Uninterrupted OAC (Table 36.5)",
+        stem: "Two patients with AF require urgent PCI for NSTEMI: Patient A is on warfarin (INR 2.8); Patient B is on apixaban 5 mg BID (last dose 4 hours ago). Per Table 36.5 (2023 ESC bleeding-reduction strategies), how should periprocedural anticoagulation be managed?",
+        options: [
+          "Do not interrupt OAC; give NO UFH to Patient A (INR >2.5); give low-dose UFH (60 IU/kg) or enoxaparin (0.5 mg/kg IV) to Patient B",
+          "Hold warfarin and apixaban for 5 days with full-dose LMWH bridging before performing NSTEMI PCI in both patients",
+          "Administer full-dose UFH 100 IU/kg to Patient A regardless of INR; give zero parenteral heparin to Patient B",
+          "Reverse warfarin with 4-factor PCC in Patient A and administer andexanet alfa to Patient B before radial access"
+        ],
+        answer: 0,
+        rationale: "Per Table 36.5: perform PCI without interrupting VKA or NOAC. On VKA, do NOT administer UFH if INR >2.5. On NOAC, regardless of timing of the last NOAC dose, add low-dose parenteral anticoagulation (UFH 60 IU/kg or enoxaparin 0.5 mg/kg IV)."
+      },
+      {
+        domain: "PPI Indications During DAPT (Table 36.5)",
+        stem: "Which NSTE-ACS patient on dual antiplatelet therapy (without prior GI bleeding or OAC/steroid/NSAID use) meets 2023 ESC criteria (Table 36.5) for gastroprotective proton pump inhibitor therapy?",
+        options: [
+          "A 67-year-old man (age ≥65) with chronic gastroesophageal reflux disease (≥2 risk factors)",
+          "A 54-year-old man with hypertension and hyperlipidemia without any GI symptoms or alcohol use",
+          "A 66-year-old woman with no dyspepsia, GERD, H. pylori, or chronic alcohol use (only 1 factor)",
+          "A 48-year-old woman with mild seasonal allergies taking daily cetirizine and atorvastatin"
+        ],
+        answer: 0,
+        rationale: "Per Table 36.5, PPIs are indicated on DAPT for history of GI ulcer/bleed, OAC, chronic NSAID/steroids, OR ≥2 of: age ≥65 yr, dyspepsia, GERD, H. pylori infection, or chronic alcohol use."
+      },
+      {
+        domain: "Invasive Timing & GRACE Score (Fig. 36.8)",
+        stem: "A 69-year-old man with NSTEMI is pain-free and hemodynamically stable on medical therapy, with elevated hs-cTnT, dynamic T-wave inversions, and a GRACE risk score of 152. Based on the 13-trial meta-analysis and Fig. 36.8, what is the optimal angiography timing?",
+        options: [
+          "Early invasive strategy within 24 hours (significant MACE reduction in GRACE >140 subgroup)",
+          "Immediate invasive strategy within 2 hours (required solely for GRACE >140 even if stable)",
+          "Selective ischemia-guided strategy with predischarge exercise treadmill ECG at 72 hours",
+          "Outpatient coronary CTA at 30 days because symptoms resolved with sublingual nitroglycerin"
+        ],
+        answer: 0,
+        rationale: "Immediate invasive (<2h, Class I) is for very-high-risk instability (shock, refractory angina, acute HF, malignant arrhythmia, mechanical complication). Early invasive (<24h, Class IIa) is recommended for high-risk stabilized patients: GRACE >140, confirmed NSTEMI, dynamic ST/T changes, or transient STE."
+      },
+      {
+        domain: "CABG vs PCI & Post-CABG DAPT",
+        stem: "A 65-year-old man with diabetes, NSTEMI, LVEF 32%, and complex 3-vessel CAD (including diffuse in-stent restenosis) undergoes inpatient CABG after stopping DAPT. Which revascularization preference and NEW 2023 ESC Class I post-CABG DAPT rule apply?",
+        options: [
+          "CABG is preferred over PCI (DM, LVEF <35%, complex CAD); resume DAPT after CABG for at least 12 months (new Class I)",
+          "Multivessel PCI is preferred over CABG in diabetic NSTEMI with LVEF <35%; continue aspirin monotherapy post-CABG",
+          "CABG is preferred, and P2Y12 inhibitors are permanently contraindicated after bypass surgery due to graft bleeding",
+          "Continue full-dose prasugrel through median sternotomy without holding to prevent saphenous vein graft closure"
+        ],
+        answer: 0,
+        rationale: "Clinical/anatomic factors favoring CABG include DM, LVEF <35%, DAPT contraindication, diffuse ISR, severe calcification, and inability to achieve complete PCI. A NEW 2023 ESC Class I recommendation mandates resuming DAPT after CABG for at least 12 months in ACS patients."
+      },
+      {
+        domain: "Lipid Lowering: PROVE IT, IMPROVE-IT, FOURIER, ODYSSEY",
+        stem: "A 61-year-old man with NSTEMI is already on atorvastatin 80 mg daily prior to admission; admission LDL-C is 96 mg/dL. Per the 2022 ACC ECDP (Fig. 36.10) and 2023 ESC Guidelines, what is the Class I inpatient action and target LDL-C?",
+        options: [
+          "Intensify lipid therapy during index hospitalization (add ezetimibe and/or PCSK9 mAb) targeting ≥50% drop and LDL-C <55 mg/dL",
+          "Continue atorvastatin 80 mg alone and wait 12 months before considering ezetimibe or a PCSK9 inhibitor",
+          "Reduce statin intensity if achieved LDL-C falls below 30 mg/dL to prevent neurocognitive and hemorrhagic harm",
+          "Choose inclisiran as the initial PCSK9 agent over evolocumab/alirocumab due to superior Phase III CV outcome trials"
+        ],
+        answer: 0,
+        rationale: "2023 ESC Class I: intensify lipid therapy during index ACS hospitalization if already on lipid therapy. Target ≥50% reduction and LDL-C <55 mg/dL (<40 if recurrent event <2 yr). If >25% extra lowering needed, PCSK9 mAb (evolocumab/alirocumab—proven in FOURIER/ODYSSEY; no outcome trials yet for inclisiran) may be preferred first nonstatin. Very low LDL (<20–30 mg/dL) is safe over 8.6 yr (FOURIER-OLE/IMPROVE-IT)."
+      },
+      {
+        domain: "Older Adults (≥75 yr) & Renal Monitoring",
+        stem: "An 81-year-old man with NSTEMI (weight 64 kg, CrCl 32 mL/min) is evaluated for invasive management and antithrombotic therapy. What does Chapter 36 highlight regarding early invasive benefit in ≥75 yr and the recommended renal follow-up interval?",
+        options: [
+          "Early invasive therapy significantly cut mortality in ≥75 yr (8-trial meta-analysis); recheck renal function every CrCl/10 months (~3 mo)",
+          "Early invasive therapy increases mortality in all patients ≥75 yr and is Class III contraindicated",
+          "Serum creatinine alone accurately reflects renal function in octogenarians without needing CrCl calculation",
+          "Prasugrel 10 mg daily and 6 months of triple therapy are preferred over clopidogrel in frail elderly patients"
+        ],
+        answer: 0,
+        rationale: "Older adults derive equal or greater absolute benefit from early invasive therapy (8-trial meta-analysis showed ↓mortality), DAPT, and statins, yet are paradoxically undertreated. To cut bleeding: low-dose ASA, clopidogrel/shorter DAPT in HBR, triple therapy ≤1 wk, and dose-adjust by weight/CrCl. Recheck renal function at an interval in months = CrCl ÷ 10."
+      },
+      {
+        domain: "Females With NSTE-ACS",
+        stem: "In a 10-TIMI-trial analysis of 68,730 NSTE-ACS patients (29% females) and the MATRIX-Access sex subanalysis, which statement accurately describes sex-specific biology and management?",
+        options: [
+          "Females have higher adipokines/BNP/inflammatory markers, more nonobstructive CAD, and equal benefit from radial access and potent P2Y12 inhibitors",
+          "Females with nonobstructive CAD should have all secondary preventive medications withheld because MACE risk is zero",
+          "Femoral access is superior to radial access in females due to smaller radial artery diameter and higher crossover rates",
+          "Potent P2Y12 inhibitors (prasugrel, ticagrelor) have significantly lower relative efficacy in females than in males"
+        ],
+        answer: 0,
+        rationale: "Females with NSTE-ACS are older with more HTN/DM/HF/CKD, higher adipokines/BNP/inflammation (lower fibrosis/platelet reactivity/necrosis markers), and more nonobstructive CAD. They derive comparable benefit from radial access (MATRIX), potent P2Y12 inhibitors, and early invasive therapy in high-risk NSTE-ACS; do not withhold secondary prevention."
+      },
+      {
+        domain: "Diabetes Mellitus & Glucose Control",
+        stem: "A 63-year-old man with type 2 diabetes on metformin is admitted with NSTEMI (blood glucose 224 mg/dL) and undergoes coronary angiography. Which inpatient glucose target, metformin rule, and long-term glucose-lowering strategy apply?",
+        options: [
+          "Target inpatient glucose 140–180 mg/dL; hold metformin ≥48h if renal function worsens post-contrast; prioritize SGLT2i/GLP-1RA long-term",
+          "Target strict inpatient glucose 70–100 mg/dL via IV insulin; continue metformin regardless of post-PCI acute kidney injury",
+          "Sulfonylureas are preferred over SGLT2i and GLP-1RA for secondary prevention after NSTE-ACS in diabetic patients",
+          "Prediabetes has no independent impact on 30-day or 1-year mortality after NSTE-ACS compared with normoglycemia"
+        ],
+        answer: 0,
+        rationale: "In NSTE-ACS with persistent glucose >180 mg/dL, target 140–180 mg/dL (110–140 only if achievable without hypoglycemia). Monitor renal function 2–3 days post-angiography and hold metformin ≥48h if renal function deteriorates. Both DM and prediabetes independently raise 30d/1yr mortality; base long-term therapy on comorbidities (SGLT2i/GLP-1RA, Class I A)."
+      },
+      {
+        domain: "Chronic Kidney Disease & CIN Prevention",
+        stem: "A 72-year-old man with Stage 4 CKD (eGFR 24 mL/min/1.73 m²) presents with high-risk NSTEMI. To minimize contrast-induced nephropathy (CIN) during coronary angiography, what maximum contrast-volume-to-eGFR ratio and hydration protocol are recommended?",
+        options: [
+          "Keep contrast volume (mL) / eGFR ≤3.7 (here ≤88 mL) with isotonic saline hydration 12h before to 24h after dye exposure",
+          "Keep contrast volume (mL) / eGFR ≤10.0 with routine IV furosemide diuresis immediately before angiography",
+          "Use bare-metal stents rather than drug-eluting stents in CKD to eliminate contrast-associated nephropathy",
+          "Avoid coronary angiography in all patients with eGFR <45 mL/min because invasive therapy worsens mortality"
+        ],
+        answer: 0,
+        rationale: "In CKD + NSTE-ACS, an early invasive strategy trends toward lower death/MI/rehospitalization (meta-analysis of 1453 patients); DES are preferred over BMS. To prevent CIN, keep contrast volume (mL) / eGFR ≤3.7 and administer isotonic saline 12h pre- to 24h post-contrast. CABG is preferred over PCI in MVD if acceptable surgical risk and life expectancy >1 yr."
+      },
+      {
+        domain: "Cancer Patients & Platelet Thresholds",
+        stem: "A 66-year-old woman undergoing chemotherapy for colon cancer (expected survival >2 years) presents with high-risk NSTEMI; her platelet count is 38,000/µL. Per the NEW 2023 ESC Class I and Class III cancer recommendations (Guidelines Highlight), what is indicated?",
+        options: [
+          "Invasive strategy is Class I (survival >6 mo) and pause suspected culprit cancer therapy; clopidogrel allowed (Plt ≥30k), but prasugrel/ticagrelor are Class III (<50k)",
+          "Invasive strategy is Class III contraindicated in all active cancer patients regardless of prognosis",
+          "Aspirin is Class III contraindicated whenever platelet count falls below 50,000/µL in cancer patients",
+          "Prasugrel 60 mg load is preferred over clopidogrel when platelet count is between 30,000 and 50,000/µL"
+        ],
+        answer: 0,
+        rationale: "NEW 2023 ESC cancer recommendations: invasive strategy is Class I in high-risk ACS with expected survival >6 months; temporarily interrupt cancer therapy if suspected to contribute (Class I). Class III platelet cutoffs: NO aspirin if Plt <10,000/µL; NO clopidogrel if <30,000/µL; NO prasugrel/ticagrelor if <50,000/µL."
+      },
+      {
+        domain: "Vasospastic Angina (COVADIS Criteria)",
+        stem: "A 47-year-old heavy smoker experiences severe rest angina clustering between 2 AM and 6 AM, accompanied by transient 2 mm ST-segment elevation and syncope, relieved rapidly by sublingual nitroglycerin. Angiography shows no obstructive stenosis. Which three criteria define vasospastic angina per COVADIS?",
+        options: [
+          "Nitrate-responsive angina, transient ischemic ECG changes (≥0.1 mV STE/STD), and documented spontaneous or provoked coronary spasm",
+          "Exertional angina only, persistent Q waves, and ≥70% fixed epicardial stenosis on invasive angiography",
+          "Elevated hsCRP >10 mg/L, normal 24-hour Holter ECG, and positive treadmill Bruce stress test at 10 METs",
+          "Pain lasting >6 hours unresponsive to nitroglycerin, diffuse PR depression, and elevated serum troponin"
+        ],
+        answer: 0,
+        rationale: "COVADIS diagnostic criteria for vasospastic (Prinzmetal) angina: (1) nitrate-responsive angina during spontaneous episodes, (2) transient ischemic ECG changes (≥0.1 mV STE or STD), and (3) documented coronary spasm (spontaneous or provoked via ACh, ergonovine, or hyperventilation). Episodes cluster midnight–8 AM and can cause AV block/VT/VF."
+      },
+      {
+        domain: "Vasospastic Angina Management",
+        stem: "In the 47-year-old smoker above with confirmed isolated epicardial vasospastic angina and NO significant fixed coronary stenosis, which pharmacologic regimen is recommended and which two interventions should be AVOIDED?",
+        options: [
+          "Smoking cessation, CCB, SL/IV NTG, and statin (inhibits Rho-kinase); avoid nonselective beta-blockers, routine high-dose ASA, and PCI",
+          "Immediate PCI stenting of the spastic segment plus nonselective propranolol 80 mg TID and aspirin 325 mg daily",
+          "Long-acting oral nitrates alone without CCBs, combined with ergotamine and sumatriptan for associated migraine",
+          "Permanent cessation of all CCBs after 4 weeks because vasospastic angina never recurs after initial remission"
+        ],
+        answer: 0,
+        rationale: "Vasospastic angina mainstay: smoking cessation + CCBs + SL/IV NTG (+ statin, which reduced MACE in 640 Japanese VA patients via endothelial/Rho-kinase benefits; cilostazol/nicorandil are alternatives). Avoid nonselective beta-blockers (unopposed α-constriction), avoid aspirin unless fixed stenosis is present (may worsen spasm at higher doses), and PCI is contraindicated in isolated spasm without fixed obstruction."
+      },
+      {
+        domain: "Cocaine & Stimulant-Induced NSTE-ACS",
+        stem: "A 28-year-old man arrives in the ED euphoric, tachycardic (HR 124 bpm), hypertensive (BP 178/104 mmHg), with ischemic chest pain and rising hs-cTnI after using cocaine (or synthetic cathinones/'bath salts'). How does his acute pharmacotherapy differ from standard NSTE-ACS?",
+        options: [
+          "Avoid beta-blockers during acute intoxication (risk of unopposed α-coronary spasm); use benzodiazepines, nitroglycerin, and CCBs",
+          "Administer IV propranolol 5 mg immediately as first-line therapy to reverse norepinephrine reuptake blockade",
+          "Avoid aspirin and heparin because stimulants cause severe acquired platelet dysfunction and spontaneous bleeding",
+          "Administer IV labetalol exclusively and avoid benzodiazepines due to paradoxical coronary vasoconstriction"
+        ],
+        answer: 0,
+        rationale: "Cocaine, amphetamines, and novel psychoactive stimulants ('bath salts'/synthetic cathinones, K2/spice) block NE reuptake, raising demand and provoking spasm. Treat like standard NSTE-ACS EXCEPT avoid beta-blockers during acute intoxication (euphoria, tachycardia, HTN) due to unopposed α-mediated spasm; prefer benzodiazepines, vasodilators (NTG), and CCBs."
+      },
+      {
+        domain: "Colchicine in NSTE-ACS (COLCOT & LoDoCo2)",
+        stem: "Based on COLCOT (post-MI) and LoDoCo2 (chronic CAD, 84% prior ACS), what recommendation did the 2023 ESC ACS Guidelines add regarding low-dose colchicine (0.5 mg daily), and what adverse signals were noted in those trials?",
+        options: [
+          "Consider low-dose colchicine long-term post-ACS if risk factors are uncontrolled or events recur; COLCOT noted ↑pneumonia and LoDoCo2 ↑non-CV death",
+          "Class I mandatory initiation of colchicine 1.2 mg BID in the ED for every NSTE-ACS patient with zero excess infection",
+          "Colchicine is Class III contraindicated after NSTE-ACS because it doubled recurrent myocardial infarction in COLCOT",
+          "Colchicine replaces high-intensity statin therapy when admission hsCRP exceeds 2 mg/L"
+        ],
+        answer: 0,
+        rationale: "COLCOT (colchicine 0.5 mg/d within 30d of MI) and LoDoCo2 (chronic CAD) showed significant CV event reduction, though COLCOT noted higher pneumonia and LoDoCo2 noted higher non-CV death. 2023 ESC added a recommendation to consider low-dose colchicine long-term post-ACS when risk factors are insufficiently controlled or recurrent events occur."
+      },
+      {
+        domain: "Complete Revascularization & Intravascular Imaging",
+        stem: "In a hemodynamically stable 64-year-old man with NSTE-ACS and multivessel CAD (no cardiogenic shock), how do the 2023 ESC Guidelines grade complete revascularization and intravascular imaging (IVUS/OCT) during PCI?",
+        options: [
+          "Complete revascularization (index or ≤45d) is Class IIa; intravascular imaging to guide PCI is Class IIa (OCT Class IIb for ambiguous culprit)",
+          "Complete revascularization is Class III Harm in all NSTE-ACS patients regardless of hemodynamic stability",
+          "Intravascular imaging is strictly contraindicated in ambiguous culprit lesions due to plaque disruption risk",
+          "Bare-metal stents are Class IIa preferred over drug-eluting stents in multivessel NSTE-ACS PCI"
+        ],
+        answer: 0,
+        rationale: "In stable multivessel NSTE-ACS (no shock), 2023 ESC states complete revascularization (index or within 45d) should be considered (Class IIa; invasive functional assessment of non-IRA Class IIb). Intravascular imaging to guide PCI is Class IIa (and Class IIb preferring OCT for ambiguous culprit lesions). DES > BMS is Class I A."
+      },
+      {
+        domain: "Discharge & Secondary Prevention Benchmarks",
+        stem: "At hospital discharge after NSTE-ACS, which combination of secondary prevention targets and measures carries Class I recommendations in the 2023 ESC ACS Guidelines?",
+        options: [
+          "BP <130/80 mmHg, LDL-C <55 mg/dL, HbA1c <7.0%, cardiac rehabilitation (Class I A), and annual influenza vaccination (Class I A)",
+          "BP <150/90 mmHg, LDL-C <100 mg/dL, HbA1c <8.5%, and deferring cardiac rehab for 6 months post-PCI",
+          "Routine lifelong triple antithrombotic therapy, daily NSAIDs for inflammation, and avoiding influenza vaccination",
+          "Discharge on aspirin 325 mg monotherapy without P2Y12 inhibitor if resting LVEF is >50%"
+        ],
+        answer: 0,
+        rationale: "2023 ESC discharge Class I targets/measures include BP <130/80 mmHg, LDL-C <55 mg/dL (high-intensity statin → ezetimibe → PCSK9i), HbA1c <7.0%, comprehensive cardiac rehabilitation (Class I A), lifestyle modification, and annual influenza vaccination (Class I A)."
+      },
+      {
+        domain: "NSTE-ACS Clinical Differentiation",
+        stem: "A 60-year-old man with known stable angina reports a sudden change in symptoms: substernal pressure now awakens him from sleep and lasts 15 minutes at rest. His ECG shows 0.5 mm dynamic ST depression and serial hs-cTnI values remain below the 99th percentile URL. How is this classified?",
+        options: [
+          "Unstable angina (rest/accelerating angina ≥10 min without hs-cTn >99th% URL), carrying lower 30-day mortality than NSTEMI",
+          "Non-ST elevation myocardial infarction (NSTEMI) because 0.5 mm dynamic ST depression alone defines myocardial necrosis",
+          "Chronic stable angina (CCS Class II) because troponin remained normal and symptoms resolved within 20 minutes",
+          "Nonischemic chest pain because true ACS discomfort never awakens patients from sleep or lasts <20 minutes"
+        ],
+        answer: 0,
+        rationale: "ACS is differentiated from chronic stable angina by sudden rest/minimal-exertion onset ≥10 min, severe discomfort, or an accelerating/nocturnal pattern. Without hs-cTn elevation >99th% URL, it is classified as unstable angina (<2% 30-day and <8% 5-year CV mortality, better than NSTEMI)."
+      },
+      {
+        domain: "Wellens Sign & T-Wave Edema",
+        stem: "A 57-year-old man whose chest pain resolved 20 minutes ago has an ECG showing biphasic T waves (positive-then-negative) in leads V2–V3 with minimally elevated hs-cTnT. What is this ECG finding, its culprit lesion, and what does CMR T2-weighted imaging correlate with new T-wave inversions in NSTE-ACS?",
+        options: [
+          "Wellens Type A sign predicting critical proximal LAD stenosis; new T-wave abnormalities strongly correlate with myocardial edema",
+          "de Winter pattern predicting distal RCA occlusion; new T-wave inversions correlate strictly with chronic fibrotic scar",
+          "Benign juvenile T-wave pattern; T-wave inversions in NSTE-ACS show zero correlation with CMR myocardial edema",
+          "Wellens Type B sign predicting isolated obtuse marginal spasm; new T-wave inversions exclude proximal LAD disease"
+        ],
+        answer: 0,
+        rationale: "Wellens sign—Type A (biphasic T in V2–V3, sometimes V1/V4) or Type B (deep symmetric TWI in V2–V3)—predicts critical proximal LAD stenosis. In established NSTE-ACS, new T-wave abnormalities strongly associate with myocardial edema on T2-weighted CMR."
+      },
+      {
+        domain: "HEART Pathway & Risk Scores",
+        stem: "Comparing clinical risk stratification tools in NSTE-ACS (Chapter 36), which statement accurately describes the HEART pathway, GRACE score, and TIMI Stable Ischemic CAD score?",
+        options: [
+          "HEART pathway identified 31% low risk (NPV 99.6% for 30d death/MI); GRACE best predicts mortality (>140 guides early invasive); TIMI 2°P uses 9 predictors",
+          "TIMI UA/NSTEMI score uses 17 variables including education level; GRACE is easily calculated by hand using 3 binary variables",
+          "HEART pathway has <85% NPV for 30-day MI and cannot be combined with serial high-sensitivity troponin testing",
+          "Pocock 2-year post-ACS mortality score excludes quality-of-life and geographic variables, yielding a C-statistic of 0.55"
+        ],
+        answer: 0,
+        rationale: "The HEART pathway (clinical score + serial cTn) identified 31% as low risk with 99.6% NPV for 30d death/MI. TIMI UA/NSTEMI uses 7 variables; GRACE provides the best discriminative mortality prediction (>140 guides early invasive); TIMI 2°P uses 9 variables for long-term risk; Pocock uses 17 variables (including QoL/education/region, C-statistic 0.80)."
+      },
+      {
+        domain: "Predischarge Noninvasive Stress Testing",
+        stem: "A 59-year-old woman with NSTE-ACS managed via an ischemia-guided strategy has been pain-free and stable for 30 hours. She undergoes predischarge exercise stress testing. Which finding mandates rapid referral to coronary angiography and revascularization?",
+        options: [
+          "ST-segment depression ≥0.2 mV before stage 3, exercise-induced hypotension, ventricular tachyarrhythmia, or new LV dysfunction",
+          "Achieving 9 metabolic equivalents with 0.5 mm upsloping ST depression at peak heart rate without angina",
+          "Mild exertional fatigue at 10 minutes with normal blood pressure rise and normal post-exercise wall motion",
+          "Resting sinus bradycardia of 56 bpm on beta-blocker therapy without inducible perfusion defects"
+        ],
+        answer: 0,
+        rationale: "Symptom-limited or pharmacologic stress testing is safe after ≥12–24 hours of stabilization. High-risk stress findings—ST depression ≥0.2 mV before stage 3, exercise hypotension, VT, or new/worsening LV dysfunction—mandate rapid coronary angiography and revascularization."
+      },
+      {
+        domain: "Echocardiography & CMR in NSTE-ACS",
+        stem: "During hospitalization for NSTEMI, a 68-year-old man undergoes bedside echocardiography and lung ultrasound. Which echocardiographic/ultrasound features independently predict an adverse prognosis, and what is the gold-standard imaging modality for LV thrombus?",
+        options: [
+          "LA dilation, functional MR, reduced TAPSE, diastolic dysfunction, mechanical dyssynchrony, and ultrasound 'lung comets'; CMR is gold standard for LV thrombus",
+          "Isolated mild tricuspid regurgitation and normal LVEF; non-contrast chest CT is the gold standard for apical LV thrombus",
+          "Ultrasound 'lung comets' indicate pleural pneumothorax rather than extravascular lung fluid; SPECT is gold standard for LV thrombus",
+          "Echocardiography has no role in excluding nonischemic mimics like aortic dissection, PE, or pericarditis in NSTE-ACS"
+        ],
+        answer: 0,
+        rationale: "In NSTE-ACS, LA dilation, functional MR, reduced TAPSE, diastolic dysfunction, dyssynchrony, and thoracic ultrasound 'lung comets' (extravascular lung fluid) all predict adverse prognosis. CMR is the gold standard for LV thrombus detection and is pivotal in MINOCA workup."
+      },
+      {
+        domain: "Nitrate Pharmacology & PDE-5 Windows",
+        stem: "A 65-year-old man with NSTEMI has been on a high-dose IV nitroglycerin infusion (120 µg/min) for 20 hours for refractory angina and hypertension. Which clinical precaution applies when stopping IV nitroglycerin and regarding recent PDE-5 inhibitor use?",
+        options: [
+          "Wean IV nitroglycerin gradually over several hours (abrupt stop risks rebound HTN/ischemia); avoid within 24h of sildenafil/vardenafil or 48h of tadalafil",
+          "Stop IV nitroglycerin abruptly once pain resolves to prevent nitrate tolerance; tadalafil only contraindicates nitrates for 12 hours",
+          "Nitrate tolerance never develops during continuous IV nitroglycerin infusions; nitrates are safe in large RV infarction",
+          "Sublingual nitroglycerin relief confirms definite ACS and eliminates the need for serial troponin measurement"
+        ],
+        answer: 0,
+        rationale: "Nitrate tolerance develops within 12–24h (mitigated by nitrate-free intervals or dose titration). Abrupt discontinuation of high-dose IV nitrates can precipitate rebound hypertension and recurrent ischemia—always wean over hours. Contraindicated within 24h of sildenafil/vardenafil and 48h of tadalafil."
+      },
+      {
+        domain: "Antiplatelet Escalation & Extended DAPT",
+        stem: "A 66-year-old man with diabetes and prior PCI taking aspirin 81 mg and clopidogrel 75 mg daily is admitted with NSTEMI. What immediate antiplatelet escalation is required, and which agent/dose may be preferred if DAPT is extended beyond 12 months in high-ischemic/low-bleeding-risk patients?",
+        options: [
+          "Switch clopidogrel immediately to prasugrel (60/10 mg) or ticagrelor (180/90 BID); ticagrelor 60 mg BID + ASA may be preferred >12 mo",
+          "Continue clopidogrel 75 mg daily and double aspirin to 325 mg BID; clopidogrel monotherapy is mandatory >12 mo",
+          "Discontinue aspirin and keep clopidogrel 75 mg daily; prasugrel 10 mg daily is FDA-approved for 3-year post-MI extension",
+          "Wait 30 days before switching clopidogrel to ticagrelor; ticagrelor 90 mg BID has less bleeding than 60 mg BID >12 mo"
+        ],
+        answer: 0,
+        rationale: "Patients experiencing ACS while on ASA + clopidogrel require immediate escalation to prasugrel (60 mg LD → 10 mg/d) or ticagrelor (180 mg LD → 90 mg BID). For extended DAPT >12 mo in high-ischemic/low-bleed risk (age ≥65, DM, >1 MI, MVD, CKD), ticagrelor 60 mg BID + ASA (PEGASUS-TIMI 54) may be preferred."
+      },
+      {
+        domain: "Bivalirudin Dosing & HIT",
+        stem: "A 63-year-old woman with NSTEMI and a documented history of heparin-induced thrombocytopenia (HIT) requires parenteral anticoagulation prior to coronary angiography and subsequent PCI. What is the recommended bivalirudin dosing pre-angiography versus during PCI?",
+        options: [
+          "Pre-angiography: 0.10 mg/kg IV bolus + 0.25 mg/kg/hr infusion; during PCI: 0.75 mg/kg bolus + 1.75 mg/kg/hr infusion",
+          "Pre-angiography: 1.0 mg/kg SC every 12 hours; during PCI: 60 IU/kg IV bolus adjusted to aPTT 50–70 seconds",
+          "Pre-angiography: 0.75 mg/kg bolus + 1.75 mg/kg/hr; during PCI: reduce to 0.10 mg/kg/hr and continue for 7 days",
+          "Bivalirudin is contraindicated in HIT because it cross-reacts with platelet factor 4 antibodies; use enoxaparin instead"
+        ],
+        answer: 0,
+        rationale: "Bivalirudin (direct thrombin inhibitor, t½ ~25 min, does not require antithrombin or cause HIT) is the anticoagulant of choice in HIT. Pre-angiography dose: 0.10 mg/kg IV bolus + 0.25 mg/kg/hr infusion; intraprocedural PCI dose: 0.75 mg/kg bolus + 1.75 mg/kg/hr infusion (stop shortly post-PCI)."
+      },
+      {
+        domain: "NSTEMI Cardiogenic Shock & Non-STE OHCA",
+        stem: "Compare the clinical epidemiology and invasive management of (1) NSTEMI complicated by cardiogenic shock versus (2) a hemodynamically stable comatose survivor of out-of-hospital cardiac arrest (OHCA) without ST-segment elevation:",
+        options: [
+          "NSTEMI shock (<3% incidence, 35% mortality, occurs later than STEMI shock) needs immediate PCI/CABG (>50% ↓mortality); stable non-STE OHCA uses selective invasive",
+          "NSTEMI shock occurs in 25% of patients within 1 hour of arrival and requires conservative care; non-STE OHCA needs immediate (<2h) angiography",
+          "Both NSTEMI shock and stable non-STE OHCA mandate immediate (<2h) coronary angiography and routine VA-ECMO cannulation",
+          "Invasive revascularization has no mortality benefit in NSTEMI cardiogenic shock, whereas it halves mortality in non-STE OHCA"
+        ],
+        answer: 0,
+        rationale: "Cardiogenic shock complicates <3% of NSTEMI (occurs later than in STEMI, in older/comorbid patients; 35% in-hospital mortality) and immediate revascularization cuts risk-adjusted mortality >50%. Conversely, hemodynamically stable OHCA survivors WITHOUT ST elevation should be managed with a selective invasive approach."
+      },
+      {
+        domain: "2023 ESC New Class I Recommendations",
+        stem: "Which three management rules represent NEW Class I recommendations introduced in the 2023 ESC ACS Guidelines (Guidelines Highlight table)?",
+        options: [
+          "Neurologic prognostication ≥72h post-arrest; PCI in SCAD only if ongoing ischemia + large jeopardy + ↓flow; permanent pacer if high-degree AV block persists ≥5d",
+          "Neurologic prognostication at 12h post-arrest; routine PCI for all SCAD lesions; permanent pacer within 24h for inferior AV block",
+          "Routine P2Y12 pretreatment in early invasive NSTE-ACS; de-escalate DAPT at day 7; routine invasive FFR of nonculprit IRA segments",
+          "Routine oxygen for SpO₂ >90%; defer lipid intensification until 6 months; withhold invasive care in all cancer patients"
+        ],
+        answer: 0,
+        rationale: "Per the 2023 ESC New Class I table: (1) evaluate neurologic prognosis no earlier than 72h after admission in comatose arrest survivors, (2) PCI in SCAD ONLY for ongoing ischemia + large myocardium in jeopardy + reduced antegrade flow, and (3) permanent pacemaker if high-degree AV block does not resolve within a ≥5-day waiting period."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 36.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['dapt', 'invasive', 'special'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch36_nste_acs_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

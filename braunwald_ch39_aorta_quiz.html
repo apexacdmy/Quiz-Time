@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 39: Diseases of the Aorta (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 39</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Diseases of the Aorta</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 39: Diseases of the Aorta (Braverman &amp; Schermerhorn)</div>
+            <div class="text-xs theme-muted mt-0.5">2022 ACC/AHA Aortic Disease Guideline: HTAD, TAA/AAA Thresholds, Dissection, IMH/PAU &amp; Pregnancy</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('thresholds')" id="algoBtn-thresholds" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">TAA/AAA Thresholds</button>
+        <button onclick="switchAlgoSub('dissection')" id="algoBtn-dissection" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Dissection, IMH &amp; PAU</button>
+        <button onclick="switchAlgoSub('pregnancy')" id="algoBtn-pregnancy" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Pregnancy &amp; Screening</button>
+      </div>
+
+      <div id="algo-thresholds" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Surgical Size Thresholds by Condition &amp; Genotype (Table 39.4 &amp; eTables)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Condition / Gene</th>
+                <th class="py-2 pr-3">Standard</th>
+                <th class="py-2">With Risk Factors / Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Sporadic Root / Ascending</td><td class="py-2 pr-3">5.5 cm (Class 1)</td><td class="py-2">5.0 cm (Class 2a at multidisciplinary aortic center); ≥4.5 cm if concomitant AVR.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Marfan Syndrome (FBN1)</td><td class="py-2 pr-3">5.0 cm (Class 1)</td><td class="py-2">4.5 cm (Class 2a: family hx dissection, growth ≥0.3 cm/yr, severe AR/MR, tortuosity, or area/ht ≥10).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Loeys-Dietz (TGFBR1/2)</td><td class="py-2 pr-3">4.5 cm (Class 1)</td><td class="py-2">4.0 cm (high-risk features); SMAD3/TGFB2 = 4.5 cm; TGFB3 = 5.0 cm.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ACTA2 / PRKG1</td><td class="py-2 pr-3">4.5 / 4.2 cm</td><td class="py-2">ACTA2 + risk factors = 4.2 cm; PRKG1 + risk factors = 4.0 cm.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">BAV / Turner Syndrome</td><td class="py-2 pr-3">5.5 cm / ASI 2.5</td><td class="py-2">BAV: 5.0–5.4 cm (risk factors/low risk), ≥4.5 cm with AVR. Turner: ASI ≥2.5 cm/m².</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Descending / TAAA / AAA</td><td class="py-2 pr-3">5.5 / 6.0 / 5.5(M)</td><td class="py-2">TAAA 5.5 cm (Class 2a at center); AAA 5.5 cm men, 5.0 cm women (Class 1).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-dissection" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Acute Aortic Syndromes Management (eTables 39G.35–39G.42)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Anti-Impulse Therapy (Class 1):</strong> Arterial line in ICU; IV beta-blocker FIRST (esmolol/labetalol) to HR 60–80 bpm, then IV vasodilator (nicardipine/clevidipine/nitroprusside) to SBP ≤120 mmHg.</li>
+          <li><strong class="theme-text">Type A Dissection &amp; IMH:</strong> Emergent open surgery (Class 1; open distal anastomosis; transfer stable patients to high-volume center Class 2a; nonhemorrhagic stroke is NOT a contraindication Class 2a).</li>
+          <li><strong class="theme-text">Type B Dissection &amp; IMH:</strong> Uncomplicated → medical therapy (Class 1); complicated (rupture, malperfusion, refractory pain/HTN) → TEVAR (Class 1/2a). High-risk uncomplicated TBAD (diameter ≥40 mm, FL ≥20–22 mm, tear ≥10 mm, bloody effusion) → TEVAR Class 2b.</li>
+          <li><strong class="theme-text">PAU High-Risk Features (eTable 39.8):</strong> Diameter 13–20 mm, depth ≥10 mm, rapid growth, saccular aneurysm, or increasing pleural effusion. Ascending/arch PAU → OSR; descending → TEVAR/OSR.</li>
+        </ul>
+      </div>
+
+      <div id="algo-pregnancy" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Pregnancy Aortopathy &amp; AAA Screening</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Pre-Pregnancy Surgery (eTable 39G.46):</strong> Marfan ≥4.5 cm (4.0–4.5 if risk factors); LDS TGFBR1/2/SMAD3 ≥4.0 cm (TGFB2/3 ≥4.5 cm); nsHTAD ≥4.5 cm; Turner ASI ≥2.5 cm/m²; BAV/sporadic ≥5.0 cm.</li>
+          <li><strong class="theme-text">Pregnancy Surveillance &amp; Delivery:</strong> Beta-blocker during pregnancy + postpartum (Class 1); TTE every trimester + postpartum; non-gadolinium MRI for arch/descending. Vaginal delivery if &lt;4.0 cm; cesarean reasonable if ≥4.5 cm (Class 2a) or chronic dissection (Class 1). Type A dissection: &lt;26 wk → aortic surgery; ≥28 wk / 3rd trimester → C-section then aortic repair.</li>
+          <li><strong class="theme-text">AAA Ultrasound Screening (Fig. 39.3):</strong> Men ≥65 ever-smoked (Class 1); Men/Women ≥65 with 1st-degree relative with AAA (Class 1); Women ≥65 ever-smoked (Class 2a); Repeat screen &gt;75 after negative screen = Class 3 No Benefit.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 39 Key Concepts &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Rapid Growth Definitions</span>
+          <p class="theme-subtext">Rapid growth indicating surgery is <strong>≥0.5 cm in 1 year OR ≥0.3 cm/yr in 2 consecutive years</strong> for sporadic TAA, versus <strong>≥0.3 cm in 1 year</strong> for HTAD or BAV. For AAA, rapid growth is ≥0.5 cm in 6 months (or ≥1 cm in 12 months).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • D-Dimer &amp; ADD Risk Score</span>
+          <p class="theme-subtext">D-dimer &lt;500 ng/mL rules out acute dissection ONLY in low-suspicion patients (ADD score ≤1, 0.3% miss rate). In high suspicion (ADD score &gt;1, 4% miss rate), thrombosed false lumen, IMH, or PAU, D-dimer can be normal and MUST NOT be used to exclude aortic syndrome.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • ATAAD Tamponade &amp; Pre-Op Cath</span>
+          <p class="theme-subtext">Avoid pericardiocentesis in stable ATAAD with hemopericardium (raises BP and precipitates fatal re-bleeding; use small-volume drainage only if imminent arrest won't survive to OR). Avoid routine pre-op coronary angiography in ATAAD (delays surgery and risks false-lumen cannulation/perforation).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Left Subclavian &amp; Spinal Cord Protection</span>
+          <p class="theme-subtext">Before intentional left subclavian artery coverage during descending TEVAR, preoperative left subclavian revascularization is <strong>Class 1</strong> to prevent spinal cord ischemia, stroke, and LIMA-graft/dialysis-access ischemia.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 39 (Diseases of the Aorta)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Aortic Histology & Biomechanics",
+        stem: "Why is the infrarenal abdominal aorta particularly susceptible to medial smooth muscle ischemia and aneurysm formation compared with the proximal ascending thoracic aorta?",
+        options: [
+          "Ascending aorta has 55–60 lamellar units with vasa vasorum supplying the outer third; infrarenal aorta has ~26 units and lacks vasa vasorum (relying on luminal diffusion)",
+          "Infrarenal aorta contains 80 elastic lamellar units with excessive vasa vasorum hyperperfusion causing medial necrosis",
+          "Ascending aorta relies entirely on adventitial collagen at normal pressures whereas the infrarenal aorta relies solely on elastin above 180 mmHg",
+          "The aortic bifurcation occurs at the T12 vertebral level where turbulent renal artery flow directly erodes the internal elastic lamina"
+        ],
+        answer: 0,
+        rationale: "The ascending aorta contains 55–60 elastic lamellar units with vasa vasorum supplying its outer third; lamellar units decrease to ~26 at the bifurcation (L4/umbilicus), and the infrarenal aorta lacks vasa vasorum, relying on luminal diffusion (which is impaired by intimal plaque/thrombus)."
+      },
+      {
+        domain: "Definitions: Dilation vs Aneurysm",
+        stem: "How do the 2022 ACC/AHA Aortic Disease Guidelines define an aneurysm of the aortic root or ascending aorta versus an aneurysm of the descending thoracic or abdominal aorta?",
+        options: [
+          "Root/ascending diameter ≥4.5 cm defines an aneurysm (larger-than-expected <4.5 cm is 'dilated'); descending/abdominal requires ≥50% diameter increase (or AAA >3.0 cm)",
+          "Both ascending and descending thoracic aneurysms require a diameter ≥6.0 cm before the term 'aneurysm' can be applied",
+          "Any aortic root measurement ≥3.5 cm in a tall adult male defines an aneurysm regardless of body surface area or z-score",
+          "Pseudoaneurysms are true fusiform dilations involving all three intact layers of the aortic wall without periaortic hematoma"
+        ],
+        answer: 0,
+        rationale: "Because the ≥50% diameter rule is inadequate for the proximal aorta, a root/ascending diameter ≥4.5 cm defines an aneurysm (smaller enlargements with z-score ≥2 are 'dilated'). Descending/abdominal aneurysms are ≥50% larger than expected/adjacent aorta (AAA >3.0 cm). Pseudoaneurysms are contained ruptures lacking intact wall layers."
+      },
+      {
+        domain: "AAA Epidemiology & Pathogenesis",
+        stem: "A 71-year-old male smoker is diagnosed with a 4.2-cm infrarenal AAA and asks if taking doxycycline (a matrix metalloproteinase inhibitor) will shrink or halt his aneurysm. What do human clinical trials and AAA epidemiology show?",
+        options: [
+          "MMP inhibitors (tetracyclines) do NOT reduce AAA growth in humans; smoking is the strongest modifiable risk factor (7x risk) and 25% have a family history",
+          "Doxycycline 100 mg BID reduces human AAA expansion by 50% and eliminates the need for ultrasound surveillance",
+          "AAAs occur 5 times more frequently in females than males and involve the suprarenal visceral segment in >80% of cases",
+          "Physical examination detects >90% of all AAAs regardless of diameter or patient body habitus"
+        ],
+        answer: 0,
+        rationale: "Although MMPs degrade medial elastin/collagen and tetracyclines suppress experimental aneurysms in animals, they do NOT reduce AAA growth in humans. AAA is 5× more common in males, >80% infrarenal, strongly linked to smoking (7× risk) and family history (25%). Physical exam detects only 30–40% overall (~75% if >5 cm)."
+      },
+      {
+        domain: "AAA Ultrasound Screening (Fig. 39.3)",
+        stem: "Which patient meets a Class 1 recommendation for one-time abdominal ultrasound screening for AAA under the 2022 ACC/AHA Aortic Disease Guidelines (Fig. 39.3 & eTable 39G.15)?",
+        options: [
+          "A 66-year-old man who smoked 10 pack-years in his 20s OR a 67-year-old woman whose brother had an AAA",
+          "A 68-year-old woman with a 20-pack-year smoking history and no family history of AAA (Class 2a)",
+          "A 78-year-old man who had a completely normal abdominal aortic ultrasound at age 68 (Class 3 No Benefit)",
+          "A 55-year-old nonsmoking man with hyperlipidemia and no family history of aneurysmal disease"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 39.3 & eTable 39G.15: Class 1 = men ≥65 who have ever smoked, AND men or women ≥65 who are 1st-degree relatives of AAA patients; Class 2a = women ≥65 who ever smoked; Class 2b = <65 with multiple risk factors or family history; Class 3 No Benefit = repeat screen in asymptomatic >75 yr after negative initial screen. Also screen patients with femoral/popliteal aneurysms."
+      },
+      {
+        domain: "AAA Surveillance & Rupture Risk (eFig. 39.5)",
+        stem: "A 68-year-old man has an asymptomatic 4.3-cm infrarenal AAA and a 69-year-old woman has a 4.6-cm infrarenal AAA. What are their recommended surveillance imaging intervals, and which modality is preferred once AAA reaches ≥4.5 cm?",
+        options: [
+          "Man (4.3 cm): every 12 months; Woman (4.6 cm): every 6 months (threshold ≥4.5 cm in women vs ≥5.0 cm in men); CT preferred ≥4.5 cm",
+          "Both patients require ultrasound surveillance every 3 years until diameter exceeds 5.5 cm",
+          "Man (4.3 cm): every 6 months; Woman (4.6 cm): every 3 years because women have lower rupture rates than men",
+          "Ultrasound is more accurate than centerline CTA for preoperative EVAR sizing in aneurysms >5.0 cm"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 39.5 & eTable 39G.20: 3.0–3.9 cm → q3 yr; 4.0–4.9 cm men / 4.0–4.4 cm women → q12 mo; ≥5.0 cm men / ≥4.5 cm women → q6 mo. CT is preferred ≥4.5 cm for accuracy and pre-op planning. Women rupture at smaller diameters and carry higher rupture mortality."
+      },
+      {
+        domain: "AAA Repair Thresholds & Ruptured AAA",
+        stem: "At what maximal aneurysm diameters is elective repair Class 1 recommended for unruptured asymptomatic AAA in men versus women, and what is the preferred emergency approach for ruptured AAA?",
+        options: [
+          "≥5.5 cm in men and ≥5.0 cm in women (Class 1); EVAR is preferred over open repair for ruptured AAA when anatomically feasible",
+          "≥6.0 cm in men and ≥5.5 cm in women (Class 1); open surgical repair is Class 1 mandatory over EVAR in all ruptured AAAs",
+          "≥4.5 cm in both men and women (Class 1) based on trials showing survival benefit for early repair of 4.0–5.4 cm AAAs",
+          "Symptomatic unruptured AAAs should be observed for 6 months with beta-blockers before considering surgical repair"
+        ],
+        answer: 0,
+        rationale: "Per eTable 39G.30, elective repair is Class 1 at ≥5.5 cm in men and ≥5.0 cm in women (early repair of 4.0–5.4 cm AAAs showed no survival benefit and ↑reinterventions). Symptomatic AAA = Class 1; saccular or rapid growth ≥0.5 cm/6 mo = Class 2b. For ruptured AAA (30–50% prehospital mortality), EVAR is preferred when anatomically suitable."
+      },
+      {
+        domain: "EVAR vs OSR Trials & Surveillance (eTable 39.1)",
+        stem: "Synthesizing the randomized EVAR1, DREAM, OVER, and ACE trials (eTable 39.1) and post-EVAR surveillance guidelines (eTable 39G.33), which statement is accurate?",
+        options: [
+          "EVAR lowers 30-day perioperative mortality (~1.5% vs ~4.5%), but survival curves converge after 1–3 yr with higher late reinterventions/ruptures; baseline CT at 1 mo → if normal, annual duplex US",
+          "EVAR provides a permanent 15% survival advantage at 10 years with zero risk of late aneurysm rupture or reintervention",
+          "Routine CT angiography is mandatory at 1, 3, 6, 12, 18, and 24 months even when the 1-month post-EVAR CT shows no endoleak",
+          "Open surgical repair is contraindicated in younger low-risk patients with a life expectancy exceeding 10 years"
+        ],
+        answer: 0,
+        rationale: "EVAR1, DREAM, and OVER showed lower 30-day mortality with EVAR, but early survival advantage dissipated by 1–3 yr with higher late reinterventions and late ruptures (so OSR-first is reasonable in younger, low-risk patients with long life expectancy). Post-EVAR surveillance: baseline CT at 1 mo → if no endoleak/sac growth, skip 6 mo and do annual duplex US + CT/MRI q5 yr."
+      },
+      {
+        domain: "Endoleak Classification (eFig. 39.6)",
+        stem: "Six months after EVAR, surveillance CTA reveals persistent contrast filling of the aneurysm sac via retrograde flow from a patent inferior mesenteric artery and two lumbar arteries, with intact proximal and distal graft seal zones. Which endoleak type is this (eFig. 39.6)?",
+        options: [
+          "Type II endoleak (retrograde branch vessel filling without attachment-site leak)",
+          "Type Ia endoleak (leak at the proximal aortic graft attachment site)",
+          "Type IIIa endoleak (junctional separation of modular stent-graft components)",
+          "Type V endoleak (endotension: sac expansion without any demonstrable contrast leak)"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 39.6: Type I = attachment-site leak (Ia proximal, Ib distal, Ic iliac occluder—high rupture risk, requires prompt repair); Type II = retrograde branch vessel leak (IMA/lumbar, most common); Type III = modular separation (IIIa) or fabric tear (IIIb); Type IV = graft porosity; Type V = endotension (sac expansion without visible leak)."
+      },
+      {
+        domain: "HTAD Genetic Testing & Cascade Screening (Fig. 39.5)",
+        stem: "A 52-year-old man undergoes elective repair of a 5.1-cm sporadic ascending aortic aneurysm (no syndromic features, no family history). Multigene HTAD panel testing is negative. Per Fig. 39.5 and eTable 39G.1, what is recommended for his first-degree relatives?",
+        options: [
+          "Screening aortic imaging (TTE, or CT/MRI if root/ascending not fully seen) of all first-degree relatives",
+          "No screening of relatives is indicated because multigene panel testing was negative and age was >50",
+          "Repeat multigene panel sequencing in all first-degree relatives without performing aortic imaging",
+          "Prophylactic beta-blocker and ARB initiation in all children without baseline echocardiographic imaging"
+        ],
+        answer: 0,
+        rationale: "Genetic testing is Class 1 for TAD with syndromic features, family history of TAD/aneurysm, or TAD <60 yr. When genetic testing is negative/VUS (or in sporadic TAD ≥60 yr), aortic imaging of first-degree relatives is Class 1 recommended (up to 20% have an affected relative). If a pathogenic variant IS found, perform cascade genetic testing first and image only variant-positive relatives."
+      },
+      {
+        domain: "Marfan Syndrome (FBN1) Diagnosis & Therapy",
+        stem: "A 29-year-old man with Marfan syndrome (pathogenic FBN1 variant, ectopia lentis) has a 4.3-cm sinus of Valsalva aneurysm. What is the Class 1 and Class 2a medical regimen to slow aortic growth, and at what diameter is elective root replacement Class 1 recommended?",
+        options: [
+          "Max-dose beta-blocker OR ARB (Class 1), or combination BB + ARB (Class 2a); elective root replacement Class 1 at 5.0 cm (4.5 cm Class 2a with risk factors)",
+          "Dihydropyridine CCB monotherapy (Class 1); elective root replacement Class 1 only at 6.0 cm",
+          "ACE inhibitor monotherapy (Class 1) while avoiding beta-blockers; elective surgery at 5.5 cm regardless of risk factors",
+          "Fluoroquinolone prophylaxis plus high-intensity isometric weight training to strengthen medial fibrillin-1"
+        ],
+        answer: 0,
+        rationale: "In Marfan syndrome (FBN1 → abnormal fibrillin-1 + ↑TGF-β signaling), max-dose BB or ARB is Class 1 (combination BB + ARB is Class 2a). Elective root/ascending replacement is Class 1 at 5.0 cm, and Class 2a at 4.5 cm if risk factors exist (family hx dissection, growth ≥0.3 cm/yr, severe AR/MR, marked tortuosity) or cross-sectional area/height ≥10 cm²/m."
+      },
+      {
+        domain: "Loeys-Dietz Syndrome (TGF-β Pathway)",
+        stem: "A 26-year-old woman with bifid uvula, hypertelorism, marked arterial tortuosity, and a pathogenic TGFBR2 variant has a 4.2-cm aortic root aneurysm. How does Loeys-Dietz syndrome (LDS) differ from Marfan syndrome in vascular distribution and surgical thresholds (Table 39.4 & eTable 39G.9)?",
+        options: [
+          "LDS causes widespread branch-vessel/intracranial aneurysms (requires head-to-pelvis imaging) and dissects smaller; TGFBR1/2 surgery at 4.5 cm (4.0 cm with high-risk features)",
+          "LDS involves exclusively the aortic root without branch-vessel disease and uses a higher surgical threshold of 5.5 cm",
+          "SMAD3-related LDS never causes thoracic aortic disease and is characterized solely by congenital heart block",
+          "TGFB3 variants carry the most aggressive neonatal dissection phenotype, requiring surgery at 3.5 cm"
+        ],
+        answer: 0,
+        rationale: "LDS (TGFBR1, TGFBR2, SMAD3 [premature osteoarthritis], TGFB2, TGFB3, SMAD2) causes aggressive aortic AND branch-vessel/intracranial aneurysms with arterial tortuosity → head-to-pelvis CT/MRI imaging recommended. Surgical thresholds: TGFBR1/2 = 4.5 cm (4.0 cm with high-risk features); SMAD3/TGFB2 = 4.5 cm; TGFB3 = 5.0 cm. Medical therapy: BB and/or ARB (Class 2a)."
+      },
+      {
+        domain: "Vascular Ehlers-Danlos & Nonsyndromic HTAD",
+        stem: "Which pairing of non-Marfan heritable thoracic aortic diseases and their distinctive clinical/genetic hallmarks (Table 39.2 & eTable 39G.11) is accurate?",
+        options: [
+          "vEDS (COL3A1): arterial/bowel/uterine rupture without prior dilation & extreme tissue friability; ACTA2: most common nsHTAD (livedo reticularis, iris flocculi, moyamoya, surgery 4.5/4.2 cm); PRKG1: surgery 4.2/4.0 cm",
+          "vEDS (FBN1): benign aortic root dilation with normal tissue tensile strength; ACTA2: X-linked disorder never causing Type A dissection <5.5 cm",
+          "MYLK variants require aortic dilation >5.5 cm before dissection occurs; MYH11 variants prevent patent ductus arteriosus",
+          "Multigene panel testing identifies a pathogenic mutation in >90% of nonsyndromic familial thoracic aortic aneurysm families"
+        ],
+        answer: 0,
+        rationale: "vEDS (COL3A1) causes spontaneous arterial/bowel/uterine rupture at small diameters with extreme vessel friability (no fixed size threshold). Nonsyndromic HTAD (genetic panel positive in only 20–25%): ACTA2 (most common; livedo reticularis, iris flocculi, premature CAD/moyamoya; surgery 4.5 cm or 4.2 cm with risk factors), PRKG1 (4.2 cm or 4.0 cm), MYH11 (PDA), MYLK (dissects without significant dilation)."
+      },
+      {
+        domain: "Bicuspid Aortic Valve (BAV) Aortopathy",
+        stem: "A 48-year-old man with a bicuspid aortic valve (root phenotype) has an aortic root diameter of 4.6 cm and severe symptomatic aortic stenosis requiring surgical AVR. What is the surgical threshold for concomitant root/ascending replacement, and what postoperative surveillance is required?",
+        options: [
+          "Replace root/ascending concomitantly at ≥4.5 cm when undergoing surgical AVR (Class 2a); lifelong surveillance imaging if ≥4.0 cm even after AVR (Class 1)",
+          "Leave a 4.6-cm root untouched during AVR because AVR permanently halts all BAV aortic growth",
+          "Isolated BAV aneurysm without valve surgery requires replacement at 4.5 cm even without risk factors",
+          "First-degree relatives of patients with BAV do not require echocardiographic screening unless Marfan syndrome is present"
+        ],
+        answer: 0,
+        rationale: "In BAV (1% prevalence; root phenotype [10%] and regurgitant BAV have higher risk): isolated BAV aneurysm surgery is Class 1 at 5.5 cm, Class 2a at 5.0–5.4 cm with risk factors (or area/ht ≥10 cm²/m), and Class 2a at ≥4.5 cm when undergoing surgical AVR. Lifelong surveillance is Class 1 if ≥4.0 cm even after AVR. Screen 1st-degree relatives with TTE."
+      },
+      {
+        domain: "Turner Syndrome & Indexing to Body Size",
+        stem: "A 28-year-old woman with Turner syndrome (45,X; height 146 cm, BSA 1.44 m²) has an ascending aortic diameter of 3.7 cm (Aortic Size Index = 2.57 cm/m²) and bicuspid aortic valve. Why is indexing mandatory in Turner syndrome, and at what ASI threshold is prophylactic surgery reasonable?",
+        options: [
+          "Short stature causes dissection at small absolute diameters; ASI >2.3 cm/m² needs at least annual imaging and ASI ≥2.5 cm/m² + risk factors warrants surgery (Class 2a)",
+          "Absolute diameter ≥5.5 cm is required before considering surgery in Turner syndrome regardless of short stature",
+          "Turner syndrome carries no increased risk of aortic dissection unless severe chronic kidney disease coexists",
+          "Surveillance imaging in Turner syndrome without risk factors is required every 6 months throughout adulthood"
+        ],
+        answer: 0,
+        rationale: "Turner syndrome (1 in 2500 girls; BAV 15–30%, CoA 7–18%) carries a 100-fold ↑risk of aortic dissection at small absolute diameters due to short stature. Use Aortic Size Index (diameter/BSA) in ≥15 yr: ASI >2.3 cm/m² → at least annual imaging; ASI ≥2.5 cm/m² + risk factors → surgery (Class 2a)."
+      },
+      {
+        domain: "Kommerell Diverticulum & Tertiary Syphilis",
+        stem: "Which pairing of uncommon thoracic aortic pathologies and their diagnostic/interventional thresholds from Chapter 39 is accurate?",
+        options: [
+          "Kommerell diverticulum (aberrant subclavian origin): intervene if orifice >30 mm, combined diameter >50 mm, or dysphagia; Tertiary syphilis: 10–25 yr latency, 'tree bark' intima, ascending aneurysm (40%), AR, ostial CAD",
+          "Kommerell diverticulum occurs at the celiac axis and requires surgery at >15 mm; Syphilitic aortitis selectively affects the infrarenal bifurcation",
+          "Tertiary syphilis spares the aortic valve and coronary ostia completely while causing calcified porcelain descending aorta",
+          "Kommerell diverticulum never causes esophageal compression or aortic dissection"
+        ],
+        answer: 0,
+        rationale: "Kommerell diverticulum (embryologic remnant at origin of aberrant subclavian artery) warrants intervention when orifice >30 mm, combined diameter >50 mm, or symptomatic (dysphagia). Tertiary syphilis (10–25 yr latency) produces adventitial lymphoplasmacytic inflammation, 'tree bark' intimal wrinkling, ascending aneurysm (40%), AR, and coronary ostial stenosis."
+      },
+      {
+        domain: "Aortic Imaging Measurement Techniques (Fig. 39.8 & eFig. 39.17)",
+        stem: "When comparing serial measurements of a dilated aortic root and elongated 'C-shaped' ascending aorta across TTE and contrast CTA, which technical rules prevent false growth diagnoses?",
+        options: [
+          "TTE uses leading-edge to leading-edge; CT/MRI uses inner-wall to inner-wall with 3D double-oblique centerline reconstruction (axial slices overestimate C-shaped aorta); sinus-to-sinus is ~2 mm larger than sinus-to-commissure",
+          "Both TTE and CTA use outer-wall to outer-wall on single axial slices; sinus-to-commissure is 5 mm larger than sinus-to-sinus",
+          "Non-gated axial chest CT is more accurate than ECG-gated diastolic CTA because cardiac motion does not affect the aortic root",
+          "Always compare the text report numbers alone rather than performing side-by-side multiplanar image comparison"
+        ],
+        answer: 0,
+        rationale: "TTE uses leading-edge to leading-edge; CT/MRI uses inner-wall to inner-wall (Fig. 39.8). An elongated C-shaped ascending aorta appears falsely large on standard axial CT slices (eFig. 39.17)—requiring ECG-gated diastolic 3D double-oblique centerline measurement (Fig. 39.9). Sinus-to-sinus is ~2 mm larger than sinus-to-commissure."
+      },
+      {
+        domain: "Sporadic Ascending TAA Thresholds & Rapid Growth",
+        stem: "A 62-year-old asymptomatic man with a sporadic ascending aortic aneurysm (tricuspid aortic valve, no HTAD) had a diameter of 4.7 cm last year and now measures 5.2 cm on side-by-side gated CTA. What are the 2022 ACC/AHA surgical thresholds and 'rapid growth' definitions (eTable 39G.21)?",
+        options: [
+          "Surgery Class 1 at ≥5.5 cm or rapid growth (≥0.5 cm in 1 yr or ≥0.3 cm/yr × 2 yr in sporadic; ≥0.3 cm/yr in HTAD/BAV); Class 2a at ≥5.0 cm at experienced aortic center",
+          "Surgery Class 1 only at ≥6.0 cm regardless of growth rate; rapid growth requires ≥1.5 cm expansion within 6 months",
+          "Surgery at 5.0 cm is Class 3 Harm in all sporadic ascending aneurysms even at high-volume multidisciplinary aortic centers",
+          "Concomitant ascending replacement during tricuspid AVR is recommended only when the ascending aorta exceeds 5.5 cm"
+        ],
+        answer: 0,
+        rationale: "Per eTable 39G.21: Sporadic root/ascending surgery is Class 1 at ≥5.5 cm, symptomatic, or rapid growth (≥0.5 cm in 1 yr or ≥0.3 cm/yr for 2 consecutive yrs; vs ≥0.3 cm/yr in HTAD/BAV). At experienced multidisciplinary aortic centers, surgery is Class 2a at ≥5.0 cm (and ≥4.5 cm during tricuspid AVR)."
+      },
+      {
+        domain: "Valve-Sparing Root Replacement, Bentall & Ross",
+        stem: "A 34-year-old man with Marfan syndrome and a 5.1-cm aortic root aneurysm has structurally normal aortic valve leaflets with mild central AR due to sinotubular junction dilation. Which root operation is preferred over remodeling, and why is the Ross procedure contraindicated?",
+        options: [
+          "Valve-sparing root reimplantation (David procedure, Class 2a) stabilizes the annulus better than remodeling (Yacoub); Ross procedure is contraindicated in HTAD due to late autograft dilation",
+          "Yacoub remodeling is strongly preferred over David reimplantation in Marfan syndrome because it prevents late annular dilation",
+          "The Ross pulmonary autograft is the Class I procedure of choice in Marfan and Loeys-Dietz syndromes",
+          "A mechanical composite Bentall graft is strictly mandatory even when the native aortic valve leaflets are completely normal"
+        ],
+        answer: 0,
+        rationale: "Valve-sparing root replacement is Class 2a when the valve is suitable and performed by experienced aortic surgeons. David reimplantation is preferred over Yacoub remodeling in HTAD because it stabilizes the aortic annulus and prevents late AR. The Ross procedure carries risk of late autograft root aneurysm and should NOT be used in HTAD."
+      },
+      {
+        domain: "Aortic Arch Surgery & Frozen Elephant Trunk",
+        stem: "A 66-year-old man with a 5.7-cm asymptomatic aortic arch aneurysm extending into the proximal descending thoracic aorta undergoes single-stage arch and descending repair using a Frozen Elephant Trunk (FET) hybrid stent-graft (eFig. 39.24). What is the major neurological complication risk specific to FET?",
+        options: [
+          "Spinal cord injury occurs in 5% to 9% of Frozen Elephant Trunk procedures (arch surgery overall carries 2%–7% death/stroke risk)",
+          "Spinal cord injury never occurs with Frozen Elephant Trunk because intercostal arteries are always reimplanted",
+          "Hemiarch replacement requires individual bypass grafting to all three supra-aortic arch vessels under deep normothermia",
+          "Asymptomatic isolated aortic arch aneurysms are repaired at a lower diameter threshold (4.5 cm) than ascending aneurysms"
+        ],
+        answer: 0,
+        rationale: "Arch aneurysm repair is Class 2a at ≥5.5 cm in low-risk asymptomatic patients (2–7% death and stroke risk; moderate hypothermic circulatory arrest). Hemiarch resects the lesser curvature leaving arch vessels intact; FET attaches a covered stent-graft in the descending aorta in one stage but carries a 5%–9% spinal cord injury risk."
+      },
+      {
+        domain: "Descending TAA, TAAA (Crawford) & Subclavian Coverage",
+        stem: "A 69-year-old man (no connective tissue disorder) has an intact 5.7-cm descending TAA suitable for TEVAR, requiring intentional stent-graft coverage of the left subclavian artery origin. Which recommendations apply (eTables 39G.24–39G.29)?",
+        options: [
+          "TEVAR is Class 1 over OSR (at ≥5.5 cm); preoperative left subclavian revascularization is Class 1 before coverage to prevent spinal cord ischemia and stroke",
+          "Open surgical repair is Class 1 preferred over TEVAR in all elderly patients regardless of suitable endovascular anatomy",
+          "Left subclavian artery coverage requires no preoperative revascularization unless bilateral carotid occlusion is present",
+          "Intact degenerative thoracoabdominal aneurysms (TAAA) require Class 1 repair only when diameter reaches ≥7.5 cm"
+        ],
+        answer: 0,
+        rationale: "For intact descending TAA ≥5.5 cm without MFS/LDS/vEDS and with suitable anatomy, TEVAR is Class 1 over OSR (for ruptured descending TAA, TEVAR is also Class 1). Preoperative left subclavian revascularization before planned coverage is Class 1 to prevent SCI, stroke, and LIMA/dialysis ischemia. TAAA repair is Class 1 at ≥6.0 cm (Class 2a at ≥5.5 cm at aortic centers). CSF drainage + MAP ≥70–90 mmHg + Hb >10 protect the spinal cord."
+      },
+      {
+        domain: "Fluoroquinolone Warning & Exercise in TAA",
+        stem: "A 63-year-old man with a 4.6-cm ascending aortic aneurysm and controlled BP (118/74 mmHg on metoprolol and losartan) develops uncomplicated cystitis and asks what exercise he can safely perform. Which antibiotic and exercise guidance is recommended?",
+        options: [
+          "Avoid fluoroquinolone antibiotics (associated with aortic dissection/rupture); encourage 30–60 min mild-to-moderate aerobic exercise 3–4 d/wk while avoiding intense isometric weightlifting",
+          "Prescribe ciprofloxacin 500 mg BID as preferred antibiotic; encourage heavy bench-pressing and Valsalva maneuvers to build vascular tone",
+          "Restrict all physical activity including walking until prophylactic aortic surgery is performed at 5.5 cm",
+          "Statin therapy is Class III contraindicated in thoracic aortic aneurysms with concomitant aortic atherosclerosis"
+        ],
+        answer: 0,
+        rationale: "Fluoroquinolones associate with ↑aortic aneurysm rupture/dissection and should be avoided when alternatives exist. Intense isometric exercise (heavy weightlifting/Valsalva) spikes BP/wall stress and is Class 1 contraindicated, whereas 30–60 min of mild-to-moderate aerobic activity 3–4 d/wk is Class 2a recommended when BP is controlled (<130/80). Statins are Class 2a in TAA with atherosclerosis (Class 1 in AAA with atherosclerosis)."
+      },
+      {
+        domain: "Acute Aortic Dissection: Size Paradox & Classifications",
+        stem: "In the International Registry of Acute Aortic Dissection (IRAD), what was the average ascending aortic diameter at the time of acute Type A dissection (ATAAD), and what proportion occurred at diameters BELOW the classic 5.5-cm surgical threshold?",
+        options: [
+          "Average diameter was 5.3 cm; 60% occurred at <5.5 cm and 40% occurred at <5.0 cm (and most ATBAD occur at <5.5 cm)",
+          "Average diameter was 6.8 cm; >95% of acute Type A dissections occurred only after the ascending aorta exceeded 6.0 cm",
+          "Stanford Type B dissection includes dissections involving both the ascending aorta and the descending thoracic aorta",
+          "In the SVS/STS classification, Type A dissection is defined by an entry tear originating in Zone 2 distal to the left carotid"
+        ],
+        answer: 0,
+        rationale: "Crucial clinical paradox: in IRAD, average ATAAD diameter was 5.3 cm, with 60% <5.5 cm and 40% <5.0 cm (motivating lowering the surgical threshold to 5.0 cm at experienced centers). Stanford Type A involves the ascending aorta (DeBakey I & II); Type B spares the ascending aorta (DeBakey IIIa/IIIb; SVS/STS Type A = Zone 0 entry tear, Type B = Zone ≥1)."
+      },
+      {
+        domain: "Clinical Presentation, Malperfusion & D-Dimer",
+        stem: "A 60-year-old man presents with abrupt tearing chest-to-back pain, right arm pulse deficit, and an Aortic Dissection Detection (ADD) risk score of 2. His D-dimer returns at 420 ng/mL (<500). Why does this normal D-dimer NOT exclude acute aortic syndrome, and what distinguishes dynamic from static malperfusion (Fig. 39.13)?",
+        options: [
+          "Normal D-dimer fails in ~4% when ADD score >1 (or thrombosed FL, IMH, PAU, >24h); dynamic malperfusion = pressurized FL collapses TL septum vs static = branch dissection/thrombosis",
+          "D-dimer <500 ng/mL excludes aortic dissection with 100% NPV regardless of ADD score, thrombosed false lumen, or intramural hematoma",
+          "Static malperfusion is more common than dynamic malperfusion and resolves immediately upon lowering systolic BP to 110 mmHg",
+          "Pain in acute aortic dissection builds gradually over 30 minutes and is painless in >40% of first-time presentations"
+        ],
+        answer: 0,
+        rationale: "D-dimer <500 ng/mL (within 24h) has 97% sensitivity and 0.3% miss rate ONLY when ADD risk score ≤1; when ADD score >1 (4% miss rate) or with thrombosed FL, IMH, or PAU, D-dimer can be normal. Dynamic malperfusion (most common: pressurized FL pushes septum over branch ostium) vs static (branch dissection/thrombosis). Painless dissection occurs in ~6% (linked to syncope, stroke, prior cardiac surgery)."
+      },
+      {
+        domain: "Diagnostic Imaging & Pre-Op Coronary Angiography in ATAAD",
+        stem: "A 58-year-old man with suspected acute Type A aortic dissection has severe CKD (eGFR 22 mL/min). Urgent TEE is unavailable at night, though contrast-enhanced ECG-gated CTA is immediately available. What is the correct imaging approach, and why is routine preoperative coronary angiography avoided in ATAAD?",
+        options: [
+          "Proceed immediately with contrast-enhanced CTA (accepting CIN risk given fatal dissection risk; noncontrast CT misses dissection); avoid routine pre-op coronary cath (delay + false-lumen dissection/perforation)",
+          "Perform non-contrast CT alone to avoid contrast nephropathy and schedule elective coronary angiography prior to aortic surgery",
+          "Rely on bedside TTE alone because a negative TTE excludes both Type A and Type B aortic dissection with 99% sensitivity",
+          "Perform invasive aortography first because it has higher sensitivity for thrombosed false lumen and IMH than CTA or MRI"
+        ],
+        answer: 0,
+        rationale: "Contrast-enhanced CTA (98–100% sens/spec) is Class 1 first-line (noncontrast CT misses dissection; TTE has 85–90% sens for Type A but cannot exclude; TEE has blind spot in distal ascending/proximal arch). When urgent TEE/MRI is unavailable, accept contrast risk given fatal consequences of missed dissection. Routine pre-op coronary angiography is NOT performed in ATAAD (causes delay and catheter injury/perforation)."
+      },
+      {
+        domain: "Acute Medical Management & Tamponade in ATAAD",
+        stem: "A 62-year-old man with confirmed ATAAD has BP 186/104 mmHg, HR 98 bpm, and a moderate pericardial effusion without hypotension or tamponade physiology. Which immediate medical sequence and tamponade rule apply (Table 39.9 & eFig. 39.40)?",
+        options: [
+          "IV beta-blocker FIRST (esmolol/labetalol) to HR 60–80 bpm, then IV vasodilator (nicardipine/clevidipine) to SBP ≤120; avoid pericardiocentesis unless imminent arrest won't survive to OR",
+          "IV sodium nitroprusside first to SBP 95 mmHg before giving beta-blockers, plus immediate large-volume pericardiocentesis",
+          "IV hydralazine bolus followed by oral metoprolol after CTA, with routine pericardiocentesis for any pericardial effusion >5 mm",
+          "Withhold blood pressure lowering until after surgical cross-clamping to preserve cerebral and spinal cord perfusion"
+        ],
+        answer: 0,
+        rationale: "Anti-impulse therapy (Class 1): ICU arterial line, IV beta-blocker FIRST (or non-DHP CCB if BB contraindicated) to HR 60–80 bpm (reduces dP/dt), then IV vasodilator (nicardipine, clevidipine, nitroprusside) to SBP 100–120 mmHg. Tamponade in ATAAD carries 54% mortality (vs 25%); pericardiocentesis can trigger fatal re-bleeding/collapse—reserve small-volume drainage only for shock/imminent arrest unable to survive to surgery."
+      },
+      {
+        domain: "ATAAD Surgical Strategy, Stroke & Malperfusion",
+        stem: "Compare surgical outcomes (18% vs 56% mortality) and technical principles in ATAAD: (1) distal anastomosis technique, (2) hospital transfer, (3) preoperative nonhemorrhagic stroke, and (4) malperfusion syndrome (Fig. 39.17 & eTable 39G.37):",
+        options: [
+          "Perform at least an open distal anastomosis (not simple clamped supracoronary graft); transfer stable patients to high-volume centers (Class 2a); operate despite nonhemorrhagic stroke (Class 2a); repair proximal aorta first (except severe mesenteric malperfusion)",
+          "Perform a simple clamped supracoronary interposition graft in all patients; preoperative ischemic stroke is an absolute Class 3 contraindication to surgery",
+          "Never transfer stable ATAAD patients to high-volume centers; always perform peripheral limb bypass before ascending aortic repair",
+          "Advanced age >75 years alone is a Class 3 contraindication to surgical repair of acute Type A aortic dissection"
+        ],
+        answer: 0,
+        rationale: "ATAAD surgery has 18% mortality vs 56% medical (0.5%/hr early death; age alone is NOT an exclusion). Key principles: open distal anastomosis (hemiarch/arch under circulatory arrest), valve resuspension for AR, axillary/direct aortic cannulation, transfer stable patients to high-volume aortic centers (Class 2a), surgery is reasonable despite nonhemorrhagic stroke (Class 2a), and proximal repair corrects malperfusion in most cases (except severe mesenteric malperfusion with end-organ dysfunction → initial endovascular fenestration/stenting)."
+      },
+      {
+        domain: "Acute Type B Dissection (ATBAD): High-Risk & TEVAR",
+        stem: "A 61-year-old man presents with uncomplicated acute Type B aortic dissection (ATBAD, no rupture or malperfusion), controlled on IV esmolol and nicardipine. Repeat CTA at day 10 reveals a maximal descending aortic diameter of 44 mm, a false-lumen diameter of 24 mm, and a 12-mm entry tear on the lesser curvature. What is his risk classification and management (Table 39.11 & eTable 39G.38)?",
+        options: [
+          "Uncomplicated ATBAD with high-risk imaging features (diameter ≥40 mm, FL ≥20–22 mm, tear ≥10 mm on lesser curvature); TEVAR may be considered (Class 2b) to promote remodeling",
+          "Uncomplicated low-risk ATBAD; endovascular therapy is strictly Class III contraindicated unless free pleural rupture occurs",
+          "Complicated ATBAD; emergent open thoracoabdominal surgical replacement via left thoracotomy is Class 1 preferred over TEVAR",
+          "Chronic Type B dissection; discontinue all beta-blockers and antihypertensives once systolic BP falls below 130 mmHg"
+        ],
+        answer: 0,
+        rationale: "Uncomplicated ATBAD is treated medically initially (Class 1; long-term BP <120/80 with BB + ACEi/ARB), while complicated ATBAD (rupture, malperfusion, refractory pain/HTN) gets TEVAR (Class 1/2a). High-risk uncomplicated features (Table 39.11: diameter ≥40 mm, FL ≥20–22 mm, entry tear ≥10 mm or lesser curvature, growth ≥5 mm, bloody effusion, refractory HTN >3 drugs, pain >12h) warrant considering TEVAR (Class 2b; INSTEAD showed 91% vs 19% favorable remodeling). Persistent branch malperfusion after TEVAR may use PETTICOAT (distal bare stents) or fenestration."
+      },
+      {
+        domain: "Aortic Intramural Hematoma (IMH)",
+        stem: "A 67-year-old man presents with sudden tearing chest pain. Non-contrast CT shows crescentic high-attenuation thickening (12 mm) of the ascending aortic wall without an intimal flap or contrast entry on CTA (Fig. 39.22). What is the pathophysiology, high-risk imaging criteria (eTable 39G.7), and recommended management?",
+        options: [
+          "Outer-media hemorrhage (vasa vasorum rupture/microintimal tear) without intimal flap; high risk if diameter ≥45–50 mm, thickness >10 mm, or ulcer-like projection; prompt open surgery (Class 1)",
+          "Luminal atherosclerotic thrombus above the intima; manage medically with systemic anticoagulation and thrombolytic therapy",
+          "Type A IMH has a 95% spontaneous resolution rate with oral beta-blockers alone and never progresses to classic dissection or tamponade",
+          "Tiny intramural blood pools (orifice ≤3 mm) in Type B IMH carry a 50% rupture rate and mandate emergency open surgery"
+        ],
+        answer: 0,
+        rationale: "IMH (10–20% of AAS, 30% in Asia; 30% ascending, 60–70% descending) is outer-media hemorrhage without visible intimal flap (high attenuation on noncontrast CT, low attenuation on contrast CT, wall ≥5 mm beneath calcified intima on TEE). Type A IMH → prompt OSR (Class 1; 25–50% progress to dissection/tamponade). Type B IMH → medical therapy (Class 1; >50% resolve), TEVAR if complicated/high-risk (diameter ≥47–50 mm, thickness >13 mm, acute FID/ULP >3 mm; tiny intramural blood pools ≤3 mm resolve benignly)."
+      },
+      {
+        domain: "Penetrating Atherosclerotic Ulcer (PAU)",
+        stem: "A 76-year-old man with severe diffuse atherosclerosis presents with acute interscapular back pain. CTA shows a focal crater-like outpouching penetrating through the internal elastic lamina into the media of the mid-descending thoracic aorta (diameter 22 mm, depth 12 mm) with surrounding IMH and a growing left pleural effusion (Fig. 39.23). What is the diagnosis and treatment (eTables 39G.40–39G.42)?",
+        options: [
+          "High-risk Penetrating Atherosclerotic Ulcer (PAU: diameter 13–20 mm, depth ≥10 mm, IMH, pleural effusion); urgent TEVAR is reasonable (Class 2a)",
+          "Benign asymptomatic aortic atheroma; observe with repeat CT in 3 years and initiate dual antiplatelet therapy",
+          "PAU occurs most commonly in young patients with Marfan syndrome and involves the aortic root in 80% of cases",
+          "Open surgical resection is Class 1 mandatory over TEVAR for all descending thoracic PAUs regardless of comorbidities"
+        ],
+        answer: 0,
+        rationale: "PAU (~5% of AAS) is an atherosclerotic ulcer penetrating the internal elastic lamina into the media, typically in elderly atherosclerotic descending aortas. High-risk features (eTable 39.8): diameter 13–20 mm, depth ≥10 mm, rapid growth, saccular aneurysm, or increasing pleural effusion. Ascending/proximal arch PAU → OSR (Class 1); distal arch/descending PAU → TEVAR preferred over OSR given comorbidities (Class 2a)."
+      },
+      {
+        domain: "Pregnancy With Aortopathy & Acute Dissection",
+        stem: "A 30-year-old pregnant woman at 32 weeks gestation with Marfan syndrome (aortic root 4.4 cm on metoprolol) develops sudden severe anterior chest pain, and TTE confirms an acute Type A aortic dissection. Contrast the surgical management of ATAAD in pregnancy at <26 weeks versus ≥28 weeks / third trimester (eTables 39G.43–39G.47):",
+        options: [
+          "At 32 weeks (≥28 wk / 3rd trimester): urgent cesarean delivery immediately followed by aortic repair (Class 1); at <26 weeks (1st/2nd trimester): urgent aortic surgery with fetal monitoring (Class 1)",
+          "Perform urgent aortic repair first at 32 weeks under hypothermic circulatory arrest while leaving the fetus in utero until 39 weeks",
+          "Manage acute Type A dissection medically during pregnancy until spontaneous vaginal delivery occurs",
+          "Use gadolinium-enhanced MRA or full-dose chest CT every month during pregnancy to monitor aortic root growth"
+        ],
+        answer: 0,
+        rationale: "In pregnancy with aortopathy: give beta-blockers (Class 1), monitor TTE each trimester + postpartum (MRI WITHOUT gadolinium for arch/descending). Delivery: vaginal if <4.0 cm (Class 1), cesarean reasonable if ≥4.5 cm (Class 2a) or chronic dissection (Class 1). If ATAAD occurs: 1st/2nd trimester (<26 wk) → urgent aortic surgery with fetal monitoring (Class 1); 3rd trimester (≥28 wk) → urgent C-section immediately followed by aortic repair (Class 1). Postpartum dissection risk extends up to 12 weeks."
+      },
+      {
+        domain: "Infectious (Mycotic) Aortitis & Prosthetic Graft Infection",
+        stem: "A 64-year-old diabetic man presents with fever, back pain, and Salmonella bacteremia. Contrast CT shows a saccular infrarenal aortic outpouching with rim enhancement, periaortic stranding, and adjacent vertebral erosion (eFig. 39.51). Which organisms, imaging test, and antimicrobial/surgical strategy apply (eTables 39G.48–39G.49)?",
+        options: [
+          "S. aureus, Streptococcus, and Salmonella (can invade intact intima); FDG-PET aids diagnosis; ≥6 weeks targeted IV antibiotics + surgical excision/debridement (Class 1) or EVAR/TEVAR",
+          "Treponema pallidum and Candida exclusively; medical therapy with 10 days of oral amoxicillin cures 90% without intervention",
+          "Infectious aortitis always presents with the classic triad (fever, pain, pulsatile mass) and carries <5% mortality without surgery",
+          "Prosthetic aortic graft infections never require prolonged IV antibiotics or infectious disease consultation once endovascular stenting is done"
+        ],
+        answer: 0,
+        rationale: "Infectious ('mycotic') aortic aneurysms (0.6–2% of aneurysms; 60% infrarenal; >90% saccular; 50–100% mortality untreated) are caused mainly by S. aureus, streptococci, and Salmonella (which can penetrate intact aortic intima). FDG-PET detects hypermetabolic activity. Treatment: ≥6 weeks targeted IV antibiotics (plus prolonged/lifelong oral suppression if MRSA, Pseudomonas, MDR, or in situ graft) + open excision/reconstruction (Class 1) or EVAR/TEVAR."
+      },
+      {
+        domain: "Large-Vessel Vasculitis: GCA & Takayasu",
+        stem: "A 72-year-old woman treated 4 years ago for biopsy-proven giant cell arteritis (GCA) presents for follow-up. Compared with age-matched controls, what is her risk of developing a thoracic aortic aneurysm, which imaging modality detects active aortitis, and when should elective aortic surgery be performed?",
+        options: [
+          "17-fold increased risk of TAA (screen entire aorta); 18F-FDG PET/CT or MRA detects active wall inflammation; defer elective surgery until remission on glucocorticoids ± tocilizumab/methotrexate",
+          "No increased thoracic aortic risk once temporal headaches resolve; perform emergency surgery immediately during peak active aortitis",
+          "GCA exclusively affects the infrarenal abdominal aorta below age 40, whereas Takayasu arteritis affects adults >65 years",
+          "High-dose aspirin alone induces complete remission of large-vessel aortitis without requiring glucocorticoids or biologics"
+        ],
+        answer: 0,
+        rationale: "GCA (>50 yr) confers a ~17-fold ↑risk of thoracic aortic aneurysm (and ~2.4-fold ↑AAA), while Takayasu arteritis (<40 yr, pulseless disease) causes stenotic/aneurysmal lesions. 18F-FDG PET/CT and MRA/CTA detect active aortitis. Treat with glucocorticoids + steroid-sparing agents (tocilizumab, methotrexate), and defer elective aortic repair until inflammation is quiescent (Class 1) to reduce anastomotic dehiscence."
+      },
+      {
+        domain: "IgG4-Related Aortitis & Chronic Periaortitis",
+        stem: "A 65-year-old man presents with dull back pain, elevated serum IgG4, and mild hydronephrosis. Contrast CT shows concentric thickening of the infrarenal aortic wall surrounded by a soft-tissue retroperitoneal rind encasing the ureters. What is the diagnosis and primary medical therapy?",
+        options: [
+          "IgG4-related periaortitis / chronic periaortitis; treat with systemic glucocorticoids (and rituximab/immunosuppressants for relapse) plus ureteral decompression if obstructed",
+          "Syphilitic aortitis; treat with intramuscular benzathine penicillin G and immediate open excision of both ureters",
+          "Classic atherosclerotic AAA with contained free rupture; administer systemic thrombolysis and heparin",
+          "Loeys-Dietz syndrome; initiate losartan monotherapy and defer imaging for 5 years"
+        ],
+        answer: 0,
+        rationale: "IgG4-related disease accounts for a major share of noninfectious inflammatory aortitis and chronic periaortitis/retroperitoneal fibrosis ('mantle sign' surrounding the infrarenal aorta, often entrapping ureters). Systemic glucocorticoids (with rituximab or DMARDs for refractory/relapsing disease) are first-line therapy."
+      },
+      {
+        domain: "Blunt Traumatic Aortic Injury (BTAI)",
+        stem: "A 34-year-old man survives a high-speed motor vehicle deceleration crash. CTA reveals a 2-cm aortic pseudoaneurysm just distal to the left subclavian artery origin (SVS Grade 3 injury). What is the classic anatomic site of BTAI, and how are SVS Grades 1 versus 2–4 managed?",
+        options: [
+          "Aortic isthmus at the ligamentum arteriosum (80%–90%); Grade 1 (intimal tear) managed medically with serial imaging, while Grades 2–4 favor TEVAR over open repair (Class 1)",
+          "Sinotubular junction (90%); all SVS grades 1 through 4 require emergent median sternotomy and cardiopulmonary bypass",
+          "Infrarenal bifurcation (85%); Grade 3 pseudoaneurysms resolve spontaneously with beta-blockers alone without TEVAR",
+          "Mid-ascending aorta; open surgical repair carries lower mortality and paraplegia rates than TEVAR in polytrauma patients"
+        ],
+        answer: 0,
+        rationale: "80%–90% of blunt traumatic aortic injuries occur at the aortic isthmus (ligamentum arteriosum tether). SVS grades: 1 = intimal tear (medical anti-impulse therapy + serial imaging); 2 = IMH; 3 = pseudoaneurysm; 4 = free rupture. For Grades 2–4 with suitable anatomy, TEVAR is Class 1 preferred over open repair (lower mortality and paraplegia)."
+      },
+      {
+        domain: "Aortic Atheroma & Porcelain Aorta",
+        stem: "A 74-year-old man with an embolic stroke undergoes TEE showing a protruding 6-mm ulcerated atheroma with a mobile component in the proximal aortic arch (Grade 5 atheroma). Meanwhile, another patient has a circumferential calcified 'porcelain' ascending aorta needing AVR. Which management principles apply?",
+        options: [
+          "Severe atheroma (≥4 mm, ulcerated/mobile): high-intensity statin + antiplatelet therapy (no clear superiority of warfarin in ARCH); porcelain aorta: avoid cross-clamping (TAVR or off-pump/no-touch)",
+          "Severe aortic atheroma: mandatory lifelong high-intensity warfarin (INR 3.0–4.0) plus surgical endarterectomy of the aortic arch",
+          "Porcelain ascending aorta: standard central aortic cannulation and cross-clamping carries <1% embolic stroke risk",
+          "Aortic plaques <2 mm carry a 30% annual stroke risk requiring dual anticoagulation and DAPT"
+        ],
+        answer: 0,
+        rationale: "Complex/severe aortic atheroma (thickness ≥4 mm, ulcerated, or mobile debris) markedly increases embolic stroke risk. High-intensity statins and antiplatelet therapy are standard (ARCH trial showed no clear advantage of warfarin over ASA+clopidogrel). In 'porcelain' (circumferentially calcified) ascending aorta, avoid cross-clamping (prefer TAVR for AS, or no-touch off-pump/axillary cannulation)."
+      },
+      {
+        domain: "Adult Aortic Coarctation & Recoarctation",
+        stem: "A 29-year-old man with resistant upper-extremity hypertension has a brachial-to-ankle systolic BP gradient of 28 mmHg, radiofemoral pulse delay, and inferior rib notching on CXR. Which associated valve lesion occurs in >50% of cases, and what is the preferred treatment and lifelong surveillance need?",
+        options: [
+          "Bicuspid aortic valve (50%–75%); transcatheter covered stenting (Class 1 in suitable adult anatomy) or surgery; lifelong CT/MRI surveillance for recoarctation, aneurysm, and pseudoaneurysm",
+          "Tricuspid atresia (80%); oral beta-blocker monotherapy cures coarctation permanently without intervention",
+          "Rheumatic mitral stenosis (60%); balloon angioplasty alone without stenting eliminates late pseudoaneurysm formation",
+          "Once childhood coarctation repair is completed, hypertension and late aortic aneurysms never recur in adulthood"
+        ],
+        answer: 0,
+        rationale: "Coarctation of the aorta associates with BAV in 50%–75% (and intracranial berry aneurysms ~10%). Significant adult CoA (peak-to-peak gradient ≥20 mmHg, or <20 with collaterals/HTN) is treated with transcatheter covered stenting (Class 1 if anatomically suitable) or surgery. Lifelong cross-sectional imaging is mandatory for recoarctation, late HTN, and patch/repair-site pseudoaneurysms."
+      },
+      {
+        domain: "Chronic Type B Dissection (CTBAD) Thresholds & Surveillance",
+        stem: "A 63-year-old man with a medically managed uncomplicated Type B aortic dissection returns at 2 years. Surveillance CTA shows progressive aneurysmal dilation of the dissected descending thoracic aorta to 5.6 cm (no connective tissue disorder). What is the surgical/endovascular threshold and follow-up imaging schedule?",
+        options: [
+          "Repair is Class 1 indicated at ≥5.5 cm (or symptomatic/rapid growth ≥0.5 cm/yr); routine CTA/MRA surveillance at 1, 3, 6, 12 months then annually if stable",
+          "Defer all intervention until chronic dissected descending diameter reaches ≥7.0 cm regardless of symptoms",
+          "Stop all surveillance imaging after 12 months if blood pressure remains below 130/80 mmHg on oral therapy",
+          "Discontinue beta-blockers once a Type B dissection enters the chronic phase (>90 days) to prevent fatigue"
+        ],
+        answer: 0,
+        rationale: "Up to 40%–60% of medically treated Type B dissections develop late aneurysmal degeneration. Intervention (OSR or TEVAR/FEVAR) is Class 1 at ≥5.5 cm (or rapid growth/symptoms/malperfusion). Surveillance CTA or MRA is recommended at 1, 3, 6, and 12 months, then annually if stable, with strict long-term BP control (<120/80 mmHg)."
+      },
+      {
+        domain: "Surveillance After Repaired Acute Type A Dissection",
+        stem: "A 57-year-old man survives emergent ascending/hemiarch replacement for a DeBakey Type I acute aortic dissection, leaving a residual patent false lumen in the descending thoracic and abdominal aorta. What is his long-term aortic reintervention risk and surveillance plan (eTable 39G.50)?",
+        options: [
+          "Residual distal aorta dilates frequently (~15%–30% need late root/arch/distal reintervention); CTA/MRA at 1, 6, 12 months then annually + strict BP <120/80 mmHg",
+          "Ascending graft replacement permanently cures DeBakey I dissection with <1% risk of distal aneurysm or root dilation",
+          "Annual chest radiograph alone is sufficient for lifelong surveillance after DeBakey I repair",
+          "Repeat cross-sectional imaging is only required if recurrent tearing chest pain develops"
+        ],
+        answer: 0,
+        rationale: "After DeBakey I ATAAD repair, residual false-lumen perfusion drives progressive arch/descending dilation and anastomotic/root pseudoaneurysms (15%–30% reintervention over 10 yr). Perform baseline CTA/MRA at 1 mo, 6 mo, 12 mo, then annually (Class 1) alongside strict BP control (<120/80 mmHg with BB + ARB/ACEi)."
+      },
+      {
+        domain: "Acute Aortic Occlusion (Saddle Embolus / Thrombosis)",
+        stem: "A 68-year-old woman with atrial fibrillation (off anticoagulation) suddenly develops severe bilateral lower-extremity pain, pallor, complete motor paralysis, sensory loss from the waist down, and absent bilateral femoral pulses. What is the diagnosis and immediate management?",
+        options: [
+          "Acute infrarenal aortic occlusion (saddle embolus/thrombosis, 25%–50% mortality); immediate IV UFH and emergent surgical thromboembolectomy or bypass (aortobifemoral/axillobifemoral)",
+          "Acute lumbar disc herniation; order elective outpatient lumbar MRI and oral prednisone taper",
+          "Uncomplicated chronic Leriche syndrome; start supervised walking exercise and cilostazol 100 mg BID",
+          "Guillain-Barré syndrome; initiate IV immunoglobulin and defer vascular imaging for 72 hours"
+        ],
+        answer: 0,
+        rationale: "Acute aortic occlusion (from cardiac saddle embolus or in situ thrombosis of severe aortoiliac atherosclerosis) presents dramatically with bilateral lower-extremity paralysis/paresthesia/pulselessness (often misdiagnosed as spinal cord compression!) and carries 25%–50% mortality. Immediate IV heparin and emergent revascularization are mandatory."
+      },
+      {
+        domain: "Aortoenteric & Aortobronchial Fistula",
+        stem: "A 72-year-old man who underwent open infrarenal AAA Dacron graft repair 6 years ago presents with a self-limited episode of brisk hematemesis and melena ('herald bleed') plus low-grade fever. CTA shows perigraft gas bubbles, loss of the fat plane between the graft and the 3rd portion of the duodenum, and focal bowel wall thickening. What is the diagnosis and management?",
+        options: [
+          "Secondary aortoenteric fistula (most commonly 3rd/4th duodenum); urgent surgical/endovascular repair (EVAR can serve as rapid bridge to definitive graft excision and IV antibiotics)",
+          "Benign stress gastritis unrelated to the aortic graft; discharge on oral pantoprazole with routine colonoscopy in 3 months",
+          "Normal 6-year postoperative CT appearance of a Dacron aortic graft; no antibiotic or vascular intervention indicated",
+          "Primary aortobronchial fistula; manage conservatively with nebulized epinephrine and observation"
+        ],
+        answer: 0,
+        rationale: "Secondary aortoenteric fistula (0.5%–2% post-graft, usually eroding into the 3rd/4th duodenum) classically presents with a 'herald' GI bleed before catastrophic exsanguination. Perigraft gas >4–6 weeks post-op and loss of aortoduodenal fat plane on CTA are hallmark findings. Treat urgently with broad-spectrum IV antibiotics and repair (EVAR/TEVAR as bridge in unstable patients followed by definitive excision/reconstruction)."
+      },
+      {
+        domain: "Aortocaval Fistula",
+        stem: "A 71-year-old man with a known 6.8-cm infrarenal AAA presents with sudden dyspnea, jugular venous distension, marked bilateral lower-extremity cyanotic edema, gross hematuria, and a loud continuous machinery bruit heard across the abdomen. What rare AAA complication has occurred?",
+        options: [
+          "Aortocaval fistula (spontaneous AAA erosion into the IVC causing high-output heart failure and venous hypertension); requires urgent EVAR or open surgical closure",
+          "Type II lumbar endoleak; observe with repeat abdominal ultrasound in 12 months",
+          "Isolated renal vein thrombosis; treat with 3 months of oral apixaban monotherapy",
+          "Free intraperitoneal rupture; typically presents with high cardiac output and continuous machinery abdominal bruit"
+        ],
+        answer: 0,
+        rationale: "Aortocaval fistula (~1% of ruptured AAAs) occurs when an AAA erodes directly into the adjacent IVC, causing massive left-to-right shunting → acute high-output heart failure, continuous machinery abdominal bruit, lower-body venous congestion/edema, and pulsatile hematuria. Urgent EVAR or open repair is required."
+      },
+      {
+        domain: "Iatrogenic Aortic Dissection During PCI (Dunning)",
+        stem: "During difficult engagement of a calcified right coronary artery ostium for NSTEMI PCI, contrast injection causes hydraulic dissection of the RCA ostium propagating 15 mm into the right sinus of Valsalva (Dunning Class II, <40 mm ascending extension). How is this managed versus propagation >40 mm into the ascending aorta (Class III)?",
+        options: [
+          "Seal the coronary ostial entry tear immediately with a coronary stent + medical/CT surveillance (Class I/II); Class III (>40 mm ascending extension or tamponade/AR) requires emergent open aortic surgery",
+          "Withdraw the guidewire immediately without stenting the RCA ostium and administer systemic thrombolysis",
+          "All focal sinus of Valsalva hydraulic dissections (<10 mm) require immediate emergent Bentall root replacement",
+          "Avoid sealing the coronary ostium with a stent because ostial stenting always accelerates retrograde arch rupture"
+        ],
+        answer: 0,
+        rationale: "Iatrogenic coronary-to-aortic dissection (most commonly RCA ostium) is graded by Dunning class: Class I (confined to ipsilateral sinus) and Class II (ascending aorta <40 mm) are usually successfully managed by immediate ostial stenting to seal the entry tear plus close CT monitoring; Class III (≥40 mm ascending extension, AR, or tamponade) mandates emergent open surgery."
+      },
+      {
+        domain: "Inflammatory Abdominal Aortic Aneurysm",
+        stem: "A 66-year-old male smoker presents with chronic dull abdominal/back pain, 8-kg weight loss, ESR 88 mm/hr, and a 5.6-cm infrarenal AAA. CTA reveals a thick, intensely enhancing fibrotic periaortic 'mantle' adherent to the duodenum and left ureter. How does inflammatory AAA differ from atherosclerotic AAA in rupture risk and repair preference?",
+        options: [
+          "Accounts for 5%–10% of AAAs, presents with pain/weight loss/↑ESR, has slightly LOWER rupture risk due to thick fibrotic wall, and favors EVAR when anatomically suitable (avoiding dense surgical adhesions)",
+          "Accounts for 60% of AAAs, causes painless incidental masses with normal ESR, and requires emergent open dissection of the adherent duodenum",
+          "Always represents active Salmonella bacteremia requiring 12 months of IV vancomycin before repair",
+          "Never causes ureteral obstruction or hydronephrosis because inflammation is strictly confined to the intima"
+        ],
+        answer: 0,
+        rationale: "Inflammatory AAAs (5%–10% of AAAs; strongly linked to smoking) feature a thick glistening white retroperitoneal fibrotic rind ('mantle sign') with triad of abdominal/back pain, weight loss, and ↑ESR/CRP. Dense adhesions to duodenum/IVC/ureters make open repair hazardous, so EVAR is often preferred when suitable (though periaortic fibrosis/hydronephrosis may persist less predictably; steroids help symptoms)."
+      },
+      {
+        domain: "Iliac Artery Aneurysms & Pelvic Preservation",
+        stem: "A 70-year-old man has an isolated 3.8-cm asymptomatic right common iliac artery aneurysm (normal 2.4-cm abdominal aorta). At what diameter is elective repair generally recommended for common iliac aneurysms, and why should at least one internal iliac artery be preserved?",
+        options: [
+          "Repair at ≥3.5 cm (2022 ACC/AHA/SVS threshold); preserve ≥1 internal iliac artery (e.g., via iliac branch endoprosthesis) to prevent buttock claudication, erectile dysfunction, and colonic/spinal ischemia",
+          "Repair only when common iliac diameter exceeds ≥6.5 cm; routinely coil-embolize both internal iliac arteries prophylactically",
+          "Common iliac aneurysms never rupture and are managed exclusively with daily aspirin and cilostazol",
+          "Bilateral internal iliac artery occlusion causes zero pelvic or colonic ischemic complications due to renal collaterals"
+        ],
+        answer: 0,
+        rationale: "Common iliac artery aneurysms coexist with AAA in 20%–40% of cases (isolated in <2%). Elective repair is generally recommended at ≥3.5 cm (or rapid growth/symptoms). Preserving pelvic perfusion via at least one internal iliac artery (using an iliac branch endoprosthesis [IBE] or surgical reimplantation) prevents buttock claudication, erectile dysfunction, and colonic/spinal cord ischemia."
+      },
+      {
+        domain: "Spinal Cord Ischemia (SCI) Prevention in TAAA/TEVAR",
+        stem: "A 67-year-old man undergoes extensive Crawford Extent II thoracoabdominal aortic aneurysm repair (from left subclavian to aortic bifurcation). Which Crawford extent carries the HIGHEST risk of spinal cord ischemia, and which neuroprotective bundle reduces paraplegia?",
+        options: [
+          "Crawford Extent II carries highest SCI risk (greatest intercostal/lumbar coverage); neuroprotection = CSF drainage (≤10 mmHg), elevated MAP (≥80–90 mmHg), Hb >10 g/dL, left subclavian/hypogastric preservation, and staged repair",
+          "Crawford Extent IV (below diaphragm) carries 50% paraplegia risk; neuroprotection = permissive hypotension (MAP <60 mmHg) and avoiding CSF drains",
+          "Spinal cord ischemia never occurs after endovascular TEVAR/FEVAR and is limited solely to open thoracotomy",
+          "Immediate administration of IV high-dose nitroprusside to SBP <100 mmHg reverses acute postoperative paraplegia"
+        ],
+        answer: 0,
+        rationale: "Crawford Extent II (left subclavian to bifurcation) covers the most segmental spinal feeders (artery of Adamkiewicz T8–L2) and carries the highest SCI risk. Class 1/2a neuroprotective protocol: prophylactic CSF drainage (target pressure ≤10 mmHg), MAP ≥80–90 mmHg (increase spinal perfusion pressure = MAP − CSFP), Hb >10 g/dL, left subclavian/internal iliac preservation, and staged procedures."
+      },
+      {
+        domain: "Aortic Indexing: Area-to-Height Ratio & AHI",
+        stem: "A 50-year-old man with bicuspid aortic valve is unusually short (height 155 cm) and has a 4.8-cm ascending aortic aneurysm (cross-sectional area 18.1 cm² → area/height ratio = 11.7 cm²/m). How do the 2022 ACC/AHA Guidelines use cross-sectional area-to-height ratio in patients of extreme stature?",
+        options: [
+          "Cross-sectional area / height ≥10 cm²/m is a Class 2a indication for prophylactic root/ascending surgery in BAV, Marfan, and sporadic TAA patients of shorter stature",
+          "Cross-sectional area / height ≥25 cm²/m is required before any indexing metric can influence surgical timing",
+          "Indexing to body height is Class 3 Not Recommended because absolute diameter is equally accurate across all heights",
+          "Weight-based BMI indexing is preferred over height indexing because obesity proportionally enlarges the normal aortic root"
+        ],
+        answer: 0,
+        rationale: "Because obesity inflates BSA without proportionally enlarging the aorta, height-based indexing—specifically maximal cross-sectional aortic area (cm²) divided by height (m) ≥10 cm²/m (or Aortic Height Index)—is a Class 2a criterion for prophylactic ascending/root surgery in shorter patients with sporadic TAA, BAV, or Marfan syndrome."
+      },
+      {
+        domain: "Sinus of Valsalva Aneurysm (SVA)",
+        stem: "A 38-year-old man develops sudden severe dyspnea, wide pulse pressure, and a loud, continuous 'machinery' murmur heard best along the left sternal border. TTE shows a windsock-like aneurysm of the right coronary sinus of Valsalva rupturing into an adjacent cardiac chamber. Which sinus and receiving chamber are most commonly involved?",
+        options: [
+          "Right coronary sinus (70%–80% of SVAs), most commonly rupturing into the right ventricle (or right atrium), requiring surgical (or select transcatheter) repair",
+          "Left coronary sinus (80% of SVAs), most commonly rupturing into the left atrium without causing heart failure",
+          "Noncoronary sinus (90% of SVAs), most commonly rupturing into the pulmonary artery trunk",
+          "Ruptured sinus of Valsalva aneurysms heal spontaneously with oral beta-blockers and diuretics alone"
+        ],
+        answer: 0,
+        rationale: "Sinus of Valsalva aneurysms (congenital deficiency of elastic lamina at the aortic annulus, often with VSD) arise most commonly from the right coronary sinus (70%–80%, rupturing into RV or RA), followed by the noncoronary sinus (20–25%, rupturing into RA), and rarely the left sinus (<5%). Rupture causes acute left-to-right shunt, continuous murmur, and HF → prompt surgical repair (or transcatheter closure in select cases)."
+      },
+      {
+        domain: "Vascular EDS (COL3A1) & Celiprolol (BBEST Trial)",
+        stem: "A 27-year-old woman with translucent skin, spontaneous sigmoid colon perforation, and a pathogenic COL3A1 variant (vascular Ehlers-Danlos syndrome) asks about medical therapy to prevent arterial rupture and whether routine endovascular stenting is safe. What does Chapter 39 highlight?",
+        options: [
+          "Celiprolol (β₁-antagonist/β₂-agonist) reduced arterial events in the open-label BBEST trial (not US-available; use beta-blocker/ARB); avoid elective catheter angiography/stenting unless life-saving due to extreme vessel fragility",
+          "Routine prophylactic endovascular stent-grafting at 4.0 cm is Class 1 standard in vEDS with zero vessel tearing risk",
+          "vEDS is caused by FBN1 mutations and presents primarily with upward lens dislocation and benign aortic root dilation",
+          "Fluoroquinolones are first-line to strengthen type III procollagen cross-linking in vascular Ehlers-Danlos syndrome"
+        ],
+        answer: 0,
+        rationale: "vEDS (COL3A1, deficient type III procollagen) causes fragile vessels prone to spontaneous dissection/rupture without prior dilation. The open-label BBEST trial showed celiprolol reduced arterial events (unavailable in the US, where standard BB/ARB is used). Because arterial fragility makes invasive angiography and endovascular procedures highly hazardous, avoid invasive catheterization/intervention unless essential."
+      },
+      {
+        domain: "Post-TEVAR Complications: RTAD & SINE",
+        stem: "Three weeks after TEVAR for a Type B aortic dissection in a 49-year-old man with a 4.2-cm ascending aorta and an oversized stent-graft with proximal bare springs, he develops sudden anterior chest pain and hemopericardium. What life-threatening post-TEVAR complication has occurred, and why is OSR preferred over TEVAR in HTAD?",
+        options: [
+          "Retrograde Type A aortic dissection (RTAD, 1%–4% post-TEVAR; risks: ascending ≥4.0 cm, oversizing >10%, bare springs, HTAD); open surgery is Class 1 preferred over TEVAR in MFS/LDS/vEDS",
+          "Benign Type IV graft porosity leak; manage conservatively with serial outpatient chest radiographs",
+          "Distal stent-graft-induced new entry (dSINE) exclusively causes anterior hemopericardium within 24 hours",
+          "TEVAR is Class 1 preferred over open surgical repair in Marfan and Loeys-Dietz syndromes due to superior landing zone durability"
+        ],
+        answer: 0,
+        rationale: "Retrograde Type A aortic dissection (RTAD, ~1%–4% post-TEVAR, ~40% mortality) is precipitated by ascending aorta ≥4.0 cm, excessive proximal stent oversizing (>10%), proximal bare-spring fixation, and connective tissue disorders. Because landing zones continue to dilate and tear in HTAD, open surgical repair is strongly preferred over TEVAR in MFS, LDS, and vEDS (unless bridge/emergency)."
+      },
+      {
+        domain: "Acute Aortic Dissection: CXR & Inferior STEMI Trap",
+        stem: "A 61-year-old man presents with abrupt tearing chest pain radiating to the interscapular back, pulse deficit in the left arm, normal chest radiograph, and 2-mm ST-segment elevation in leads II, III, and aVF. Why must fibrinolysis and routine heparin be withheld until CTA is performed?",
+        options: [
+          "CXR is normal in 12%–20% of ATAAD; proximal dissection extends into the RCA ostium causing inferior STEMI (~1%–2% of ATAAD), where fibrinolytics/anticoagulation cause catastrophic fatal hemorrhage/tamponade",
+          "A completely normal chest radiograph excludes acute Type A aortic dissection with 99% sensitivity",
+          "Acute Type A aortic dissection exclusively involves the left circumflex ostium and never causes inferior ST elevation",
+          "Administering tenecteplase immediately resolves false-lumen compression of the right coronary ostium"
+        ],
+        answer: 0,
+        rationale: "Classic board trap: a normal CXR occurs in 12%–20% of acute aortic dissections and NEVER excludes AAS. Furthermore, ATAAD extends into a coronary ostium (most often the RCA) in ~1%–2%, producing true inferior STEMI on ECG—giving fibrinolytics or aggressive antithrombotics before recognizing ATAAD causes catastrophic pericardial tamponade and death."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 39.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['thresholds', 'dissection', 'pregnancy'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch39_aorta_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

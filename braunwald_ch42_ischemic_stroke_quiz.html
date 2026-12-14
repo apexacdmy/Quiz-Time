@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 42: Prevention &amp; Management of Ischemic Stroke (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 42</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Prevention &amp; Management of Ischemic Stroke</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 42: Prevention and Management of Ischemic Stroke</div>
+            <div class="text-xs theme-muted mt-0.5">Acute IVT (tPA/TNK), EVT (0–24h &amp; Large Core), Secondary Prevention, Cardioembolism, PFO &amp; ESUS</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('reperfusion')" id="algoBtn-reperfusion" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">Acute IVT &amp; EVT</button>
+        <button onclick="switchAlgoSub('secondary')" id="algoBtn-secondary" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Antiplatelets &amp; BP</button>
+        <button onclick="switchAlgoSub('cardioembolic')" id="algoBtn-cardioembolic" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">AF, ESUS &amp; PFO</button>
+      </div>
+
+      <div id="algo-reperfusion" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Acute Ischemic Stroke Reperfusion Windows &amp; BP Rules</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Intervention</th>
+                <th class="py-2 pr-3">Time Window / Imaging</th>
+                <th class="py-2">Key Regimen &amp; BP Threshold</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">IV Thrombolysis</td><td class="py-2 pr-3">0–4.5h (up to 9h/wake-up with DWI-FLAIR or CTP mismatch)</td><td class="py-2">Alteplase 0.9 mg/kg (max 90 mg) or Tenecteplase 0.25 mg/kg bolus; BP &lt;185/110 pre-IVT, &lt;180/105 × 24h.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">EVT Early (LVO)</td><td class="py-2 pr-3">0–6h (ICA/M1; ASPECTS ≥6; also large core ASPECTS 3–5)</td><td class="py-2">Do NOT skip IVT when eligible; post-EVT BP &lt;180/105 (avoid aggressive &lt;120–140 per ENCHANTED2/OPTIMAL-BP).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">EVT Extended</td><td class="py-2 pr-3">6–24h (DAWN clinical-core; DEFUSE 3 perfusion mismatch)</td><td class="py-2">DEFUSE 3: core &lt;70 mL, mismatch ratio ≥1.8, mismatch vol ≥15 mL; Basilar LVO 0–24h (ATTENTION/BAOCHE).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">No IVT / No EVT</td><td class="py-2 pr-3">First 24–48 hours</td><td class="py-2">Permissive HTN up to <strong>220/120 mmHg</strong> (if ≥220/120, lower cautiously ~15% over 24h).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-secondary" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Non-Cardioembolic Secondary Prevention Matrix</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Short-Term DAPT (21–30 days):</strong> Minor stroke (NIHSS ≤3–5) or high-risk TIA (ABCD2 ≥4) → ASA + clopidogrel × 21d (CHANCE/POINT) or ASA + ticagrelor × 30d (THALES; CHANCE-2 in CYP2C19 LOF), then SAPT.</li>
+          <li><strong class="theme-text">Intracranial Atherosclerosis (70–99%):</strong> ASA + clopidogrel × 90d + LDL &lt;70 + SBP &lt;140 (SAMMPRIS); avoid intracranial stenting.</li>
+          <li><strong class="theme-text">Long-Term Antiplatelets:</strong> ASA, clopidogrel, or ASA+ER-dipyridamole (PRoFESS). <strong>Avoid long-term ASA + clopidogrel</strong> (MATCH/SPS3 ↑ICH without efficacy!).</li>
+          <li><strong class="theme-text">BP, Lipids &amp; Glucose:</strong> Chronic BP &lt;130/80 mmHg (SPS3 cut ICH 63% in lacunar stroke); high-intensity statin targeting LDL &lt;70 mg/dL (SPARCL/TST; add ezetimibe/PCSK9i); GLP-1RA for T2DM stroke reduction.</li>
+        </ul>
+      </div>
+
+      <div id="algo-cardioembolic" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Cardioembolic Stroke, ESUS &amp; PFO Pathways</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">AF OAC Restart Timing (ELAN / TIMING / OPTIMAS):</strong> Early DOAC within 48h for minor/moderate stroke (day 6–7 for major infarct) is safe/noninferior to delayed start; avoid early heparin bridging (↑ICH).</li>
+          <li><strong class="theme-text">ESUS Trials (All Negative for Empirical OAC):</strong> NAVIGATE ESUS (rivaroxaban), RE-SPECT ESUS (dabigatran), and ARCADIA (apixaban in atrial cardiopathy) showed NO stroke benefit over aspirin → treat ESUS with antiplatelets + prolonged ECG monitoring (CRYSTAL-AF).</li>
+          <li><strong class="theme-text">PFO Closure (Age 18–60):</strong> Class I/IIa in nonlacunar cryptogenic embolic stroke with high-risk PFO (large shunt or atrial septal aneurysm; PASCAL Probable/Possible), after ruling out AF/atherosclerosis (CLOSE, REDUCE, RESPECT).</li>
+          <li><strong class="theme-text">Sinus Rhythm HFrEF:</strong> WARCEF &amp; COMMANDER HF showed NO net benefit of routine warfarin or low-dose rivaroxaban without AF or LV thrombus.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 42 Landmark Trials &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Large-Core Infarct EVT Paradigm Shift</span>
+          <p class="theme-subtext">Six RCTs (<strong>SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION, TESLA, LASTE</strong>) proved mechanical thrombectomy improves functional outcomes even in <strong>large-core anterior LVO infarcts (ASPECTS 3–5 or core ≥50 mL)</strong>—previously excluded from EVT!</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Post-EVT BP Trap (ENCHANTED2/MT &amp; OPTIMAL-BP)</span>
+          <p class="theme-subtext">After successful mechanical thrombectomy (TICI 2b–3), intensive systolic BP lowering (&lt;120 or &lt;140 mmHg) <strong>worsened functional outcomes</strong> compared with conventional targets (&lt;180 mmHg)—avoid aggressive post-EVT BP lowering!</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Cerebral Venous Sinus Thrombosis (CVST)</span>
+          <p class="theme-subtext">Hemorrhagic venous infarction on CT/MRI is <strong>NOT a contraindication</strong> to anticoagulation in CVST—therapeutic LMWH/UFH followed by oral anticoagulation (DOAC/VKA) is the lifesaving primary treatment.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Never Give IVT in Infective Endocarditis</span>
+          <p class="theme-subtext">In acute ischemic stroke caused by infective endocarditis septic emboli, IV thrombolysis carries a catastrophic risk of intracranial hemorrhage from mycotic aneurysms and is <strong>contraindicated</strong> (mechanical thrombectomy may be considered in select LVO cases).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 42 (Prevention & Management of Ischemic Stroke)
+    const RAW_QUESTIONS = [
+      {
+        domain: "TIA Tissue-Based Definition & ABCD2",
+        stem: "A 66-year-old man experiences 25 minutes of right arm weakness and aphasia that resolves completely before ED arrival. Diffusion-weighted brain MRI (DWI) shows a focal 6-mm acute left frontal cortical infarct. Under the modern tissue-based definition, how is this event classified?",
+        options: [
+          "Acute ischemic stroke (not TIA), because TIA requires transient dysfunction WITHOUT acute infarction on neuroimaging",
+          "Classic transient ischemic attack (TIA), because all neurological symptoms resolved within 24 hours",
+          "Benign functional stroke mimic requiring no secondary vascular workup or antiplatelet therapy",
+          "Chronic lacunar infarct because acute ischemic stroke requires persistent deficits exceeding 60 minutes"
+        ],
+        answer: 0,
+        rationale: "The modern AHA/ASA tissue-based definition defines TIA as a transient episode of neurological dysfunction caused by focal brain, spinal cord, or retinal ischemia WITHOUT acute infarction on neuroimaging (DWI-MRI is positive in ~30%–50% of clinically resolved episodes, reclassifying them as acute ischemic stroke). High-risk TIA (ABCD2 ≥4) demands urgent evaluation due to steep early stroke recurrence."
+      },
+      {
+        domain: "TOAST Etiologic Classification",
+        stem: "Which five etiologic subtypes comprise the classic TOAST classification of ischemic stroke, and what proportion of all strokes are ischemic versus hemorrhagic in Western populations?",
+        options: [
+          "~85%–87% ischemic (~13%–15% hemorrhagic: ICH/SAH); TOAST = large-artery atherosclerosis, cardioembolism, small-vessel (lacunar) occlusion, other determined etiology, and undetermined (cryptogenic)",
+          "~50% ischemic and ~50% hemorrhagic; TOAST classifies strokes solely by anterior versus posterior cerebral artery anatomy",
+          "~98% ischemic; TOAST groups all cardioembolic and carotid atherosclerotic strokes into a single atherothrombotic category",
+          "~70% hemorrhagic; small-vessel lacunar strokes are defined by cortical wedge infarcts >3.5 cm in diameter"
+        ],
+        answer: 0,
+        rationale: "Roughly 85%–87% of strokes are ischemic (10% ICH, 3% SAH). TOAST categorizes ischemic stroke into: (1) large-artery atherosclerosis (≥50% stenosis), (2) cardioembolism (~20%–30%, rising with age/AF), (3) small-vessel/lacunar occlusion (<15–20 mm subcortical/brainstem), (4) other determined (dissection, vasculitis, hypercoagulable), and (5) undetermined (cryptogenic, ~25%–30%)."
+      },
+      {
+        domain: "Brain Ischemic Penumbra Physiology",
+        stem: "During acute proximal MCA occlusion, cerebral blood flow falls to <10 mL/100 g/min in the central infarct core and to 12–20 mL/100 g/min in the surrounding tissue. How does the 'ischemic penumbra' differ biologically from the core, and why is 'time is brain' critical?",
+        options: [
+          "Penumbra is electrically silent (causing deficits) but retains membrane ion homeostasis and structural viability—salvageable if reperfused before ~1.9 million neurons/min die",
+          "Penumbra represents irreversibly necrotic tissue undergoing immediate liquefactive necrosis within 30 seconds of occlusion",
+          "Penumbra maintains normal resting cerebral blood flow (50–60 mL/100 g/min) and never progresses to infarction even without reperfusion",
+          "Collateral pial circulation has zero influence on how quickly the ischemic penumbra converts into irreversible infarct core"
+        ],
+        answer: 0,
+        rationale: "Normal CBF is ~50–60 mL/100 g/min. Below ~20 mL/100 g/min, synaptic transmission ceases (electrical failure → neurologic deficit), while membrane integrity persists down to ~10 mL/100 g/min (penumbra). An untreated large-vessel ischemic stroke loses ~1.9 million neurons per minute, though collateral quality governs individual progression speed ('fast' vs 'slow' progressors)."
+      },
+      {
+        domain: "Acute Stroke Initial Triage & Non-Contrast CT",
+        stem: "A 71-year-old woman arrives in the ED 55 minutes after sudden left hemiparesis and neglect (NIHSS 14). What is the SINGLE most urgent mandatory diagnostic test (target ≤20–25 min from arrival) and the ONLY laboratory test required before initiating IV thrombolysis in a patient not on anticoagulants?",
+        options: [
+          "Non-contrast head CT (to exclude intracranial hemorrhage) and bedside fingerstick blood glucose (to rule out hypoglycemia mimic)",
+          "Contrast-enhanced brain MRI with MRA and a complete thrombophilia panel including lupus anticoagulant",
+          "Transthoracic echocardiogram with agitated saline bubble study and fasting lipid panel",
+          "Lumbar puncture with CSF xanthochromia analysis and serum D-dimer measurement"
+        ],
+        answer: 0,
+        rationale: "Non-contrast head CT (fast, universally available, ~100% sensitive for acute ICH) and point-of-care blood glucose are the ONLY tests that must never delay IV thrombolysis (in patients without known anticoagulant use or suspected thrombocytopenia/coagulopathy, do NOT wait for INR/aPTT/platelets!)."
+      },
+      {
+        domain: "ASPECTS Scoring on Non-Contrast CT",
+        stem: "On an initial non-contrast head CT of a patient with acute right MCA occlusion, early ischemic changes (loss of gray-white differentiation / sulcal effacement) are noted in the insular ribbon, lentiform nucleus, and M1 anterior cortex. What is this patient's ASPECTS score?",
+        options: [
+          "ASPECTS = 7 (10-point quantitative scale subtracting 1 point for each of 10 defined MCA regions showing early ischemic change)",
+          "ASPECTS = 3 (scores start at 0 and add 1 point for each infarcted MCA territory)",
+          "ASPECTS = 10 (early hypodensity is ignored until dense cavitation develops at 72 hours)",
+          "ASPECTS applies exclusively to posterior circulation cerebellar and pontine infarcts"
+        ],
+        answer: 0,
+        rationale: "The Alberta Stroke Program Early CT Score (ASPECTS) starts at 10 (normal) and deducts 1 point for early ischemic change in each of 10 MCA regions (caudate, lentiform, internal capsule, insula, M1–M6). Subtracting 3 affected regions yields ASPECTS 7. Traditionally ≥6 guided standard EVT, though recent RCTs expanded EVT to large-core ASPECTS 3–5."
+      },
+      {
+        domain: "IV Thrombolysis: Alteplase vs Tenecteplase",
+        stem: "A 64-year-old man arrives 2 hours after acute left MCA stroke onset (NIHSS 11, weight 80 kg, non-contrast CT negative for ICH, BP 168/92 mmHg). Based on the AcT, EXTEND-IA TNK, and ORIGINAL trials, how does tenecteplase compare with alteplase?",
+        options: [
+          "Tenecteplase (0.25 mg/kg single IV bolus, max 25 mg) is noninferior/preferred alternative to alteplase (0.9 mg/kg, max 90 mg: 10% bolus + 60-min infusion), offering faster workflow, higher fibrin specificity, and higher pre-EVT LVO recanalization",
+          "Tenecteplase is dosed at 0.9 mg/kg over 90 minutes and is strictly contraindicated in large-vessel occlusion",
+          "Tenecteplase doubled symptomatic intracranial hemorrhage compared with alteplase in the AcT randomized trial",
+          "Alteplase is superior to tenecteplase specifically in patients requiring interhospital transfer for mechanical thrombectomy"
+        ],
+        answer: 0,
+        rationale: "Tenecteplase (0.25 mg/kg single 5-sec IV bolus, max 25 mg—note: LOWER dose than the 0.5 mg/kg STEMI dose!) has longer half-life, 14-fold higher fibrin specificity, and greater PAI-1 resistance than alteplase (0.9 mg/kg, max 90 mg). EXTEND-IA TNK showed doubled pre-EVT recanalization (22% vs 10%), and AcT/ORIGINAL/ATTEST-2 confirmed noninferiority with faster door-to-needle/transfer workflow."
+      },
+      {
+        domain: "IV Thrombolysis BP Thresholds & Post-IVT Care",
+        stem: "A 69-year-old man eligible for IV thrombolysis at 1.5 hours post-onset has initial BP 202/114 mmHg. What blood pressure targets must be achieved BEFORE starting IV thrombolysis and maintained for the FIRST 24 HOURS afterward, and when can aspirin be started?",
+        options: [
+          "Lower gently to <185/110 mmHg BEFORE IVT (labetalol/nicardipine/clevidipine), maintain <180/105 mmHg for ≥24 hr post-IVT, and withhold antithrombotics (ASA/heparin) for 24 hr until repeat CT excludes ICH",
+          "Permit BP up to 220/120 mmHg before and during IV thrombolysis; administer aspirin 325 mg immediately alongside the alteplase bolus",
+          "Lower BP rapidly to <130/80 mmHg using IV nitroprusside before thrombolysis to eliminate all risk of hemorrhage",
+          "Start full-dose subcutaneous enoxaparin 6 hours after alteplase to prevent re-occlusion of the MCA"
+        ],
+        answer: 0,
+        rationale: "Mandatory IVT BP targets: <185/110 mmHg prior to bolus (using titratable IV labetalol, nicardipine, or clevidipine) and <180/105 mmHg for at least 24 hours after IVT. Avoid antiplatelets and anticoagulants for 24 hours post-IVT until follow-up neuroimaging excludes hemorrhagic transformation."
+      },
+      {
+        domain: "Extended-Window & Wake-Up IV Thrombolysis",
+        stem: "A 62-year-old woman awakens with right-sided weakness and aphasia (last known well 9 hours earlier). Brain MRI demonstrates a hyperintense acute left MCA lesion on DWI with NO corresponding signal change on FLAIR ('DWI-FLAIR mismatch'). What did the WAKE-UP and EXTEND trials prove?",
+        options: [
+          "DWI-FLAIR mismatch (WAKE-UP) identifies stroke onset likely <4.5h, and CT/MR perfusion mismatch up to 9h (EXTEND) identifies salvageable penumbra—both proved IV thrombolysis significantly improves 90-day functional independence (mRS 0–1)",
+          "Unknown-onset wake-up strokes are an absolute contraindication to IV thrombolysis regardless of MRI or CT perfusion imaging",
+          "Presence of bright FLAIR hyperintensity proves stroke onset was <30 minutes prior to arrival",
+          "In WAKE-UP, alteplase caused zero symptomatic intracranial hemorrhage and reduced 90-day mortality by 60%"
+        ],
+        answer: 0,
+        rationale: "Tissue-clock imaging overcomes unknown onset time: in WAKE-UP, DWI-positive / FLAIR-negative mismatch (indicating onset typically <4.5h) selected wake-up patients for alteplase, boosting 90-day mRS 0–1 (53.3% vs 41.8%). In EXTEND, perfusion mismatch up to 9 hours also proved IVT benefit (and TRACE-III recently extended tenecteplase up to 24h in LVO without EVT access)."
+      },
+      {
+        domain: "IV Thrombolysis & Anticoagulant Contraindications",
+        stem: "Four patients arrive 2 hours after acute disabling ischemic stroke onset. Which patient is ELIGIBLE for IV thrombolysis (or becomes eligible via specific reversal) without violating standard contraindications?",
+        options: [
+          "A patient on warfarin with INR 1.5 (≤1.7) OR a patient taking dabigatran who receives rapid IV idarucizumab reversal (with normal baseline CT)",
+          "A patient who took apixaban 5 mg 6 hours ago without anti-Xa assay verification of absent anticoagulant activity",
+          "A patient who suffered a major ischemic stroke 4 weeks ago (within 3 months) and has platelet count 68,000/µL",
+          "A patient with acute ischemic stroke secondary to aortic arch dissection or native-valve infective endocarditis"
+        ],
+        answer: 0,
+        rationale: "IVT contraindications include: prior ICH, ischemic stroke or severe head trauma <3 mo, intracranial/spinal surgery <3 mo, platelets <100,000/µL, warfarin INR >1.7, therapeutic LMWH <24h, DOAC within 48h (unless sensitive normal coagulation/anti-Xa assay, or dabigatran reversed with idarucizumab—note: andexanet alfa is NOT endorsed before IVT due to prothrombotic risk), aortic dissection, and infective endocarditis."
+      },
+      {
+        domain: "Post-Thrombolysis Symptomatic ICH Management",
+        stem: "Forty minutes after starting IV alteplase, a 70-year-old man develops abrupt severe headache, vomiting, BP 198/110 mmHg, and worsening stupor. Emergent head CT confirms a symptomatic intracerebral hemorrhage. What is the immediate reversal protocol?",
+        options: [
+          "Stop alteplase immediately, check fibrinogen/CBC/coags, infuse cryoprecipitate (10 U targeting fibrinogen ≥150–200 mg/dL) AND antifibrinolytic (IV tranexamic acid 1000 mg or aminocaproic acid), control BP, and consult neurosurgery",
+          "Administer protamine sulfate 50 mg IV and oral vitamin K 10 mg as primary reversal for alteplase",
+          "Complete the remaining alteplase infusion to lyse residual clot before ordering neurosurgical consultation",
+          "Administer 4-factor prothrombin complex concentrate alone without repleting depleted plasma fibrinogen"
+        ],
+        answer: 0,
+        rationale: "Alteplase/tenecteplase cause systemic fibrinogenolysis. For post-IVT sICH: (1) stop infusion, (2) obtain stat CT/CBC/PT/aPTT/fibrinogen/type & cross, (3) infuse cryoprecipitate (10 U, repeat if fibrinogen <150–200 mg/dL) PLUS an antifibrinolytic (tranexamic acid 1000 mg IV over 10 min or ε-aminocaproic acid 4–5 g IV), (4) manage BP/ICP and consult neurosurgery."
+      },
+      {
+        domain: "Early-Window Mechanical Thrombectomy (EVT)",
+        stem: "A 66-year-old man arrives 3 hours after acute right MCA stroke (NIHSS 16, pre-stroke mRS 0). CT shows ASPECTS 8 and CTA confirms proximal right M1 occlusion. Based on the HERMES 5-trial pooled analysis (MR CLEAN, ESCAPE, EXTEND-IA, SWIFT PRIME, REVASCAT), what is the clinical impact of stent-retriever/aspiration EVT?",
+        options: [
+          "Class I (LOE A): dramatically improves 90-day functional independence (mRS 0–2: 46% vs 26.5%; NNT ~2.6 for ≥1-point mRS shift and ~5 for functional independence) without increasing sICH",
+          "Class IIb: improves 90-day functional independence by only 2% (NNT 50) at the cost of tripling symptomatic ICH",
+          "Class I ONLY in patients aged <65 years who failed to receive prior IV thrombolysis",
+          "Mechanical thrombectomy is restricted exclusively to isolated distal M3 cortical branch occlusions"
+        ],
+        answer: 0,
+        rationale: "The 5 landmark 2015 EVT trials (HERMES meta-analysis) revolutionized stroke care: EVT for anterior proximal LVO (ICA or M1) within 6 hours (NIHSS ≥6, ASPECTS ≥6, pre-stroke mRS 0–1) yielded an extraordinary NNT of 2.6 for reducing disability by ≥1 mRS point (mRS 0–2: 46% vs 26.5%, OR 2.49) with equivalent sICH (4.4% vs 4.3%)."
+      },
+      {
+        domain: "Extended-Window EVT (6–24h): DAWN & DEFUSE 3",
+        stem: "A 68-year-old woman presents 14 hours after last known well with left M1 occlusion (NIHSS 15). CT perfusion shows an ischemic core (rCBF <30%) of 24 mL and critically hypoperfused tissue (Tmax >6 sec) of 110 mL (mismatch volume 86 mL, mismatch ratio 4.6). Which trial criteria does she satisfy?",
+        options: [
+          "Meets DEFUSE 3 (6–16h: core <70 mL, mismatch ratio ≥1.8, mismatch volume ≥15 mL) AND DAWN (6–24h clinical-core mismatch) → Class I recommendation for mechanical thrombectomy",
+          "Ineligible for EVT because all anterior-circulation mechanical thrombectomy is contraindicated beyond 6 hours",
+          "Requires MR CLEAN late-window exclusion because mismatch ratio exceeds 1.8",
+          "Eligible only for IV alteplase monotherapy without endovascular thrombectomy"
+        ],
+        answer: 0,
+        rationale: "DAWN (6–24h, clinical NIHSS vs small infarct core mismatch: NNT 2.8 for mRS 0–2, 49% vs 13%) and DEFUSE 3 (6–16h, perfusion mismatch: core <70 mL, ratio ≥1.8, mismatch ≥15 mL; mRS 0–2 45% vs 17%) established Class I late-window EVT up to 24 hours in patients with salvageable penumbra."
+      },
+      {
+        domain: "Large-Core Infarct EVT (SELECT2, ANGEL-ASPECT, LASTE)",
+        stem: "A 63-year-old man arrives 5 hours after left ICA-terminus occlusion (NIHSS 19). Non-contrast CT shows a LARGE early ischemic core with ASPECTS 4 and CT perfusion core volume 75 mL. Until recently, such patients were excluded from EVT. What did six landmark RCTs (SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION, TESLA, LASTE) prove?",
+        options: [
+          "Mechanical thrombectomy STILL significantly improves 90-day functional outcomes and independent ambulation even in large-core anterior LVO (ASPECTS 3–5 or core ≥50–70 mL), with modestly higher hemorrhage/edema",
+          "Mechanical thrombectomy caused 80% fatal hemorrhagic transformation in ASPECTS 3–5 and remains Class III Harm",
+          "Large-core infarcts benefit exclusively from decompressive craniectomy without attempting arterial recanalization",
+          "SELECT2 proved IV thrombolysis alone outperforms EVT in patients with ASPECTS 3–5"
+        ],
+        answer: 0,
+        rationale: "Six multicenter RCTs (RESCUE-Japan LIMIT, ANGEL-ASPECT, SELECT2, TENSION, TESLA, LASTE) overturned the traditional ASPECTS ≥6 barrier, consistently showing that EVT improves 90-day functional distribution and independent ambulation (mRS 0–3) in large-core LVO infarcts (ASPECTS 3–5, even down to 0–2 in LASTE), with acceptable increases in hemorrhagic transformation."
+      },
+      {
+        domain: "Basilar Artery Occlusion EVT (ATTENTION & BAOCHE)",
+        stem: "A 65-year-old man develops sudden coma, quadriparesis, and pinpoint pupils (NIHSS 20) 8 hours before arrival. CTA confirms acute mid-basilar artery occlusion with a favorable pc-ASPECTS of 8. Based on the ATTENTION and BAOCHE randomized trials, what is recommended?",
+        options: [
+          "Emergent mechanical thrombectomy (ATTENTION 0–12h and BAOCHE 6–24h both proved ~2-fold higher 90-day favorable functional outcome mRS 0–3 and lower mortality vs medical therapy in moderate-to-severe basilar occlusion)",
+          "Medical antiplatelet therapy alone because basilar artery thrombectomy carries 95% procedural mortality",
+          "Defer thrombectomy for 48 hours to see if pontine collateral flow develops spontaneously",
+          "Basilar artery occlusion is excluded from EVT beyond 3 hours in all clinical trials"
+        ],
+        answer: 0,
+        rationale: "Untreated acute basilar artery occlusion carries 70%–85% death or severe disability. While earlier BEST/BASICS trials were inconclusive due to crossovers/mild cases, ATTENTION (0–12h, NIHSS ≥10: mRS 0–3 46% vs 23%, mortality 37% vs 55%) and BAOCHE (6–24h: mRS 0–3 46% vs 24%) definitively proved EVT benefit in moderate-to-severe acute basilar occlusion."
+      },
+      {
+        domain: "Bridging IV Thrombolysis Before EVT (IRIS Meta-Analysis)",
+        stem: "A 64-year-old man with left M1 occlusion presents directly to a comprehensive stroke center 2 hours after onset (fully eligible for both IV thrombolysis and EVT). Should the team SKIP IV thrombolysis and proceed directly to the neuroangiography suite? What did the 6-trial IRIS IPD meta-analysis (DIRECT-MT, SWIFT DIRECT, DIRECT-SAFE) show?",
+        options: [
+          "Do NOT skip IV thrombolysis—give IVT first without delaying EVT (IRIS failed to prove noninferiority of direct EVT alone, and IVT improved recanalization and functional outcomes, especially early)",
+          "Always skip IV thrombolysis at thrombectomy-capable centers because bridging IVT doubled fatal brain hemorrhage",
+          "Wait 60 minutes after IV alteplase completion to assess clinical response before activating the EVT team",
+          "Direct EVT alone proved statistically superior to bridging IVT + EVT for 90-day survival across all 6 trials"
+        ],
+        answer: 0,
+        rationale: "Guidelines strongly recommend administering IV thrombolysis to ALL eligible LVO patients BEFORE EVT (without waiting to evaluate IVT clinical response before mobilizing EVT). In the IRIS 6-trial IPD meta-analysis (n=2313), direct EVT alone failed to establish noninferiority vs bridging IVT + EVT (especially when presenting within 2h20m)."
+      },
+      {
+        domain: "Acute Stroke BP: Permissive HTN & Post-EVT BP Trials",
+        stem: "Compare blood pressure management in two acute ischemic stroke patients: Patient A (ineligible for IVT/EVT, BP 204/108 mmHg); Patient B (just achieved successful TICI 3 recanalization after M1 mechanical thrombectomy, BP 156/86 mmHg). What do guidelines and ENCHANTED2/MT & OPTIMAL-BP dictate?",
+        options: [
+          "Patient A: permissive HTN (withhold antihypertensives in first 24–48h unless ≥220/120 mmHg → lower ~15%); Patient B: maintain <180/105 mmHg—AVOID intensive lowering to <120–140 mmHg (worsened 90-d disability in ENCHANTED2/MT & OPTIMAL-BP)",
+          "Patient A: drop BP immediately to <140/90 mmHg with IV nicardipine; Patient B: aggressively target SBP <110 mmHg post-EVT",
+          "Both Patient A and Patient B require intensive SBP <120 mmHg within 1 hour to shrink final infarct volume",
+          "In ENCHANTED2/MT, lowering SBP to <120 mmHg post-EVT eliminated hemorrhagic transformation and doubled mRS 0–1"
+        ],
+        answer: 0,
+        rationale: "In acute stroke without IVT/EVT, cerebral autoregulation is impaired and penumbral perfusion depends on systemic MAP → permissive HTN up to 220/120 mmHg (unless acute aortic dissection, AMI, HF, or preeclampsia). Crucially, after successful EVT, BOTH ENCHANTED2/MT (SBP <120 vs 140–180) and OPTIMAL-BP (SBP <140 vs 140–180) proved intensive BP lowering WORSENED functional outcomes!"
+      },
+      {
+        domain: "Early DAPT in Minor Stroke & High-Risk TIA (CHANCE / POINT)",
+        stem: "A 61-year-old man presents 8 hours after a minor non-cardioembolic ischemic stroke (NIHSS 2, not eligible for IVT/EVT; no AF). Based on the CHANCE and POINT randomized trials, what early antiplatelet regimen and exact duration are Class I recommended?",
+        options: [
+          "Dual antiplatelet therapy with aspirin + clopidogrel (300–600 mg load → 75 mg/d) initiated within 24 hours for 21 DAYS, then transition to single antiplatelet therapy",
+          "Aspirin + clopidogrel continued indefinitely for 3 years to prevent recurrent minor stroke",
+          "Intravenous unfractionated heparin infusion for 5 days followed by warfarin monotherapy",
+          "Withhold all antiplatelet agents for 14 days to prevent hemorrhagic transformation of the minor infarct"
+        ],
+        answer: 0,
+        rationale: "CHANCE (China, 21d) and POINT (international, 90d) proved short-term DAPT (ASA + clopidogrel) started within 24h in minor non-cardioembolic stroke (NIHSS ≤3) or high-risk TIA (ABCD2 ≥4) cuts 90-day recurrent stroke ~25%–32%. Pooled analysis showed ischemic benefit occurs in the first 21 DAYS while major bleeding accumulates thereafter → Class I for 21 days, then SAPT (INSPIRES also showed benefit up to 72h in atherosclerotic minor stroke/TIA)."
+      },
+      {
+        domain: "Ticagrelor in Minor Stroke: THALES & CHANCE-2",
+        stem: "A 64-year-old Chinese man presents 10 hours after a minor non-cardioembolic stroke (NIHSS 4) and rapid point-of-care genotyping reveals he carries a CYP2C19 loss-of-function (*2) allele. What did the THALES and CHANCE-2 randomized trials demonstrate for ticagrelor + aspirin?",
+        options: [
+          "THALES (NIHSS ≤5 / ABCD2 ≥6) cut 30-d stroke/death vs ASA alone (↑severe bleed); CHANCE-2 proved ticagrelor + ASA beat clopidogrel + ASA in CYP2C19 LOF carriers (6.0% vs 7.6%, HR 0.77) with similar severe bleeding",
+          "SOCRATES and THALES proved ticagrelor causes zero excess bleeding and is Class I superior to clopidogrel in all patients regardless of genotype",
+          "CHANCE-2 proved clopidogrel + aspirin beat ticagrelor + aspirin in CYP2C19 loss-of-function carriers",
+          "Prasugrel 60 mg load is Class I preferred over both clopidogrel and ticagrelor in patients with prior stroke"
+        ],
+        answer: 0,
+        rationale: "In THALES (n=11,016, NIHSS ≤5 or ABCD2 ≥6), ticagrelor (180/90 BID) + ASA × 30d beat ASA alone for 30-d stroke/death (5.5% vs 6.6%, HR 0.83) with higher severe bleeding (0.5% vs 0.1%). In CHANCE-2 (n=6412 CYP2C19 LOF carriers), ticagrelor + ASA beat clopidogrel + ASA (6.0% vs 7.6%, HR 0.77) without ↑severe bleeding. Remember: prasugrel is strictly CONTRAINDICATED (Class III Harm) in prior stroke/TIA!"
+      },
+      {
+        domain: "Long-Term Secondary Antiplatelets: MATCH, SPS3, PRoFESS",
+        stem: "Three months after a lacunar ischemic stroke (no AF, no recent coronary stent), a 67-year-old man is still taking BOTH aspirin 81 mg and clopidogrel 75 mg daily. Based on MATCH and the SPS3 antiplatelet arm, why must long-term DAPT be stopped?",
+        options: [
+          "Long-term (>90d) aspirin + clopidogrel provides NO reduction in recurrent stroke compared with monotherapy while DOUBLING major/intracranial hemorrhage and increasing all-cause mortality in SPS3 (Class III Harm)",
+          "Long-term aspirin + clopidogrel reduces recurrent lacunar stroke by 40% with identical bleeding to aspirin alone",
+          "PRoFESS proved aspirin + extended-release dipyridamole is vastly superior to clopidogrel with fewer headaches",
+          "Cilostazol increases intracranial hemorrhage 3-fold compared with aspirin in East Asian stroke populations"
+        ],
+        answer: 0,
+        rationale: "Both MATCH and SPS3 (lacunar stroke) definitively proved that long-term (>90 days) ASA + clopidogrel does NOT reduce recurrent stroke while doubling major/GI/intracranial bleeding (and increasing all-cause death in SPS3) → Class III Harm! Standard long-term options: ASA, clopidogrel, or ASA+ER-dipyridamole (PRoFESS showed equal efficacy to clopidogrel, more headache/ICH; CSPS.com showed cilostazol + SAPT cut stroke without ↑ICH in Japanese high-risk patients)."
+      },
+      {
+        domain: "Chronic BP Control After Stroke (PROGRESS & SPS3)",
+        stem: "Two weeks after recovering from a small-vessel subcortical lacunar stroke, a 64-year-old man has clinic BP 146/88 mmHg. Based on the PROGRESS and SPS3 blood pressure trials, what chronic BP target and drug classes are Class I recommended?",
+        options: [
+          "Target <130/80 mmHg using thiazide/thiazide-like diuretic, ACEi, or ARB (or CCB); in SPS3, SBP <130 mmHg significantly reduced intracerebral hemorrhage by 63%",
+          "Maintain permissive hypertension >150/90 mmHg permanently after lacunar stroke to preserve deep perforator flow",
+          "Beta-blocker monotherapy is Class I preferred over ACEi/thiazide/CCB for secondary stroke prevention",
+          "Initiating antihypertensives in normotensive post-stroke patients (PROGRESS) failed to reduce recurrent stroke"
+        ],
+        answer: 0,
+        rationale: "Hypertension is the single strongest modifiable risk factor for both primary and secondary stroke (especially ICH and lacunar stroke). PROGRESS (perindopril + indapamide) cut recurrent stroke 28% (even in non-hypertensives). In SPS3 (lacunar stroke), targeting SBP <130 mmHg vs 130–149 reduced recurrent stroke trend (19%) and slashed ICH by 63% (HR 0.37) → Class I target <130/80 mmHg."
+      },
+      {
+        domain: "Lipid Lowering Post-Stroke: SPARCL & TST",
+        stem: "A 65-year-old man suffers a non-cardioembolic atherosclerotic ischemic stroke (no known CAD; baseline LDL-C 134 mg/dL). Synthesizing SPARCL (atorvastatin 80 mg) and the Treat Stroke to Target (TST) trial, what is his recommended LDL-C target and non-statin escalation plan?",
+        options: [
+          "High-intensity statin (atorvastatin 80 mg cut stroke 16% in SPARCL) targeting LDL-C <70 mg/dL (TST: <70 vs 90–110 cut MACE 22%, HR 0.78); add ezetimibe and/or PCSK9i if LDL remains ≥70 mg/dL (or <55 in very high risk)",
+          "Moderate-intensity statin targeting LDL-C <130 mg/dL because SPARCL showed high-dose statins increased ischemic stroke",
+          "Withhold statins after atherosclerotic stroke because PCSK9 inhibitors (FOURIER) tripled hemorrhagic stroke",
+          "Statins are indicated post-stroke ONLY when concomitant coronary artery disease is documented"
+        ],
+        answer: 0,
+        rationale: "SPARCL (atorvastatin 80 mg vs placebo in non-cardioembolic stroke/TIA, LDL 100–190) cut recurrent stroke 16% and MACE 20% (with a small excess of hemorrhagic stroke mainly in prior ICH/uncontrolled HTN/lacunar stroke—net benefit strongly positive). TST proved LDL-C <70 mg/dL beats 90–110 mg/dL (HR 0.78, no significant ↑ICH). FOURIER & ODYSSEY confirmed PCSK9i cut ischemic stroke without ↑ICH."
+      },
+      {
+        domain: "Diabetes, Insulin Resistance & IRIS Trial",
+        stem: "A 62-year-old nondiabetic man with recent ischemic stroke has insulin resistance (HOMA-IR >3.0), while a second 64-year-old man with recent stroke has type 2 diabetes. Comparing the IRIS trial (pioglitazone), GLP-1 receptor agonists, and SGLT2 inhibitors for stroke prevention, which statement is accurate?",
+        options: [
+          "GLP-1RAs (semaglutide, dulaglutide, liraglutide) consistently reduce ischemic stroke in T2DM (whereas SGLT2is are largely neutral for ischemic stroke); in IRIS, pioglitazone cut stroke/MI 24% in insulin resistance (↑weight/edema/fracture; avoid in HF)",
+          "SGLT2 inhibitors reduce ischemic stroke by 45% whereas GLP-1 receptor agonists increase recurrent stroke",
+          "Pioglitazone is Class I preferred in patients with HFrEF (LVEF 30%) after ischemic stroke to reduce fluid retention",
+          "Intensive sulfonylurea therapy targeting HbA1c <5.5% cuts recurrent ischemic stroke by 35% in elderly diabetics"
+        ],
+        answer: 0,
+        rationale: "In T2DM cardiovascular outcome trials, GLP-1RAs (semaglutide SUSTAIN-6, dulaglutide REWIND, liraglutide LEADER) robustly reduce ischemic stroke (unlike SGLT2is, which strongly cut HF/CKD/CV death but are largely neutral for ischemic stroke). In IRIS (insulin resistance without DM, post-stroke/TIA), pioglitazone cut stroke/MI by 24% (HR 0.76) but increased weight gain, edema, and bone fractures (contraindicated in HF)."
+      },
+      {
+        domain: "Atrial Fibrillation: DOACs vs Warfarin Meta-Analysis",
+        stem: "A 74-year-old woman with nonvalvular atrial fibrillation (CHA₂DS₂-VASc 5) suffers a cardioembolic ischemic stroke. Based on the 4 pivotal AF DOAC trials (RE-LY, ROCKET AF, ARISTOTLE, ENGAGE AF-TIMI 48; Ruff meta-analysis n=71,683), how do DOACs compare with warfarin?",
+        options: [
+          "DOACs significantly cut stroke/systemic embolism by 19%, all-cause mortality by 10%, and INTRACRANIAL HEMORRHAGE by ~52% compared with warfarin (with slightly higher GI bleeding for some agents)",
+          "DOACs have identical intracranial hemorrhage rates to warfarin and lower efficacy in patients with prior stroke",
+          "Warfarin reduces all-cause mortality by 20% compared with apixaban and dabigatran in nonvalvular AF",
+          "Aspirin plus clopidogrel (ACTIVE-W) is noninferior to oral anticoagulation for AF stroke prevention"
+        ],
+        answer: 0,
+        rationale: "In the Ruff 4-trial meta-analysis (n=71,683), DOACs outperformed warfarin by cutting stroke/SEE 19% (driven largely by hemorrhagic stroke reduction), all-cause mortality 10%, and intracranial hemorrhage by >50% (RR 0.48), with a ~25% ↑GI bleeding (dabigatran 150, rivaroxaban, edoxaban 60; NOT apixaban). ACTIVE-W proved warfarin beat ASA+clopidogrel by >40%."
+      },
+      {
+        domain: "Timing of OAC Initiation After AF Stroke (ELAN / TIMING / OPTIMAS)",
+        stem: "A 73-year-old man with AF not on OAC suffers a moderate-sized acute cardioembolic MCA ischemic stroke (no hemorrhagic transformation on repeat CT at 36h). Based on the randomized ELAN, TIMING, and OPTIMAS trials, when should a DOAC be initiated, and should IV heparin be used to 'bridge' beforehand?",
+        options: [
+          "Early DOAC initiation (within 48h for minor/moderate stroke; day 6–7 for major stroke per ELAN; ≤4d in OPTIMAS) is safe and noninferior/favorable vs delayed start; NEVER use early parenteral heparin bridging (↑sICH without net benefit)",
+          "Always delay DOAC initiation strictly for 21 days in all AF strokes while administering full-dose IV heparin bridging",
+          "Initiate DOAC immediately at hour 2 prior to obtaining any baseline head CT scan",
+          "Switch to aspirin monotherapy for 6 months before considering a DOAC in AF-related ischemic stroke"
+        ],
+        answer: 0,
+        rationale: "Older empirical '1-3-6-12 day' rules have been updated by RCTs: TIMING (≤4d vs 5–10d), ELAN (imaging-guided: <48h minor/moderate, day 6–7 major vs delayed 3–4/6–7/12–14d), and OPTIMAS (≤4d vs 7–14d) proved early DOAC initiation is safe with low sICH (<1%) and lower/noninferior recurrent ischemic stroke. Early UFH/LMWH bridging increases sICH without net benefit (Class III)."
+      },
+      {
+        domain: "Breakthrough Stroke on Oral Anticoagulation",
+        stem: "A 76-year-old man with AF compliant on full-dose apixaban 5 mg BID suffers an acute ischemic stroke. Workup reveals an 80% ipsilateral symptomatic ICA stenosis (no drug interaction, normal adherence). Beyond treating the carotid stenosis, what does evidence (including 2024 ESC/AHA guidance) advise against for breakthrough stroke on OAC?",
+        options: [
+          "Systematically evaluate adherence, underdosing, drug interactions, and competing non-AF etiologies (large-artery/lacunar/cancer); do NOT empirically add antiplatelet therapy to OAC (↑bleeding) or blindly switch DOACs without cause",
+          "Routinely add lifelong aspirin 81 mg + clopidogrel 75 mg on top of apixaban for every breakthrough stroke",
+          "Permanently discontinue all oral anticoagulation because breakthrough stroke proves anticoagulation futility",
+          "Switch empirically from apixaban 5 mg BID to half-dose rivaroxaban 10 mg daily to improve cerebral penetration"
+        ],
+        answer: 0,
+        rationale: "Up to 30%–40% of strokes in AF patients on OAC stem from competing non-AF causes (carotid/intracranial atherosclerosis, small-vessel disease, malignancy) or nonadherence/inappropriate dose reduction! Address competing causes and adherence; empirically adding antiplatelets to OAC increases major bleeding without lowering recurrent stroke (Class III), and blindly switching DOACs lacks proven benefit (LAAO + OAC is under trial in LAAOS-4/ELAPSE)."
+      },
+      {
+        domain: "Cryptogenic Stroke & Occult AF Monitoring (CRYSTAL-AF / EMBRACE)",
+        stem: "A 67-year-old woman has a cryptogenic embolic-appearing stroke; 48-hour inpatient telemetry and transthoracic echo are completely normal. Based on CRYSTAL-AF and EMBRACE, what cardiac rhythm strategy is Class IIa/I recommended?",
+        options: [
+          "Prolonged ambulatory cardiac rhythm monitoring (30-day external patch/monitor or implantable loop recorder [ILR]); CRYSTAL-AF detected AF in 12.4% at 12 mo and 30% at 36 mo with ILR vs 2%–3% standard care",
+          "Repeat a single 10-second 12-lead ECG at 6 months, which detects >90% of paroxysmal occult atrial fibrillation",
+          "Skip prolonged ECG monitoring and empirically start lifelong rivaroxaban 20 mg daily in all cryptogenic strokes",
+          "Implantable loop recorders failed to detect more AF than 24-hour Holter monitors in CRYSTAL-AF"
+        ],
+        answer: 0,
+        rationale: "Occult paroxysmal AF underlies a substantial fraction of cryptogenic strokes. EMBRACE (30-day external monitor: 16.1% vs 3.2% AF at 90d) and CRYSTAL-AF (ILR: 8.9% at 6 mo, 12.4% at 12 mo, 30.0% at 36 mo vs 1.4%–3.0% control) established prolonged outpatient rhythm monitoring as essential after cryptogenic/ESUS stroke."
+      },
+      {
+        domain: "Subclinical AF / AHRE Trials: NOAH-AFNET 6 & ARTESIA",
+        stem: "A 77-year-old man with a dual-chamber pacemaker (CHA₂DS₂-VASc 4, no surface ECG AF) has a 10-hour episode of asymptomatic device-detected atrial high-rate episodes (AHRE / subclinical AF). Synthesizing NOAH-AFNET 6 (edoxaban) and ARTESIA (apixaban, n=4012), what is the efficacy vs. bleeding trade-off?",
+        options: [
+          "Overall stroke rate is lower (~1%/yr) than clinical AF; in ARTESIA, apixaban significantly cut stroke/SE by 37% (0.78% vs 1.24%/yr, HR 0.63; 49% ↓disabling/fatal stroke) at the cost of higher major bleeding (1.71% vs 0.94%/yr) — individualized OAC in high CHA₂DS₂-VASc / low bleed risk",
+          "Subclinical device-detected AF carries a 12% annual stroke rate, mandating immediate OAC for any 30-second atrial run",
+          "NOAH-AFNET 6 proved edoxaban halved all-cause mortality with zero increase in major bleeding",
+          "Both NOAH-AFNET 6 and ARTESIA proved DOACs have zero effect on disabling ischemic stroke in subclinical AF"
+        ],
+        answer: 0,
+        rationale: "Subclinical device-detected AF (SCAF/AHRE) carries a lower annual stroke rate (~1%/yr) than clinical AF. NOAH-AFNET 6 (edoxaban vs placebo) stopped early for futility/bleeding, whereas the larger ARTESIA trial (n=4012, apixaban vs ASA) showed a 37% ↓stroke/SE (and 49% ↓disabling/fatal stroke) offset by ↑major bleeding (especially in CHA₂DS₂-VASc >4, stroke reduction clearly outweighed bleeding)."
+      },
+      {
+        domain: "ESUS Concept & Negative Anticoagulation Trials (ARCADIA)",
+        stem: "A 68-year-old man has an Embolic Stroke of Undetermined Source (ESUS: nonlacunar cortical infarct, <50% stenosis, no AF on 30-day monitor, normal echo), EXCEPT he has 'atrial cardiopathy' markers (NT-proBNP 420 pg/mL, enlarged left atrium 4.4 cm). Based on NAVIGATE ESUS, RE-SPECT ESUS, and ARCADIA (2024), what is recommended?",
+        options: [
+          "Antiplatelet therapy (NOT empirical anticoagulation): NAVIGATE ESUS (rivaroxaban), RE-SPECT ESUS (dabigatran), and ARCADIA (apixaban specifically in atrial cardiopathy: 4.4% vs 4.4%/yr, HR 1.00) ALL failed to beat aspirin",
+          "Empirical apixaban 5 mg BID is Class I superior to aspirin whenever atrial cardiopathy biomarkers are present in ESUS",
+          "Empirical rivaroxaban 15 mg daily reduced recurrent stroke by 35% in NAVIGATE ESUS without excess bleeding",
+          "ESUS patients do not require secondary antiplatelet therapy or prolonged cardiac rhythm monitoring"
+        ],
+        answer: 0,
+        rationale: "Three major RCTs tested empirical DOACs in ESUS: NAVIGATE ESUS (rivaroxaban 15 mg — neutral, ↑bleeding/ICH), RE-SPECT ESUS (dabigatran — neutral, ↑CRNMB), and ARCADIA (2024, apixaban vs ASA specifically targeting ESUS with atrial cardiopathy [PTFV1 >5000, NT-proBNP >250, or LA diameter ≥3 cm/m²] — completely neutral 4.4% vs 4.4%/yr, HR 1.00!). Thus, antiplatelets + AF surveillance remain standard for ESUS."
+      },
+      {
+        domain: "PFO-Associated Stroke: RoPE Score & PASCAL Criteria",
+        stem: "A 41-year-old healthy man (no HTN, DM, smoking, or prior stroke; normal prolonged ECG monitoring and MRA) suffers a superficial right parietal cortical embolic stroke. TEE reveals a patent foramen ovale (PFO) with an atrial septal aneurysm (ASA) and a large right-to-left bubble shunt (>30 microbubbles). What do CLOSE, REDUCE, RESPECT, and PASCAL recommend?",
+        options: [
+          "Percutaneous PFO closure + antiplatelet therapy is Class I/IIa recommended (age 18–60, nonlacunar embolic stroke, high-risk PFO [ASA or large shunt], high RoPE ≥7 / PASCAL 'Probable' → ~75%–80% RRR recurrent stroke; watch for ~4%–6% procedural AF)",
+          "PFO closure is Class III Harm in patients under age 60 because CLOSURE I was neutral in 2012",
+          "Lifelong warfarin (INR 2.5–3.5) is Class I superior to percutaneous PFO closure in young patients with ASA",
+          "Percutaneous PFO closure is Class I recommended for a 72-year-old diabetic with a 1-cm subcortical lacunar stroke"
+        ],
+        answer: 0,
+        rationale: "Four modern RCTs (CLOSE, REDUCE, RESPECT extended, DEFENSE-PFO) proved percutaneous PFO closure + antiplatelet significantly reduces recurrent stroke in carefully selected patients aged 18–60 with nonlacunar cryptogenic embolic stroke (no AF/atherosclerosis), particularly with high-risk PFO (atrial septal aneurysm or large shunt) and high RoPE score (PASCAL 'Probable' or 'Possible'). Procedural AF occurs in ~4%–6% (mostly transient). Never close PFO for lacunar strokes or in unselected elderly with vascular risk factors."
+      },
+      {
+        domain: "Left Atrial Appendage Occlusion (LAAO) Trials",
+        stem: "A 78-year-old man with persistent AF (CHA₂DS₂-VASc 5) suffered two spontaneous lobar intracerebral hemorrhages from cerebral amyloid angiopathy (absolute contraindication to long-term OAC). Synthesizing PROTECT AF, PREVAIL, PRAGUE-17, and LAAOS III, what is the role of percutaneous versus surgical LAAO?",
+        options: [
+          "Percutaneous LAAO (Watchman/Amulet) is Class IIa/IIb for AF patients with contraindications to long-term OAC (noninferior to DOAC in PRAGUE-17); concomitant surgical LAAO during cardiac surgery (LAAOS III) is Class I as an ADJUNCT to OAC",
+          "Percutaneous LAAO is Class I first-line over apixaban in all healthy AF patients without bleeding history",
+          "LAAOS III proved surgical LAA excision allows immediate permanent cessation of oral anticoagulation on postoperative day 1",
+          "Percutaneous LAAO eliminates all need for post-implant antithrombotic therapy during device endothelialization"
+        ],
+        answer: 0,
+        rationale: "Percutaneous LAAO (PROTECT AF, PREVAIL, PRAGUE-17) is indicated (Class IIa AHA/ACC, IIb ESC) for nonvalvular AF with elevated stroke risk and long-term OAC contraindication (requires short-term post-implant DAPT or OAC during endothelialization). Surgical LAAO during cardiac surgery (LAAOS III) cut ischemic stroke/SE by 33% (HR 0.67) as an ADJUNCT to continued OAC."
+      },
+      {
+        domain: "Heart Failure in Sinus Rhythm & LV Thrombus",
+        stem: "Compare anticoagulation recommendations in two patients in normal sinus rhythm (no AF): Patient A has chronic ischemic HFrEF (LVEF 25%) with NO LV thrombus; Patient B has a recent anterior STEMI with apical akinesis and a mobile mural LV thrombus on contrast CMR.",
+        options: [
+          "Patient A: NO routine OAC (WARCEF & COMMANDER HF showed no net benefit over antiplatelets with ↑bleeding); Patient B: therapeutic OAC (VKA or DOAC) for 3–6 months + repeat imaging to confirm thrombus resolution",
+          "Patient A: Class I lifelong warfarin (INR 2.0–3.0) for all HFrEF patients with LVEF <30% in sinus rhythm",
+          "Patient B: aspirin monotherapy alone is equivalent to anticoagulation for protruding mobile LV mural thrombus",
+          "COMMANDER HF proved rivaroxaban 2.5 mg BID reduced all-cause mortality by 30% in decompensated sinus-rhythm HFrEF"
+        ],
+        answer: 0,
+        rationale: "In WARCEF (warfarin vs ASA in sinus-rhythm HFrEF ≤35%), lower ischemic stroke was offset by doubled major bleeding with identical primary death/stroke/ICH. In COMMANDER HF (rivaroxaban 2.5 mg BID in sinus-rhythm ischemic HFrEF), the primary endpoint was neutral (though post-hoc stroke was lower). Conversely, documented LV mural thrombus mandates therapeutic OAC (VKA or DOAC, per 2022 AHA Scientific Statement) for ≥3–6 months with follow-up echo/CMR."
+      },
+      {
+        domain: "Prosthetic Heart Valves & Rheumatic Mitral Stenosis",
+        stem: "Which two valvular heart disease populations remain ABSOLUTE contraindications to DOACs (requiring vitamin K antagonist warfarin) for stroke prevention based on RE-ALIGN, PROACT Xa, and INVICTUS?",
+        options: [
+          "Mechanical heart valves (RE-ALIGN dabigatran & PROACT Xa apixaban halted for ↑thromboembolism) AND moderate-to-severe rheumatic mitral stenosis with AF (INVICTUS: VKA beat rivaroxaban for CV events and death)",
+          "Bioprosthetic aortic valves >3 months post-TAVR with AF AND mild degenerative mitral regurgitation",
+          "Isolated bicuspid aortic valve without stenosis AND mild calcific aortic sclerosis",
+          "Mechanical On-X aortic valves are FDA-approved for apixaban 5 mg BID based on PROACT Xa"
+        ],
+        answer: 0,
+        rationale: "DOACs are strictly contraindicated (Class III Harm) in mechanical heart valves (RE-ALIGN dabigatran; PROACT Xa apixaban in On-X aortic valves both stopped early for excess valve thrombosis/stroke!) and in rheumatic moderate-to-severe mitral stenosis with AF (INVICTUS: VKA achieved lower composite CV events/death than rivaroxaban). In contrast, DOACs ARE safe and preferred in bioprosthetic valves + AF (>3 mo post-op, RIVER trial)."
+      },
+      {
+        domain: "Infective Endocarditis & Stroke Management",
+        stem: "A 56-year-old man with Staphylococcus aureus mitral valve infective endocarditis (14-mm mobile vegetation) develops acute right hemiparesis (NIHSS 12) 90 minutes ago. Non-contrast CT shows no hemorrhage, and CTA shows left M1 occlusion. What is the critical rule regarding IV thrombolysis, anticoagulation, and valve surgery timing?",
+        options: [
+          "IV thrombolysis is CONTRAINDICATED (catastrophic ICH risk from mycotic aneurysms) and avoid routine anticoagulation; mechanical thrombectomy may be considered in select LVO; early valve surgery is safe in uncomplicated ischemic stroke (delay ≥4 wk if ICH)",
+          "Administer full-dose IV alteplase immediately followed by therapeutic unfractionated heparin infusion",
+          "Delay all cardiac valve surgery for 6 months even after a tiny asymptomatic ischemic stroke with severe acute heart failure",
+          "Antibiotic therapy does not reduce recurrent embolic stroke risk during the first 2 weeks of endocarditis"
+        ],
+        answer: 0,
+        rationale: "Stroke complicates 20%–40% of left-sided IE (highest risk in first 1–2 wk before effective antibiotics, S. aureus, mitral valve, vegetation >10 mm). IV thrombolysis is contraindicated (Class III Harm — >20% ICH from friable septic arteritis/mycotic aneurysms), and routine anticoagulation increases ICH. Select EVT can be considered for LVO. If valve surgery is indicated (HF, uncontrolled infection, >10 mm mobile veg), proceed promptly in uncomplicated ischemic stroke, but delay ≥4 weeks if hemorrhagic stroke/ICH occurred."
+      },
+      {
+        domain: "Cervical Artery Dissection (CADISS & TREAT-CAD)",
+        stem: "A 37-year-old woman develops sudden unilateral neck/head pain, partial Horner syndrome (ptosis, miosis), and right arm weakness 2 days after vigorous neck manipulation. CTA confirms a left internal carotid artery dissection ('flame-shaped' tapering) without intracranial extension. What did CADISS and TREAT-CAD show for antithrombotic selection?",
+        options: [
+          "Either antiplatelet therapy (aspirin/DAPT) OR anticoagulation (LMWH/VKA/DOAC) for 3–6 months is reasonable with low (~2%) and comparable recurrent stroke rates (avoid anticoagulation if intradural/subarachnoid extension); IVT/EVT remain safe acutely",
+          "Emergency carotid stenting is Class I mandatory for every uncomplicated cervical carotid dissection",
+          "TREAT-CAD proved aspirin monotherapy was statistically superior to vitamin K antagonists for preventing MRI lesions",
+          "IV thrombolysis is strictly contraindicated in extracranial cervical carotid artery dissection"
+        ],
+        answer: 0,
+        rationale: "Cervical artery dissection (carotid/vertebral; leading stroke cause in young adults <45 yr; linked to trauma, chiropractic manipulation, FMD, vEDS) presents with head/neck pain + Horner syndrome (sympathetic plexus around ICA) or cranial nerve palsies. CADISS showed identical ~2% stroke recurrence with antiplatelets vs anticoagulation (3–6 mo; TREAT-CAD did not prove ASA noninferior on composite MRI endpoint, so either is reasonable; avoid OAC if intracranial extension risks SAH). Acutely, IVT and EVT are safe!"
+      },
+      {
+        domain: "Carotid Web & Aortic Arch Atheroma",
+        stem: "A 46-year-old Black woman with no traditional vascular risk factors suffers two recurrent left MCA strokes. CTA shows a thin, shelf-like intraluminal fibromuscular filling defect along the posterior wall of the left carotid bulb with stasis of contrast distal to it ('carotid web'). Meanwhile, a 75-year-old man has a 6-mm mobile aortic arch atheroma (ARCH trial). How are these two non-traditional embolic sources managed?",
+        options: [
+          "Carotid web: high recurrent stroke risk (~20%–30%) on antiplatelets alone → consider CEA or CAS; Aortic arch atheroma (≥4 mm/mobile): high-intensity statin + antiplatelet (ARCH showed no clear benefit of warfarin over DAPT)",
+          "Carotid web is a benign anatomic variant with 0% recurrent stroke risk requiring zero therapy",
+          "Aortic arch atheroma ≥4 mm requires emergency surgical resection of the aortic arch in all stroke patients",
+          "Carotid web always produces >90% NASCET luminal stenosis on duplex ultrasound peak systolic velocity"
+        ],
+        answer: 0,
+        rationale: "A carotid web (intimal variant of FMD forming a shelf along the posterior carotid bulb) creates blood stasis and thrombus despite minimal (<50%) luminal stenosis—carrying high (~20–30%) recurrent stroke risk on aspirin alone, so carotid stenting or endarterectomy is frequently pursued. Complex aortic arch atheroma (≥4 mm, ulcerated, mobile) is treated with high-intensity statins + antiplatelets (ARCH trial was underpowered/inconclusive for warfarin vs ASA+clopidogrel)."
+      },
+      {
+        domain: "Cerebral Venous Sinus Thrombosis (CVST)",
+        stem: "A 29-year-old woman taking combined oral contraceptives presents with progressive severe headache, papilledema, focal motor seizure, and right leg weakness. MR venography confirms superior sagittal sinus thrombosis, and MRI shows a left parasagittal venous infarct WITH focal parenchymal hemorrhagic transformation. What is the Class I primary treatment?",
+        options: [
+          "Immediate therapeutic anticoagulation (LMWH preferred over UFH → transition to DOAC [dabigatran/rivaroxaban, RESPECT-CVT] or VKA for 3–12 months) EVEN IN THE PRESENCE of venous hemorrhagic transformation",
+          "Withhold all anticoagulation permanently because focal parenchymal hemorrhage is an absolute contraindication",
+          "Administer aspirin 81 mg daily alone and continue estrogen oral contraceptives until headache resolves",
+          "Perform immediate open craniotomy and surgical venous sinus resection as first-line treatment"
+        ],
+        answer: 0,
+        rationale: "Classic board rule: parenchymal hemorrhagic transformation in CVST is caused by venous hypertension/congestion and is NOT a contraindication to anticoagulation! Therapeutic LMWH (or UFH) followed by OAC (VKA or DOAC—dabigatran in RE-SPECT CVT / rivaroxaban in EINSTEIN-Jr/SECRET) for 3–12 months (or indefinite if severe thrombophilia/unprovoked) is Class I. Stop estrogen OCPs."
+      },
+      {
+        domain: "Cerebral Amyloid Angiopathy (CAA) & Post-ICH OAC",
+        stem: "A 79-year-old man with AF (CHA₂DS₂-VASc 5) recovers from a spontaneous lobar right occipital intracerebral hemorrhage. Gradient-echo/SWI brain MRI reveals 12 strictly lobar cortical cerebral microbleeds and cortical superficial siderosis (probable Cerebral Amyloid Angiopathy per Boston 2.0 criteria). What is his recurrent ICH risk and optimal stroke prevention strategy?",
+        options: [
+          "Probable CAA carries very high recurrent lobar ICH risk (~7%–10%/yr, amplified by OAC); generally AVOID restarting OAC and strongly consider percutaneous LAAO (vs deep hypertensive ICH where restarting DOAC after ~4–8 wk may be reasonable)",
+          "Strictly lobar microbleeds and cortical superficial siderosis confirm benign hypertensive microangiopathy safe for full-dose warfarin",
+          "Restarting warfarin with INR 2.5–3.5 eliminates recurrent lobar hemorrhage in cerebral amyloid angiopathy",
+          "Prasugrel plus aspirin is safer than percutaneous LAAO in patients with probable cerebral amyloid angiopathy"
+        ],
+        answer: 0,
+        rationale: "Location dictates post-ICH anticoagulation risk: strictly lobar ICH + lobar microbleeds + cortical superficial siderosis = probable Cerebral Amyloid Angiopathy (CAA, Boston 2.0 criteria), carrying ~7–10%/yr recurrent ICH risk → avoid OAC and favor percutaneous LAAO. Conversely, in deep basal ganglia/thalamic hypertensive ICH (with strict BP control), restarting a DOAC after ~4–8 weeks can be considered (pending ENRICH-AF/ASPIRE; PRESTIGE-AF/SoSTART highlight ongoing balance)."
+      },
+      {
+        domain: "Malignant MCA Infarction & Hemicraniectomy",
+        stem: "Thirty hours after a massive right MCA infarction (NIHSS 22, >50% MCA territory hypodensity), a 54-year-old man develops progressive somnolence, ipsilateral pupillary dilation, and 8-mm midline shift on CT due to cytotoxic cerebral edema. Based on DECIMAL, DESTINY, HAMLET, and DESTINY II, what intervention is lifesaving?",
+        options: [
+          "Urgent decompressive hemicraniectomy with duraplasty within 48 hours (cuts mortality from ~78% to ~22% and improves functional survival in age ≤60; DESTINY II showed survival benefit in >60 yr with more severe residual disability)",
+          "Routine high-dose IV dexamethasone 10 mg q6h to rapidly reverse cytotoxic ischemic brain edema",
+          "Aggressive hypotonic fluid infusion (0.45% saline) to expand cerebral perfusion volume",
+          "Prophylactic barbiturate coma and therapeutic hypothermia alone without neurosurgical decompression"
+        ],
+        answer: 0,
+        rationale: "Cytotoxic cerebral edema peaks at days 2–5 after large MCA stroke ('malignant MCA syndrome', ~80% mortality medically). Corticosteroids (dexamethasone) do NOT treat cytotoxic ischemic edema (Class III Harm)! Osmotherapy (hypertonic saline/mannitol) bridges to urgent decompressive hemicraniectomy within 48 hours (DECIMAL/DESTINY/HAMLET pooled analysis: survival 78% vs 29%, NNT 2 for survival; DESTINY II showed survival gain in >60 yr, though most survivors had mRS 4–5—require shared decision-making)."
+      },
+      {
+        domain: "Cerebellar Infarction & Brainstem Compression",
+        stem: "Forty-eight hours after an acute large right posterior inferior cerebellar artery (PICA) infarction, a 64-year-old man develops worsening dysarthria, new sixth-nerve palsy, declining consciousness, and CT showing fourth ventricular compression with acute obstructive hydrocephalus. What is the Class I surgical treatment?",
+        options: [
+          "Emergent suboccipital decompressive craniectomy (with dural expansion ± ventriculostomy for hydrocephalus), which yields high rates of good functional recovery unlike supratentorial malignant MCA stroke",
+          "Isolated external ventricular drain (EVD) alone without suboccipital decompression (risks upward transtentorial herniation)",
+          "Administer IV alteplase 48 hours post-onset to recanalize the posterior inferior cerebellar artery",
+          "Palliative withdrawal of care immediately because large cerebellar infarcts always leave patients permanently vegetative"
+        ],
+        answer: 0,
+        rationale: "Swelling in the tight posterior fossa compresses the brainstem and 4th ventricle (obstructive hydrocephalus). Suboccipital decompressive craniectomy (Class I) is lifesaving and—because the cerebellum itself is not eloquent for consciousness/hemiparesis—survivors frequently achieve excellent functional recovery! Caution: EVD alone without decompression can trigger fatal upward herniation."
+      },
+      {
+        domain: "Neurogenic Cardiac Injury & Insular Cortex",
+        stem: "A 69-year-old woman with no history of coronary disease presents with an acute right insular cortex ischemic stroke. Admission ECG shows giant deeply inverted 'cerebral T waves' with QTc 560 ms, hs-cTnI rises to 480 ng/L, and TTE shows apical ballooning (LVEF 35%). What is the pathophysiologic mechanism ('stroke-heart syndrome')?",
+        options: [
+          "Insular cortex injury disrupts central autonomic regulation, triggering a massive catecholamine surge → neurogenic stunned myocardium / Takotsubo cardiomyopathy, QTc prolongation, and malignant arrhythmias",
+          "Direct embolization of necrotic cerebral myelin into the left anterior descending coronary artery",
+          "Massive vagal parasympathetic overactivity causing permanent coronary vasodilation and hypercontractility",
+          "Troponin elevation in acute stroke is strictly a laboratory artifact with zero prognostic impact on mortality"
+        ],
+        answer: 0,
+        rationale: "Stroke-heart syndrome (especially with right insular cortex injury, the primary autonomic control center) triggers intense sympathetic/catecholamine surges → neurogenic stunned myocardium/Takotsubo, diffuse deep 'cerebral T-wave inversions' with marked QT prolongation, arrhythmias (AF/VT), and elevated hs-cTn (associated with higher mortality; carefully distinguish from Type 1 AMI)."
+      },
+      {
+        domain: "Inpatient Stroke Unit Care, Dysphagia & DVT Prophylaxis",
+        stem: "Which evidence-based bundle of acute inpatient stroke unit measures reduces post-stroke mortality and hospital complications (CLOTS 3 trial, AHA/ASA Guidelines)?",
+        options: [
+          "Dedicated stroke unit care (cuts death/dependency ~20%), formal dysphagia swallow screen BEFORE any oral food/meds, intermittent pneumatic compression (IPC, CLOTS 3) ± prophylactic LMWH/UFH (avoid elastic compression stockings—CLOTS 1/2), and normoglycemia 140–180 mg/dL",
+          "Graduated thigh-high elastic compression stockings alone (CLOTS 1 proved 50% DVT reduction without skin breakdown)",
+          "Routine prophylactic broad-spectrum antibiotics and routine indwelling Foley catheters for all ischemic stroke admissions",
+          "Intensive IV insulin targeting glucose 80–110 mg/dL (SHINE trial proved major functional recovery benefit)"
+        ],
+        answer: 0,
+        rationale: "Key Class I inpatient stroke unit measures: (1) formal dysphagia screening before ANY oral intake/pills (cuts aspiration pneumonia), (2) intermittent pneumatic compression (IPC — CLOTS 3 cut DVT and improved survival) + prophylactic UFH/LMWH when safe (AVOID graduated compression stockings — CLOTS 1 showed NO DVT benefit and 4× skin ulcers!), (3) glucose 140–180 mg/dL (SHINE showed intensive 80–130 mg/dL had no benefit and ↑severe hypoglycemia), (4) avoid very-early (<24h) intensive high-dose mobilization (AVERT showed worse 3-mo mRS), and (5) screen for post-stroke depression (~30% prevalence; treat confirmed depression with SSRIs/CBT, but avoid routine prophylactic fluoxetine in non-depressed patients per FOCUS/AFFINITY due to ↑fractures/hyponatremia)."
+      },
+      {
+        domain: "Vascular Territory Localization: Lacunar Syndromes",
+        stem: "Match the four classic Fisher small-vessel lacunar stroke syndromes (typically subcortical <15 mm from lipohyalinosis/microatheroma of penetrating arteries, WITHOUT cortical signs like aphasia, neglect, or hemianopia) to their exact anatomic sites:",
+        options: [
+          "Pure motor hemiparesis = posterior limb internal capsule/basis pontis; Pure sensory = VPL/VPM thalamus; Ataxic hemiparesis = pons/internal capsule; Dysarthria–clumsy hand = basis pontis/genu of internal capsule",
+          "Pure motor hemiparesis = occipital visual cortex; Pure sensory = Wernicke temporal cortex; Ataxic hemiparesis = frontal eye fields",
+          "All lacunar syndromes characteristically present with global aphasia, dense hemineglect, and homonymous hemianopia",
+          "Lacunar infarcts are caused predominantly by left atrial appendage macroemboli rather than chronic hypertension"
+        ],
+        answer: 0,
+        rationale: "Classic lacunar syndromes lack cortical signs (no aphasia, apraxia, agnosia, visual field cuts, or gaze deviation): Pure motor hemiparesis (most common: posterior limb internal capsule or basis pontis), Pure sensory stroke (VPL/VPM thalamus), Sensorimotor stroke (thalamocapsular), Ataxic hemiparesis (pons/internal capsule), and Dysarthria–clumsy hand (basis pontis/internal capsule genu)."
+      },
+      {
+        domain: "Posterior Circulation: Wallenberg (Lateral Medullary) Syndrome",
+        stem: "A 61-year-old man develops sudden vertigo, nausea, dysphagia, hoarseness, left-sided Horner syndrome, left facial pain/temperature loss, and RIGHT body pain/temperature loss, with normal limb motor strength. Which artery is occluded and what syndrome is this?",
+        options: [
+          "Wallenberg (lateral medullary) syndrome caused by occlusion of the ipsilateral vertebral artery (most common) or PICA; motor corticospinal tract is spared medially",
+          "Weber syndrome caused by occlusion of the proximal anterior cerebral artery; causes contralateral leg paralysis",
+          "Locked-in syndrome caused by bilateral medullary pyramid infarction sparing the pons",
+          "Gerstmann syndrome caused by occlusion of the left angular gyrus branch of the middle cerebral artery"
+        ],
+        answer: 0,
+        rationale: "Lateral medullary (Wallenberg) syndrome—usually from vertebral artery (more often than isolated PICA) occlusion—produces classic 'crossed' sensory loss (ipsilateral face [spinal trigeminal nucleus] + contralateral trunk/limbs [spinothalamic tract]), ipsilateral Horner syndrome, ipsilateral ataxia (inferior cerebellar peduncle), vertigo/nystagmus (vestibular nuclei), and dysphagia/hoarseness (nucleus ambiguus), while sparing the medial medullary motor pyramids."
+      },
+      {
+        domain: "Watershed (Borderzone) Infarctions",
+        stem: "A 73-year-old man with a 90% right internal carotid artery stenosis undergoes major abdominal surgery complicated by 25 minutes of intraoperative hypotension (BP 68/40 mmHg). Postoperatively, he has proximal right-arm/left-shoulder ('man-in-a-barrel') weakness, and MRI shows a chain of 'string-of-pearls' infarcts in the right centrum semiovale between the ACA and MCA territories. What mechanism occurred?",
+        options: [
+          "Hemodynamic watershed (internal/cortical borderzone) infarction triggered by systemic hypotension across a flow-limiting proximal carotid stenosis (often worsened by impaired embolic washout)",
+          "Small-vessel lipohyalinotic lacunar infarction of the basis pontis",
+          "Venous hemorrhagic infarction from superior sagittal sinus thrombosis",
+          "Primary hypertensive basal ganglia intracerebral hemorrhage"
+        ],
+        answer: 0,
+        rationale: "Borderzone (watershed) infarcts occur at the distal junctions between major arterial territories (cortical ACA–MCA / MCA–PCA, or internal borderzone 'string-of-pearls' in centrum semiovale) due to systemic hypotension/low flow across severe proximal ICA stenosis, often synergistic with impaired clearance ('washout') of microemboli."
+      },
+      {
+        domain: "Sickle Cell Disease & Moyamoya Stroke Prevention",
+        stem: "Which pairing of specialized non-atherosclerotic stroke prevention strategies—(1) pediatric sickle cell disease (STOP trial) and (2) Moyamoya disease ('puff of smoke' basal collaterals)—is completely accurate?",
+        options: [
+          "(1) Annual transcranial Doppler (TCD) screening in children age 2–16: chronic exchange transfusion if TAMMV ≥200 cm/s cuts first stroke by 92% (STOP); (2) Moyamoya: surgical revascularization (direct STA-MCA bypass or indirect EDAS) + antiplatelets",
+          "(1) STOP trial proved prophylactic aspirin alone eliminates stroke in sickle cell disease without TCD screening; (2) Moyamoya is cured by intracranial stenting",
+          "(1) TCD velocity <100 cm/s mandates immediate splenectomy; (2) Moyamoya affects exclusively the posterior basilar artery in octogenarians",
+          "(2) Systemic warfarin is Class I first-line in Moyamoya disease to prevent hemorrhagic rupture of fragile basal collaterals"
+        ],
+        answer: 0,
+        rationale: "In pediatric sickle cell disease (STOP trial), annual TCD screening detects elevated ICA/MCA time-averaged mean max velocity ≥200 cm/s, where chronic blood transfusions (HbS <30%) cut first stroke by 92% (TWiTCH allows hydroxyurea transition in selected patients without severe vasculopathy). Moyamoya disease (progressive distal ICA/proximal ACA-MCA stenosis + fragile 'puff of smoke' lenticulostriate collaterals) is treated with surgical bypass (STA-MCA/EDAS) + antiplatelets (avoid anticoagulation due to hemorrhage risk)."
+      },
+      {
+        domain: "Cancer-Associated Stroke & Hypercoagulability",
+        stem: "A 66-year-old man with metastatic lung adenocarcinoma develops acute multifocal bihemispheric ischemic strokes ('three-territory sign' on DWI-MRI), markedly elevated D-dimer (8400 ng/mL), and small nonbacterial thrombotic (marantic) vegetations on the mitral valve. Which mechanism and treatment considerations apply?",
+        options: [
+          "Cancer-associated hypercoagulability / nonbacterial thrombotic endocarditis (NBTE); treat underlying malignancy + therapeutic anticoagulation (LMWH traditionally preferred in NBTE/active cancer, or DOAC where appropriate—avoid warfarin in NBTE)",
+          "Benign coincidental lacunar strokes unrelated to cancer; treat with aspirin 81 mg monotherapy alone",
+          "Infective endocarditis requiring 6 weeks of vancomycin and gentamicin despite negative blood cultures and absent fever",
+          "Single-vessel left carotid atherosclerotic stenosis; treat immediately with emergent carotid endarterectomy"
+        ],
+        answer: 0,
+        rationale: "Active malignancy (especially mucin-producing adenocarcinomas of lung, pancreas, GI) causes Trousseau hypercoagulability and nonbacterial thrombotic endocarditis (NBTE/marantic), classically producing multifocal infarcts across all 3 vascular territories ('three-territory sign') with very high D-dimer. Treat the underlying cancer plus therapeutic anticoagulation (LMWH/UFH preferred in NBTE; warfarin is less effective in NBTE)."
+      },
+      {
+        domain: "Antiphospholipid Syndrome (APS) & Stroke",
+        stem: "A 38-year-old woman with systemic lupus erythematosus, prior deep vein thrombosis, and persistently positive triple-positive antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-β2-glycoprotein I) suffers an acute ischemic stroke. What is the Class I secondary prevention regimen?",
+        options: [
+          "Vitamin K antagonist (warfarin targeting INR 2.0–3.0); DOACs are CONTRAINDICATED (Class III Harm) in triple-positive APS due to markedly higher recurrent arterial/stroke events (TRAPS / ASTRO-APS)",
+          "Full-dose rivaroxaban 20 mg daily (TRAPS proved superior stroke prevention over warfarin in triple-positive APS)",
+          "Low-dose aspirin 81 mg daily alone is equivalent to warfarin in triple-positive APS with prior VTE and stroke",
+          "High-intensity warfarin targeting INR 3.5–4.5 is Class I mandatory over INR 2.0–3.0 in all APS patients"
+        ],
+        answer: 0,
+        rationale: "In patients with definite APS meeting Sapporo/ACR criteria (especially triple-positive APS) and arterial thrombosis/stroke, warfarin (INR 2.0–3.0; moderate intensity = high intensity with less bleeding) is Class I recommended, whereas DOACs (rivaroxaban in TRAPS, apixaban in ASTRO-APS) caused significantly higher recurrent arterial/stroke events and are contraindicated."
+      },
+      {
+        domain: "Primary Stroke Prevention: Lifestyle, Diet & COMPASS",
+        stem: "Which evidence-based primary stroke prevention findings from the PREDIMED diet trial, salt-substitution SSaSS trial, and COMPASS vascular trial are high-yield for cardiovascular board exams?",
+        options: [
+          "Mediterranean diet + extra-virgin olive oil/nuts (PREDIMED cut stroke ~39%–46%), potassium salt substitute (SSaSS cut stroke 14% in rural China), and rivaroxaban 2.5 mg BID + ASA (COMPASS cut ischemic stroke 49% in stable CAD/PAD)",
+          "Low-fat diet alone proved superior to Mediterranean diet in PREDIMED for primary stroke prevention",
+          "Routine aspirin 100 mg daily is Class I recommended for primary stroke prevention in all healthy adults aged >70 years (ASPREE)",
+          "Combined estrogen-progestin postmenopausal hormone therapy reduces primary ischemic stroke by 30% (WHI)"
+        ],
+        answer: 0,
+        rationale: "Primary stroke prevention milestones: BP control (#1 modifiable factor), Mediterranean diet with EVOO/nuts (PREDIMED ↓stroke ~40%), K⁺-enriched salt substitute (SSaSS ↓stroke 14%), smoking cessation, exercise, statins in elevated ASCVD risk, and COMPASS (rivaroxaban 2.5 mg BID + ASA cut ischemic stroke 49% in stable CAD/PAD). Conversely, routine primary-prevention ASA in healthy elderly >70 (ASPREE) ↑bleeding without net benefit, and oral estrogen HRT (WHI) INCREASES ischemic stroke."
+      },
+      {
+        domain: "Antiinflammatory Therapy in Stroke: CONVINCE Trial",
+        stem: "Following the success of low-dose colchicine (0.5 mg daily) in coronary trials (COLCOT, LoDoCo2), the randomized CONVINCE trial (2024, n=3154) evaluated colchicine 0.5 mg daily plus usual care versus usual care alone in non-cardioembolic ischemic stroke/TIA. What did CONVINCE show?",
+        options: [
+          "Neutral primary intention-to-treat outcome (recurrent stroke/MI/arrest/CV death: 9.8% vs 11.7%, HR 0.84, P=.12; attenuated by COVID disruptions), with lower hsCRP and on-treatment benefit—pending further confirmation",
+          "Stopped early for a 45% reduction in all-cause mortality, making colchicine Class I mandatory for all strokes",
+          "Colchicine doubled recurrent intracerebral hemorrhage and fatal pneumonia in CONVINCE",
+          "Colchicine completely replaced antiplatelet therapy as standalone secondary stroke prevention"
+        ],
+        answer: 0,
+        rationale: "In CONVINCE (n=3154, non-cardioembolic stroke/high-risk TIA), colchicine 0.5 mg/d did not achieve statistical significance on the ITT primary MACE endpoint (9.8% vs 11.7%, HR 0.84, 95% CI 0.68–1.05, P=.12; though pre-specified on-treatment and hsCRP reductions were favorable, and meta-analyses with CAD trials remain encouraging). Similarly, CHANCE-3 (short 90-day colchicine post-stroke) was neutral."
+      },
+      {
+        domain: "Silent Brain Infarcts, White Matter Disease & Vascular Dementia",
+        stem: "A 72-year-old man with hypertension and atrial fibrillation undergoes brain MRI for headaches, revealing two incidental chronic 7-mm silent subcortical infarcts and moderate confluent periventricular white matter hyperintensities (leukoaraiosis), with no history of overt stroke. What is the clinical significance?",
+        options: [
+          "Silent brain infarcts (5× more common than overt stroke!) and white matter hyperintensities independently predict 2–3× higher future symptomatic stroke, cognitive decline, and vascular dementia—warranting aggressive BP (<130/80) and vascular risk control",
+          "Silent brain infarcts are benign age-related imaging artifacts with zero prognostic relevance for future stroke or dementia",
+          "Presence of chronic silent subcortical infarcts is an absolute indication for immediate mechanical thrombectomy",
+          "Intensive blood pressure control (<130/80 or <120 mmHg) accelerates white matter hyperintensity progression and dementia"
+        ],
+        answer: 0,
+        rationale: "Covert (silent) brain infarcts occur ~5× more frequently than clinical strokes (~20% of healthy older adults) and—along with cerebral small-vessel white matter hyperintensities—double to triple the risk of subsequent clinical stroke, vascular cognitive impairment, and dementia. Intensive BP lowering (SPRINT-MIND) significantly slows white matter lesion progression and reduces mild cognitive impairment/dementia."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 42.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['reperfusion', 'secondary', 'cardioembolic'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch42_ischemic_stroke_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

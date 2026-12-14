@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 33: Coronary Blood Flow &amp; Ischemia (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 33</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Coronary Blood Flow &amp; Myocardial Ischemia</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 33: Coronary Blood Flow and Myocardial Ischemia (Duncker &amp; Canty)</div>
+            <div class="text-xs theme-muted mt-0.5">Autoregulation, Microcirculation, FFR/iFR/CFR, Collaterals, Stunning &amp; Hibernation</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('physiology')" id="algoBtn-physiology" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">CFR vs. FFR/iFR</button>
+        <button onclick="switchAlgoSub('resistance')" id="algoBtn-resistance" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">R1–R3 &amp; Vasomotor</button>
+        <button onclick="switchAlgoSub('viability')" id="algoBtn-viability" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Stunning vs. Hibernation</button>
+      </div>
+
+      <div id="algo-physiology" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Four Quadrants of FFR vs. CFR (eFig. 33.9C &amp; Fig. 33.13)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Quadrant</th>
+                <th class="py-2 pr-3">FFR (≤0.80)</th>
+                <th class="py-2 pr-3">CFR (&lt;2.0)</th>
+                <th class="py-2">Physiologic Interpretation</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Concordant Normal</td><td class="py-2 pr-3">&gt;0.80</td><td class="py-2 pr-3">≥2.0</td><td class="py-2">Normal epicardial vessel and intact coronary microcirculation.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Concordant Abnormal</td><td class="py-2 pr-3">≤0.80</td><td class="py-2 pr-3">&lt;2.0</td><td class="py-2">Flow-limiting epicardial stenosis (target for revascularization).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Discordant (High Flow)</td><td class="py-2 pr-3">≤0.80</td><td class="py-2 pr-3">≥2.0</td><td class="py-2">Focal epicardial stenosis that is non-flow-limiting (intact microcirculation).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Discordant (CMD)</td><td class="py-2 pr-3">&gt;0.80</td><td class="py-2 pr-3">&lt;2.0</td><td class="py-2">Coronary microvascular dysfunction (CMD) or diffuse epicardial CAD.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-resistance" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Longitudinal Coronary Vascular Control (Figs. 33.5 &amp; 33.9)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Conduit Arteries (&gt;400 µm, R1):</strong> Negligible resistance (&lt;5% ΔP) until &gt;50% diameter stenosis; shear-stress regulated; &gt;90% stenosis exhausts subendocardial reserve at rest.</li>
+          <li><strong class="theme-text">Small Arteries (100–400 µm, R2):</strong> Flow-sensitive (shear stress / NO) and myogenic control; critical for transmural penetrating arteries.</li>
+          <li><strong class="theme-text">Arterioles (&lt;100 µm, R2):</strong> Primary site of autoregulation and metabolic vasodilation (adenosine, KATP channels, pH, PO2).</li>
+          <li><strong class="theme-text">Extravascular Compression (R3):</strong> Highest in subendocardium (tissue pressure = LV systolic pressure); diastolic LVEDP &gt;20 mmHg raises zero-flow backpressure (Pf=0).</li>
+        </ul>
+      </div>
+
+      <div id="algo-viability" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Viable Dysfunctional Myocardium Spectrum (Table 33.2)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">State</th>
+                <th class="py-2 pr-3">Resting Flow</th>
+                <th class="py-2 pr-3">Contractile Reserve</th>
+                <th class="py-2">Recovery After Reperfusion</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Postischemic Stunning</td><td class="py-2 pr-3">Normal</td><td class="py-2 pr-3">Present</td><td class="py-2">Normalizes (&lt;24 hr)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Short-Term Hibernation</td><td class="py-2 pr-3">Normal (post-reperf)</td><td class="py-2 pr-3">Present</td><td class="py-2">Normalizes (&lt;7 days)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Chronic Stunning</td><td class="py-2 pr-3">Normal</td><td class="py-2 pr-3">Present</td><td class="py-2">Improves (days to weeks)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Chronic Hibernation</td><td class="py-2 pr-3">Reduced</td><td class="py-2 pr-3">Variable</td><td class="py-2">Improves (up to 12 months)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 33 Key Physiology &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Subendocardial Vulnerability</span>
+          <p class="theme-subtext">Subendocardial autoregulation fails at mean coronary pressure <strong>40 mmHg</strong> (vs 25 mmHg in subepicardium) because subendocardial flow is strictly diastolic, has higher MVO2, and suffers maximal systolic compression.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • LVH vs. CMVD Effect on FFR</span>
+          <p class="theme-subtext">In <strong>CMVD</strong>, impaired maximal hyperemia reduces flow across a stenosis, producing a smaller ΔP and a <strong>falsely higher FFR</strong> (underestimating epicardial stenosis). In <strong>LVH</strong>, resting mL/min rises while maximal mL/min is fixed, lowering CFR.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Nitroglycerin Paradox</span>
+          <p class="theme-subtext">Nitroglycerin does <strong>NOT increase total coronary blood flow</strong> in the normal heart (autoregulatory escape restores arteriolar resistance), but relieves ischemia by dilating epicardial stenoses, dilating collaterals, and lowering LVEDP.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Chronic Hibernation Mechanism</span>
+          <p class="theme-subtext">Chronically hibernating myocardium evolves from <strong>chronic repetitive stunning</strong>; the reduced resting flow is a <em>consequence</em> rather than the primary cause of contractile downregulation, accompanied by ~30% apoptotic myocyte loss and sympathetic denervation (SCD risk).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 33 (Coronary Blood Flow & Myocardial Ischemia)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Phasic Coronary Flow",
+        stem: "During a cardiac catheterization physiology study with simultaneous coronary arterial Doppler and coronary sinus flow probes, arterial inflow reaches its nadir during systole while coronary venous outflow simultaneously peaks. Which mechanism best explains this out-of-phase relationship?",
+        options: [
+          "Systolic intramyocardial compression discharges capacitive microvessels into veins while impeding arterial inflow",
+          "Diastolic ventricular relaxation actively sucks blood backward from coronary venules into epicardial arteries",
+          "Systolic aortic valve opening mechanically occludes the left main ostium while dilating the coronary sinus",
+          "Right atrial contraction during ventricular systole lowers coronary sinus pressure below zero millimeters mercury"
+        ],
+        answer: 0,
+        rationale: "In the intramyocardial pump model (Figs. 33.1 and 33.6), systolic contraction compresses compliant intramyocardial arterioles, capillaries, and venules—producing a capacitive discharge that accelerates venous outflow while creating concealed arterial backflow that impedes systolic arterial inflow."
+      },
+      {
+        domain: "Myocardial Oxygen Delivery",
+        stem: "A 62-year-old man with severe iron-deficiency anemia (Hb 7.2 g/dL, PaO₂ 95 mmHg) develops exertional angina with normal epicardial coronaries, whereas a patient with mild COPD (Hb 15 g/dL, PaO₂ 62 mmHg) does not. Why does anemia provoke ischemia more readily than mild hypoxemia?",
+        options: [
+          "Myocardial O₂ extraction is near-maximal at rest (70%–80%), and anemia cuts CaO₂ linearly unlike PaO₂ >50 mmHg",
+          "Resting myocardial O₂ extraction is only 25%, so anemia selectively blocks hemoglobin unloading in capillaries",
+          "Coronary venous PvO₂ can fall from 45 mmHg to 5 mmHg in hypoxemia but remains fixed at 35 mmHg in anemia",
+          "Plasma dissolved oxygen supplies 60% of myocardial demand, which falls precipitously only in severe anemia"
+        ],
+        answer: 0,
+        rationale: "Resting myocardial O₂ extraction is already 70%–80% (PvO₂ ~25 mmHg, falling only to ~15 mmHg), so ↑MVO₂ must be met by ↑coronary flow. Anemia linearly reduces CaO₂, whereas the nonlinear oxyhemoglobin curve maintains saturation until PaO₂ drops below 50 mmHg."
+      },
+      {
+        domain: "Determinants of MVO2",
+        stem: "A 68-year-old man undergoes coronary bypass surgery using cardioplegic diastolic arrest. Approximately what proportion of resting myocardial oxygen consumption (MVO₂) represents basal cellular membrane maintenance versus electrical activation?",
+        options: [
+          "Basal membrane requirements are ~15% of resting MVO₂, and electrical activation cost is trivial",
+          "Basal membrane requirements are ~55% of resting MVO₂, and electrical activation consumes ~20%",
+          "Basal membrane requirements are ~40% of resting MVO₂, and electrical activation consumes ~15%",
+          "Basal membrane requirements are ~5% of resting MVO₂, and electrical activation consumes ~35%"
+        ],
+        answer: 0,
+        rationale: "The three major determinants of MVO₂ are HR, systolic wall stress (SBP), and LV contractility (doubling any one requires ~50% ↑coronary flow). Basal metabolic requirements for membrane function are low (~15% of resting MVO₂), and electrical activation cost is trivial."
+      },
+      {
+        domain: "Coronary Autoregulation",
+        stem: "A 55-year-old patient with normal coronary arteries and resting heart rate of 62 bpm experiences gradual hypotension during sedation. At what mean coronary perfusion pressure does subendocardial versus subepicardial autoregulation become exhausted in the basal state (Fig. 33.4)?",
+        options: [
+          "Subendocardium fails below ~40 mmHg whereas subepicardium maintains flow down to ~25 mmHg",
+          "Subendocardium fails below ~70 mmHg whereas subepicardium maintains flow down to ~50 mmHg",
+          "Subepicardium fails below ~45 mmHg whereas subendocardium maintains flow down to ~20 mmHg",
+          "Both subendocardium and subepicardium fail simultaneously at a mean pressure of ~60 mmHg"
+        ],
+        answer: 0,
+        rationale: "In the basal state, coronary flow is autoregulated down to ~40 mmHg mean pressure (30 mmHg diastolic) in the subendocardium, whereas subepicardial flow (which occurs throughout the cardiac cycle with lower MVO₂) is maintained down to ~25 mmHg."
+      },
+      {
+        domain: "Stress & Lower Autoregulatory Limit",
+        stem: "A 71-year-old woman with decompensated HFrEF (LVEDP 28 mmHg) and rapid atrial fibrillation (HR 145 bpm) develops diffuse ST depressions and elevated troponin despite angiographically normal coronary arteries. How do tachycardia and elevated preload alter the autoregulatory curve (Fig. 33.3)?",
+        options: [
+          "They lower maximal vasodilated flow, raise resting flow, and shift the lower autoregulatory limit upward",
+          "They increase maximal vasodilated flow, lower resting flow, and shift the lower autoregulatory limit downward",
+          "They eliminate epicardial conduit resistance while doubling subendocardial diastolic perfusion duration",
+          "They lower zero-flow backpressure below right atrial pressure and expand coronary flow reserve"
+        ],
+        answer: 0,
+        rationale: "Tachycardia shortens diastolic perfusion time and raises MVO₂ (increasing resting flow), while elevated preload (>20 mmHg) raises extravascular compressive resistance and Pf=0—reducing maximal flow, shrinking CFR, and shifting the lower autoregulatory limit upward (e.g., from 40 to ~65 mmHg)."
+      },
+      {
+        domain: "Zero-Flow Pressure (Pf=0)",
+        stem: "In a patient with acute decompensated heart failure and an LVEDP of 26 mmHg, what is the effective backpressure (zero-flow pressure, Pf=0) opposing diastolic subendocardial coronary perfusion?",
+        options: [
+          "Approximately equal to LV diastolic filling pressure (~26 mmHg), well above right atrial pressure",
+          "Strictly equal to mean right atrial pressure (~6 mmHg) regardless of left ventricular preload",
+          "Fixed at 10 mmHg across all loading states once maximal pharmacologic vasodilation is achieved",
+          "Equal to mean pulmonary artery systolic pressure minus left atrial v-wave peak pressure"
+        ],
+        answer: 0,
+        rationale: "Even in the normal maximally vasodilated heart, Pf=0 (~10 mmHg) exceeds right atrial pressure. When LV preload rises above 20 mmHg, Pf=0 increases to values close to LV diastolic filling pressure, critically reducing diastolic driving pressure to the subendocardium."
+      },
+      {
+        domain: "Components of Vascular Resistance",
+        stem: "A 66-year-old man has an isolated 85% proximal LAD stenosis. Comparing coronary vascular resistance components R1 (epicardial conduit), R2 (microcirculatory resistance arteries), and R3 (extravascular compression) in Fig. 33.5, how does their hierarchy shift compared with a normal heart?",
+        options: [
+          "From R2 > R3 >> R1 in the normal heart to R1 > R3 > R2 distal to a severe epicardial stenosis",
+          "From R1 > R2 > R3 in the normal heart to R2 > R1 > R3 distal to a severe epicardial stenosis",
+          "From R3 > R1 >> R2 in the normal heart to R2 > R3 >> R1 distal to a severe epicardial stenosis",
+          "From R2 > R1 >> R3 in the normal heart to R3 > R2 > R1 distal to a severe epicardial stenosis"
+        ],
+        answer: 0,
+        rationale: "In the normal heart, epicardial resistance R1 is negligible (R2 > R3 >> R1). With severe epicardial stenosis (>80%–90%), fixed conduit resistance R1 becomes dominant while arterioles maximally dilate (lowering R2), yielding R1 > R3 > R2."
+      },
+      {
+        domain: "Capillary Resistance",
+        stem: "An experimental angiogenic therapy doubles myocardial capillary density (normally ~3500/mm², intercapillary distance 17 µm) without increasing arteriolar number or diameter. By approximately how much will maximal vasodilated myocardial perfusion increase?",
+        options: [
+          "Only ~10%, because capillaries account for at most 20% of maximal microvascular resistance",
+          "Approximately 100%, because capillaries represent the primary site of autoregulatory resistance",
+          "Approximately 50%, because doubling capillary density halves total epicardial pressure drop",
+          "Zero percent, because capillaries remain completely collapsed during pharmacologic hyperemia"
+        ],
+        answer: 0,
+        rationale: "Capillaries and venules contribute minimal resistance normally, and even during maximal vasodilation capillary resistance accounts for ≤20% of microvascular resistance. Thus, doubling capillary density alone increases maximal perfusion by only ~10%."
+      },
+      {
+        domain: "Endothelial Nitric Oxide Pathway",
+        stem: "A 58-year-old man with hypercholesterolemia and diabetes has impaired coronary flow-mediated vasodilation. Which biochemical mechanism is the hallmark cause of impaired nitric oxide (NO)-mediated vasodilation in atherosclerosis, hypertension, and diabetes?",
+        options: [
+          "Inactivation of endothelial NO by superoxide anion (O₂⁻) forming peroxynitrite under oxidative stress",
+          "Genetic deletion of vascular smooth muscle soluble guanylyl cyclase eliminating cGMP synthesis",
+          "Complete depletion of plasma L-arginine substrate preventing any endothelial NOS enzymatic binding",
+          "Excessive upregulation of prostacyclin synthase competitively inhibiting nitric oxide diffusion"
+        ],
+        answer: 0,
+        rationale: "Endothelial NOS converts L-arginine to citrulline and NO (activating smooth muscle guanylyl cyclase → ↑cGMP). In atherosclerosis, hypertension, and diabetes, oxidative stress generates superoxide anion (O₂⁻) that rapidly inactivates NO to peroxynitrite (Fig. 33.7)."
+      },
+      {
+        domain: "EDHF & Redox Shift in CAD",
+        stem: "In isolated human coronary arterioles from patients with established CAD, nitric oxide bioavailability is lost, yet flow-mediated vasodilation partially persists via endothelium-dependent hyperpolarizing factor (EDHF). Which mediator and lipid signaling pathway drive this shift in CAD?",
+        options: [
+          "Hydrogen peroxide (H₂O₂) opening KCa channels, driven by ceramide from neutral sphingomyelinase",
+          "Prostacyclin (PGI₂) opening L-type Ca²⁺ channels, driven by cyclooxygenase-1 upregulation",
+          "Endothelin-1 activating ETB receptors on smooth muscle, driven by protein kinase C activation",
+          "Thromboxane A₂ opening voltage-gated Na⁺ channels, driven by platelet dense-granule release"
+        ],
+        answer: 0,
+        rationale: "EDHF hyperpolarizes vascular smooth muscle by opening calcium-activated K⁺ (KCa) channels; key candidates are EETs (via CYP2C9) and H₂O₂. In human CAD, neutral sphingomyelinase produces ceramide, generating ROS that reduce NO and shift dilation toward H₂O₂."
+      },
+      {
+        domain: "Prostacyclin & Collateral Vessels",
+        stem: "In experimental studies cited in Chapter 33, administering a cyclooxygenase (COX) inhibitor has minimal effect on coronary flow distal to an acute epicardial stenosis, yet markedly reduces blood flow in another specific coronary vascular bed. Which bed depends heavily on tonic prostacyclin dilation?",
+        options: [
+          "Coronary collateral vessels, which rely on vasodilator prostaglandins for tonic dilation",
+          "Normal epicardial conduit arteries (>400 µm), which collapse without tonic prostacyclin",
+          "Subepicardial postcapillary venules, which require prostacyclin to prevent systolic stasis",
+          "Right ventricular septal perforators, which lack nitric oxide synthase expression entirely"
+        ],
+        answer: 0,
+        rationale: "In native resistance vessels, COX inhibition fails to impair metabolic dilation or ischemic flow due to redundant pathways. In contrast, coronary collateral vessels are under tonic dilation from vasodilator prostaglandins (PGI₂), and blocking COX reduces collateral perfusion."
+      },
+      {
+        domain: "Endothelin Receptors",
+        stem: "Why does endothelin-1 (ET-1) produce prolonged coronary vasoconstriction in heart failure, and how do ETA and ETB receptors differ in their net vascular effects?",
+        options: [
+          "ET-1 is transcriptionally regulated; ETA activates smooth muscle PKC constriction while endothelial ETB releases NO",
+          "ET-1 has a 5-second half-life; ETA mediates endothelial NO dilation while ETB causes irreversible thrombosis",
+          "ET-1 acts solely via cAMP depletion; both ETA and ETB exclusively cause rapid vasodilation in heart failure",
+          "ET-1 is cleared by adenosine deaminase; ETA blocks KATP channels while ETB degrades vascular collagen"
+        ],
+        answer: 0,
+        rationale: "ET-1 (cleaved by ECE from pre-pro-ET) is transcriptionally regulated and produces prolonged vasoconstriction. ETA activation stimulates smooth muscle protein kinase C (potent constriction), whereas ETB smooth muscle constriction is counterbalanced by endothelial ETB-mediated NO release."
+      },
+      {
+        domain: "Intracoronary Acetylcholine Response",
+        stem: "During invasive coronary reactivity testing (eFig. 33.1), intracoronary acetylcholine (ACh) is infused into a patient with a 50% eccentric LAD atherosclerotic plaque. What response occurs in the stenotic epicardial segment versus a healthy control artery?",
+        options: [
+          "Paradoxical epicardial vasoconstriction in the atherosclerotic segment vs. net vasodilation in normal arteries",
+          "Exaggerated epicardial vasodilation in the atherosclerotic segment vs. mild constriction in normal arteries",
+          "Complete absence of diameter change in both segments until nitroglycerin is co-administered",
+          "Pure microvascular constriction with complete sparing of the epicardial stenotic plaque segment"
+        ],
+        answer: 0,
+        rationale: "Normally, ACh produces net epicardial dilation (endothelial eNOS + flow-mediated dilation overcoming direct muscarinic smooth muscle constriction). In atherosclerosis, endothelial dysfunction eliminates NO, unmasking direct muscarinic vasoconstriction—most prominently in stenotic segments (Ludmer et al.)."
+      },
+      {
+        domain: "Sympathetic Control & Beta-Blockade",
+        stem: "During dynamic exercise in a healthy individual, sympathetic activation triggers 'feed-forward' coronary vasodilation before local metabolites accumulate. Which adrenergic receptor mediates this dilation, and what occurs during exercise after nonselective beta-blockade?",
+        options: [
+          "Beta₂-adrenergic dilation predominates normally; nonselective beta-blockade unmasks α₁ constriction offset by ↑O₂ extraction",
+          "Alpha₂-adrenergic dilation predominates normally; nonselective beta-blockade increases coronary flow by 50%",
+          "Beta₁-adrenergic direct arteriolar dilation predominates; nonselective beta-blockade abolishes resting tone",
+          "Muscarinic parasympathetic dilation predominates; nonselective beta-blockade prevents any venous PvO₂ drop"
+        ],
+        answer: 0,
+        rationale: "During exercise, β₂-adrenergic 'feed-forward' vasodilation increases flow ahead of metabolite buildup. Nonselective beta-blockade unmasks α₁-adrenergic coronary constriction; although flow is mildly reduced, O₂ delivery is maintained by increased O₂ extraction (lower coronary venous PO₂)."
+      },
+      {
+        domain: "Paracrine Platelet Mediators",
+        stem: "Following plaque rupture, activated platelets release serotonin (5-HT), thromboxane A₂ (TXA₂), and ADP. According to Table 33.1, how does serotonin act on normal versus atherosclerotic coronary microvessels (resistance arteries) and conduit arteries?",
+        options: [
+          "Constricts conduit arteries in both states; dilates normal resistance vessels via NO but constricts them in atherosclerosis",
+          "Dilates both conduit and resistance arteries in healthy vessels; loses all vascular activity in atherosclerosis",
+          "Constricts both conduit and resistance vessels equally regardless of endothelial integrity or NO synthesis",
+          "Dilates atherosclerotic conduit stenoses via EDHF while constricting healthy subendocardial arterioles"
+        ],
+        answer: 0,
+        rationale: "Per Table 33.1, serotonin constricts both normal and atherosclerotic conduit arteries (promoting dynamic spasm), while dilating normal resistance arterioles via endothelial NO—which converts to microvascular vasoconstriction in atherosclerosis, exacerbating ischemia."
+      },
+      {
+        domain: "Prinzmetal Vasospasm Mechanism",
+        stem: "A 46-year-old woman with angiographically normal coronary arteries has recurrent nocturnal rest angina with transient ST elevations (Prinzmetal variant angina). Beyond endothelial dysfunction, which intracellular smooth muscle pathway is implicated in vasoconstrictor supersensitivity?",
+        options: [
+          "Activation of Rho and Rho-kinase sensitizing smooth muscle to Ca²⁺ by inhibiting myosin phosphatase",
+          "Constitutive opening of ATP-sensitive potassium (KATP) channels hyperpolarizing smooth muscle",
+          "Excessive degradation of thromboxane A₂ synthase within medial vascular smooth muscle cells",
+          "Downregulation of L-type voltage-gated calcium channels preventing myogenic relaxation"
+        ],
+        answer: 0,
+        rationale: "In variant (Prinzmetal) angina with normal coronaries, intrinsic smooth muscle supersensitivity to vasoconstrictors is linked to the GTP-binding protein Rho and its effector Rho-kinase, which inhibits myosin light-chain phosphatase and sensitizes smooth muscle to Ca²⁺."
+      },
+      {
+        domain: "Nitroglycerin Coronary Physiology",
+        stem: "A cardiology fellow notes that sublingual nitroglycerin relieves angina in a patient with 75% LAD stenosis, yet experimental studies show nitroglycerin does not increase total coronary blood flow in a normal heart. Why?",
+        options: [
+          "Autoregulatory escape restores arteriolar resistance in normal hearts; in CAD it dilates stenoses/collaterals and cuts LVEDP",
+          "Nitroglycerin selectively constricts small arterioles (<100 µm) while failing to affect epicardial conduit diameter",
+          "Endothelial nitric oxide synthase is required to convert nitroglycerin into nitric oxide in normal arterioles",
+          "Nitroglycerin exclusively reduces heart rate via vagal stimulation without altering systemic venous capacitance"
+        ],
+        answer: 0,
+        rationale: "In the normal heart, transient arteriolar dilation by nitroglycerin is overcome by autoregulatory escape, keeping total flow unchanged. In CAD/HF, nitroglycerin dilates epicardial stenoses, larger resistance vessels, and collaterals, and reduces LVEDP via systemic venodilation—improving subendocardial perfusion."
+      },
+      {
+        domain: "Short-Acting Nifedipine & Coronary Steal",
+        stem: "A 69-year-old man with a critical 92% proximal LAD stenosis is given immediate-release oral nifedipine for hypertension and immediately develops severe angina and anterior ST depression. Which mechanisms explain this ischemia?",
+        options: [
+          "Transmural coronary steal away from subendocardium plus reflex tachycardia and transient hypotension",
+          "Direct alpha₁-mediated epicardial vasospasm superimposed on the eccentric proximal LAD lesion",
+          "Selective constriction of coronary collateral anastomoses via cyclooxygenase pathway inhibition",
+          "Marked bradycardia and prolonged PR interval reducing systolic coronary arterial inflow"
+        ],
+        answer: 0,
+        rationale: "Potent resistance-vessel dilation by short-acting dihydropyridines (nifedipine) dilates subepicardial vessels distal to a critical stenosis (lowering post-stenotic pressure and causing transmural coronary steal away from maximally dilated subendocardium), compounded by reflex tachycardia and hypotension."
+      },
+      {
+        domain: "Adenosine vs Dipyridamole vs Papaverine",
+        stem: "During pharmacologic vasodilator stress testing with adenosine or regadenoson, why can maximal hyperemic coronary flow still be blunted in a patient with hypercholesterolemia and no epicardial stenosis?",
+        options: [
+          "Adenosine directly dilates arterioles <100 µm, but upstream larger resistance arteries require NO-mediated shear dilation",
+          "Adenosine A₂ receptors are expressed exclusively on intact endothelial cells and absent on smooth muscle",
+          "Hypercholesterolemia rapidly accelerates adenosine deaminase clearance before blood reaches the arterioles",
+          "Regadenoson requires intact platelet ADP secretion to activate downstream smooth muscle KATP channels"
+        ],
+        answer: 0,
+        rationale: "Adenosine directly dilates small arterioles (<100 µm) via smooth muscle A₂ receptors (endothelium-independent), but larger upstream resistance arteries dilate via flow/shear-mediated NO release. Thus, endothelial dysfunction (e.g., hypercholesterolemia) blunts maximal adenosine flow, which improves with LDL lowering."
+      },
+      {
+        domain: "Microcirculatory Heterogeneity",
+        stem: "In vivo microvascular studies (Fig. 33.8) show stark differences in how coronary microvessels respond during autoregulation (pressure reduction to 38 mmHg) versus metabolic vasodilation (exercise). How do these two responses differ?",
+        options: [
+          "Autoregulation dilates arterioles <100 µm while larger arteries passively constrict; metabolic stress dilates all sizes",
+          "Autoregulation uniformly dilates all resistance vessels 20–400 µm; metabolic stress dilates only epicardial conduits",
+          "Autoregulation occurs strictly in venules >200 µm; metabolic vasodilation is confined to capillaries",
+          "Both autoregulation and metabolic vasodilation constrict arterioles <100 µm to preserve intraluminal pressure"
+        ],
+        answer: 0,
+        rationale: "During autoregulation as distending pressure drops, arterioles <100 µm actively dilate while larger resistance arteries (>100 µm) passively constrict from reduced distending pressure (Fig. 33.8B). In contrast, metabolic vasodilation causes homogeneous dilation across all resistance vessel sizes (Fig. 33.8C)."
+      },
+      {
+        domain: "Intramural Penetrating Arteries",
+        stem: "Why are transmural intramural penetrating arteries uniquely vulnerable to endothelial dysfunction in patients with subendocardial ischemia (Fig. 33.9)?",
+        options: [
+          "They lie upstream of subendocardial metabolic signals and depend heavily on shear stress (NO) and myogenic tone",
+          "They lack vascular smooth muscle cells and cannot respond to either intraluminal pressure or shear stress",
+          "They are compressed only during diastole and receive zero blood flow during systolic ventricular ejection",
+          "They contain only vasoconstrictor α₂-receptors and lack β₂-adrenergic or adenosine receptor expression"
+        ],
+        answer: 0,
+        rationale: "Transmural penetrating arteries course from epicardium to the subendocardial plexus and are physically removed from local subendocardial metabolic stimuli; they depend critically on shear-stress (NO) and myogenic control. Blocking NO raises their resistance and shifts the lower autoregulatory limit from 45 to 61 mmHg (Fig. 33.20)."
+      },
+      {
+        domain: "Metabolic Control & KATP Channels",
+        stem: "A 64-year-old diabetic man with 75% RCA stenosis is taking glibenclamide (glyburide), an inhibitor of vascular smooth muscle ATP-sensitive K⁺ (KATP) channels. Based on experimental physiology in Chapter 33, what is the coronary microvascular effect of blocking KATP channels?",
+        options: [
+          "Constricts arterioles <100 µm, reduces coronary flow, and accentuates ischemia distal to a stenosis",
+          "Selectively dilates subendocardial arterioles and lowers the lower pressure limit of autoregulation",
+          "Has zero effect on resting or ischemic coronary tone because KATP channels are silent in vivo",
+          "Blocks adenosine deaminase and doubles endogenous myocardial adenosine half-life during exercise"
+        ],
+        answer: 0,
+        rationale: "Vascular smooth muscle KATP channels are tonically active and act as a common downstream effector for multiple dilators (adenosine, NO, β₂, PGI₂). Blocking them with glibenclamide constricts arterioles <100 µm, lowers coronary flow, and worsens ischemia distal to a stenosis."
+      },
+      {
+        domain: "Right Ventricular Coronary Flow",
+        stem: "In experimental models of nondominant right coronary artery (RCA) supply to the RV free wall, why does RV myocardial perfusion tolerate reductions in coronary pressure better than the LV free wall?",
+        options: [
+          "Lower RV systolic compression, lower MVO₂, higher venous O₂ saturation, and substantial O₂ extraction reserve",
+          "Complete absence of autoregulatory arterioles allowing passive systolic and diastolic hyperemia at rest",
+          "Double the capillary density of the LV subendocardium combined with fivefold higher basal eNOS expression",
+          "Direct luminal oxygenation of the entire RV free wall thickness from right ventricular cavity blood"
+        ],
+        answer: 0,
+        rationale: "In the RV free wall, arterial pressure greatly exceeds RV systolic pressure (minimal compressive resistance), RV MVO₂ is lower, and venous O₂ saturation is higher—providing substantial O₂ extraction reserve so RV O₂ delivery is maintained by increased extraction as pressure falls."
+      },
+      {
+        domain: "Stenosis Fluid Mechanics (Bernoulli)",
+        stem: "During angiography, a patient has an eccentric 75% LAD stenosis that suddenly worsens with superimposed focal vasospasm reducing minimum luminal cross-sectional area (As) by half. According to the Bernoulli stenosis equation (eFig. 33.2), why does this small change catastrophically drop distal pressure?",
+        options: [
+          "Resistance scales inversely with As² and separation losses vary with Q² (flow squared), making ΔP steeply nonlinear",
+          "Resistance scales linearly with stenosis length (L) alone and is independent of coronary flow velocity",
+          "Blood viscosity (µ) increases tenfold across eccentric plaques while separation losses remain constant",
+          "Outward positive remodeling doubles post-stenotic lumen area and abolishes viscous pressure losses"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 33.2, ΔP = f₁Q (viscous, inversely proportional to As²) + f₂Q² (separation losses, varying with Q²). Minimum cross-sectional area (As) is the most critical determinant of resistance; small dynamic area drops cause exponential rises in ΔP, especially during hyperemia."
+      },
+      {
+        domain: "Stenosis Severity & Resting vs Hyperemic Flow",
+        stem: "At what diameter stenosis thresholds do (1) maximal vasodilated coronary flow begin to decline, and (2) resting subendocardial flow reserve become completely exhausted (critical stenosis) in an isolated lesion (Fig. 33.11)?",
+        options: [
+          "Maximal flow declines above 50% diameter (75% area) stenosis; resting flow reserve exhausts above 90%",
+          "Maximal flow declines above 30% diameter stenosis; resting flow reserve exhausts above 60% stenosis",
+          "Maximal flow declines above 70% diameter stenosis; resting flow reserve exhausts only at 100% occlusion",
+          "Resting flow declines linearly starting at 40% diameter stenosis before maximal hyperemic flow changes"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 33.11, no significant ΔP or fall in maximal flow occurs until >50% diameter stenosis (75% cross-sectional area). Because of autoregulation, resting flow stays normal until stenosis exceeds ~90% (critical stenosis), when subendocardial reserve is exhausted at rest."
+      },
+      {
+        domain: "Diffuse Inward vs Outward Remodeling",
+        stem: "A 61-year-old man with diffuse CAD has a visually '40%' LAD stenosis on angiography but an unexpectedly low FFR of 0.72. How does diffuse inward versus outward remodeling affect angiographic grading and pressure drop?",
+        options: [
+          "Diffuse inward remodeling shrinks the reference lumen (underestimating % stenosis) and adds longitudinal ΔP",
+          "Diffuse outward remodeling narrows the lumen along the entire vessel and doubles viscous pressure loss",
+          "Diffuse inward remodeling eliminates separation losses and falsely elevates FFR above 0.90",
+          "Abluminal outward remodeling directly compresses the lumen and causes critical resting ischemia"
+        ],
+        answer: 0,
+        rationale: "Diffuse abluminal outward remodeling does not alter luminal pressure-flow behavior, whereas diffuse inward remodeling shrinks reference luminal area along the vessel—causing relative % diameter stenosis to underestimate severity while creating a significant longitudinal pressure drop."
+      },
+      {
+        domain: "Absolute Coronary Flow Reserve (CFR)",
+        stem: "A 67-year-old woman with anemia (Hb 8.5 g/dL) and mild 40% LAD plaque undergoes quantitative PET showing an absolute CFR of 1.7 (normal >2.0). Which major limitation of absolute CFR must be considered before attributing this to epicardial stenosis?",
+        options: [
+          "Absolute CFR is reduced by elevated resting flow (e.g., anemia) or microvascular dysfunction, not just stenosis",
+          "Absolute CFR measures only epicardial conduit resistance and is completely insensitive to resting flow",
+          "Absolute CFR requires a normal contralateral reference myocardial segment within the same left ventricle",
+          "Absolute CFR is unaffected by left ventricular hypertrophy or systemic arterial hypotension"
+        ],
+        answer: 0,
+        rationale: "Absolute CFR = hyperemic flow / resting flow. Values <2.0 correlate with ischemia, but absolute CFR cannot separate epicardial stenosis from microvascular dysfunction, and it falls falsely whenever resting flow is elevated (e.g., anemia, tachycardia, high SBP)."
+      },
+      {
+        domain: "Relative Flow Reserve & SPECT Limitations",
+        stem: "A 70-year-old diabetic man with severe 3-vessel CAD undergoes vasodilator SPECT myocardial perfusion imaging, which is reported as 'normal without reversible defects.' Which two inherent limitations of SPECT relative flow reserve explain this false-negative result?",
+        options: [
+          "Need for a normal reference territory (balanced 3VD) and tracer diffusion limitation at high hyperemic flow",
+          "Inability of SPECT tracers to enter viable myocytes combined with excessive spatial resolution of subendocardium",
+          "Complete insensitivity of adenosine to epicardial stenoses exceeding 70% diameter reduction",
+          "Excessive tracer uptake in infarcted scar masking adjacent normally perfused myocardial segments"
+        ],
+        answer: 0,
+        rationale: "SPECT relies on relative flow reserve (requiring a normal reference segment, so balanced multivessel CAD or diffuse CMD can appear normal) and suffers from tracer diffusion limitation at high hyperemic flows (underestimating true relative perfusion differences—overcome by quantitative PET)."
+      },
+      {
+        domain: "FFR Landmarks (DEFER, FAME, FAME 2)",
+        stem: "In a 63-year-old man with stable CAD and a 65% mid-LAD stenosis, invasive FFR is 0.78 during IV adenosine infusion. Based on the DEFER (15-year) and FAME 2 (5-year) trials cited in Chapter 33, which clinical outcome was principally reduced by FFR-guided PCI (<0.80) vs. OMT alone?",
+        options: [
+          "Urgent revascularization (early) and a late reduction in MI, without a significant difference in all-cause death",
+          "Immediate 30-day all-cause mortality reduction of 40% with no impact on urgent revascularization",
+          "Elimination of coronary microvascular dysfunction and doubling of absolute myocardial flow reserve",
+          "Higher rates of MI in the FFR-guided PCI arm compared with medical therapy alone at 5 years"
+        ],
+        answer: 0,
+        rationale: "DEFER (15-yr) proved deferring lesions with FFR ≥0.75 yields lower MI than prophylactic PCI (eFig. 33.4). FAME showed FFR-guided PCI (<0.80) cuts 1-yr MACE (13.2% vs 18.3%). FAME 2 (Fig. 33.14) showed FFR <0.80 PCI + OMT vs OMT reduced MACE driven principally by urgent revascularization (HR 0.27) and a late MI reduction (HR 0.66), with no mortality difference (HR 0.98)."
+      },
+      {
+        domain: "FFR Physiological Pitfalls",
+        stem: "During invasive FFR measurement across a 70% RCA stenosis, the operator inadvertently administers an inadequate submaximal dose of adenosine, AND the patient has severe concomitant coronary microvascular dysfunction. How will these factors bias the measured FFR value?",
+        options: [
+          "FFR will be falsely elevated, thereby underestimating the physiologic severity of the epicardial stenosis",
+          "FFR will be falsely lowered, thereby overestimating the physiologic severity of the epicardial stenosis",
+          "FFR is completely independent of hyperemic flow magnitude and will remain accurate despite submaximal dilation",
+          "FFR will drop below 0.50 because microvascular dysfunction amplifies the trans-stenotic pressure gradient"
+        ],
+        answer: 0,
+        rationale: "Because trans-stenotic ΔP increases with flow (Q²), submaximal hyperemia or microvascular dysfunction limits hyperemic flow across the stenosis—keeping distal pressure (Pd) higher and causing FFR to UNDERESTIMATE epicardial stenosis severity (eFig. 33.9B)."
+      },
+      {
+        domain: "Instantaneous Wave-Free Ratio (iFR)",
+        stem: "How is the instantaneous wave-free ratio (iFR) defined temporally in the cardiac cycle, what is its standard ischemic cutoff, and what long-term concern was raised by 5-year pooled analyses of DEFINE-FLAIR and iFR-SWEDEHEART?",
+        options: [
+          "Resting Pd/Pa during mid-diastolic WFP (25% into diastole to 5 ms before end); cutoff ≤0.89; higher 5-yr mortality vs FFR",
+          "Hyperemic Pd/Pa averaged over peak systole; cutoff ≤0.80; lower 5-yr all-cause mortality compared with FFR",
+          "Resting Pd/Pa averaged across the full cardiac cycle; cutoff ≤0.75; identical 5-yr mortality and lower deferrals",
+          "Adenosine-induced diastolic Pd/Pa; cutoff ≤0.94; higher 1-year procedural MI rates compared with FFR"
+        ],
+        answer: 0,
+        rationale: "iFR measures resting Pd/Pa during the diastolic wave-free period (starting 25% into diastole, ending 5 ms before end-diastole; Fig. 33.15) with cutoff ≤0.89 (vs ≤0.80 for FFR). While noninferior at 1 year, pooled 5-year analyses raised concern for higher all-cause mortality with iFR vs. FFR."
+      },
+      {
+        domain: "iFR vs FFR in High Resting Flow",
+        stem: "A 66-year-old man with severe chronic anemia (Hb 7.8 g/dL, elevated resting coronary flow) undergoes invasive physiology testing for a 60% proximal LCx stenosis. How does abnormally elevated resting flow affect iFR compared with FFR?",
+        options: [
+          "iFR overestimates stenosis severity relative to FFR because higher resting flow increases resting ΔP",
+          "iFR underestimates stenosis severity relative to FFR because resting flow never alters diastolic pressure",
+          "FFR overestimates stenosis severity relative to iFR because adenosine loses potency in chronic anemia",
+          "Both iFR and FFR become completely uninterpretable and must be replaced by resting Pd/Pa"
+        ],
+        answer: 0,
+        rationale: "Because iFR is a resting pressure-gradient index, conditions with abnormally elevated resting flow (e.g., anemia, tachycardia) increase the resting trans-stenotic ΔP, causing iFR to overestimate functional stenosis severity compared with hyperemic FFR."
+      },
+      {
+        domain: "FFR-CT Assumptions & Limitations",
+        stem: "A 64-year-old woman with diabetes, microvascular dysfunction, and a 55% mid-LAD lesion undergoes CCTA with computational fluid dynamics (CFD) FFR-CT. What key physiologic assumption underlies FFR-CT modeling, and how can it affect results in CMD?",
+        options: [
+          "Assumes normal microcirculation (4x hyperemic flow / resistance index 0.24), which may overestimate obstructive CAD vs invasive FFR",
+          "Directly measures individual patient microvascular resistance using dynamic adenosine infusion during CT",
+          "Assumes resting coronary flow is zero and calculates stenosis severity solely from calcium Agatston score",
+          "Reliably diagnoses primary coronary microvascular dysfunction even when epicardial arteries are completely normal"
+        ],
+        answer: 0,
+        rationale: "CFD-based FFR-CT estimates resting flow from LV mass (allometric scaling) and simulates hyperemia by assuming a normal microvascular resistance reduction to 0.24 (~4x flow). Thus, FFR-CT cannot detect CMD and may overestimate epicardial stenosis significance compared with invasive FFR when CMD is present."
+      },
+      {
+        domain: "LVH vs CMVD Hemodynamics",
+        stem: "Two patients each have a 50% LAD stenosis and normal resting flow per gram of myocardium (0.8 mL/min/g): Patient A has severe concentric LVH (2x LV mass); Patient B has primary coronary microvascular dysfunction (normal LV mass). Comparing them in Fig. 33.18, which distinction is accurate?",
+        options: [
+          "Patient A has elevated absolute resting flow (mL/min) and larger hyperemic ΔP; Patient B has normal resting mL/min and smaller ΔP",
+          "Patient A has reduced absolute resting flow (mL/min) and higher FFR; Patient B has doubled absolute resting flow",
+          "Patient A undergoes proportional arteriolar proliferation preserving CFR at 4.0; Patient B has normal hyperemic mL/min",
+          "Both patients have identical absolute resting flow (mL/min) and identical trans-stenotic pressure gradients"
+        ],
+        answer: 0,
+        rationale: "In pathologic LVH (no vascular proliferation), doubled LV mass doubles absolute resting flow (mL/min) while max absolute flow (mL/min) is unchanged—cutting CFR in half (4→2) and preserving high hyperemic mL/min across the stenosis (larger ΔP). In CMVD, resting mL/min is normal and max mL/min is reduced—producing a smaller ΔP and higher distal pressure (higher FFR)."
+      },
+      {
+        domain: "LVH Etiology & Driving Pressure",
+        stem: "Comparing three patients with identical severe LV hypertrophy (2x LV mass) and normal epicardial coronaries—(1) untreated diastolic hypertension, (2) severe aortic stenosis, and (3) isolated systolic hypertension with stiff aorta/low DBP—which patient retains the highest coronary flow reserve?",
+        options: [
+          "Untreated systemic hypertension (higher mean/diastolic coronary driving pressure) vs. AS or low-DBP systolic HTN",
+          "Severe aortic stenosis because elevated LV systolic pressure augments systolic coronary arterial inflow",
+          "Isolated systolic hypertension with low diastolic pressure because wide pulse pressure boosts diastolic filling",
+          "All three have identical coronary flow reserve because LV mass is the sole determinant of myocardial perfusion"
+        ],
+        answer: 0,
+        rationale: "CFR in LVH depends heavily on coronary driving pressure: untreated hypertension raises mean/diastolic arterial pressure (yielding higher CFR than aortic stenosis, where aortic pressure is normal despite high LV pressure), whereas wide pulse pressure/low DBP from aortic stiffness lowers diastolic driving pressure and CFR."
+      },
+      {
+        domain: "Collateral Flow Index (CFI) Prognosis",
+        stem: "During elective PCI balloon occlusion of a chronic LAD stenosis, coronary wedge pressure is measured to calculate collateral flow index (CFI = [Pw − Pv] / [Pa − Pv]). Above what threshold are collaterals sufficient to prevent ischemia during balloon occlusion and predict improved long-term survival (Fig. 33.21)?",
+        options: [
+          "Collateral flow index (CFI) >0.25",
+          "Collateral flow index (CFI) >0.05",
+          "Collateral flow index (CFI) >0.60",
+          "Collateral flow index (CFI) >0.80"
+        ],
+        answer: 0,
+        rationale: "Without collaterals, coronary wedge pressure falls to ~10 mmHg during occlusion. When recruitable collaterals achieve a CFI >0.25, ischemia does not develop during balloon occlusion, and observational data (Fig. 33.21) demonstrate significantly improved long-term survival."
+      },
+      {
+        domain: "Arteriogenesis vs Angiogenesis",
+        stem: "A 65-year-old man develops a chronic 85% RCA stenosis and gradually forms large 1.5-mm epicardial collateral vessels from the LAD. What distinguishes this process (arteriogenesis) from angiogenesis, and what physical stimulus initiates it?",
+        options: [
+          "Arteriogenesis enlarges preexisting <200 µm anastomoses via shear stress/NOS; angiogenesis sprouts new capillaries",
+          "Arteriogenesis sprouts de novo capillaries via hypoxia alone; angiogenesis enlarges epicardial arteries via pressure",
+          "Arteriogenesis occurs independently of nitric oxide synthase; angiogenesis accounts for 90% of functional collateral flow",
+          "Arteriogenesis begins at 30% diameter stenosis; angiogenesis requires total occlusion for >6 months"
+        ],
+        answer: 0,
+        rationale: "Most functional collateral flow comes from arteriogenesis: when stenosis >70% lowers distal pressure, the interarterial pressure gradient increases shear stress in preexisting <200 µm anastomoses, enlarging them to 1–2 mm via VEGF and NOS. Angiogenesis is de novo capillary sprouting (minimal impact on maximal conductance)."
+      },
+      {
+        domain: "Collateral-Dependent Myocardium Vulnerability",
+        stem: "A patient has a chronic total RCA occlusion supplied entirely by LAD collaterals, maintaining normal resting inferior wall function. Why is this collateral-dependent territory exquisitely vulnerable to subendocardial ischemia during mild hypotension or fluid overload?",
+        options: [
+          "Distal pressure is already near the lower autoregulatory limit, making perfusion critically dependent on MAP and LVEDP",
+          "Collateral vessels lack smooth muscle and undergo permanent fixed vasodilation unresponsive to hypotension",
+          "Collateral-dependent myocardium shifts exclusively to aerobic fatty acid oxidation requiring twice normal PO₂",
+          "Remote normally perfused zones steal 90% of aortic pressure during diastole in collateralized hearts"
+        ],
+        answer: 0,
+        rationale: "Because of the series resistance of collateral anastomoses, coronary pressure distal to a chronic occlusion sits near the lower autoregulatory pressure limit; thus, modest drops in mean aortic pressure, rises in LVEDP, or tachycardia rapidly provoke subendocardial ischemia."
+      },
+      {
+        domain: "Wavefront of Necrosis Timeline",
+        stem: "In the absence of significant collateral circulation, when does irreversible myocardial injury begin after total coronary occlusion, and how long does transmural progression from subendocardium to subepicardium take (Fig. 33.22)?",
+        options: [
+          "Begins after ~20 minutes in subendocardium, inner third necrotic by 1 hour, transmural completion by 3–6 hours",
+          "Begins immediately at 2 minutes in subepicardium, reaching the subendocardium within 45 minutes",
+          "Begins after 90 minutes uniformly across the full wall thickness, completing transmural necrosis at 24 hours",
+          "Begins after 5 minutes in mid-myocardium, sparing the subendocardium until >12 hours of occlusion"
+        ],
+        answer: 0,
+        rationale: "Per the wavefront phenomenon (Fig. 33.22), occlusions <20 min cause reversible injury (stunning/preconditioning, no necrosis). Irreversible injury starts at ~20 min in the subendocardium, involves the inner third by 60 min, and reaches near-transmural completion (with no-reflow) by 3–6 hours."
+      },
+      {
+        domain: "Partial Occlusion & Residual Flow",
+        stem: "A patient presents with 8 hours of stuttering unstable angina from a subtotal 95% LAD lesion (residual flow ~50% of normal) and still achieves substantial myocardial salvage upon PCI. Why can subtotal occlusion or collaterals extend viability well beyond 6 hours?",
+        options: [
+          "Subendocardial collateral flow >30% prevents necrosis >1 hr, and ≤50% flow reduction can persist ≥5 hr without necrosis",
+          "Subtotal occlusions prevent any depletion of creatine phosphate or lactate accumulation for up to 48 hours",
+          "Partial flow reductions shift myocardial necrosis exclusively to the subepicardium, sparing contractile tissue",
+          "Reperfusion injury never occurs after subtotal coronary occlusion regardless of total ischemic duration"
+        ],
+        answer: 0,
+        rationale: "Residual flow critically modulates the wavefront: subendocardial collateral flow >30% prevents infarction after >1 hr of occlusion, and moderate ischemia (flow reduced by ≤50%) can persist for ≥5 hours without significant irreversible injury, explaining late salvage in clinical MI."
+      },
+      {
+        domain: "Brief Ischemia & Troponin Release",
+        stem: "In translational human and swine studies highlighted in Chapter 33 (Fig. 33.23), a brief 90-second angioplasty balloon occlusion (or 10-minute LAD occlusion) without histologic necrosis still produces delayed hs-cTn elevation above the 99th percentile URL. What cellular mechanism accounts for this?",
+        options: [
+          "Focal programmed cell death (apoptosis, TUNEL+) occurring without inflammatory necrotic infarction",
+          "Massive sarcolemmal rupture with confluent coagulative necrosis throughout the subepicardium",
+          "Nonspecific cross-reactivity of high-sensitivity troponin assays with skeletal muscle troponin",
+          "Release of unbound troponin exclusively from coronary endothelial cells injured by balloon inflation"
+        ],
+        answer: 0,
+        rationale: "Fig. 33.23 demonstrates that even brief reversible ischemia (90 sec in humans, 10 min in swine) causes delayed cTn elevation exceeding the 99th% URL in the absence of histologic necrosis, associated with focal myocyte apoptosis (TUNEL-positive myocytes)."
+      },
+      {
+        domain: "Ischemic Conditioning Mechanisms",
+        stem: "Compare the molecular mechanisms and clinical trial translation of acute ischemic preconditioning, late preconditioning, postconditioning, and remote ischemic conditioning (Fig. 33.24):",
+        options: [
+          "Preconditioning uses A₁/PKC/mito-KATP (late adds iNOS/COX-2); postconditioning activates RISK/inhibits mPTP; large RCTs failed",
+          "Remote conditioning acts solely via humoral insulin release; postconditioning reduced mortality by 35% in Phase III RCTs",
+          "Delayed preconditioning lasts only 15 minutes; acute preconditioning requires de novo iNOS protein synthesis",
+          "All four conditioning strategies are Class I guideline recommendations during primary PCI for anterior STEMI"
+        ],
+        answer: 0,
+        rationale: "Acute preconditioning engages A₁ receptors, PKC, and mitochondrial KATP channels; late preconditioning (persists up to 4 days) requires protein synthesis (iNOS, COX-2, mito-KATP); postconditioning activates RISK kinases limiting mPTP opening; remote conditioning involves NO and the vago-splenic axis. Despite preclinical efficacy, large RCTs have failed to show clinical benefit."
+      },
+      {
+        domain: "Supply vs Demand Ischemia Compliance",
+        stem: "During an episode of spontaneous transmural vasospastic ischemia (supply-induced) versus exercise-induced subendocardial ischemia (demand-induced), how do LV diastolic compliance and the temporal ischemic cascade behave (eFig. 33.11)?",
+        options: [
+          "Supply ischemia increases LV compliance whereas demand ischemia reduces it; ↓CSO₂S & ↓dP/dt precede ↑LVEDP, ST shifts, and pain",
+          "Both supply and demand ischemia identically reduce LV compliance; chest pain precedes ST-segment shifts and ↓dP/dt",
+          "Demand ischemia increases LV compliance; ST-segment elevation occurs before any fall in coronary venous O₂ saturation",
+          "Supply ischemia lowers LVEDP immediately; regional wall thickening remains normal until angina begins"
+        ],
+        answer: 0,
+        rationale: "Supply-induced ischemia increases LV compliance whereas demand-induced ischemia reduces it. In the stereotypic ischemic cascade (eFig. 33.11): ↓CSO₂S → ↓regional contraction/dP/dt (within beats, dyskinesis <1 min) → ↑LVEDP & ↓SBP → ECG ST shifts (<2 min) → angina last (explaining frequent silent ischemia)."
+      },
+      {
+        domain: "Perfusion-Contraction Matching",
+        stem: "During dobutamine stress echocardiography in a patient with 80% LAD stenosis, regional wall thickening drops by 60% in the anterior wall. What physiologic relationship forms the basis for using regional wall motion as an index of subendocardial ischemia (Fig. 33.25)?",
+        options: [
+          "An approximately linear relationship between relative reductions in subendocardial flow and regional wall thickening",
+          "An all-or-none threshold where wall thickening stays 100% normal until subendocardial flow falls to zero",
+          "An inverse relationship where subendocardial hypoperfusion triggers hypercontractile anterior wall thickening",
+          "A strictly epicardial flow relationship independent of subendocardial perfusion or heart rate"
+        ],
+        answer: 0,
+        rationale: "Once distal coronary pressure falls below the lower autoregulatory limit, relative reductions in subendocardial blood flow correlate linearly with relative reductions in regional wall thickening (acute perfusion-contraction matching) across rest, tachycardia, and exercise."
+      },
+      {
+        domain: "Short-Term Hibernation",
+        stem: "During a 4-hour subtotal coronary occlusion (flow reduced by 40%), regional wall thickening falls proportionally, lactate production resolves, and creatine phosphate/ATP regenerate despite persistent hypoperfusion. What is this state and its key clinical limit?",
+        options: [
+          "Short-term hibernation; tenuous balance where necrosis frequently develops if hypoperfusion exceeds 12–24 hours",
+          "Myocardial stunning; permanent stable adaptation that prevents infarction indefinitely for months",
+          "Ischemic preconditioning; irreversible fibrotic remodeling that fails to recover after reperfusion",
+          "No-reflow phenomenon; complete microvascular obstruction unresponsive to epicardial stenting"
+        ],
+        answer: 0,
+        rationale: "Short-term hibernation reestablishes supply-demand balance by downregulating contraction/O₂ usage (regenerating ATP/CP and clearing lactate), but it is tenuous: small ↑MVO₂ triggers ischemia, and irreversible subendocardial injury frequently ensues after >12–24 hours."
+      },
+      {
+        domain: "Myocardial Stunning",
+        stem: "A 58-year-old man undergoes successful primary PCI 40 minutes after anterior STEMI onset, achieving normal TIMI 3 flow and normal resting perfusion on PET, yet anterior wall motion remains severely hypokinetic at 24 hours. It improves with low-dose dobutamine. What is the diagnosis and cellular mechanism?",
+        options: [
+          "Myocardial stunning; free radical-mediated injury and reduced myofilament Ca²⁺ sensitivity, recovering spontaneously",
+          "Chronic hibernating myocardium; permanently reduced resting perfusion requiring repeat coronary revascularization",
+          "Transmural scar; dense collagen replacement that responds permanently to chronic beta-blocker withdrawal",
+          "Tethered remote remodeling; irreversible myolysis that never normalizes despite restored epicardial flow"
+        ],
+        answer: 0,
+        rationale: "Stunned myocardium is defined by prolonged postischemic contractile dysfunction despite NORMAL resting myocardial perfusion (dissociation of flow-function matching), mediated by ROS and decreased myofilament Ca²⁺ sensitivity. It shows contractile reserve with inotropes and spontaneously recovers within hours to 1 week if ischemia does not recur."
+      },
+      {
+        domain: "Chronic Stunning vs Chronic Hibernation",
+        stem: "In serial porcine studies of progressive chronic LAD stenosis (Fig. 33.28), how does chronic hibernating myocardium develop over time, and what is the causal relationship between reduced resting flow and contractile dysfunction?",
+        options: [
+          "Repetitive ischemia causes chronic stunning (normal resting flow) first, which progresses to hibernation (↓resting flow as a consequence)",
+          "Primary chronic resting hypoperfusion initiates hibernation immediately without any preceding stunning phase",
+          "Chronic hibernation occurs only when epicardial stenosis is <50% and coronary flow reserve exceeds 3.5",
+          "Resting myocardial blood flow remains permanently supernormal throughout both chronic stunning and hibernation"
+        ],
+        answer: 0,
+        rationale: "Chronic stunning (dysfunction with NORMAL resting flow) precedes chronic hibernating myocardium (dysfunction with REDUCED resting flow). In chronic CAD, reduced resting flow is a CONSEQUENCE of adaptive contractile/metabolic downregulation from repetitive ischemia—not its primary cause."
+      },
+      {
+        domain: "Ultrastructural Changes in Hibernation",
+        stem: "Endomyocardial biopsy of a chronically hibernating anterior wall reveals myofibrillar loss (myolysis), increased glycogen deposition, mini-mitochondria, and ~30% reduction in myocyte nuclear density with compensatory myocyte hypertrophy (eFig. 33.13). What critical observation was made in remote nonischemic LV regions?",
+        options: [
+          "Remote normally perfused segments show similar myolysis/glycogen changes, suggesting preload rather than direct ischemia",
+          "Remote segments show zero ultrastructural changes and double their myocyte nuclear density via hyperplasia",
+          "Hibernating regions exhibit >60% dense collagenous scar tissue indistinguishable from transmural infarction",
+          "Apoptosis is completely absent during the transition from chronic stunning to chronic hibernating myocardium"
+        ],
+        answer: 0,
+        rationale: "During the transition from chronic stunning to hibernation, continuous low-level apoptosis causes ~30% regional myocyte loss with compensatory hypertrophy (preserving myocyte area with minimal fibrosis). Notably, myolysis, glycogen accumulation, and mini-mitochondria also appear in remote normally perfused zones—pointing to chronically elevated preload rather than ischemia alone."
+      },
+      {
+        domain: "Hibernating Myocardium & Sudden Death",
+        stem: "A 67-year-old man with ischemic cardiomyopathy (LVEF 28%) has extensive anterior hibernating myocardium (reduced resting ¹³NH₃ flow with preserved/increased ¹⁸F-FDG uptake on PET, Fig. 33.27B). Beyond HF, what specific neurocardiac adaptation makes hibernating myocardium highly vulnerable to lethal ventricular fibrillation?",
+        options: [
+          "Regional sympathetic denervation/inhomogeneity and downregulated β-adrenergic-adenylyl cyclase coupling",
+          "Uniform hyperinnervation of parasympathetic vagal fibers throughout the subendocardial infarct scar",
+          "Complete absence of myocardial glucose uptake causing intracellular hyperkalemia during rest",
+          "Excessive upregulation of mitochondrial oxidative phosphorylation proteins generating spontaneous torsades"
+        ],
+        answer: 0,
+        rationale: "Hibernating myocardium exhibits regional β-adrenergic receptor downregulation and local sympathetic nerve inhomogeneity/denervation (reduced presynaptic NE uptake), creating marked vulnerability to lethal ventricular arrhythmias and SCD; the extent of viable denervated myocardium strongly predicts arrhythmic death."
+      },
+      {
+        domain: "Time Course of Functional Recovery",
+        stem: "A 64-year-old man with chronic ischemic cardiomyopathy (LVEF 30%) and confirmed chronic hibernating anterior myocardium undergoes successful CABG. At his 2-week postoperative echocardiogram, anterior wall motion has barely improved. Based on Table 33.2, how should you counsel him?",
+        options: [
+          "Functional recovery of chronic hibernating myocardium is delayed and may continue for up to 12 months",
+          "Absence of full recovery by 7 days proves the myocardium was irreversibly infarcted scar tissue",
+          "Chronic hibernating myocardium always normalizes completely within 24 hours of coronary revascularization",
+          "Lack of 2-week recovery indicates acute bypass graft occlusion requiring immediate repeat sternotomy"
+        ],
+        answer: 0,
+        rationale: "Per Table 33.2, postischemic stunning normalizes in <24 hr, short-term hibernation in <7 days, and chronic stunning in days to weeks—whereas chronic hibernating myocardium undergoes extensive structural/proteomic remodeling and takes up to 12 months to improve (often incompletely)."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 33.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['physiology', 'resistance', 'viability'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch33_coronary_flow_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

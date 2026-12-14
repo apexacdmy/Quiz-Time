@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 32: Approach to Chest Pain (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* Theme Tokens: Nightlight (Default @apex_quiz_time) & Daylight */
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <!-- Left: Official Apex Academy SVG Emblem & Chapter Title -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 32</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Approach to the Patient With Chest Pain</h1>
+        </div>
+      </div>
+
+      <!-- Right: Back to Menu, Theme Toggle, Live Score, One-Tap .HTML Export, Reset -->
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Column Tab Navigation Bar -->
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <!-- Horizontally Scrollable Question Navigator (1 to 50) -->
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <!-- Completion Summary Banner -->
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <!-- Clinical Vignette Card -->
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+
+        <!-- 4 Touch-Friendly Options (A–D) -->
+        <div id="optionsList" class="space-y-2.5"></div>
+
+        <!-- Immediate Rationale Feedback Box -->
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <!-- Previous / Next Controls -->
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 32: Approach to the Patient With Chest Pain (Bonaca &amp; Sabatine)</div>
+            <div class="text-xs theme-muted mt-0.5">Includes 2021 AHA/ACC Chest Pain Guideline &amp; 2022 ACC ECDP (Figs. 32.1–32.5, 32G.1–32G.3)</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <!-- Interactive Sub-Tabs -->
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('triage')" id="algoBtn-triage" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">hs-cTn &amp; CDPs</button>
+        <button onclick="switchAlgoSub('testing')" id="algoBtn-testing" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">CCTA vs. Stress</button>
+        <button onclick="switchAlgoSub('stable')" id="algoBtn-stable" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Stable Chest Pain</button>
+      </div>
+
+      <!-- Sub-panel: hs-cTn & CDPs -->
+      <div id="algo-triage" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">High-Sensitivity Troponin Rule-Out Pathways (eTable 32.1 &amp; Fig. 32.4)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Strategy</th>
+                <th class="py-2 pr-3">Rule-Out Criteria</th>
+                <th class="py-2">Key Board Caveat</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2.5 pr-3 font-bold theme-text">0-Hr Single Draw</td><td class="py-2.5 pr-3">hs-cTn &lt;LOQ (or hs-cTnI &lt;5 ng/L) &amp; onset ≥3h</td><td class="py-2.5">NPV &gt;99%; unsuitable for early presenters (&lt;3h); applies to &lt;50%.</td></tr>
+              <tr><td class="py-2.5 pr-3 font-bold theme-text">0/1-Hr Algorithm</td><td class="py-2.5 pr-3">Baseline + 1-hr absolute delta below assay cutoff</td><td class="py-2.5">High efficiency; may miss late presenters on flat/declining curve.</td></tr>
+              <tr><td class="py-2.5 pr-3 font-bold theme-text">0/2-Hr Algorithm</td><td class="py-2.5 pr-3">Baseline + 2-hr absolute delta below assay cutoff</td><td class="py-2.5">More practical &amp; better for early presenters; limited RCT validation.</td></tr>
+              <tr><td class="py-2.5 pr-3 font-bold theme-text">High-STEACS</td><td class="py-2.5 pr-3">hs-cTnI &lt;5 / hs-cTnT &lt;6 (&gt;3h) OR 3h Δ &lt;3 ng/L &amp; &lt;sex-specific 99th%</td><td class="py-2.5">RCT-validated; uses sex-specific URLs; fewer early ED discharges.</td></tr>
+              <tr><td class="py-2.5 pr-3 font-bold theme-text">Observation Zone</td><td class="py-2.5 pr-3">Repeat hs-cTn 3–6h + modified HEART (≤3) or EDACS (&lt;16)</td><td class="py-2.5">Recent normal ICA/CCTA &lt;2 yr or stress &lt;1 yr reclassifies low risk.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Sub-panel: CCTA vs Stress -->
+      <div id="algo-testing" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Intermediate-Risk Acute Chest Pain: Anatomic vs. Functional (Fig. 32.5)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl theme-inset border">
+            <div class="font-black text-[#CA8A04] dark:text-[#FACC15] mb-1">Favors Coronary CTA (Class 1)</div>
+            <ul class="list-disc pl-4 space-y-1 theme-subtext">
+              <li>No known CAD or low likelihood (age &lt;65)</li>
+              <li>No severe coronary calcification on prior CT</li>
+              <li>Prior normal, mildly abnormal, or inconclusive stress test</li>
+              <li>No contrast allergy or significant CKD</li>
+              <li>Suspected anomalous coronaries or aorta/PA imaging needed</li>
+            </ul>
+          </div>
+          <div class="p-3.5 rounded-xl theme-inset border">
+            <div class="font-black text-[#CA8A04] dark:text-[#FACC15] mb-1">Favors Stress Testing (Class 1)</div>
+            <ul class="list-disc pl-4 space-y-1 theme-subtext">
+              <li>Known CAD (MI, revasc, &gt;50% stenosis) or age ≥65</li>
+              <li>Severe coronary calcium or inconclusive prior CCTA</li>
+              <li>Iodinated contrast allergy or significant CKD</li>
+              <li>Need to assess scar or microvascular dysfunction (PET/CMR)</li>
+              <li>High likelihood of poor CCTA quality (e.g., uncontrolled AF)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-panel: Stable Chest Pain -->
+      <div id="algo-stable" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">2021 AHA/ACC Stable Chest Pain Pathways (Figs. 32G.2–32G.3)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">No Known CAD + Low PTP (≤15%):</strong> Defer testing (COR 1); CAC or exercise ECG without imaging (COR 2a).</li>
+          <li><strong class="theme-text">No Known CAD + Interm/High PTP (&gt;15%):</strong> CCTA (COR 1, LOE A) or stress imaging (COR 1, LOE B-R); add CAC to stress testing (COR 2a); FFR-CT for 40–90% stenosis (COR 2a).</li>
+          <li><strong class="theme-text">Known Nonobstructive CAD (&lt;50%):</strong> Intensify preventive therapy &amp; defer testing (COR 1); persistent symptoms → CCTA ± FFR-CT or stress testing (COR 2a) → INOCA pathway if negative.</li>
+          <li><strong class="theme-text">Known Obstructive CAD (≥50%):</strong> Optimize GDMT (COR 1); high-risk anatomy (LM/3VD) or frequent angina → ICA with FFR/iFR (COR 1); non-high-risk → stress imaging (PET &gt; SPECT COR 2a; add MBFR COR 2a).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 32 Key Concepts &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Likelihood Ratios (Table 32.2)</span>
+          <p class="theme-subtext">Radiation to the <strong>right arm/shoulder (LR 4.7)</strong> and <strong>both arms/shoulders (LR 4.1)</strong> carry higher positive likelihood ratios for AMI than left arm radiation (LR 2.3). Nitroglycerin relief and pain severity do NOT reliably distinguish cardiac from noncardiac pain.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Absolute vs. Relative Troponin Delta</span>
+          <p class="theme-subtext">Near the sex-specific 99th percentile URL, <strong>absolute hs-cTn changes</strong> are preferred over a 20% relative change because assay imprecision lowers the specificity of relative deltas at low concentrations. At higher baseline cTn values, a ≥20% relative change is reasonable.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Pericardial Pain Neuroanatomy</span>
+          <p class="theme-subtext">Visceral and most parietal pericardium are pain-insensitive (explaining painless uremic pericarditis). Infectious pericarditis inflames adjacent pleura and central diaphragm (phrenic nerve, C3–C5 → neck/shoulder pain) or lateral diaphragm (upper abdomen/back).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • High-Risk Plaque &amp; T2-Weighted CMR</span>
+          <p class="theme-subtext">High-risk CCTA plaque features: positive remodeling, low attenuation (&lt;30 HU), napkin-ring sign, and spotty calcium. Adding T2-weighted myocardial edema imaging to stress CMR raises ACS specificity from 85% to <strong>96%</strong> by distinguishing acute from chronic defects.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 5 • Recent Normal Testing Warranty</span>
+          <p class="theme-subtext">In the intermediate-risk observation zone (Fig. 32.4), "recent normal testing" is defined as an <strong>ICA or CCTA &lt;2 years</strong> without plaque, or a <strong>stress test &lt;1 year</strong> without ischemia.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Standardized Apex Academy Footer -->
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <!-- Custom Reset Confirmation Modal (#resetModal) -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Case Questions: Braunwald Ch. 32 (Approach to the Patient With Chest Pain)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Epidemiology & Triage",
+        stem: "A 61-year-old man is discharged from an emergency department with a diagnosis of musculoskeletal chest pain, but returns 24 hours later with an acute myocardial infarction. Based on epidemiologic data in Braunwald Chapter 32, how does mistaken ED discharge affect short-term mortality compared with admitted AMI patients?",
+        options: [
+          "Short-term mortality is approximately twofold higher than expected for admitted patients",
+          "Short-term mortality is approximately equal provided outpatient follow-up occurs in 48 hours",
+          "Short-term mortality is approximately fourfold higher solely in anterior wall infarctions",
+          "Short-term mortality is marginally higher only when initial troponin exceeds tenfold ULN"
+        ],
+        answer: 0,
+        rationale: "Although only 5%–10% of ED chest pain patients have ACS, ~2% of ACS cases are missed; short-term mortality in patients with acute MI mistakenly discharged from the ED is twofold higher than expected for hospitalized patients."
+      },
+      {
+        domain: "Terminology & Nomenclature",
+        stem: "A 68-year-old woman with type 2 diabetes presents with exertional nausea, jaw tightness, and dyspnea without substernal chest pain. According to current chest pain guidelines highlighted in Chapter 32, which descriptive classification should replace the outdated term 'atypical chest pain'?",
+        options: [
+          "Classify symptoms as cardiac, possible cardiac, or noncardiac based on clinical likelihood",
+          "Classify symptoms as typical angina, atypical angina, or nonanginal chest discomfort",
+          "Classify symptoms as definite ischemic, probable ischemic, or benign functional pain",
+          "Classify symptoms as classic substernal, variant anginal, or somatic chest wall pain"
+        ],
+        answer: 0,
+        rationale: "Current guidelines no longer favor 'atypical' because it is ambiguous and often misleads clinicians into underestimating risk (especially in females and elderly). Symptoms should be classified as 'cardiac,' 'possible cardiac,' or 'noncardiac.'"
+      },
+      {
+        domain: "Prehospital Care & EMS",
+        stem: "A 64-year-old man develops sudden retrosternal pressure and diaphoresis at home. His wife asks whether she should drive him to the hospital immediately rather than waiting for an ambulance. Under ACC/AHA guidelines cited in Chapter 32, when is private vehicle transport considered acceptable?",
+        options: [
+          "Only if waiting for emergency medical services would cause a delay longer than 20 to 30 minutes",
+          "Whenever the nearest emergency department is located within 15 minutes of the patient's home",
+          "Only if the patient has taken 325 mg aspirin and sublingual nitroglycerin without hypotension",
+          "Whenever the patient has no prior history of myocardial infarction or ventricular arrhythmias"
+        ],
+        answer: 0,
+        rationale: "EMS transport reduces ischemic time and is critical because ~1 in 300 acute chest pain patients suffers cardiac arrest en route. Transport as a passenger in a private vehicle is acceptable only if EMS wait would exceed 20–30 minutes."
+      },
+      {
+        domain: "Sex Disparities & Microvascular",
+        stem: "A 46-year-old woman with hypertension and metabolic syndrome presents to the ED with recurrent exertional dyspnea and fatigue. According to large ED cohort analyses cited in Chapter 32, which disparity and pathophysiologic factor most contribute to worse outcomes in younger women with ischemic syndromes?",
+        options: [
+          "Delayed initial evaluation and troponin testing alongside comorbid coronary microvascular dysfunction",
+          "Higher baseline rates of spontaneous left main plaque rupture and rapid ventricular fibrillation",
+          "Increased false-negative rates of 12-lead ECGs due to anatomically smaller left ventricles",
+          "Lower sensitivity of high-sensitivity troponin I assays in premenopausal female patients"
+        ],
+        answer: 0,
+        rationale: "In a >54,000-patient analysis, women were 18% less likely to be reviewed within 10 min, 16% less likely within 1 hour, and 20% less likely to receive troponin testing; young women with MI have worse outcomes, often compounded by microvascular disease (INOCA)."
+      },
+      {
+        domain: "History & Likelihood Ratios",
+        stem: "A 59-year-old man presents with acute substernal discomfort. Based on the rational clinical examination data (Table 32.2), which single historical pain descriptor confers the highest positive likelihood ratio for acute myocardial infarction?",
+        options: [
+          "Radiation of chest discomfort to the right arm or right shoulder (LR 4.7)",
+          "Radiation of chest discomfort solely to the left arm or left shoulder (LR 2.3)",
+          "Chest discomfort described as heavy substernal pressure or tightness (LR 1.3)",
+          "Chest discomfort accompanied by prominent nausea, vomiting, or diaphoresis (LR 2.0)"
+        ],
+        answer: 0,
+        rationale: "Per Table 32.2, radiation to the right arm/shoulder has the highest positive LR for AMI (4.7), followed closely by radiation to both arms/shoulders (4.1), exertional pain (2.4), left arm radiation (2.3), diaphoresis (2.0), nausea/vomiting (1.9), and pressure (1.3)."
+      },
+      {
+        domain: "History & Likelihood Ratios",
+        stem: "A 52-year-old man presents with acute chest pain. Which historical feature carries the lowest positive likelihood ratio (strongest shift away from AMI) in Table 32.2, yet still cannot by itself definitively exclude ACS?",
+        options: [
+          "Chest pain described as pleuritic in quality (LR 0.2)",
+          "Chest pain localized to the inframammary region (LR 0.8)",
+          "Chest pain not associated with physical exertion (LR 0.8)",
+          "Chest pain relieved within 5 minutes of sublingual nitroglycerin"
+        ],
+        answer: 0,
+        rationale: "Pleuritic pain has the lowest LR for AMI (0.2), followed by positional (0.3), sharp (0.3), and reproducible with palpation (0.3). However, no single historical feature suffices to exclude ACS. Also note: nitroglycerin response does not reliably distinguish cardiac from esophageal pain."
+      },
+      {
+        domain: "Symptom Probability Spectrum",
+        stem: "According to the chest symptom ischemia probability spectrum (Fig. 32.1), how do the descriptors 'tearing/ripping' and 'stabbing' rank relative to 'central squeezing/heaviness' in predicting coronary artery ischemia?",
+        options: [
+          "Central squeezing is high probability; stabbing is intermediate; tearing/ripping is low probability",
+          "Central squeezing and tearing/ripping are both high probability; stabbing is very low probability",
+          "Stabbing and tearing/ripping are both high probability; dull left-sided aching is low probability",
+          "Central squeezing is high probability; tearing/ripping is intermediate; dull aching is low probability"
+        ],
+        answer: 0,
+        rationale: "In Fig. 32.1, high-probability descriptors include central, pressure, squeezing, gripping, heaviness, tightness, exertional, retrosternal; left-sided/dull/aching are moderately high; stabbing sits in the middle; right-sided, tearing, ripping, burning, sharp, fleeting, shifting, pleuritic, and positional are low probability for coronary ischemia."
+      },
+      {
+        domain: "Pericardial Pain Physiology",
+        stem: "A 62-year-old man on hemodialysis develops a large uremic pericardial effusion with a loud friction rub but reports zero chest pain, whereas a 34-year-old man with viral pericarditis has severe pain radiating to both trapezius ridges and worsened by swallowing. What anatomic mechanism explains this contrast?",
+        options: [
+          "The pericardium is largely pain-insensitive; infectious pericarditis inflames pleura, esophagus, and phrenic-innervated diaphragm",
+          "Uremic neuropathy selectively destroys cardiac sympathetic afferents while sparing somatic intercostal chest nerves",
+          "Viral pericarditis directly stimulates visceral pericardial nociceptors whereas uremic fluid buffers epicardial stretch",
+          "Uremic effusions accumulate strictly posteriorly away from the anterior parietal pericardial pain fibers"
+        ],
+        answer: 0,
+        rationale: "The visceral surface and most of the parietal pericardium are insensitive to pain, so noninfectious (e.g., uremic) pericarditis causes little or no pain. Infectious pericarditis involves adjacent pleura (pleuritic pain), posterior esophagus (pain on swallowing), and central diaphragm (phrenic nerve C3–C5 → neck/shoulder pain)."
+      },
+      {
+        domain: "Pericardial Mimics",
+        stem: "A 41-year-old man presents with acute fever, pleuritic upper abdominal and back pain, and mild leukocytosis, initially suspected to have acute cholecystitis or pancreatitis. Which pericardial mechanism can produce this exact pain referral pattern?",
+        options: [
+          "Inflammation of the lateral diaphragmatic pericardial surface referring pain to the upper abdomen and back",
+          "Inflammation of the central diaphragmatic tendon referring pain via C3–C5 to the right upper quadrant",
+          "Direct irritation of the thoracic splanchnic ganglia by a noninfectious transudative pericardial effusion",
+          "Posterior compression of the celiac trunk by an acutely distended fibrous pericardial sac"
+        ],
+        answer: 0,
+        rationale: "Whereas central diaphragmatic involvement refers pain via the phrenic nerve (C3–C5) to the shoulders and neck, involvement of the diaphragm more laterally in infectious pericarditis produces upper abdominal and back pain that can mimic pancreatitis or cholecystitis."
+      },
+      {
+        domain: "Acute Aortic Dissection",
+        stem: "A 33-year-old woman in her 34th week of pregnancy presents with abrupt, excruciating midline anterior chest pain and a new early diastolic decrescendo murmur along the right sternal border. Which statement accurately reflects aortic dissection epidemiology and localization?",
+        options: [
+          "Pregnancy predisposes to proximal ascending dissection, which classically causes midline anterior chest pain",
+          "Pregnancy predisposes to distal descending dissection, which classically causes midline anterior chest pain",
+          "Hypertension predisposes exclusively to proximal ascending dissection with an incidence of 30 per 100,000",
+          "Bicuspid aortic valve predisposes primarily to infrarenal dissection presenting with back pain alone"
+        ],
+        answer: 0,
+        rationale: "Aortic dissection has an annual incidence of ~3/100,000. Risk factors for proximal dissection include Marfan, Ehlers-Danlos, bicuspid aortic valve, and pregnancy, whereas hypertension strongly predisposes to distal dissection. Ascending dissection causes midline anterior chest pain; descending causes back pain."
+      },
+      {
+        domain: "Pulmonary Embolism & PH",
+        stem: "A 56-year-old man with severe chronic thromboembolic pulmonary hypertension reports exertional substernal chest pressure identical to angina, while a 68-year-old woman with acute massive PE presents with persistent severe substernal pain and syncope. What mechanisms underlie their respective chest pain syndromes?",
+        options: [
+          "Right ventricular hypertrophy and ischemia in PH; acute pulmonary artery distension in massive PE",
+          "Coronary artery compression by the left atrium in PH; pleural infarction in massive central PE",
+          "Aortic root stretching from low cardiac output in PH; bronchial spasm in massive central PE",
+          "Pericardial inflammation in chronic PH; left main coronary embolization in massive central PE"
+        ],
+        answer: 0,
+        rationale: "Massive PE tends to cause severe persistent substernal pain likely from acute pulmonary artery distension (whereas peripheral emboli causing pulmonary infarction produce lateral pleuritic pain). Pulmonary hypertension produces angina-like substernal pain from RV hypertrophy and ischemia."
+      },
+      {
+        domain: "Gastrointestinal Mimics",
+        stem: "A 54-year-old man with a history of alcohol use disorder presents to the ED with severe, sudden substernal chest pain and fever after several hours of forceful retching and vomiting. Which life-threatening diagnosis must be prioritized alongside ACS, PE, and aortic dissection?",
+        options: [
+          "Esophageal rupture (Boerhaave syndrome) complicated by acute mediastinitis",
+          "Mucosal Mallory-Weiss tear limited to the distal gastroesophageal junction",
+          "Diffuse esophageal spasm triggered by vagal hyperstimulation during emesis",
+          "Uncomplicated duodenal peptic ulcer disease with postprandial acid reflux"
+        ],
+        answer: 0,
+        rationale: "Chapter 32 specifically lists esophageal rupture (Boerhaave syndrome) alongside ACS, PE, and aortic dissection as the four primary life-threatening causes of acute chest pain; severe vomiting can cause transmural rupture with mediastinitis (unlike superficial Mallory-Weiss tears)."
+      },
+      {
+        domain: "Diagnostic Pitfalls: Nitroglycerin",
+        stem: "A 58-year-old woman presents with 20 minutes of squeezing retrosternal chest discomfort that resolves completely 4 minutes after 0.4 mg sublingual nitroglycerin in the ED. Her initial ECG is normal. How should her nitroglycerin response influence triage?",
+        options: [
+          "Do not rely on nitroglycerin response to confirm cardiac ischemia, as esophageal spasm also responds",
+          "Confirm definite unstable angina and proceed directly to urgent coronary angiography without troponin",
+          "Rule out noncardiac gastrointestinal etiologies because smooth muscle spasm is nitrate-resistant",
+          "Discharge immediately with outpatient PPI therapy if pain recurs after a high-fat meal"
+        ],
+        answer: 0,
+        rationale: "Response to nitroglycerin does not reliably discriminate cardiac from noncardiac chest pain (esophageal spasm also relaxes with nitrates). Similarly, pain severity does not reliably predict myocardial ischemia."
+      },
+      {
+        domain: "ECG Timing & Prehospital ECG",
+        stem: "A 63-year-old man presents with resolved substernal pressure that lasted 25 minutes one hour ago; he is currently completely pain-free. What is the recommended timing for his 12-lead ECG and the impact of prehospital ECG acquisition in STEMI?",
+        options: [
+          "Obtain ECG within 10 minutes despite pain resolution; prehospital ECG cuts door-to-balloon without lengthening transport",
+          "Obtain ECG within 30 minutes since symptoms resolved; prehospital ECG prolongs scene time by 10 minutes",
+          "Defer ECG until initial hs-cTn returns in pain-free patients; prehospital ECG only benefits non-PCI transfers",
+          "Obtain ECG within 10 minutes only if pain recurs; prehospital ECG increases false cath-lab activations"
+        ],
+        answer: 0,
+        rationale: "An ECG should be obtained within 10 minutes of arrival even if ischemic chest discomfort has resolved. Prehospital ECG decreases door-to-diagnosis and door-to-balloon times without prolonging—and in STEMI actually reducing—scene and transport times."
+      },
+      {
+        domain: "ECG Likelihood Ratios",
+        stem: "A 70-year-old man with acute chest discomfort has a 12-lead ECG obtained in triage. According to Table 32.3, which ECG abnormality carries a higher positive likelihood ratio for ACS than isolated new ST-segment depression (LR 3.0–5.2)?",
+        options: [
+          "A new intraventricular conduction defect (LR 6.3) or new Q wave (LR 5.3–24.8)",
+          "Isolated new T-wave inversions ≥1 mm in precordial leads (LR 2.4–2.8)",
+          "Any preexisting bundle branch block unchanged from prior ECG (LR 2.7)",
+          "Nonspecific ST-T wave flattening with normal QT interval (LR 1.1)"
+        ],
+        answer: 0,
+        rationale: "Per Table 32.3, positive LRs for ACS are: new STE ≥1 mm (5.7–53.9), new Q wave (5.3–24.8), any STE (11.2), new conduction defect (6.3), new ST depression (3.0–5.2), any Q wave (3.9), any STD (3.2), T-wave peaking/inversion ≥1 mm (3.1), new TWI (2.4–2.8), any conduction defect (2.7)."
+      },
+      {
+        domain: "Normal ECG & Electrically Silent Territory",
+        stem: "A 66-year-old man with ongoing heavy substernal pressure has a completely normal 12-lead ECG. What is the negative predictive value of a normal initial ECG for acute MI, and which coronary occlusion is most notoriously 'electrically silent' on standard 12 leads?",
+        options: [
+          "NPV is 80%–90% regardless of active pain; left circumflex occlusion causing posterior ischemia is often silent",
+          "NPV is >99% when recorded during active pain; proximal LAD occlusion is most commonly electrically silent",
+          "NPV is 50%–60% during active pain; isolated diagonal branch occlusion requires right-sided V4R leads",
+          "NPV is 95%–98% only when pain has resolved; distal RCA occlusion is silent without Lewis leads"
+        ],
+        answer: 0,
+        rationale: "A normal ECG has an NPV of 80%–90% regardless of whether chest pain is present at recording (so it cannot rule out ACS alone). Left circumflex (or RCA) occlusions causing posterior ischemia may be electrically silent on standard 12-lead ECG and require posterior/right-sided leads."
+      },
+      {
+        domain: "Non-ACS ECG Patterns",
+        stem: "A 58-year-old man presents with acute dyspnea and substernal tightness. His ECG shows right-axis deviation, new incomplete RBBB, T-wave inversions in leads V1–V4, and an S1Q3T3 pattern. Which diagnosis and chest radiograph correlate best with this ECG?",
+        options: [
+          "Acute pulmonary embolism; chest radiograph is usually normal or rarely shows Hampton hump or Westermark sign",
+          "Acute infectious pericarditis; chest radiograph typically shows globular cardiomegaly with pulmonary edema",
+          "Proximal Type A aortic dissection; chest radiograph always shows a widened mediastinum and left hemothorax",
+          "Tension pneumothorax; chest radiograph shows tracheal deviation away from diffuse interstitial infiltrates"
+        ],
+        answer: 0,
+        rationale: "RAD, RBBB, TWI in V1–V4, and S1Q3T3 suggest acute PE. The CXR is generally normal in PE, though it may show atelectasis, elevated hemidiaphragm, pleural effusion, or rarely Hampton hump (wedge-shaped infarction) or Westermark sign (oligemia)."
+      },
+      {
+        domain: "Biomarker Selection: cTn vs CK-MB",
+        stem: "A cardiology fellow notices an ED order set still includes both high-sensitivity cardiac troponin T and CK-MB for suspected NSTEMI. Based on Chapter 32, what is the current recommendation regarding CK-MB and the epidemiologic impact of hs-cTn?",
+        options: [
+          "CK-MB is no longer recommended; hs-cTn produces a ~20% relative increase in MI detection with fewer UA diagnoses",
+          "CK-MB remains recommended to detect early reinfarction; hs-cTn increases unstable angina diagnoses by 20%",
+          "CK-MB is preferred in CKD patients; hs-cTn detects <10% of healthy individuals below the 99th percentile",
+          "CK-MB is required alongside hs-cTn for Type 2 MI; hs-cTn has lower myocardial specificity than CK-MB"
+        ],
+        answer: 0,
+        rationale: "cTnI or cTnT is the preferred biomarker; CK-MB is less sensitive and no longer recommended. Adoption of hs-cTn yields a ~20% relative increase in MI detection with a reciprocal decrease in unstable angina, and detects measurable troponin in ≥50% (some ≥95%) of healthy individuals below the 99th percentile."
+      },
+      {
+        domain: "Type 2 MI vs Myocardial Injury",
+        stem: "A 74-year-old man with severe calcific aortic stenosis and stable 60% LAD disease presents with rapid atrial fibrillation (165 bpm), angina, 2 mm ST depressions, and a rising hs-cTnI. How is this distinguished from acute nonischemic myocardial injury?",
+        options: [
+          "This is Type 2 MI (ischemia from supply-demand mismatch); nonischemic injury lacks clinical evidence of acute ischemia",
+          "This is Type 1 MI because stable 60% LAD plaque is present; Type 2 MI requires angiographically normal coronaries",
+          "This is acute myocardial injury because tachycardia caused necrosis; Type 2 MI requires coronary vasospasm or embolism",
+          "This is chronic stable myocardial injury because aortic stenosis causes baseline LV hypertrophy and cTn elevation"
+        ],
+        answer: 0,
+        rationale: "Type 2 MI occurs when clinical evidence of acute myocardial ischemia and dynamic cTn rise/fall occur from O2 supply/demand mismatch (e.g., tachycardia, critical AS, hypertensive crisis, severe anemia, vasospasm) with or without stable CAD. Myocardial injury occurs with elevated cTn WITHOUT acute ischemia (e.g., myocarditis, contusion, defibrillation)."
+      },
+      {
+        domain: "Differential of cTn Elevation (Table 32.4)",
+        stem: "A 69-year-old man with Stage 4 CKD (eGFR 22 mL/min) and LVH presents with 40 minutes of crushing substernal pressure. His hs-cTnI is elevated at 0h (54 ng/L) and rises to 88 ng/L at 2h. Which statement regarding cTn interpretation in CKD is correct?",
+        options: [
+          "CKD causes stable baseline cTn elevation, but a dynamic rise with ACS history still conveys high ischemic risk",
+          "Elevated cTn in Stage 4 CKD represents false-positive renal retention and does not predict ischemic events",
+          "CK-MB should replace hs-cTn in Stage 4 CKD because troponin cannot show dynamic changes in renal failure",
+          "A rise from 54 to 88 ng/L is within assay imprecision and classifies as chronic stable myocardial injury"
+        ],
+        answer: 0,
+        rationale: "CKD is a classic cause of stable (consistent low-level) cTn elevation (Table 32.4). However, in patients with a clinical history suggestive of ACS, an elevated cTn (especially with a dynamic >20% rise) conveys a similarly increased risk for ischemic complications across all levels of renal function."
+      },
+      {
+        domain: "Inappropriate Biomarker Testing",
+        stem: "A 28-year-old healthy man presents with sharp, localized chest wall pain reproduced by palpation after bench-pressing yesterday. His ECG is normal and ACS is not suspected. What does Chapter 32 recommend regarding troponin testing?",
+        options: [
+          "Do not measure cardiac troponin, as false-positive or non-ACS elevations trigger unnecessary care cascades",
+          "Obtain a single 0-hour hs-cTn below the limit of quantification to document legal clearance before discharge",
+          "Obtain 0- and 1-hour hs-cTn measurements because skeletal muscle trauma does not affect cardiac troponin",
+          "Obtain a baseline troponin and perform an exercise treadmill ECG prior to emergency department discharge"
+        ],
+        answer: 0,
+        rationale: "Guidelines recommend measuring cardiac biomarkers only in patients with symptoms suggestive of ACS. Patients not suspected of ACS or with a clear alternative cause should NOT undergo cTn testing because unexpected elevations trigger unnecessary hospitalizations, tests, and complications."
+      },
+      {
+        domain: "Single 0-Hr hs-cTn Rule-Out",
+        stem: "A 51-year-old woman presents to the ED 45 minutes after the onset of substernal chest tightness. Her ECG is nonischemic and her initial hs-cTnI is undetectable (<LOQ, <2 ng/L). Can acute MI be safely ruled out based on this single measurement?",
+        options: [
+          "No; single-draw <LOQ rule-out requires chest pain onset ≥3 hours prior to blood draw, so serial sampling is needed",
+          "Yes; an undetectable hs-cTnI below the limit of quantification yields >99% NPV regardless of symptom duration",
+          "Yes; provided her modified HEART score is ≤4 and she has no history of prior coronary artery bypass surgery",
+          "No; single-draw rule-out is valid only for hs-cTnT assays and never applies to hs-cTnI platforms"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32.3 and eTable 32.1, a single 0-hr hs-cTn below the LOQ (e.g., hs-cTnI <5 ng/L) safely rules out MI (NPV >99%) ONLY if chest pain onset was ≥3 hours prior to presentation. Early presenters (<3 hours) require serial sampling."
+      },
+      {
+        domain: "0/1-Hr vs 0/2-Hr vs High-STEACS",
+        stem: "An ED director is selecting an institutional hs-cTn rule-out protocol. Compared with the 0/1-hour and 0/2-hour algorithms, what are the distinct advantages and trade-offs of the High-STEACS pathway (eTable 32.1)?",
+        options: [
+          "Validated in RCTs and uses sex-specific 99th% cutpoints, but discharges fewer patients early from the ED",
+          "Discharges the highest proportion of patients within 60 minutes, but lacks any randomized trial validation",
+          "Eliminates the need for 3-hour sampling in all patients, but suffers from <95% negative predictive value",
+          "Avoids sex-specific thresholds entirely and is immune to missing late presenters on a declining curve"
+        ],
+        answer: 0,
+        rationale: "Per eTable 32.1, High-STEACS (hs-cTnI <5 or hs-cTnT <6 if >3h onset, or 0-to-3h delta <3 ng/L staying below sex-specific 99th% URL) is validated in RCTs with high safe rule-out rates, but takes longer when initial values are ≥5/6 ng/L and discharges fewer patients from the ED than 0/1-hr or 0/2-hr pathways."
+      },
+      {
+        domain: "0/1-Hr Algorithm Pitfall",
+        stem: "A 67-year-old man had 2 hours of severe chest pain 18 hours ago, which resolved before he came to the ED today. His ECG shows subtle T-wave flattening. Why might a 0/1-hour hs-cTn delta algorithm misclassify this patient?",
+        options: [
+          "Late-presenting MI may lie on the flat or slowly declining portion of the troponin curve, blunting 1-hour delta",
+          "High-sensitivity troponin returns to undetectable levels within 12 hours after an acute myocardial infarction",
+          "The 0/1-hour algorithm uses a 99th percentile cutoff that is too insensitive after 6 hours of symptom onset",
+          "Absolute troponin deltas become falsely elevated after 12 hours due to delayed skeletal muscle cross-reactivity"
+        ],
+        answer: 0,
+        rationale: "A key disadvantage of both 0/1-hr and 0/2-hr algorithms (eTable 32.1) is that they may miss late-presenting MI patients who arrive on the 'flat' portion of a plateaued or declining troponin curve where the 1- to 2-hour delta is small."
+      },
+      {
+        domain: "Absolute vs Relative Troponin Delta",
+        stem: "A 60-year-old woman with nonischemic ECG has a 0-hour hs-cTnI of 10 ng/L and a 2-hour hs-cTnI of 12 ng/L (a 20% relative rise, assay 99th% URL = 16 ng/L). How should this delta be interpreted per Fig. 32.4?",
+        options: [
+          "Use absolute change rather than 20% relative change at low values near URL, as small shifts reflect imprecision",
+          "Diagnose definite NSTEMI immediately because any ≥20% relative troponin rise confirms acute plaque rupture",
+          "Diagnose chronic myocardial injury because values below the 99th percentile can never represent acute ischemia",
+          "Repeat CK-MB at 6 hours because hs-cTn assays cannot distinguish analytical noise from myonecrosis"
+        ],
+        answer: 0,
+        rationale: "As detailed in Fig. 32.4, a 20% relative change lacks specificity at low hs-cTn values near the sex-specific 99th% URL due to assay imprecision; therefore, absolute changes define significant delta at low concentrations, whereas a 20% relative change is reasonable at higher troponin values."
+      },
+      {
+        domain: "Intermediate-Risk Observation Zone",
+        stem: "A 63-year-old man is in the intermediate-risk observation zone after 0- and 2-hour hs-cTn values are 14 and 15 ng/L (URL 19 ng/L). Repeat 4-hour hs-cTn is 15 ng/L, pain has resolved, ECG is unchanged, and he had a completely normal CCTA 18 months ago showing no plaque. What is the next step per Fig. 32.4?",
+        options: [
+          "Reclassify as lower risk; consider discharge with outpatient follow-up or selected outpatient testing",
+          "Reclassify as abnormal/higher risk and classify per the Universal Definition of Myocardial Infarction",
+          "Admit to the coronary care unit for invasive coronary angiography within 24 hours for unstable angina",
+          "Perform inpatient vasodilator stress PET prior to discharge because CCTA warranty expires after 6 months"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32.4, patients in the observation zone with no/minimal hs-cTn rise AND any of: (1) recent normal testing (ICA/CCTA <2 years without plaque OR stress test <1 year without ischemia), (2) chronic cTn elevation similar to prior levels, or (3) low modified HEART (≤3) or EDACS (<16) are reclassified as lower risk."
+      },
+      {
+        domain: "Clinical Decision Pathways (eTable 32.2)",
+        stem: "Which clinical decision pathway (CDP) listed in eTable 32.2 defines low risk using Age <50 years, <3 risk factors, no prior AMI/CAD, and negative 0- and 2-hour hs-cTn, achieving 100% sensitivity for MI?",
+        options: [
+          "NOTR (No Objective Testing Rule)",
+          "EDACS (Emergency Department Assessment of Chest Pain Score)",
+          "mADAPT (Modified Accelerated Diagnostic Protocol)",
+          "2016 ESC/GRACE Risk Stratification Pathway"
+        ],
+        answer: 0,
+        rationale: "Per eTable 32.2, NOTR uses age <50 yr, <3 risk factors, no prior AMI/CAD, and negative 0/2-hr hs-cTn (100% MI sensitivity). EDACS uses <16; ADAPT/mADAPT use TIMI 0 (or ≤1); HEART uses ≤3; GRACE uses <140 (96.7% sensitivity)."
+      },
+      {
+        domain: "HEART Pathway & Cocaine Use",
+        stem: "A 42-year-old man with recent cocaine use presents with chest tightness, normal serial ECGs, negative 0- and 3-hour hs-cTn, and a HEART score of 2. How does cocaine use affect the diagnostic performance of the HEART pathway according to Chapter 32?",
+        options: [
+          "Clinical decision pathways and the HEART score perform consistently regardless of concomitant cocaine use",
+          "The HEART score loses sensitivity in cocaine users and mandates 24-hour inpatient telemetry in all cases",
+          "Cocaine invalidates hs-cTn rule-out pathways, requiring routine invasive angiography before ED discharge",
+          "EDACS is the only validated risk score for cocaine-associated chest pain with <50% specificity"
+        ],
+        answer: 0,
+        rationale: "Chapter 32 explicitly notes that risk stratification via CDPs (including the HEART score) performs consistently regardless of whether factors such as cocaine use are present, while younger patients should still be carefully screened for cocaine use."
+      },
+      {
+        domain: "HEART Pathway Clinical Impact",
+        stem: "In clinical evaluations of the HEART pathway (HEART score combined with 0- and 3-hour serial hs-cTn) cited in Chapter 32, what was the demonstrated impact on 30-day outcomes and resource utilization?",
+        options: [
+          "Reduced 30-day cardiac testing by 12.1%, cut length of stay by 12 hours, and increased early discharge by 21%",
+          "Reduced 30-day mortality by 35% while increasing inpatient stress echocardiography utilization by 18%",
+          "Increased early ED discharge by 50% at the expense of a 2.5% 30-day missed myocardial infarction rate",
+          "Shortened ED stay by 2 hours with no measurable reduction in downstream noninvasive cardiac testing"
+        ],
+        answer: 0,
+        rationale: "The HEART pathway (HEART score + 0/3-hr hs-cTn) decreased 30-day cardiac testing by 12.1%, shortened length of stay by 12 hours, and increased early discharges by 21%, with zero 30-day cardiac events among patients identified for early discharge."
+      },
+      {
+        domain: "Low-Risk Acute Chest Pain Disposition",
+        stem: "A 48-year-old man with hyperlipidemia presents with possible cardiac chest pain. Serial ECGs are normal, 0- and 2-hour hs-cTn are below cutoff, and his modified HEART score is 2 (low risk). What is the recommended disposition regarding urgent testing (Fig. 32.5)?",
+        options: [
+          "No urgent cardiac testing is necessary; outpatient coronary calcium scoring may be considered for ASCVD risk",
+          "Perform inpatient coronary CT angiography prior to discharge to exclude nonobstructive coronary plaque",
+          "Perform immediate Bruce protocol exercise treadmill testing before releasing the patient from the ED",
+          "Perform resting myocardial perfusion imaging within 4 hours to verify normal resting myocardial blood flow"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32.5, for low-risk patients with no evidence of myocardial ischemia after serial ECGs and hs-cTn, no additional urgent testing is necessary; however, coronary artery calcium (CAC) scoring may be considered for ASCVD risk stratification."
+      },
+      {
+        domain: "Bedside Echocardiography in Acute Pain",
+        stem: "A 65-year-old man has ongoing chest discomfort, nondiagnostic ECG, and pending initial troponin. A rapid bedside transthoracic echocardiogram (TTE) shows normal LVEF (60%), no wall motion abnormalities, and no pericardial effusion. What is the key limitation of this resting TTE?",
+        options: [
+          "A normal resting TTE does not rule out obstructive CAD; further biomarker and stress or anatomic testing is needed",
+          "A normal resting TTE during active chest pain excludes acute coronary syndrome with >98% negative predictive value",
+          "A normal resting TTE definitively rules out acute Type A aortic dissection and submassive pulmonary embolism",
+          "A normal resting TTE eliminates the need for serial troponin testing if the HEART score is between 4 and 6"
+        ],
+        answer: 0,
+        rationale: "ACC/AHA guidelines recommend bedside TTE to assess baseline LV function, pericardial effusions, wall motion abnormalities, and clues to PE/AoD; however, resting TTE alone does NOT rule out obstructive CAD (nor is it sensitive enough alone to exclude PE or AoD)."
+      },
+      {
+        domain: "Acute Intermediate Risk: Choosing CCTA",
+        stem: "A 55-year-old man with no known CAD is in the intermediate-risk observation zone (HEART score 5, negative serial hs-cTn, normal renal function, HR 64 bpm in sinus rhythm). A chest CT 2 years ago showed no coronary calcium. Which noninvasive test is favored per Fig. 32.5?",
+        options: [
+          "Coronary CT angiography (CCTA) given age <65, no known CAD, absent severe calcium, and normal renal function",
+          "Vasodilator stress SPECT perfusion imaging because anatomic imaging is Class 2b in acute chest pain",
+          "Exercise treadmill ECG without imaging because it has superior sensitivity to CCTA in intermediate-risk men",
+          "Invasive coronary angiography because a HEART score of 5 mandates catheterization before discharge"
+        ],
+        answer: 0,
+        rationale: "CCTA carries a Class 1 recommendation in intermediate-risk acute chest pain and is specifically favored (Fig. 32.5) in patients with no known CAD / low likelihood (age <65), absence of severe calcification, no contrast allergy/CKD, and good image quality."
+      },
+      {
+        domain: "Acute Intermediate Risk: Choosing Stress",
+        stem: "A 74-year-old woman with prior LAD stenting 4 years ago, Stage 3b CKD (eGFR 34 mL/min), and heavy coronary calcification on prior chest CT presents with intermediate-risk chest pain and negative serial hs-cTn. Which noninvasive test is favored per Fig. 32.5?",
+        options: [
+          "Functional stress imaging (e.g., stress echocardiography or stress PET/SPECT) over coronary CTA",
+          "Coronary CT angiography with FFR-CT to evaluate in-stent restenosis and calcified native segments",
+          "Triple-rule-out CT angiography to simultaneously evaluate her stent, aorta, and pulmonary arteries",
+          "Exercise treadmill ECG alone because baseline stents do not impair electrocardiographic specificity"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32.5 and eTable 32.3, stress testing is favored over CCTA in patients with known CAD, age ≥65, severe coronary calcification (causes blooming artifacts on CCTA), or significant renal dysfunction (iodinated contrast contraindication)."
+      },
+      {
+        domain: "Exercise Stress ECG Limitations",
+        stem: "A 58-year-old man with intermediate-risk chest pain and negative serial hs-cTn is referred for noninvasive testing. His resting ECG shows complete left bundle branch block (LBBB). Which statement about exercise stress ECG is correct per eTable 32.3?",
+        options: [
+          "Exercise ECG alone is inappropriate due to uninterpretable ST segments in LBBB; use stress imaging instead",
+          "Exercise ECG has >90% positive predictive value in LBBB if Bruce protocol reaches ≥10 METs",
+          "Exercise ECG is preferred over vasodilator SPECT in LBBB to avoid septal perfusion artifacts",
+          "Exercise ECG is Class 1 recommended in LBBB provided resting LVEF is normal on echocardiography"
+        ],
+        answer: 0,
+        rationale: "Exercise stress ECG requires an interpretable baseline ECG (not LBBB or WPW) and ability to exercise sufficiently. Even in appropriate low-risk patients, while NPV is >99%, PPV is frequently <50%."
+      },
+      {
+        domain: "Stress Echo vs SPECT vs PET",
+        stem: "A 69-year-old obese man with known 2-vessel CAD, prior inferior MI, and severe osteoarthritis (unable to walk on a treadmill) needs functional testing. He has no bronchospastic lung disease. Comparing stress echo, SPECT, and PET (eTable 32.3), which modality offers the highest diagnostic accuracy, lower radiation than SPECT, and quantitative myocardial blood flow reserve?",
+        options: [
+          "Pharmacologic stress/rest PET myocardial perfusion imaging",
+          "Dobutamine stress echocardiography with ultrasound-enhancing agent",
+          "Pharmacologic vasodilator stress/rest SPECT perfusion imaging",
+          "Resting Tc-99m sestamibi single-photon perfusion scintigraphy"
+        ],
+        answer: 0,
+        rationale: "Per eTable 32.3, stress/rest PET is preferred over SPECT when available because of higher diagnostic accuracy, lower radiation exposure, fewer nondiagnostic studies, and ability to measure myocardial blood flow and flow reserve (MBFR), though it lacks exercise functional capacity assessment."
+      },
+      {
+        domain: "Vasodilator Stress Contraindications",
+        stem: "A 66-year-old woman with COPD experiencing active wheezing and bronchospasm requires noninvasive stress imaging for intermediate-risk chest pain (unable to exercise, normal acoustic windows). Which stress modality is safest and avoids vasodilator contraindications?",
+        options: [
+          "Dobutamine stress echocardiography (avoiding vasodilator adenosine/regadenoson in active bronchospasm)",
+          "Dipyridamole stress/rest SPECT perfusion imaging because it selectively targets cardiac A2A receptors",
+          "Adenosine stress CMR because gadolinium infusion counteracts bronchoconstrictor reflexes",
+          "Adenosine stress/rest PET because its short half-life eliminates risk in active wheezing"
+        ],
+        answer: 0,
+        rationale: "Per eTable 32.3, vasodilator stress testing (SPECT, PET, CMR) is contraindicated in active bronchospasm, hypotension, or significant arrhythmias. Dobutamine stress echocardiography avoids vasodilators and ionizing radiation."
+      },
+      {
+        domain: "Rest Myocardial Perfusion Imaging",
+        stem: "In a multicenter RCT of 2475 ED patients with acute chest pain and nondiagnostic ECGs cited in Chapter 32, acute resting myocardial perfusion imaging reduced hospitalizations from 52% to 42% in non-ACS patients. What is the optimal timing window and key diagnostic caveat for rest MPI?",
+        options: [
+          "Perform during pain or within 2 hours (up to 4h) of resolution; defects cannot separate acute ischemia from prior scar",
+          "Perform 6 to 12 hours after pain resolution; resting defects are 100% specific for acute plaque rupture",
+          "Perform only after two positive troponins; resting MPI outperforms invasive angiography for culprit localization",
+          "Perform within 24 hours of pain onset; resting MPI reliably distinguishes Type 1 from Type 2 myocardial infarction"
+        ],
+        answer: 0,
+        rationale: "Rest MPI is most sensitive during active ischemic symptoms and should be performed within 2 hours (data support up to 4 hours) of symptom resolution. Resting perfusion defects may represent either acute ischemia or prior infarction, requiring pain-free rest imaging to differentiate."
+      },
+      {
+        domain: "Cardiac MRI & T2-Weighted Imaging",
+        stem: "A 49-year-old man with intermediate-risk chest pain and mildly elevated hs-cTn of unclear etiology undergoes comprehensive cardiac magnetic resonance (CMR) imaging. According to Chapter 32, how does adding T2-weighted imaging impact CMR diagnostic performance for ACS?",
+        options: [
+          "Detects myocardial edema to separate acute from chronic defects, raising specificity from 85% to 96%",
+          "Eliminates the need for gadolinium contrast and raises sensitivity for >50% coronary stenosis to 99%",
+          "Directly visualizes proximal coronary calcium and replaces invasive angiography in acute NSTEMI",
+          "Allows safe imaging in patients with severe Stage 5 CKD and non-conditional epicardial pacemakers"
+        ],
+        answer: 0,
+        rationale: "In suspected ACS, CMR (perfusion, function, LGE) showed 84% sensitivity and 85% specificity; adding T2-weighted imaging detects myocardial edema (differentiating acute from chronic defects) and boosts specificity to 96% without sacrificing sensitivity. An RCT of 1202 patients also showed CMR reduced unnecessary 12-month angiography."
+      },
+      {
+        domain: "CCTA High-Risk Plaque Features",
+        stem: "A 57-year-old man with intermediate-risk chest pain and borderline hs-cTn undergoes coronary CTA showing a 55% proximal LAD stenosis. Which constellation of CCTA plaque characteristics defines 'high-risk plaque' features associated with greater diagnostic accuracy for ACS?",
+        options: [
+          "Positive remodeling, low attenuation (<30 Hounsfield units), napkin-ring sign, and spotty calcification",
+          "Negative inward remodeling, dense sheet calcification (>400 HU), and smooth concentric luminal narrowing",
+          "Ectatic aneurysmal dilation, high attenuation (>130 HU) fibrous cap, and diffuse distal vessel tapering",
+          "Intraluminal myocardial bridging, uniform calcified plaque arc >270°, and absence of perivascular fat"
+        ],
+        answer: 0,
+        rationale: "Chapter 32 highlights four classic high-risk plaque features on CCTA: positive remodeling, low-attenuation plaque (<30 HU), napkin-ring sign, and spotty calcium—which combined with hs-cTn improve diagnostic accuracy for ACS."
+      },
+      {
+        domain: "FFR-CT in Intermediate Stenoses",
+        stem: "A 67-year-old woman with chest pain undergoes CCTA revealing a 60% proximal LAD stenosis with low-attenuation plaque (eFig. 32.1). FFR-CT is calculated at 0.58 in the LAD. What is the guideline recommendation class for FFR-CT and what does 0.58 signify?",
+        options: [
+          "Class 2a recommendation for intermediate proximal/mid stenoses (40%–90%); 0.58 indicates functionally significant ischemia",
+          "Class 1 recommendation for all stenoses >20%; 0.58 indicates non-flow-limiting microvascular dysfunction",
+          "Class 2b recommendation solely for distal branch lesions; 0.58 excludes hemodynamically significant CAD",
+          "Class 3 recommendation in acute chest pain; values <0.80 require immediate repeat stress SPECT before ICA"
+        ],
+        answer: 0,
+        rationale: "FFR-CT carries a Class 2a recommendation for intermediate stenoses (40%–90%) in proximal/middle coronary segments to diagnose vessel-specific ischemia. Values ≤0.80 (such as 0.58 in eFig. 32.1) indicate functionally significant stenosis warranting ICA consideration."
+      },
+      {
+        domain: "Triple-Rule-Out CTA",
+        stem: "An ED resident proposes ordering a 'triple-rule-out' CTA (coronaries, pulmonary arteries, and aorta) for every intermediate-risk chest pain patient to save time. Based on Chapter 32, why should triple-rule-out CTA be restricted?",
+        options: [
+          "Low prevalence of PE/AoD, higher radiation and contrast exposure, and suboptimal contrast timing across all beds",
+          "Inability of multidetector CT to visualize proximal coronary stenoses when pulmonary arteries are opacified",
+          "Complete lack of diagnostic accuracy for acute aortic dissection compared with standard bedside TTE",
+          "Prohibitive 3-hour scan acquisition time that delays reperfusion in evolving posterior wall STEMI"
+        ],
+        answer: 0,
+        rationale: "Triple-rule-out CTA exposes patients to increased radiation and contrast despite the low prevalence of PE and AoD, and contrast bolus timing may not be optimized for all three vascular beds simultaneously—so it should be restricted to patients with reasonable suspicion for PE or AoD."
+      },
+      {
+        domain: "Stable Chest Pain: Pretest Probability",
+        stem: "A 54-year-old woman with no known CAD presents to clinic with stable exertional dyspnea (no chest pain). According to the 2021 AHA/ACC Chest Pain Guideline pretest probability table (Fig. 32G.1), what is her estimated pretest probability of obstructive CAD and risk tier?",
+        options: [
+          "9% (≤15%, Low pretest probability); further diagnostic testing can be deferred (COR 1)",
+          "32% (>15%, Intermediate-high pretest probability); CCTA or stress imaging is Class 1 indicated",
+          "20% (>15%, Intermediate pretest probability); invasive coronary angiography is Class 1 indicated",
+          "44% (>15%, High pretest probability); vasodilator stress PET is mandatory before GDMT"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32G.1, a 50–59-year-old woman with dyspnea has a pretest probability of 9% (≤15%, Low PTP; vs 20% for men of the same age with dyspnea, and ≤13% for women 50–59 with chest pain). In low PTP without known CAD, further testing can be deferred (COR 1), or CAC/exercise ECG considered (COR 2a)."
+      },
+      {
+        domain: "Stable Chest Pain: Age-Based Modality Choice",
+        stem: "Two patients with stable chest pain, no known CAD, and intermediate-high pretest probability (>15%) present to clinic: Patient A is a 52-year-old man not on statins; Patient B is a 73-year-old man with hypertension. Per the Guidelines Highlight (Fig. 32G.2), how does age guide CCTA versus stress testing?",
+        options: [
+          "CCTA is often preferred in Patient A (<65) to detect plaque and escalate prevention; stress testing favors Patient B (≥65)",
+          "Stress testing is preferred in Patient A (<65) to avoid radiation; CCTA is preferred in Patient B (≥65) for calcium",
+          "Exercise ECG without imaging is Class 1 preferred over both CCTA and stress imaging in both patients",
+          "Invasive coronary angiography is Class 1 first-line in Patient B (≥65) without prior noninvasive testing"
+        ],
+        answer: 0,
+        rationale: "In patients <65 years not on optimal preventive therapy, CCTA may be preferred because detecting total plaque burden (even nonobstructive) enables preventive therapy escalation. In patients ≥65 years, stress testing may be more advantageous due to higher likelihood of obstructive CAD/ischemia and calcification."
+      },
+      {
+        domain: "Stable Chest Pain: Adding CAC to Stress",
+        stem: "A 66-year-old man with stable chest pain and intermediate pretest probability undergoes stress echocardiography, which shows no inducible ischemia. According to the 2021 AHA/ACC Chest Pain Guideline Highlight, why is adding a CAC test to stress testing a Class 2a recommendation?",
+        options: [
+          "Many patients with normal stress tests harbor calcified plaque and benefit from escalated preventive therapies",
+          "A CAC score >100 overrides a normal stress echocardiogram and mandates immediate invasive angiography",
+          "Adding CAC increases the diagnostic sensitivity of dobutamine stress echocardiography for left main spasm",
+          "CAC testing replaces fasting lipid panels when initiating high-intensity statin therapy in older adults"
+        ],
+        answer: 0,
+        rationale: "A large proportion of patients with normal stress tests still have coronary artery calcium (nonobstructive atherosclerosis) and benefit from preventive therapies; therefore, adding CAC testing to stress testing in intermediate/high-risk patients is COR 2a (LOE B-NR)."
+      },
+      {
+        domain: "Stable Chest Pain: Inconclusive Testing",
+        stem: "A 61-year-old woman with stable chest pain and no known CAD undergoes CCTA, which is inconclusive due to motion artifact and blooming from mid-LAD calcification. What is the recommended next step per Fig. 32G.2?",
+        options: [
+          "Perform functional stress testing as an alternative (COR 2a, LOE B-NR)",
+          "Proceed directly to invasive coronary angiography with routine PCI (COR 1)",
+          "Repeat CCTA in 6 months after increasing oral metoprolol dosage (COR 1)",
+          "Defer all further testing and reassure the patient of low 10-year risk (COR 2a)"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32G.2, if CCTA is inconclusive, stress testing is recommended as an alternative (COR 2a, LOE B-NR); conversely, if stress testing is inconclusive, CCTA is recommended (COR 2a, LOE B-NR)."
+      },
+      {
+        domain: "Stable Chest Pain: High-Risk CCTA",
+        stem: "A 60-year-old man with stable exertional angina and no prior CAD undergoes CCTA, revealing a 65% distal left main stenosis and 75% proximal LAD and LCx stenoses. What is the Class 1 next step per Fig. 32G.2?",
+        options: [
+          "Refer for invasive coronary angiography and revascularization evaluation alongside preventive therapy",
+          "Order FFR-CT first and defer invasive angiography if FFR-CT exceeds 0.75 in the left circumflex",
+          "Initiate medical therapy alone and repeat CCTA in 1 year to monitor plaque progression",
+          "Perform stress SPECT imaging to confirm >10% myocardial ischemia before scheduling angiography"
+        ],
+        answer: 0,
+        rationale: "Patients identified on CCTA with high-risk coronary anatomy (obstructive left main ≥50% or 3-vessel CAD) or frequent angina should be referred directly for invasive coronary angiography (COR 1) and revascularization assessment alongside GDMT."
+      },
+      {
+        domain: "Stable Chest Pain: Known Nonobstructive CAD",
+        stem: "A 56-year-old woman with known nonobstructive CAD (35% LAD plaque on CCTA 2 years ago) presents with stable recurrent exertional chest pressure. What is the Class 1 initial step, and what pathway applies if persistent symptoms yield no ischemia on testing (Fig. 32G.3)?",
+        options: [
+          "Intensify preventive/antianginal therapy with option to defer testing (COR 1); evaluate via INOCA pathway if persistent",
+          "Proceed directly to invasive coronary angiography with routine IVUS pullback (COR 1); repeat CCTA annually",
+          "Stop statin therapy since plaque is nonobstructive (<50%); refer to gastroenterology for esophageal manometry",
+          "Perform immediate exercise ECG without imaging (COR 1); discharge from cardiology if Bruce stage 3 is reached"
+        ],
+        answer: 0,
+        rationale: "In stable chest pain with known nonobstructive CAD (<50%), intensifying preventive/antianginal strategies with option to defer testing is COR 1. If symptoms persist, CCTA ± FFR-CT or stress testing is COR 2a; if no mod-severe ischemia / FFR-CT >0.8, pursue the INOCA pathway (COR 2a)."
+      },
+      {
+        domain: "Stable Chest Pain: Known Obstructive CAD",
+        stem: "A 68-year-old man with known obstructive 2-vessel CAD (no left main or 3-vessel high-risk anatomy) develops recurrent stable exertional angina despite escalating antianginal GDMT. Which diagnostic strategy is preferred per Fig. 32G.3?",
+        options: [
+          "Functional stress imaging (CMR, PET, SPECT, or echo) to define location, extent, and severity of ischemia (COR 1)",
+          "Coronary artery calcium scoring to quantify progression of calcified plaque burden before angiography (COR 1)",
+          "Routine CCTA as first-line over stress imaging in all patients with known obstructive native CAD (COR 1)",
+          "Immediate surgical CABG referral without updated ischemia localization or angiographic assessment (COR 1)"
+        ],
+        answer: 0,
+        rationale: "In stable chest pain with known obstructive CAD WITHOUT high-risk anatomy (LM/3VD) or frequent refractory angina, stress imaging is preferred (COR 1, LOE B-NR) to define the location, extent, and severity of ischemia. (If nuclear MPI is chosen, PET is preferred over SPECT [COR 2a], and quantitative MBFR on PET/CMR is COR 2a)."
+      },
+      {
+        domain: "Stable Chest Pain: Moderate-Severe Ischemia",
+        stem: "A 65-year-old man with no known CAD undergoes stress PET for stable angina, demonstrating moderate-to-severe anterior ischemia (14% myocardium). He starts GDMT and antianginals, and his angina resolves completely. Per Fig. 32G.2, what is the recommended management?",
+        options: [
+          "Continue optimized preventive and antianginal therapies (COR 1); reserve ICA/CCTA if symptoms persist or to exclude LM",
+          "Mandate immediate invasive coronary angiography and PCI within 24 hours regardless of symptom resolution (COR 1)",
+          "Discontinue antianginal medications after 3 months and repeat stress PET every 6 months indefinitely (COR 2a)",
+          "Initiate dual antiplatelet therapy with rivaroxaban 20 mg daily without further clinical follow-up (COR 1)"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 32G.2 (reflecting ISCHEMIA), when moderate-to-severe ischemia is found in stable chest pain, optimizing preventive/GDMT therapy is COR 1. If symptoms do NOT persist, continuing preventive therapies is COR 1 (though ICA or CCTA can be considered to exclude left main anatomy); persistent symptoms warrant ICA (COR 1)."
+      },
+      {
+        domain: "INOCA & Microvascular Testing",
+        stem: "A 59-year-old woman with diabetes, hypertension, and persistent exertional angina has normal epicardial coronaries on CCTA (<20% stenosis, FFR-CT 0.92). Which noninvasive imaging parameters specifically help confirm coronary microvascular dysfunction (INOCA) per Chapter 32?",
+        options: [
+          "Quantitative myocardial blood flow and myocardial blood flow reserve (MBFR) on stress PET or stress CMR",
+          "Resting left ventricular ejection fraction and mitral inflow E/A ratio on bedside transthoracic echo",
+          "Coronary artery calcium score >100 combined with ST-segment elevation on Bruce exercise ECG",
+          "Delayed contrast washout on resting Tc-99m SPECT performed 6 hours after symptom resolution"
+        ],
+        answer: 0,
+        rationale: "INOCA/microvascular dysfunction carries adverse outcomes (highest risk in women, HTN, DM, metabolic syndrome). Per eTable 32.3, Fig. 32.5, and Guidelines Highlight, stress PET or stress CMR with quantitative myocardial blood flow and flow reserve (MBFR, COR 2a) specifically identifies microvascular dysfunction."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    // Theme Management (Nightlight default, Daylight toggle)
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    // Fisher-Yates option shuffler so correct answer is distributed evenly across A-D
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 32.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tabName) {
+          btn.className = 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black';
+        } else {
+          btn.className = 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+        }
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['triage', 'testing', 'stable'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    // One-tap .HTML export (clones DOM, removes #downloadBtn, downloads clean student .html file)
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch32_chest_pain_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

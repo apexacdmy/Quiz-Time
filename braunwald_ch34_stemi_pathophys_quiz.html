@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 34: STEMI Pathophysiology (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 34</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">STEMI: Pathophysiology &amp; Clinical Evolution</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 34: STEMI — Pathophysiology &amp; Clinical Evolution (Scirica, Libby, Morrow)</div>
+            <div class="text-xs theme-muted mt-0.5">4th UDMI, Healing Timeline, MINOCA/SCAD/Takotsubo, Remodeling &amp; CMR</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('udmi')" id="algoBtn-udmi" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">4th UDMI Types</button>
+        <button onclick="switchAlgoSub('healing')" id="algoBtn-healing" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">MI Pathology Timeline</button>
+        <button onclick="switchAlgoSub('minoca')" id="algoBtn-minoca" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">MINOCA &amp; SCAD</button>
+      </div>
+
+      <div id="algo-udmi" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Fourth Universal Definition of MI (Table 34.1)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Type</th>
+                <th class="py-2 pr-3">Mechanism</th>
+                <th class="py-2">Key Diagnostic Threshold</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Type 1</td><td class="py-2 pr-3">Acute plaque rupture/erosion + thrombus</td><td class="py-2">Rise/fall cTn &gt;99th% URL + ≥1 ischemic criterion.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Type 2</td><td class="py-2 pr-3">O₂ supply-demand imbalance (non-atherothrombotic)</td><td class="py-2">Rise/fall cTn &gt;99th% URL + ischemia (no thrombus criterion).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Type 3</td><td class="py-2 pr-3">Cardiac death before cTn drawn/abnormal</td><td class="py-2">Ischemic symptoms + presumed new ischemic ECG changes.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Type 4a/b/c</td><td class="py-2 pr-3">4a PCI (≤48h); 4b Stent thrombosis; 4c Restenosis</td><td class="py-2">4a: cTn &gt;5× 99th% URL (+ &gt;20% rise if elevated) + ischemic/angio sign.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Type 5</td><td class="py-2 pr-3">CABG-related MI (≤48h)</td><td class="py-2">cTn &gt;10× 99th% URL (+ &gt;20% rise) + Q waves/imaging/graft occlusion.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-healing" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Histologic &amp; Cellular Healing Timeline (eTable 34.2 &amp; Fig. 34.11)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">0–30 min (Reversible):</strong> EM glycogen depletion, myofibrillar relaxation, mitochondrial swelling.</li>
+          <li><strong class="theme-text">0.5–4 hr (Irreversible):</strong> EM sarcolemmal disruption &amp; amorphous densities; wavy fibers at border; TTC defect at 2–3 hr.</li>
+          <li><strong class="theme-text">1–3 days:</strong> Coagulative necrosis, loss of nuclei/striations, peak neutrophil infiltrate ("first responders") &amp; Ly-6C<sup>high</sup> proinflammatory monocytes ("demolition crew").</li>
+          <li><strong class="theme-text">3–10 days:</strong> Macrophage phagocytosis, Ly-6C<sup>low</sup> reparative monocytes (VEGF, TGF-β), maximal yellow-tan softening (7–10 days — peak rupture risk).</li>
+          <li><strong class="theme-text">10–14 days → &gt;2 months:</strong> Granulation tissue (neovessels + collagen) → dense collagenous scar (&gt;2 mo).</li>
+        </ul>
+      </div>
+
+      <div id="algo-minoca" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">MINOCA, SCAD &amp; Takotsubo Distinction (Figs. 34.15–34.16)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">MINOCA (5–10% of MIs):</strong> Working diagnosis requiring cTn rise/fall + ischemia + &lt;50% stenosis. Exclude Takotsubo and myocarditis (via echo/CMR) and missed obstruction/SCAD (via IVUS/OCT).</li>
+          <li><strong class="theme-text">SCAD (25–33% of MIs in women &lt;50):</strong> Type 1 (multiple radiolucent lumen), Type 2 (long diffuse smooth narrowing &gt;20–30 mm), Type 3 (focal mimicking plaque). Conservative management preferred if flow preserved.</li>
+          <li><strong class="theme-text">Takotsubo:</strong> Apical ballooning (75–80% → LVOTO/thrombus), midventricular (10–20% → acute HF), basal (5%), biventricular (&lt;0.5% → shock). Disproportionately high BNP vs modest cTn.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 34 Key Concepts &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • PROSPECT &amp; "Vulnerable Plaque"</span>
+          <p class="theme-subtext">In PROSPECT, <strong>&lt;5%</strong> of thin-cap fibroatheromas (TCFAs) caused clinical events over 3.4 years. Highest risk requires TCFA + plaque burden ≥70% + MLA ≤4 mm² (HR 11.05, 18.2% MACE).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Cardiosplenic Axis &amp; "Echoes"</span>
+          <p class="theme-subtext">Pain/anxiety post-MI triggers β₃-adrenergic mobilization of bone marrow progenitors → splenic extramedullary hematopoiesis → proinflammatory monocytes homing to remote plaques, explaining early recurrent events.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • LV Dysfunction Thresholds</span>
+          <p class="theme-subtext">Abnormal contracting segment <strong>&gt;15%</strong> → ↓EF &amp; ↑LVEDP; <strong>&gt;25%</strong> → clinical heart failure; <strong>&gt;40%</strong> → cardiogenic shock. End-systolic volume (ESV) is the strongest hemodynamic predictor of post-STEMI mortality.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • CMR LGE &amp; Hemorrhage</span>
+          <p class="theme-subtext"><strong>&lt;25% transmurality of LGE</strong> is the best CMR predictor of functional recovery. Intramyocardial hemorrhage (T2*-CMR) and microvascular obstruction carry an even worse prognosis than LGE extent alone.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 34 (STEMI: Pathophysiology & Clinical Evolution)
+    const RAW_QUESTIONS = [
+      {
+        domain: "4th Universal Definition (UDMI)",
+        stem: "A 66-year-old man with normal baseline troponin undergoes elective PCI of a proximal LAD bifurcation. Twelve hours later, he develops new ischemic ST depressions and hs-cTnI rises to 6.5× the 99th percentile URL. How is this classified under the Fourth UDMI (Table 34.1)?",
+        options: [
+          "Type 4a MI (PCI-related MI ≤48h: cTn >5× 99th% URL plus new ischemic ECG changes)",
+          "Type 4b MI (definite acute stent thrombosis requiring >10× 99th% URL elevation)",
+          "Type 2 MI (procedural supply-demand mismatch regardless of angiographic findings)",
+          "Periprocedural myocardial injury alone because Type 4a requires cTn >35× 99th% URL"
+        ],
+        answer: 0,
+        rationale: "Under the 4th UDMI (Table 34.1), Type 4a (PCI-related ≤48h) requires cTn >5× 99th% URL (or >20% rise if baseline elevated/stable) PLUS ≥1 of: new ischemic ECG changes, new pathologic Q waves, new loss of viable myocardium/RWMA, or flow-limiting angiographic complication."
+      },
+      {
+        domain: "4th Universal Definition (UDMI)",
+        stem: "A 71-year-old woman undergoes 3-vessel CABG with normal baseline troponin. Twenty-four hours post-op, hs-cTnT is 14× the 99th percentile URL, and she develops new inferior pathologic Q waves. Which Fourth UDMI category and unique ECG caveat apply to Type 5 MI?",
+        options: [
+          "Type 5 MI (>10× 99th% URL + Q waves); non-Q-wave ischemic ST changes alone do NOT count as a Type 5 criterion",
+          "Type 5 MI (>5× 99th% URL + Q waves); transient postoperative ST depression alone satisfies Type 5 criteria",
+          "Type 4c MI (>10× 99th% URL + Q waves); angiographic graft occlusion is mandatory before diagnosing Type 5 MI",
+          "Acute nonischemic injury because all CABG patients exhibit >10× troponin elevation from cardioplegia"
+        ],
+        answer: 0,
+        rationale: "Type 5 (CABG-related ≤48h) requires cTn >10× 99th% URL plus new pathologic Q waves, imaging loss of viable myocardium, or angiographic graft/native occlusion. Notably (Table 34.1), 'new ischemic ECG changes' applies to Type 4a MI ONLY (not Type 5) due to confounding post-pericardiotomy ST shifts."
+      },
+      {
+        domain: "4th Universal Definition (UDMI)",
+        stem: "A 60-year-old man collapses at home after 30 minutes of crushing substernal chest pain. EMS records anterior ST-segment elevations in V1–V4 before refractory ventricular fibrillation leads to death prior to blood sampling. How is this classified in Table 34.1?",
+        options: [
+          "Type 3 MI (cardiac death with ischemic symptoms and presumed new ischemic ECG before cTn available)",
+          "Type 1 MI automatically even in the absence of postmortem atherothrombosis or biomarker data",
+          "Type 2 MI because ventricular fibrillation caused fatal myocardial oxygen supply-demand mismatch",
+          "Unclassified myocardial injury because troponin >99th percentile URL is mandatory for all 5 MI types"
+        ],
+        answer: 0,
+        rationale: "Type 3 MI is defined as cardiac death in patients with symptoms suggestive of myocardial ischemia and presumed new ischemic ECG changes (or new LBBB/VF) before cardiac troponin values become available or abnormal. (If autopsy later proves acute atherothrombosis, it becomes Type 1)."
+      },
+      {
+        domain: "STEMI Epidemiology & Trends",
+        stem: "Which epidemiologic trend in acute myocardial infarction is accurately documented in Braunwald Chapter 34 (including Olmsted County, SWEDEHEART, and US statistics)?",
+        options: [
+          "Average first MI age is 65.6 yr (males) vs 72.0 yr (females); hospitalizations declined in >55 yr but NOT in younger women",
+          "STEMI incidence has doubled over the past decade due to widespread statin therapy and hs-cTn assays",
+          "Short-term STEMI mortality is ~15% in clinical trials and ~7% in real-world consecutive registries",
+          "Risk of recurrent ischemic complications after STEMI peaks linearly between years 2 and 5 post-MI"
+        ],
+        answer: 0,
+        rationale: "First MI averages 65.6 yr in males and 72.0 yr in females. Overall Type 1 MI fell >50% in Olmsted County, but rates have NOT declined in younger adults, especially young women. Clinical trial mortality is ~half of registry mortality; highest post-MI ischemic risk occurs in the first 180 days."
+      },
+      {
+        domain: "COVID-19 & STEMI Pathobiology",
+        stem: "During the COVID-19 pandemic, STEMI admissions fell by 50% in Italy while out-of-hospital cardiac arrest and door-to-balloon times rose. Mechanistically, how does SARS-CoV-2 most likely provoke myocardial microvascular thrombosis and ischemia in hospitalized COVID-19 patients?",
+        options: [
+          "Infection of myocardial pericytes, systemic prothrombotic inflammation, and microvascular neutrophil extracellular traps (NETs)",
+          "Direct massive lytic infection of epicardial coronary endothelial cells causing universal coronary aneurysm rupture",
+          "Selective depletion of circulating fibrinogen and platelets leading to spontaneous intramural coronary hemorrhage",
+          "Direct viral invasion of the AV node causing Type 3 MI without any myocardial oxygen supply-demand mismatch"
+        ],
+        answer: 0,
+        rationale: "Direct viral cytopathic effect on endothelial cells is less likely than infection of pericytes investing small myocardial vessels, alongside systemic hyperinflammation/prothrombosis and microvascular NETs. In one report, 1/3 of COVID-19 STEMIs occurred in patients already hospitalized (vs 5% non-COVID)."
+      },
+      {
+        domain: "Q-Wave vs Non-Q-Wave Paradigm",
+        stem: "Historically, Q-wave MI was equated with 'transmural infarction' and non-Q-wave MI with 'subendocardial infarction.' Based on cardiac magnetic resonance (CMR) studies cited in Chapter 34, what actually determines Q-wave development?",
+        options: [
+          "Development of pathologic Q waves depends more on total infarct SIZE than on transmural depth",
+          "Pathologic Q waves occur exclusively when >90% of wall thickness is necrotic regardless of infarct mass",
+          "Non-Q-wave MIs never involve transmural necrosis even when affecting the lateral left ventricular wall",
+          "Evolution of Q waves guides immediate ED reperfusion triage more accurately than initial ST elevation"
+        ],
+        answer: 0,
+        rationale: "CMR studies proved that Q-wave development correlates more closely with total infarct SIZE than with transmural vs. subendocardial depth. Thus, immediate triage is anchored on ST-segment elevation (STEMI vs NSTE-ACS) rather than Q-wave evolution."
+      },
+      {
+        domain: "Plaque Biology & PROSPECT Trial",
+        stem: "In the landmark PROSPECT natural history study (697 ACS patients undergoing 3-vessel radiofrequency IVUS, Fig. 34.3), what proportion of nonculprit thin-cap fibroatheromas (TCFAs) actually caused a clinical event over 3.4 years, and which lesion profile carried the highest hazard?",
+        options: [
+          "Less than 5% of all TCFAs caused events; TCFA + plaque burden ≥70% + MLA ≤4 mm² carried highest risk (18.2%, HR 11.05)",
+          "Over 45% of all TCFAs ruptured within 3.4 years regardless of minimal luminal area or plaque burden",
+          "Only heavily calcified concentric plaques with MLA >6 mm² caused recurrent ACS events during follow-up",
+          "Superficial plaque erosion accounted for 95% of all recurrent events while TCFAs carried zero excess risk"
+        ],
+        answer: 0,
+        rationale: "PROSPECT challenged the simplistic 'vulnerable plaque' label: <5% (4.9%) of all TCFAs caused events over 3.4 years. Risk rose dramatically when TCFA coexisted with large plaque burden (≥70%) and small lumen (MLA ≤4 mm²): 18.2% MACE, HR 11.05 (Fig. 34.3)."
+      },
+      {
+        domain: "Myocyte Ischemia Timeline (eTable 34.1)",
+        stem: "Following abrupt total occlusion of the proximal LAD, in what exact approximate sequence do ATP depletion, loss of contractility, 50% ATP drop, irreversible cell injury, and microvascular injury occur (eTable 34.1)?",
+        options: [
+          "ATP depletion seconds → loss of contractility <2 min → 50% ATP 10 min → irreversible injury 20–40 min → microvascular >1 hr",
+          "Loss of contractility 15 min → ATP depletion 30 min → irreversible injury 2 hr → microvascular injury 6 hr",
+          "Microvascular injury 5 min → 50% ATP 20 min → loss of contractility 30 min → irreversible injury 3 hr",
+          "ATP depletion 5 min → irreversible injury 10 min → loss of contractility 20 min → microvascular injury 45 min"
+        ],
+        answer: 0,
+        rationale: "Per eTable 34.1: onset of ATP depletion (seconds), loss of contractility (<2 min), ATP reduced to 50% (10 min), irreversible cell injury (20–40 min), ATP reduced to 10% (40 min), and microvascular injury (>1 hr)."
+      },
+      {
+        domain: "Gross Pathology & TTC Staining",
+        stem: "A 61-year-old man dies suddenly 4 hours after onset of severe chest pain. Gross myocardial slices appear normal to the naked eye, so the pathologist immerses the slices in triphenyltetrazolium chloride (TTC). What does TTC stain and why?",
+        options: [
+          "Noninfarcted myocardium stains brick-red (preserved lactate dehydrogenase); infarcted tissue remains unstained",
+          "Infarcted myocardium stains bright brick-red due to excess lactic acid; viable tissue remains pale white",
+          "TTC stains only mature fibrotic collagen scars (>2 months old) and is negative within the first 24 hours",
+          "TTC selectively stains intramyocardial hemorrhage blue-black while leaving coagulative necrosis unstained"
+        ],
+        answer: 0,
+        rationale: "Gross changes appear at 6–12 hr, but histochemical TTC staining detects necrosis within 2–3 hours: preserved lactate dehydrogenase (LDH) in viable myocardium reduces TTC to a brick-red formazan pigment, whereas enzyme-depleted infarcted myocardium remains pale/unstained."
+      },
+      {
+        domain: "Subendocardial Spared Rim",
+        stem: "On cross-sectional pathology of a completed 24-hour transmural anterior MI (eFig. 34.2), a very narrow rim of cardiomyocytes immediately beneath the endocardial surface is characteristically spared from necrosis. What explains this sparing?",
+        options: [
+          "Direct diffusion of oxygen and nutrients from oxygenated blood within the left ventricular cavity",
+          "Retrograde perfusion through Thebesian veins exclusively during ventricular systole",
+          "Absence of contractile myofibrils in the innermost subendocardial Purkinje-adjacent layer",
+          "Dual epicardial arterial supply from both the LAD and right coronary artery simultaneously"
+        ],
+        answer: 0,
+        rationale: "As illustrated in eFig. 34.2, a very narrow rim of myocardium immediately beneath the endocardial surface is spared from necrosis because it receives oxygen and nutrition directly by diffusion from blood in the LV cavity."
+      },
+      {
+        domain: "Ultrastructural & Histologic Evolution",
+        stem: "An autopsy heart from a patient who died of an unreperfused STEMI shows a maximally yellow-tan, soft infarct with depressed red-tan margins, well-developed macrophage phagocytosis, and early granulation tissue at the borders (eTable 34.2). What is the approximate age of this infarct?",
+        options: [
+          "7 to 10 days post-myocardial infarction",
+          "12 to 24 hours post-myocardial infarction",
+          "1 to 3 days post-myocardial infarction",
+          "2 to 8 weeks post-myocardial infarction"
+        ],
+        answer: 0,
+        rationale: "Per eTable 34.2: 12–24h = dark mottling + early neutrophils; 1–3d = mottling with yellow-tan center + brisk neutrophils; 3–7d = hyperemic border + central softening + early macrophages; 7–10d = maximally yellow-tan and soft + depressed red-tan margins + well-developed phagocytosis/early granulation; 10–14d = well-established granulation; >2 mo = dense scar."
+      },
+      {
+        domain: "Patterns of Myocardial Necrosis",
+        stem: "Compare coagulative necrosis versus contraction band necrosis (coagulative myocytolysis) in acute STEMI pathology (Fig. 34.9):",
+        options: [
+          "Coagulative necrosis dominates central unreperfused infarcts; contraction bands result from Ca²⁺ influx during reperfusion/reflow",
+          "Contraction band necrosis dominates central unreperfused infarcts; coagulative necrosis occurs exclusively after primary PCI",
+          "Coagulative necrosis shows hypercontracted myofibrils with calcification; contraction bands show stretched myofibrils",
+          "Myocytolysis (vacuolization) indicates irreversible acute reperfusion hemorrhage within 10 minutes of stenting"
+        ],
+        answer: 0,
+        rationale: "Coagulative necrosis (stretched myofibrils, pyknotic nuclei, preserved architecture) characterizes central persistent ischemia. Contraction band necrosis results from severe ischemia followed by reflow/reperfusion—massive Ca²⁺ influx into dying cells locks myofibrils in hypercontraction with mitochondrial calcification and hemorrhage."
+      },
+      {
+        domain: "Sequential Inflammatory Healing",
+        stem: "Experimental studies of MI healing (Figs. 34.11–34.12) show tightly orchestrated sequential waves of leukocyte recruitment. Which sequence accurately describes the cell subsets and mediators from day 1 to day 10?",
+        options: [
+          "Neutrophils (days 1–2) → Ly-6C high CCR2+ proinflammatory monocytes (days 1–3) → Ly-6C low reparative monocytes (VEGF/TGF-β, days 3–10)",
+          "Fibroblasts (days 1–2) → Ly-6C low reparative monocytes (days 2–3) → Neutrophil demolition wave (days 7–10)",
+          "Eosinophils (days 1–2) → CD8+ T lymphocytes (days 3–5) → Ly-6C high proinflammatory monocytes (days 7–14)",
+          "Monocyte-derived fibroblasts arrive within 2 hours, followed by neutrophils releasing TGF-β on day 10"
+        ],
+        answer: 0,
+        rationale: "Granulocytes/neutrophils are 'first responders' (days 1–2, contributing to ROS/no-reflow). Next come proinflammatory Ly-6C high (CCR2+) monocytes (days 1–3, 'demolition crew' clearing debris). Days 3–10 are dominated by reparative Ly-6C low monocytes secreting VEGF (angiogenesis) and TGF-β (ECM/collagen synthesis)."
+      },
+      {
+        domain: "Cardiosplenic Axis & Remote Plaques",
+        stem: "A 59-year-old man undergoes successful primary PCI for an RCA STEMI, then suffers a second acute MI from a previously stable nonculprit LAD plaque 3 weeks later. Which inflammatory mechanism described in Chapter 34 (Fig. 34.13) helps explain early recurrent events in remote arterial beds?",
+        options: [
+          "Sympathetic β₃-agonism and IL-1β mobilize bone marrow progenitors → splenic leukopoiesis → proinflammatory monocytes 'echo' in remote plaques",
+          "Direct mechanical trauma from the guiding catheter ruptures all nonculprit coronary and carotid plaques simultaneously",
+          "Complete suppression of bone marrow hematopoiesis post-MI eliminates reparative macrophages from remote atheromas",
+          "Elevated serum triiodothyronine (T3) directly degrades fibrous caps in remote carotid and coronary territories"
+        ],
+        answer: 0,
+        rationale: "Pain/anxiety activates sympathetic β₃ signaling alongside IL-1β/IL-6, mobilizing leukocyte progenitors from bone marrow to the spleen ('emergency hematopoiesis' / cardiosplenic axis). Circulating proinflammatory monocytes then home to remote coronary/carotid plaques ('echoes'), destabilizing them; increased splenic FDG uptake predicts recurrent events in humans."
+      },
+      {
+        domain: "Reperfusion Injury Pathophysiology",
+        stem: "Although timely primary PCI is essential to salvage myocardium, lethal and vascular reperfusion injury may account for up to 50% of final infarct size. Which five mechanisms drive myocardial reperfusion injury (Fig. 34.14)?",
+        options: [
+          "mPTP opening/mitochondrial dysfunction, Ca²⁺ overload hypercontractility, ROS burst, leukocyte aggregation, and platelet/complement activation",
+          "Hypocalcemia, bradykinin-induced vasodilation, complete neutrophil absence, red cell polycythemia, and T3 excess",
+          "Glycogen overaccumulation, prolonged myofibrillar relaxation, prostacyclin excess, and elevated HDL cholesterol",
+          "Exclusively mechanical distal embolization of metallic stent struts without oxidative or inflammatory involvement"
+        ],
+        answer: 0,
+        rationale: "Reperfusion injury is multifactorial: (1) mitochondrial dysfunction/mPTP opening, (2) Ca²⁺ overload causing hypercontractility/contraction bands, (3) ROS burst within minutes, (4) leukocyte aggregation, and (5) platelet/complement activation contributing to no-reflow and myocardial hemorrhage."
+      },
+      {
+        domain: "ECG Localization of Culprit Artery",
+        stem: "A 64-year-old man presents with acute chest pain and ST-segment elevation in leads II, III, and aVF, with STE in lead III greater than lead II, plus reciprocal ST depression in leads I and aVL. Per Fig. 34.4G, which culprit artery is most strongly indicated?",
+        options: [
+          "Right coronary artery (RCA) rather than left circumflex artery (LCx)",
+          "Left circumflex artery (LCx) rather than right coronary artery (RCA)",
+          "First diagonal branch (D1) of the left anterior descending artery",
+          "Distal left anterior descending artery wrapping around the LV apex"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 34.4G, ST elevation in II, III, aVF with STE in lead III > lead II (pointing rightward toward the inferior RV/RCA vector) strongly suggests RCA occlusion rather than LCx occlusion."
+      },
+      {
+        domain: "Right Ventricular Infarction",
+        stem: "A 68-year-old man with inferior STEMI presents with BP 82/54 mmHg, clear lung fields on auscultation, and markedly elevated jugular venous pressure (18 cm H₂O). What proportion of inferior MIs involve the RV, how common is isolated RV MI at autopsy, and how does the RV recover after reperfusion?",
+        options: [
+          "30%–50% of inferior MIs involve RV; isolated RV MI is 3%–5%; RV sustains long ischemia yet shows excellent recovery",
+          "5%–10% of inferior MIs involve RV; isolated RV MI is 25%; RV rarely recovers systolic function after reperfusion",
+          "80%–90% of inferior MIs involve RV; isolated RV MI is 40%; RV requires immediate nitroglycerin and loop diuretics",
+          "30%–50% of anterior MIs involve RV; isolated RV MI is 15%; RV infarcts never cause cardiogenic shock"
+        ],
+        answer: 0,
+        rationale: "RV involvement occurs in 30%–50% of inferior MIs (isolated RV MI in only 3%–5% of autopsy MIs). Classic triad: hypotension, clear lungs, ↑JVP. Management: judicious volume, early revascularization, AV synchrony, MCS if refractory. Unlike the LV, the RV tolerates long ischemia with excellent recovery post-reperfusion."
+      },
+      {
+        domain: "Atrial Infarction",
+        stem: "A 70-year-old man with inferior and RV STEMI exhibits PR-segment elevation in leads II/III/aVF and develops new rapid atrial fibrillation with low cardiac output. Which statement accurately characterizes atrial infarction?",
+        options: [
+          "Occurs in up to 10% of STEMI by PR displacement (~15% with ventricular MI), R > L, appendages > walls; ↓ANP worsens RV MI low output",
+          "Occurs in >50% of isolated anterior STEMI, affects the left atrium 10x more often than right, and never causes thrombus",
+          "Produces massive hypersecretion of atrial natriuretic peptide causing severe hypertensive crisis during RV infarction",
+          "Isolated atrial infarction accounts for 30% of all STEMI presentations and rarely triggers atrial arrhythmias"
+        ],
+        answer: 0,
+        rationale: "Atrial infarction occurs in up to 10% of STEMIs (by PR displacement; ~15% overall with ventricular MI; isolated <5%), is more common on the right than left and in appendages, causes atrial arrhythmias/thrombi, and reduces ANP secretion (worsening low-output syndrome in RV MI); LA infarction can cause early ischemic MR."
+      },
+      {
+        domain: "Infarct at a Distance & Collaterals",
+        stem: "A 72-year-old man has a chronic total occlusion of the RCA with well-developed collaterals from the LAD keeping the inferior wall viable. He now suffers an acute thrombotic occlusion of the proximal LAD. What unique anatomic consequence occurs?",
+        options: [
+          "Infarction of BOTH the anterior wall and the collateral-dependent distal inferior wall ('infarct at a distance')",
+          "Complete sparing of the anterior wall because RCA collaterals reverse direction immediately within seconds",
+          "Isolated subendocardial infarction of the lateral wall without any inferior wall involvement",
+          "Prevention of cardiogenic shock because chronic RCA occlusion preconditions the entire left ventricle"
+        ],
+        answer: 0,
+        rationale: "When a chronically occluded artery (RCA) relies on collaterals from another vessel (LAD), acute occlusion of the donor LAD causes loss of collateral flow—resulting in 'ischemia/infarction at a distance' in the inferior territory in addition to the anterior wall."
+      },
+      {
+        domain: "MINOCA Definition & Mimickers",
+        stem: "A 48-year-old woman presents with chest pain, diffuse ST elevations, rising hs-cTnI, and normal coronary arteries (<50% stenosis) on angiography. Subsequent CMR shows mid-wall/subepicardial late gadolinium enhancement consistent with acute myocarditis. How should this be classified per Fig. 34.15?",
+        options: [
+          "Exclude MINOCA; myocarditis and Takotsubo cardiomyopathy are nonischemic mimickers, NOT subtypes of MINOCA",
+          "Confirm definitive Type 1 MINOCA because coronary stenosis was <50% and troponin exceeded 99th% URL",
+          "Classify as Type 2 MINOCA and initiate lifelong dual antiplatelet therapy with prasugrel",
+          "Diagnose unclassified MINOCA because CMR cannot differentiate myocarditis from subendocardial MI"
+        ],
+        answer: 0,
+        rationale: "MINOCA (5%–10% of MIs) is a working diagnosis for ISCHEMIC MI with <50% stenosis (e.g., plaque rupture/erosion, spasm, SCAD, embolism). Acute myocarditis and Takotsubo cardiomyopathy are nonischemic mimickers that must be excluded (via echo/CMR) and are NOT classified as MINOCA."
+      },
+      {
+        domain: "MINOCA OCT + CMR Insights",
+        stem: "In the landmark study of 301 women with MINOCA undergoing combined optical coherence tomography (OCT) and cardiac MRI (Reynolds et al., eFig. 34.4), what proportion had an identifiable ischemic versus nonischemic etiology, and how does MINOCA mortality compare to obstructive MI?",
+        options: [
+          "63.8% ischemic, 20.7% nonischemic, 15.5% unknown; ~60% lower in-hospital and ~40% lower 1-yr mortality vs obstructive MI",
+          "15% ischemic, 75% nonischemic, 10% unknown; twofold higher in-hospital mortality compared with obstructive STEMI",
+          "95% spontaneous coronary artery dissection; identical 1-year mortality across all MINOCA and obstructive subgroups",
+          "50% Takotsubo and 50% myocarditis; OCT identified zero occult plaque ruptures or intra-plaque cavities"
+        ],
+        answer: 0,
+        rationale: "Combining OCT and CMR identified a cause in 84.5% of women with MINOCA (63.8% ischemic—plaque rupture, intra-plaque cavity, layered plaque, thrombus, SCAD; 20.7% nonischemic—myocarditis, Takotsubo). Overall, MINOCA has ~60% lower in-hospital and ~40% lower 1-yr mortality than obstructive MI, though risk varies by etiology."
+      },
+      {
+        domain: "Spontaneous Coronary Artery Dissection",
+        stem: "A 38-year-old woman 2 weeks postpartum presents with anterior STEMI. Angiography reveals a 35-mm long, smooth, diffuse tapering of the mid-to-distal LAD with preserved TIMI 3 flow and resolving chest pain. What SCAD type is this (eFig. 34.5) and what is the preferred management?",
+        options: [
+          "Type 2 SCAD; conservative medical management is recommended when coronary flow is preserved due to high PCI complications",
+          "Type 1 SCAD; immediate overlapping drug-eluting stent placement is mandatory to prevent late aneurysm",
+          "Type 3 SCAD; systemic fibrinolytic therapy is first-line to dissolve the intramural vasa vasorum hematoma",
+          "Type 2 SCAD; urgent emergent CABG is required in all peripartum patients regardless of TIMI 3 flow"
+        ],
+        answer: 0,
+        rationale: "SCAD accounts for 25%–33% of MIs in women <50 yr (linked to peripartum relaxin remodeling). Angiographic types (eFig. 34.5): Type 1 = multiple radiolucent lumen/contrast staining; Type 2 = long diffuse (>20–30 mm) smooth narrowing; Type 3 = focal/tubular mimicking plaque (needs OCT/IVUS). Conservative therapy is preferred if flow is preserved; PCI/CABG is reserved for ongoing ischemia, occlusion, shock, or arrhythmias."
+      },
+      {
+        domain: "Stress (Takotsubo) Cardiomyopathy",
+        stem: "A 66-year-old postmenopausal woman with a history of anxiety presents with chest pain and diffuse anterior ST elevations after learning of a family tragedy. Angiography shows normal coronaries; ventriculography shows apical ballooning (EF 30%). Which statement about Takotsubo is accurate?",
+        options: [
+          "Over 50% have neuro/psych disorders; >20% suffer in-hospital complications (HF/arrhythmia/death) at rates similar to ACS",
+          "A preceding emotional or physical trigger is strictly mandatory to establish the InterTAK diagnosis",
+          "Concomitant obstructive coronary artery disease strictly excludes the diagnosis under InterTAK criteria",
+          "In-hospital mortality and complication rates are <1%, making ICU or telemetry monitoring unnecessary"
+        ],
+        answer: 0,
+        rationale: "In Takotsubo (15–30/100,000/yr), >50% have a neurologic/psychiatric history (brain-heart axis), a stressful trigger is common but NOT obligatory, concomitant CAD is NOT an exclusion in InterTAK criteria, and >20% experience in-hospital complications (HF, shock, arrhythmias, death) at rates comparable to ACS."
+      },
+      {
+        domain: "Takotsubo Variants & Biomarkers",
+        stem: "Comparing the anatomical variants and biomarker profile of Takotsubo cardiomyopathy (Fig. 34.16 & eTable 34.3), which pairing is correct?",
+        options: [
+          "Apical ballooning (75%–80%) risks LVOTO/apical thrombus; markedly elevated BNP/NT-proBNP with disproportionately modest cTn",
+          "Basal/inverted variant (75%–80%) causes the most severe cardiogenic shock; massive cTn rise with normal BNP",
+          "Midventricular variant (<0.5%) has a benign course without HF; requires permanent LBBB for diagnosis",
+          "Biventricular variant (20%–30%) has minimal hemodynamic compromise and never progresses to shock"
+        ],
+        answer: 0,
+        rationale: "Takotsubo variants (Fig. 34.16): Apical ballooning (75%–80%, risks LVOTO and apical thrombus), midventricular (10%–20%, severe LV dysfunction/acute HF), basal/inverted (5%, less hemodynamic compromise), biventricular (<0.5%, severe shock), focal (rare, benign). Biomarker hallmark: markedly elevated BNP/NT-proBNP with relatively small cTn rise disproportionate to extensive wall motion dysfunction."
+      },
+      {
+        domain: "Systolic Dysfunction Sequence",
+        stem: "Upon acute interruption of antegrade flow in an epicardial coronary artery, four abnormal regional contraction patterns evolve in sequence. Which sequence is correct, and why is compensatory hyperkinesis of noninfarcted segments partially ineffective?",
+        options: [
+          "Dyssynchrony → hypokinesis → akinesis → dyskinesis; hyperkinesis wastes work by causing systolic bulging of the infarct zone",
+          "Dyskinesis → akinesis → hypokinesis → dyssynchrony; hyperkinesis persists permanently for 5 years post-MI",
+          "Hypokinesis → dyssynchrony → dyskinesis → akinesis; hyperkinesis occurs exclusively when RV infarction coexists",
+          "Akinesis → dyskinesis → dyssynchrony → hypokinesis; hyperkinesis prevents any rise in LV end-systolic volume"
+        ],
+        answer: 0,
+        rationale: "The 4 contraction patterns evolve in sequence: (1) dyssynchrony, (2) hypokinesis, (3) akinesis, (4) dyskinesis (paradoxical systolic bulging). Early hyperkinesis of remote segments (sympathetic + Frank-Starling, subsiding within ~2 weeks) wastes mechanical work by expanding the dyskinetic infarct zone."
+      },
+      {
+        domain: "Hemodynamic Thresholds & Prognosis",
+        stem: "In a patient with an acute anterior STEMI, what is the single most powerful hemodynamic predictor of post-STEMI mortality, and what % of abnormal LV myocardium typically produces ↓EF/↑LVEDP, clinical HF, and cardiogenic shock, respectively?",
+        options: [
+          "End-systolic volume (ESV); >15% ↓EF/↑LVEDP, >25% clinical HF, >40% cardiogenic shock",
+          "Pulmonary artery systolic pressure; >5% ↓EF, >10% clinical HF, >20% cardiogenic shock",
+          "Resting heart rate; >30% ↓EF, >50% clinical HF, >70% cardiogenic shock",
+          "Left atrial volume index; >10% ↓EF, >40% clinical HF, >60% cardiogenic shock"
+        ],
+        answer: 0,
+        rationale: "The degree of increase in LV end-systolic volume (ESV) is the most powerful hemodynamic predictor of mortality post-STEMI. Earliest abnormality is diastolic stiffness; >15% abnormal contraction → ↓EF and ↑LVEDP/EDV; >25% → clinical HF; >40% → cardiogenic shock (5%–10% of STEMIs)."
+      },
+      {
+        domain: "Circulatory Regulation & Shock",
+        stem: "In a 67-year-old man with massive anterior STEMI and cardiogenic shock (Fig. 34.17), why is the relative drop in stroke volume greater than the drop in LVEF acutely, and how does systemic inflammation exacerbate the shock spiral?",
+        options: [
+          "The LV has not yet acutely dilated (so SV falls more than EF); cytokines (IL-6, TNF-α, NO) blunt compensatory vasoconstriction",
+          "The LV immediately doubles end-diastolic volume within minutes; systemic inflammation causes severe malignant hypertension",
+          "Increased mitral leaflet coaptation preserves EF at 65%; cytokines selectively enhance coronary perfusion pressure",
+          "Acute LV stiffness eliminates all pulmonary congestion while cytokines double systemic vascular resistance"
+        ],
+        answer: 0,
+        rationale: "Acutely, before LV dilation occurs, the relative reduction in stroke volume exceeds the reduction in EF. Furthermore, SIRS (IL-6, TNF-α, NO) impairs compensatory peripheral vasoconstriction (lowering SVR), worsening hypotension and coronary perfusion pressure in the cardiogenic shock spiral (Fig. 34.17)."
+      },
+      {
+        domain: "Diastolic Dysfunction in STEMI",
+        stem: "How do the diastolic hemodynamic properties of the left ventricle change acutely during STEMI and subsequently over the following several weeks?",
+        options: [
+          "Acutely ↓peak -dP/dt, ↑time constant (tau), and ↑LVEDP; over weeks, EDV rises and diastolic pressure falls toward normal",
+          "Acutely ↑peak -dP/dt, ↓time constant (tau), and ↓LVEDP; over weeks, EDV shrinks and LVEDP doubles",
+          "Diastolic dysfunction occurs only in infarcts involving >40% of LV mass and resolves permanently within 2 hours",
+          "Acutely increased LV compliance prevents any rise in LVEDP until scar fibrosis completes at 2 months"
+        ],
+        answer: 0,
+        rationale: "Diastolic stiffness is the earliest abnormality in STEMI: peak -dP/dt falls, relaxation time constant (tau) increases, and LVEDP rises initially. Over several weeks, LV end-diastolic volume expands (rightward shift of the P-V curve) and diastolic pressure begins to fall toward normal."
+      },
+      {
+        domain: "Infarct Expansion",
+        stem: "Three days after a large anterior STEMI, echocardiography reveals marked elongation and thinning of the akinetic apical segment without recurrent chest pain or new troponin elevation. What process has occurred, and which drugs worsen it?",
+        options: [
+          "Infarct expansion (myocyte bundle slippage & ECM destruction without new necrosis); worsened by early glucocorticoids and NSAIDs",
+          "Infarct extension (acute stent reocclusion with fresh transmural necrosis); worsened by early ACE inhibitors and ARBs",
+          "Compensatory remote hypertrophy (thickening of the apical scar); worsened by early aldosterone receptor blockade",
+          "True healed fibrous aneurysm formation; prevented exclusively by administering high-dose corticosteroids"
+        ],
+        answer: 0,
+        rationale: "Infarct expansion is acute dilation and thinning of the infarct zone NOT explained by additional necrosis (caused by myocyte slippage and ECM breakdown before firm scar forms). The thin apex is most vulnerable (Laplace law). Early glucocorticoids and NSAIDs cause scar thinning and worsen expansion, whereas RAAS inhibitors and a patent infarct artery attenuate dilation."
+      },
+      {
+        domain: "Ventricular Stiffness & Late Healing",
+        stem: "As an anterior STEMI heals over weeks, interstitial edema and subsequent collagen fibrosis increase the stiffness of the infarcted segment back to and beyond pre-infarct values. How does this increased scar stiffness affect global systolic LV function?",
+        options: [
+          "Improves LV systolic efficiency by preventing paradoxical systolic expansion (dyskinesis) of the infarct zone",
+          "Progressively worsens paradoxical systolic bulging and guarantees development of cardiogenic shock",
+          "Causes immediate acute myocardial free wall rupture at 3 months post-infarction",
+          "Eliminates the need for RAAS inhibition because scar stiffness completely prevents remote LV dilation"
+        ],
+        answer: 0,
+        rationale: "While acute infarct thinning promotes dyskinesis and wasted stroke work, progressive edema and collagenous scar deposition stiffen the infarct zone—which actually improves systolic LV mechanics by preventing paradoxical systolic bulging (dyskinesis)."
+      },
+      {
+        domain: "Glucose Homeostasis in STEMI",
+        stem: "A 63-year-old nondiabetic man admitted with STEMI has a blood glucose of 238 mg/dL and normal absolute serum insulin levels. What is the metabolic mechanism of this hyperglycemia, and what is the contemporary target glucose strategy?",
+        options: [
+          "Insulin levels are inappropriately low for glycemia (insulin resistance) amid high FFAs; maintain glucose <180 mg/dL avoiding hypoglycemia",
+          "Complete autoimmune beta-cell destruction; infuse intensive insulin to maintain glucose strictly between 70 and 90 mg/dL",
+          "Hypoxic heart muscle uses exclusively free fatty acids for anaerobic ATP; leave glucose untreated unless >350 mg/dL",
+          "Catecholamines suppress glucagon and cortisol; administer routine high-dose glucose-insulin-potassium (GIK) infusions"
+        ],
+        answer: 0,
+        rationale: "In STEMI, absolute insulin levels are often normal but inappropriately low for blood glucose (insulin resistance). Hypoxic myocardium relies heavily on glucose for anaerobic glycolysis (FFAs require aerobic metabolism). Contemporary strategy: maintain glucose <180 mg/dL while strictly avoiding hypoglycemia."
+      },
+      {
+        domain: "Endocrine & Thyroid Alterations",
+        stem: "On day 3 after a large anterior STEMI, a clinically euthyroid 65-year-old man has a routine thyroid panel showing markedly low serum T₃, elevated reverse T₃, and normal TSH and T₄. What does this pattern represent?",
+        options: [
+          "Transient peripheral T₄ metabolism shift (sick euthyroid) peaking ~day 3, driven by cortisol and correlating with infarct size",
+          "Acute central hypothyroidism secondary to pituitary infarction requiring immediate intravenous levothyroxine",
+          "Subclinical hyperthyroidism precipitated by iodinated coronary angiography contrast requiring methimazole",
+          "Primary thyroiditis triggered by anti-cardiac antibodies that predicts Dressler syndrome at 6 weeks"
+        ],
+        answer: 0,
+        rationale: "STEMI patients are clinically euthyroid, but serum T₃ falls transiently (nadir ~day 3) with a reciprocal rise in reverse T₃ and unchanged TSH/T₄—reflecting cortisol-mediated altered peripheral T₄ metabolism that correlates with infarct size."
+      },
+      {
+        domain: "Hematologic Findings & Hb J-Curve",
+        stem: "Which hematologic patterns are characteristically observed in acute STEMI regarding leukocyte kinetics and the prognostic relationship of admission hemoglobin?",
+        options: [
+          "WBC rises within 2 hr, peaks days 2–4 (12–15k, normalizes 1 wk); admission Hb shows a J-shaped mortality curve (<14–15 or >17 g/dL)",
+          "WBC rises only after 72 hr and stays elevated for 6 weeks; admission Hb shows a purely linear benefit up to 21 g/dL",
+          "Lymphocytosis without left shift peaks at 6 hours; admission Hb has zero prognostic association with MACE",
+          "Leukopenia (<3000/µL) is the expected response to catecholamine surge; polycythemia protects against stent thrombosis"
+        ],
+        answer: 0,
+        rationale: "WBC rises within 2 hr of pain onset, peaks at days 2–4 (12–15×10³/mL, up to 20k in large STEMI, PMN left shift), and normalizes in 1 week; higher WBC predicts worse outcomes. Admission Hb exhibits a J-shaped mortality curve (risk rises below 14–15 g/dL from ↓O₂ delivery and above 17 g/dL from ↑blood viscosity)."
+      },
+      {
+        domain: "Circadian Periodicity of STEMI",
+        stem: "Why does STEMI incidence exhibit a pronounced early-morning circadian peak, and which two chronic medications blunt this morning surge?",
+        options: [
+          "Morning surges in catecholamines, cortisol, platelet aggregability, and plaque leukocyte trafficking; blunted by beta-blockers and aspirin",
+          "Nocturnal bradycardia causing stasis until waking; blunted exclusively by long-acting dihydropyridine calcium blockers",
+          "Early-morning peak in fibrinolytic tPA activity; blunted by evening administration of loop diuretics and nitrates",
+          "Morning hypothermia causing diffuse epicardial vasospasm; blunted solely by oral angiotensin receptor blockers"
+        ],
+        answer: 0,
+        rationale: "Early-morning surges in plasma catecholamines, cortisol, platelet aggregability, and circadian inflammatory cell trafficking in atheromas drive the morning STEMI peak. Patients taking beta-blockers or aspirin do not exhibit this characteristic circadian peak."
+      },
+      {
+        domain: "Prodrome, Pain & Bezold-Jarisch Reflex",
+        stem: "A 62-year-old man presents with epigastric pain, profuse nausea, vomiting, and sinus bradycardia. ECG confirms acute inferior STEMI. What reflex mechanism explains the prominent GI/vagal symptoms in inferior compared with anterior STEMI?",
+        options: [
+          "Activation of vagal afferents / LV receptors via the Bezold-Jarisch reflex, more common in inferior STEMI",
+          "Direct diaphragmatic compression of the gallbladder by an acutely dilated right ventricular free wall",
+          "Selective stimulation of anterior sympathetic stellate ganglia triggering pylorospasm and emesis",
+          "Acute mesenteric arterial embolism occurring in 40% of all inferior wall ST-elevation infarctions"
+        ],
+        answer: 0,
+        rationale: "Nausea and vomiting occur more frequently in inferior than anterior STEMI due to vagal reflex activation / stimulation of LV mechano- and chemoreceptors (Bezold-Jarisch reflex). Epigastric pain + nausea can easily be misdiagnosed as cholecystitis, gastritis, or peptic ulcer."
+      },
+      {
+        domain: "Silent / Unrecognized MI",
+        stem: "A 70-year-old man with diabetes and hypertension has new inferior pathologic Q waves on a routine preoperative ECG; he recalls no prior chest pain or dyspnea. What proportion of unrecognized MIs are truly silent, and how does their prognosis compare to symptomatic STEMI?",
+        options: [
+          "Approximately half are truly silent (others recall symptoms on leading questions); long-term prognosis is similar to symptomatic STEMI",
+          "Over 95% are truly silent; silent MIs carry a completely benign prognosis with zero excess risk of sudden death",
+          "Unrecognized MIs occur primarily in patients with severe preexisting exertional angina; 5-yr mortality is half of symptomatic MI",
+          "Silent MIs occur exclusively in heart transplant recipients and never cause fixed perfusion defects or wall motion abnormalities"
+        ],
+        answer: 0,
+        rationale: "About half of unrecognized MIs are truly silent (half recall compatible symptoms on leading questions). They occur more often in diabetes, hypertension, and those without antecedent angina, and carry a prognosis quite similar to symptomatic STEMI (including SCD risk)."
+      },
+      {
+        domain: "Troponin Release Kinetics & Washout",
+        stem: "Two patients present with identical anterior STEMI area at risk: Patient A undergoes primary PCI at 90 minutes (TIMI 3 flow); Patient B presents late without reperfusion. How do their cardiac troponin time-concentration curves compare (Fig. 34.20)?",
+        options: [
+          "Patient A has earlier detection, a higher/exaggerated early peak (washout), faster decline, and smaller total AUC",
+          "Patient A has delayed detection, a lower peak, and a prolonged plateau lasting twice as long as Patient B",
+          "Patient B has an earlier exaggerated peak within 4 hours due to sustained complete microvascular occlusion",
+          "Both patients have identical peak timing and area under the curve because cTn comes only from cytoplasm"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 34.20, successful reperfusion accelerates washout of cytoplasmic cTn/CK-MB—causing earlier detection, a sharper/higher early peak, and a more rapid decline with a smaller total AUC (smaller infarct). Prolonged cTn elevation for weeks reflects slow degradation of the myofilament-bound pool."
+      },
+      {
+        domain: "Diagnosing Reinfarction",
+        stem: "Forty-eight hours after primary PCI for an anterior STEMI, a 64-year-old man develops recurrent crushing chest pain and dynamic ST re-elevation. His baseline hs-cTnI was already elevated and slowly declining at 4200 ng/L. What biomarker threshold defines acute reinfarction?",
+        options: [
+          "A re-elevation of cardiac troponin >20% on serial measurement (at least two samples) in the ischemic context",
+          "Any numerical increase of ≥5% in cardiac troponin above the previous value within 1 hour",
+          "Re-elevation of CK-MB >5× URL because cardiac troponin cannot diagnose reinfarction once elevated",
+          "A doubling (≥100% increase) of cardiac troponin combined with a fall in serum BNP"
+        ],
+        answer: 0,
+        rationale: "When cTn is elevated and stable or declining at the time of recurrent ischemic symptoms, a re-elevation of >20% on serial sampling (at least 2 serial tests) confirms reinfarction. Measuring both cTn and CK-MB is unnecessary and not cost-effective."
+      },
+      {
+        domain: "Natriuretic Peptides & Lipids in STEMI",
+        stem: "When do natriuretic peptides (BNP/NT-proBNP) typically peak after STEMI, and when should a lipid profile be drawn during STEMI hospitalization?",
+        options: [
+          "BNP peaks at ~16 hours (from both infarcted and viable LV); draw lipids within 24 hr (levels fall after 24–48 hr), repeat 4–8 wk",
+          "BNP peaks at 7 days (exclusively from necrotic scar); defer all lipid testing until 6 months post-discharge",
+          "BNP peaks at 2 hours and guides primary PCI eligibility; total cholesterol rises sharply after 48 hours",
+          "Natriuretic peptides do not correlate with infarct size; high-intensity statin is started only if admission LDL >130 mg/dL"
+        ],
+        answer: 0,
+        rationale: "Natriuretic peptides rise early post-STEMI (peaking ~16 hr) from both infarcted and viable myocardium and correlate with infarct size/RWMA. Total cholesterol and HDL remain near baseline for 24–48 hr then fall; draw a lipid profile within 24 hr (start high-intensity statin regardless) and repeat at 4–8 weeks."
+      },
+      {
+        domain: "Ischemia at a Distance on ECG",
+        stem: "A 65-year-old man with acute inferior STEMI (STE in II, III, aVF) also exhibits 2 mm horizontal ST-segment depression in precordial leads V1–V4. What does this precordial ST depression most frequently signify, and what is its prognostic implication?",
+        options: [
+          "Implies poor prognosis; more often reflects extensive inferolateral/inferoseptal infarction or reciprocal change than anterior ischemia",
+          "Implies benign small focal inferior infarction with zero impact on 30-day or 1-year mortality",
+          "Proves concomitant complete proximal LAD occlusion in >90% of cases without need for echocardiography",
+          "Represents normal early repolarization unmasked by vagal tone during inferior wall infarction"
+        ],
+        answer: 0,
+        rationale: "ST depression in remote leads during STEMI implies a worse prognosis and may represent true reciprocal electrical changes, inferolateral extension, or 'ischemia at a distance.' In inferior STEMI, precordial ST depression associates more often with extensive inferolateral/posterobasal infarction than anterior subendocardial ischemia (echo helps distinguish)."
+      },
+      {
+        domain: "ECG Extent & Mortality",
+        stem: "According to electrocardiographic infarct-sizing analyses cited in Chapter 34, how does mortality compare in STEMI patients exhibiting ST-segment elevation in 8 or 9 leads versus those with ST elevation in only 2 or 3 leads?",
+        options: [
+          "Three to four times higher mortality when 8–9 leads show ST elevation compared with 2–3 leads",
+          "Identical mortality once door-to-balloon time is under 90 minutes regardless of lead count",
+          "Ten times higher mortality only when ST elevation is confined strictly to limb leads II, III, aVF",
+          "Lower mortality in 8–9 lead ST elevation because diffuse STE usually represents benign pericarditis"
+        ],
+        answer: 0,
+        rationale: "Both the sum of precordial ST elevations (in anterior MI) and the total number of ECG leads with ST elevation correlate strongly with infarct extent and mortality: patients with 8–9 of 12 leads showing STE have 3–4× the mortality of those with STE in only 2–3 leads."
+      },
+      {
+        domain: "CMR Viability & Microvascular Obstruction",
+        stem: "Five days after primary PCI for an anterior STEMI, a 58-year-old man undergoes contrast-enhanced CMR (Fig. 34.21). Which CMR finding best predicts recovery of normal wall thickening, and which finding portends an even worse prognosis than LGE extent?",
+        options: [
+          "<25% transmurality of LGE predicts recovery; intramyocardial hemorrhage (T2*) and MVO portend worse prognosis than LGE alone",
+          ">75% transmurality of LGE predicts recovery; absence of T2* hemorrhage predicts severe adverse remodeling",
+          "50%–75% transmurality of LGE predicts full recovery; LGE cannot detect right ventricular myocardial infarctions",
+          "CMR is indicated acutely before primary PCI to size the area at risk and guide stent length"
+        ],
+        answer: 0,
+        rationale: "CMR has NO role acutely if it delays reperfusion, but subacutely it precisely sizes infarct, viability, MVO, and intramyocardial hemorrhage (T2*). <25% transmural LGE is the best predictor of return to normal wall thickening; intramyocardial hemorrhage may be an even poorer prognostic finding than LGE extent."
+      },
+      {
+        domain: "Infarct Size Quartiles Post-PPCI",
+        stem: "In the 10-trial pooled patient-level CMR analysis after primary PCI (Stone et al., eFig. 34.7), how did 1-year all-cause mortality or HF hospitalization vary between the lowest infarct size quartile (≤8.0% LV) and highest quartile (>29.8% LV)?",
+        options: [
+          "Rose sharply from 1.2% in quartile 1 (≤8.0%) to 8.8% in quartile 4 (>29.8%), concentrated in the first 6 months",
+          "Remained flat at ~2.5% across all four quartiles because modern primary PCI eliminates infarct-size risk",
+          "Rose only after 12 months with zero difference in heart failure hospitalization during the first 6 months",
+          "Was paradoxically highest in quartile 1 due to higher rates of late stent thrombosis in small infarcts"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 34.7, 1-year death or HF hospitalization increased step-wise across CMR infarct size quartiles: 1.2% (≤8.0%), 2.5% (>8.0%–17.9%), 5.6% (>17.9%–29.8%), and 8.8% (>29.8%), with the steepest divergence during the first 6 months."
+      },
+      {
+        domain: "Computed Tomography in Post-STEMI",
+        stem: "Which specific post-STEMI structural complication is computed tomography (CT) particularly valuable for identifying during the subacute/chronic phase, while having no role in acute STEMI diagnosis?",
+        options: [
+          "Intracardiac (left ventricular) mural thrombi as well as LV aneurysms and cavity dimensions",
+          "Microscopic contraction band necrosis and acute mitochondrial permeability pore opening",
+          "Real-time differentiation of Type 1 plaque rupture from superficial plaque erosion at triage",
+          "Immediate pre-reperfusion triage of patients with classic anterior ST-segment elevation"
+        ],
+        answer: 0,
+        rationale: "While CCTA has no role in acute STEMI diagnosis/management (must not delay reperfusion), CT can accurately assess cavity dimensions, wall thickness, LV aneurysms, and—of particular importance post-STEMI—intracardiac thrombi."
+      },
+      {
+        domain: "Local Tissue RAAS Activation",
+        stem: "Beyond systemic neurohormonal activation, local tissue RAAS activation in noninfarcted myocardium increases angiotensin II production after STEMI. Which deleterious vascular and hemostatic effects of angiotensin II can aggravate infarction?",
+        options: [
+          "Stimulates PDGF/TGF-β hypertrophy plus endothelin (vasoconstriction), PAI-1 (impaired fibrinolysis), and aldosterone (Na⁺ retention)",
+          "Stimulates endogenous tPA release (hyperfibrinolysis), nitric oxide overproduction, and profound natriuresis",
+          "Directly inhibits fibroblast collagen synthesis in the infarct zone while preventing any remote hypertrophy",
+          "Blocks aldosterone release from the adrenal cortex and suppresses ventricular arrhythmias"
+        ],
+        answer: 0,
+        rationale: "Locally and systemically generated angiotensin II drives compensatory hypertrophy (via PDGF, TGF-β) and aggravates infarction via endothelin release (vasoconstriction), PAI-1 (impaired fibrinolysis), and aldosterone (sodium retention and fibrosis)."
+      },
+      {
+        domain: "Nonatherosclerotic Causes of STEMI",
+        stem: "A 32-year-old woman with a history of childhood mucocutaneous lymph node syndrome (Kawasaki disease) and a 55-year-old man with tertiary syphilitic aortitis both present with acute STEMI. What distinct coronary pathologies underlie their infarctions?",
+        options: [
+          "Coronary artery aneurysms/thrombosis in Kawasaki disease; marked narrowing/occlusion of one or both coronary ostia in syphilis",
+          "Distal microvascular spasm in Kawasaki disease; diffuse calcified mid-vessel nodules in syphilitic aortitis",
+          "Spontaneous medial dissection in Kawasaki disease; septic vegetations embolizing to the distal LAD in syphilis",
+          "Myocardial bridging in Kawasaki disease; fibromuscular dysplasia of the diagonal branches in syphilis"
+        ],
+        answer: 0,
+        rationale: "Among nonatherosclerotic causes of STEMI (Chapter 34), syphilitic aortitis classically narrows or occludes one or both coronary ostia; Kawasaki disease causes coronary aneurysms/occlusion; Takayasu, PAN, SLE, GCA, mediastinal radiation, amyloidosis, cocaine, and hematologic disorders (PCV, TTP, DIC, sickle cell) are other nonatherosclerotic etiologies."
+      },
+      {
+        domain: "Hemostatic Markers in STEMI",
+        stem: "Which circulating hemostatic markers reflect active ongoing thrombin generation and fibrin formation during early STEMI and associate with increased mortality?",
+        options: [
+          "Fibrinopeptide A (FPA), thrombin-antithrombin (TAT) complex, and prothrombin fragment 1.2",
+          "Serum haptoglobin, unconjugated bilirubin, and plasma erythropoietin concentrations",
+          "Antithrombin III excess, elevated protein C activity, and suppressed P-selectin",
+          "Reduced platelet factor 4, depleted fibrinogen degradation products, and low D-dimer"
+        ],
+        answer: 0,
+        rationale: "In STEMI, activated platelets release PF4 and expose P-selectin; fibrinopeptide A (released from fibrin by thrombin), thrombin-antithrombin complex, and prothrombin fragment 1.2 reflect ongoing thrombosis and their marked elevation associates with increased STEMI mortality."
+      },
+      {
+        domain: "Angiographic Occlusion & Spontaneous Lysis",
+        stem: "Approximately what percentage of patients presenting with acute STEMI demonstrate complete total occlusion of the infarct-related artery on initial emergency coronary angiography, and what explains many of the remaining patent vessels?",
+        options: [
+          "Approximately 90% have total occlusion; spontaneous endogenous fibrinolysis or nonobstructive MINOCA accounts for many others",
+          "Approximately 45% have total occlusion; the majority have pure nonthrombotic Type 2 supply-demand mismatch",
+          "Exactly 100% of STEMI patients have total occlusion; a patent vessel on angiography rules out STEMI",
+          "Approximately 20% have total occlusion; 80% result from chronic fixed 60% stenoses without thrombus"
+        ],
+        answer: 0,
+        rationale: "~90% of STEMI cases have total thrombotic occlusion of the infarct-related artery on initial angiography. Spontaneous fibrinolysis of the thrombus before angiography explains some patent arteries, while 5%–10% represent MINOCA."
+      },
+      {
+        domain: "Historical Phases of STEMI Care",
+        stem: "Chapter 34 outlines five historical phases that progressively lowered STEMI mortality from the early 20th century to today. Which chronological sequence is accurate?",
+        options: [
+          "Clinical observation → Coronary care unit (arrhythmias) → High-technology (PA catheter) → Reperfusion era → Evidence-based GDMT phase",
+          "Coronary care unit → Primary PCI era → Fibrinolytic era → Clinical observation → High-technology PA catheter phase",
+          "Reperfusion era → Clinical observation → High-technology phase → Coronary care unit → Evidence-based phase",
+          "High-technology phase → Clinical observation → Evidence-based phase → Coronary care unit → Reperfusion era"
+        ],
+        answer: 0,
+        rationale: "The 5 phases of STEMI care evolution: (1) Clinical observation (first half of 20th century), (2) Coronary care unit (mid-1960s, arrhythmia monitoring/defibrillation), (3) High-technology (PA catheter bedside hemodynamics), (4) Reperfusion era (IC/IV fibrinolysis, aspirin, primary PCI), and (5) Evidence-based coronary care phase (GDMT & regional systems)."
+      },
+      {
+        domain: "Late Infarct Size Estimation Pitfall",
+        stem: "A cardiology resident orders a single hs-cTnT level on day 6 after a reperfused anterior STEMI to estimate final myocardial infarct size. Why is a late troponin measurement unreliable for sizing a reperfused infarct?",
+        options: [
+          "Late cTn reflects protracted release from the degenerating myofilament-bound pool rather than acute washout kinetics",
+          "Cardiac troponin is completely cleared from the bloodstream within 36 hours after successful primary PCI",
+          "Late troponin levels are confounded exclusively by hepatic synthesis of troponin T during scar formation",
+          "Only serum myoglobin measured on day 6 correlates accurately with final transmural infarct volume"
+        ],
+        answer: 0,
+        rationale: "While peak cTn/CK-MB approximates infarct size (with reperfusion causing an early exaggerated peak), measuring cTn several days post-STEMI is unreliable for infarct sizing because late concentrations reflect delayed release from the structural myofilament-bound pool in damaged myocytes."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 34.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['udmi', 'healing', 'minoca'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch34_stemi_pathophys_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 38: Percutaneous Coronary Intervention (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 38</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Percutaneous Coronary Intervention</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 38: Percutaneous Coronary Intervention (Kumbhani &amp; Bhatt)</div>
+            <div class="text-xs theme-muted mt-0.5">Lesion Subsets, Stents/DCB/IVL, IVUS vs OCT, Physiology, MCS, Antithrombotics &amp; 2025 ACS Updates</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('imaging')" id="algoBtn-imaging" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">IVUS vs. OCT</button>
+        <button onclick="switchAlgoSub('p2y12')" id="algoBtn-p2y12" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">P2Y12 &amp; Antithrombins</button>
+        <button onclick="switchAlgoSub('guidelines')" id="algoBtn-guidelines" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">2025 ACS &amp; Shock</button>
+      </div>
+
+      <div id="algo-imaging" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">IVUS vs. OCT Technical &amp; Clinical Comparison (eTable 38.2 &amp; Table 38.2)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Feature</th>
+                <th class="py-2 pr-3">IVUS (40–60 MHz)</th>
+                <th class="py-2">OCT (Frequency Domain)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Energy / Resolution</td><td class="py-2 pr-3">Ultrasound; axial 20–46 µm (standard ~100 µm)</td><td class="py-2">Near-infrared light; axial 15–20 µm (10× sharper)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Penetration / Blood</td><td class="py-2 pr-3">3–8 mm depth; no blood clearance required</td><td class="py-2">1–2 mm depth; requires contrast blood clearance</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Optimal Niche</td><td class="py-2 pr-3">Left main (MLA &lt;6 mm²), aorto-ostial, CTO, CKD</td><td class="py-2">Calcium thickness + angle, ISR, cap thickness, SCAD</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Ischemia MLA Cutoffs</td><td class="py-2 pr-3" colspan="2">LM MLA &lt;6.0 mm² (MLD &lt;2.8 mm); non-LM MLA &lt;2.7–4.0 mm²; Stent adequacy &gt;80% ref / LM MSA &gt;9.0 mm².</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-p2y12" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">PCI Antithrombotic Quick Reference (eTable 38.3 &amp; 2021/2025 Guidelines)</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">P2Y12 Surgery Holds:</strong> Prasugrel 7d; Clopidogrel 5d; Ticagrelor 5d (3–5d); Cangrelor 1 hr (onset 2 min, no CKD dose adjustment).</li>
+          <li><strong class="theme-text">UFH in PCI:</strong> 50–70 IU/kg; ACT &gt;250–300s (no GPI) or &gt;200–250s (with GPI); remove femoral sheath ACT &lt;150–180s.</li>
+          <li><strong class="theme-text">Enoxaparin Rule:</strong> Last SC dose &lt;8h → none; 8–12h (or &lt;2 SC doses) → 0.3 mg/kg IV; &gt;12h → full anticoag. <strong>Class 3 Harm</strong> to give UFH if SC enoxaparin &lt;12h!</li>
+          <li><strong class="theme-text">Bivalirudin (BRIGHT-4):</strong> Post-PCI high-dose infusion for 2–4h cut 30-d death/BARC 3–5 bleeding (3.1% vs 4.4%) and stent thrombosis (0.4% vs 1.1%) vs UFH.</li>
+        </ul>
+      </div>
+
+      <div id="algo-guidelines" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">2025 ACC/AHA ACS &amp; SCAI-CSWG Shock Highlights</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">2025 ACS DAPT:</strong> Ticagrelor monotherapy ≥1 mo post-PCI is <strong>Class 1</strong>; HBR SAPT after 1 mo (Class 2b); de-escalation to clopidogrel after 1 mo (Class 2b); OAC + ACS stop ASA after 1–4 wk (Class 1).</li>
+          <li><strong class="theme-text">2025 ACS MVD:</strong> Complete PCI of nonculprit lesions in stable NSTE-ACS MVD (no LM) is now <strong>Class 1</strong>; shock nonculprit index PCI remains <strong>Class 3 Harm</strong>.</li>
+          <li><strong class="theme-text">2025 ACS Lipids:</strong> Add nonstatin if LDL ≥70 (Class 1) or 55–69 (Class 2a); statin-intolerant nonstatin (Class 1); upfront statin+ezetimibe (Class 2b).</li>
+          <li><strong class="theme-text">Shock MCS:</strong> Impella CP cut 6-mo death in DanGer Shock (HR 0.74); routine IABP and routine VA-ECMO are <strong>Class 3</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 38 Landmark Trials &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • ECLIPSE (2025) &amp; AGENT-IDE (2024)</span>
+          <p class="theme-subtext">In <strong>ECLIPSE</strong>, routine orbital atherectomy before DES in severely calcified lesions did NOT increase minimal stent area or reduce 1-yr TVF vs balloon angioplasty. In <strong>AGENT-IDE</strong>, paclitaxel DCB beat uncoated balloon for ISR (1-yr TVF 17.9% vs 28.7%, ST 0% vs 3.9%).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • 5-Year iFR vs. FFR Mortality Signal</span>
+          <p class="theme-subtext">Although iFR ≤0.89 was noninferior to FFR ≤0.80 at 1 yr (DEFINE-FLAIR, iFR-SWEDEHEART), 5-year pooled analysis showed more deferrals with iFR (50.0% vs 45.2%) and higher MACE (HR 1.18) and <strong>all-cause mortality (HR 1.34)</strong>—keeping FFR the gold standard.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Periprocedural MI Thresholds</span>
+          <p class="theme-subtext"><strong>4th UDMI:</strong> cTn &gt;5× URL (+ ischemic/angio sign). <strong>SCAI:</strong> CK-MB ≥10× or cTn ≥70× URL (or ≥5×/≥35× + Q waves/LBBB). <strong>ARC-2:</strong> cTn ≥35× + Q/angio/imaging, or ≥70× alone for significant periprocedural injury.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Scar-Mediated Monomorphic VT Trap</span>
+          <p class="theme-subtext">Revascularizing significant CAD is <strong>Class 1</strong> for VF, polymorphic VT, or cardiac arrest, but <strong>Class 3 (No Benefit)</strong> solely to prevent recurrent scar-mediated sustained monomorphic VT!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 38 (Percutaneous Coronary Intervention)
+    const RAW_QUESTIONS = [
+      {
+        domain: "PCI Evolution & Balloon Angioplasty",
+        stem: "Why did stand-alone balloon angioplasty (pioneered by Gruentzig in 1977) suffer 30%–49% 6-month restenosis and 5%–8% abrupt vessel closure, and how did metallic stents address these mechanisms?",
+        options: [
+          "Balloon angioplasty caused 30%–35% elastic recoil, dissection propagation, and negative remodeling; stents scaffolded flaps and prevented recoil",
+          "Balloon angioplasty caused zero arterial recoil but triggered 50% acute stent thrombosis; bare-metal stents eliminated intimal hyperplasia completely",
+          "Balloon angioplasty selectively ablated calcified plaque without intimal tearing; metallic stents reduced 1-year mortality by 40% over PTCA",
+          "Stent struts acted as a physical sieve blocking smooth muscle cell migration, reducing bare-metal angiographic restenosis to <2%"
+        ],
+        answer: 0,
+        rationale: "Stand-alone PTCA left 30%–35% residual stenosis from elastic recoil, risked dissection/abrupt closure (5%–8%), and suffered 30%–49% restenosis (negative remodeling). Metallic stents scaffolded dissection flaps and prevented recoil (cutting MACE ~40%), though BMS still had 20%–30% angiographic restenosis from intimal hyperplasia—solved by DES."
+      },
+      {
+        domain: "CCD Trials: ISCHEMIA 7-Yr & ORBITA-2",
+        stem: "A 61-year-old man with chronic coronary disease and moderate-to-severe ischemia asks about the 7-year extended follow-up of ISCHEMIA and the sham-controlled ORBITA-2 trial. Which summary is accurate?",
+        options: [
+          "ISCHEMIA 7-yr showed identical all-cause death (↓CV death offset by ↑non-CV death); ORBITA-2 (off antianginals) proved PCI lowers angina score vs sham (2.9 vs 5.6)",
+          "ISCHEMIA 7-yr proved a 30% reduction in all-cause mortality with initial invasive therapy; ORBITA-2 showed no symptom improvement vs sham",
+          "ISCHEMIA had lower initial 6-month event rates in the invasive arm; ORBITA-2 required triple antianginal therapy prior to sham randomization",
+          "Both ISCHEMIA and ORBITA-2 proved PCI improves angina equally in asymptomatic patients and those with daily angina"
+        ],
+        answer: 0,
+        rationale: "In ISCHEMIA, early 6-mo events were higher with invasive care (5.3% vs 3.4%, procedural MI), 5-yr primary MACE was neutral, and at 7-yr extended follow-up all-cause mortality remained equal (lower CV death balanced by higher non-CV death). In ORBITA-2 (antianginals stopped), PCI significantly improved angina score (2.9 vs 5.6, OR 2.21, P<.001)."
+      },
+      {
+        domain: "Noninvasive High-Risk Stratification (eTable 38.1)",
+        stem: "Which noninvasive stress test finding places a patient with chronic coronary disease into the HIGH-RISK tier (>3% annual mortality rate) per eTable 38.1?",
+        options: [
+          "Duke treadmill score ≤−11, exercise LVEF <35%, or wall motion abnormality (≥2 segments) at dobutamine ≤10 µg/kg/min / HR <120",
+          "Duke treadmill score of −5 with a single moderate reversible inferior perfusion defect and normal LV size",
+          "Resting LVEF 44% with wall motion abnormality appearing only at peak dobutamine 40 µg/kg/min in 1 segment",
+          "Duke treadmill score +6 with a small fixed apical perfusion defect and no lung thallium uptake"
+        ],
+        answer: 0,
+        rationale: "High-risk (>3%/yr mortality) criteria in eTable 38.1 include resting or exercise LVEF <35%, treadmill score ≤−11, large anterior or multiple moderate stress perfusion defects, stress-induced LV dilation or increased thallium-201 lung uptake, or dobutamine WMA ≥2 segments at ≤10 µg/kg/min or HR <120 bpm."
+      },
+      {
+        domain: "Preoperative PCI Before Noncardiac Surgery",
+        stem: "A 66-year-old asymptomatic man with stable 2-vessel CAD (non-left main, normal LVEF 60%) is scheduled for elective hip replacement. Per the 2021 ACC/AHA Coronary Revascularization Guidelines (Chapter 38), what is the recommendation regarding prophylactic PCI before surgery?",
+        options: [
+          "Routine coronary revascularization solely to reduce perioperative CV events is Class III (No Benefit); revascularize only for standard non-surgical indications",
+          "Prophylactic DES PCI of both vessels 2 weeks before hip replacement is Class I recommended to prevent perioperative MI",
+          "Prophylactic bare-metal stenting is Class I preferred in all asymptomatic CAD patients prior to orthopedic surgery",
+          "Routine CABG is Class IIa recommended before noncardiac surgery whenever a single >70% RCA stenosis is present"
+        ],
+        answer: 0,
+        rationale: "Per the 2021 ACC/AHA Revascularization Guidelines (pp. 769, 788.e3), in patients with non-left main, noncomplex CAD undergoing noncardiac surgery, routine coronary revascularization solely to reduce perioperative CV events is Class III (No Benefit)."
+      },
+      {
+        domain: "Left Main PCI vs CABG: EXCEL, NOBLE & Meta-Analysis",
+        stem: "A 64-year-old man with unprotected distal left main stenosis (SYNTAX score 24) and preserved LVEF asks about 5-year outcomes of PCI vs. CABG. Integrating EXCEL (Fig. 38.1), NOBLE, and the 4-trial IPD meta-analysis (n=4394), what should you tell him?",
+        options: [
+          "5-yr all-cause mortality is similar in pooled meta-analysis (11.2% vs 10.2%, P=.33), but PCI carries higher spontaneous MI (6.2% vs 2.6%) and repeat revascularization (18.3% vs 10.7%)",
+          "PCI reduces 5-year spontaneous MI and repeat revascularization by 50% compared with CABG across all SYNTAX scores",
+          "In EXCEL, PCI had higher early 30-day procedural MI than CABG, followed by lower event rates between years 1 and 5",
+          "In NOBLE, 5-year MACCE was significantly lower with biolimus-eluting stents than with CABG (19% vs 28%, P=.002)"
+        ],
+        answer: 0,
+        rationale: "In the 4-trial Left Main IPD meta-analysis (SYNTAX, PRECOMBAT, NOBLE, EXCEL; n=4394, median SYNTAX 25), 5-yr all-cause death was similar (11.2% vs 10.2%, P=.33), while spontaneous MI (6.2% vs 2.6%) and repeat revasc (18.3% vs 10.7%) were higher with PCI. In EXCEL piecewise analysis, PCI was lower <30d (↓procedural MI) but higher at 1–5 yr (HR 1.61)."
+      },
+      {
+        domain: "Distal Left Main Bifurcation Technique",
+        stem: "A 62-year-old man with high surgical risk undergoes PCI of a true unprotected distal left main bifurcation lesion involving both proximal LAD and large proximal LCx. Based on DKCRUSH-V and DKCRUSH-III, which stenting strategy and imaging adjunct are optimal?",
+        options: [
+          "Double-kissing (DK) crush two-stent strategy (superior to provisional and culotte for MACE/revasc/ST) with mandatory IVUS/OCT optimization",
+          "Provisional single-stent strategy without kissing balloon inflation and angiography-only visual sizing",
+          "Culotte two-stent technique without intravascular imaging because DK-crush doubles stent thrombosis",
+          "Plain balloon angioplasty of the distal left main to avoid metal overlap at the carina"
+        ],
+        answer: 0,
+        rationale: "For true distal left main bifurcation lesions requiring a 2-stent approach, DK-crush proved superior to both provisional stenting (DKCRUSH-V) and culotte stenting (DKCRUSH-III) for MACE, repeat revascularization, and stent thrombosis. Intravascular imaging (IVUS/OCT) is standard of care for LM PCI optimization."
+      },
+      {
+        domain: "Multivessel CAD: BEST & FAME-3",
+        stem: "Compare the outcomes of contemporary second-generation everolimus-eluting stent (EES) PCI versus CABG in multivessel CAD from the BEST and FAME-3 trials:",
+        options: [
+          "Both BEST (complete revasc 50.9% vs 71.5%, ↑spontaneous MI/revasc) and FAME-3 (FFR-guided EES) failed to meet noninferiority compared with CABG",
+          "FAME-3 proved FFR-guided EES PCI is superior to CABG for 3-vessel CAD across all SYNTAX tertiles",
+          "BEST achieved 95% complete revascularization with PCI and significantly reduced 5-year all-cause mortality over CABG",
+          "Both trials excluded patients with diabetes and demonstrated zero difference in repeat revascularization rates"
+        ],
+        answer: 0,
+        rationale: "In BEST (2–3VD, EES vs CABG), PCI achieved less complete revascularization (50.9% vs 71.5%) and failed noninferiority (higher MACE, spontaneous MI, repeat revasc). In FAME-3 (3VD), FFR-guided EES PCI also failed noninferiority vs CABG."
+      },
+      {
+        domain: "Chronic Total Occlusion (CTO) Trials (Table 38.1)",
+        stem: "A 63-year-old man has a chronic total occlusion (CTO) of the mid-RCA supplying viable myocardium and limiting CCS Class III angina despite optimal medical therapy. Synthesizing EXPLORE, DECISION-CTO, and EURO-CTO (Table 38.1), what benefit is supported?",
+        options: [
+          "Improved angina-related quality of life (EURO-CTO SAQ), with NO proven reduction in death, MI, or post-STEMI LVEF (EXPLORE/DECISION-CTO)",
+          "Significant 30% reduction in 3-year all-cause mortality and myocardial infarction demonstrated in DECISION-CTO",
+          "Dramatic 12% absolute improvement in 4-month CMR LVEF after concurrent CTO PCI post-STEMI in EXPLORE",
+          "Class I recommendation for routine CTO PCI in all asymptomatic patients to prevent sudden cardiac death"
+        ],
+        answer: 0,
+        rationale: "Per Table 38.1: EXPLORE (post-STEMI CTO PCI) showed no LVEF/LVEDV gain on CMR; DECISION-CTO showed no difference in 3-yr MACE (22.3% vs 22.4%); EURO-CTO showed improved QoL (SAQ) with no difference in death/MI. The J-CTO score estimates 30-min antegrade wire crossing success."
+      },
+      {
+        domain: "SVG Failure Pathophysiology & No-Reflow",
+        stem: "A 74-year-old man who underwent CABG 9 years ago presents with NSTEMI due to a degenerated saphenous vein graft (SVG) body lesion. What is the dominant mechanism of SVG failure at 9 years vs. <1 month vs. 1–12 months, and how is slow/no-reflow minimized?",
+        options: [
+          "<1 mo thrombosis/technical, 1–12 mo intimal hyperplasia, >1 yr atherosclerosis; minimize 15%–20% no-reflow via direct stenting, avoiding oversizing, and embolic protection (EPD)",
+          "<1 mo atherosclerosis, 1–12 mo thrombosis, >1 yr calcification; minimize no-reflow via aggressive high-pressure predilation and oversized stents",
+          "SVG PCI has <1% slow/no-reflow rate, so embolic protection devices are Class III contraindicated",
+          "In patients with chronic total occlusion of an SVG, percutaneous recanalization of the occluded SVG is Class I recommended"
+        ],
+        answer: 0,
+        rationale: "SVG failure timeline: <1 mo = thrombosis/technical; 1 mo–1 yr = intimal hyperplasia ('arterialization'); >1 yr = friable atherosclerosis. SVG PCI carries 15%–20% slow/no-reflow (20% enzyme rise); minimize via direct stenting, proper sizing, and distal EPDs (FilterWireEZ, SpiderFx — Class IIa/I; native artery PCI is preferred over SVG PCI; chronic SVG occlusion PCI = Class III No Benefit)."
+      },
+      {
+        domain: "SVG Stents: ISAR-CABG vs DIVA",
+        stem: "What did the randomized ISAR-CABG (1st-gen DES vs BMS) and double-blind DIVA (2nd-gen DES vs BMS, n=597) trials demonstrate regarding stent selection in saphenous vein graft PCI (Table 38.1)?",
+        options: [
+          "ISAR-CABG showed 1-yr ↓TLR with DES that disappeared by 5 yr; DIVA showed NO difference in TVF at 12 mo (17% vs 19%) or 2.7 yr (37% vs 34%)",
+          "DIVA proved 2nd-generation DES reduced 3-year SVG target-vessel failure and mortality by 50% compared with BMS",
+          "Both ISAR-CABG and DIVA were halted early for massive acute stent thrombosis in the bare-metal stent arms",
+          "Plain balloon angioplasty alone outperformed both BMS and DES for long-term SVG patency"
+        ],
+        answer: 0,
+        rationale: "Unlike native coronary arteries, DES superiority in SVGs is less clear: ISAR-CABG had lower 1-yr MACE/TLR with DES but late catch-up made 5-yr MACE similar; double-blind DIVA (2nd-gen DES vs BMS) showed no difference in TVF at 12 mo (17% vs 19%) or 2.7 yr (37% vs 34%)."
+      },
+      {
+        domain: "Bifurcation Lesions & Side-Branch Pinching",
+        stem: "During PCI of a non-left main LAD/diagonal bifurcation lesion, the operator stents the main LAD vessel and notes angiographic 70% ostial 'pinching' of the diagonal branch with TIMI 3 flow. What is the default guideline strategy and best way to assess if the diagonal needs a second stent?",
+        options: [
+          "Provisional main-vessel stenting is Class I default; perform FFR of the pinched side branch (often geometric carina shift rather than true ischemia)",
+          "Mandatory upfront two-stent crush technique in all bifurcation lesions regardless of side-branch size or territory",
+          "Always place a second stent whenever visual ostial narrowing exceeds 50% because snowplowing always causes ischemia",
+          "Avoid main-vessel stenting in bifurcations and treat exclusively with plain balloon angioplasty"
+        ],
+        answer: 0,
+        rationale: "Bifurcations comprise 15%–18% of PCIs. Provisional stenting (main vessel stent with optional side branch treatment) is Class I default. Ostial side-branch pinching often reflects geometric carina shift rather than plaque snowplowing, so FFR of the side branch guides whether a second stent is truly needed."
+      },
+      {
+        domain: "Diabetes & Multivessel CAD (FREEDOM)",
+        stem: "In the landmark FREEDOM trial (n=1900) comparing DES PCI versus CABG in patients with diabetes and multivessel CAD, what were the 5-year efficacy and stroke trade-offs?",
+        options: [
+          "CABG significantly cut 5-yr death/MI/stroke (18.7% vs 26.6%, P=.005) and all-cause mortality across all SYNTAX scores, with higher disabling stroke",
+          "PCI with DES was noninferior to CABG in diabetic patients with low SYNTAX scores (<22) and reduced 5-year MI",
+          "CABG lowered stroke rates by 50% compared with PCI, with identical rates of all-cause death and nonfatal MI",
+          "Medical therapy alone outperformed both CABG and DES PCI in diabetic multivessel CAD"
+        ],
+        answer: 0,
+        rationale: "In FREEDOM, CABG beat DES PCI for 5-yr death/MI/stroke (18.7% vs 26.6%), all-cause death, and nonfatal MI irrespective of SYNTAX score (Class I for CABG with LIMA-LAD in DM + MVD involving LAD). Stroke was higher and twice as likely to be severely disabling with CABG."
+      },
+      {
+        domain: "Ischemic Cardiomyopathy: STICH vs REVIVED-BCIS2",
+        stem: "A 63-year-old man with chronic ischemic HF (LVEF 27%, extensive viable CAD) asks why CABG is Class I recommended (STICH) whereas PCI failed to reduce death or HF hospitalization in REVIVED-BCIS2 (n=700). What key trial differences are highlighted in Chapter 38?",
+        options: [
+          "Nearly 2/3 in REVIVED-BCIS2 had no angina, >50% had only 1–2VD, and background GDMT was far more intensive than in STICH",
+          "REVIVED-BCIS2 enrolled exclusively patients with unprotected left main stenosis and cardiogenic shock",
+          "STICH showed an immediate 30-day survival advantage for CABG with zero perioperative surgical mortality hazard",
+          "Viability testing in both STICH and REVIVED-BCIS2 strongly identified patients deriving a 40% survival gain"
+        ],
+        answer: 0,
+        rationale: "STICH proved 10-yr survival benefit for CABG in LVEF ≤35% (especially age <60 and severe LV dysfunction, despite early surgical hazard). REVIVED-BCIS2 showed PCI + OMT did NOT cut death/HF or improve EF vs OMT (caveats: 2/3 angina-free, >50% 1–2VD, contemporary intensive GDMT). Viability testing has unclear prognostic utility."
+      },
+      {
+        domain: "SCAI-CSWG Cardiogenic Shock Stages (eFig. 38.1)",
+        stem: "A 65-year-old man with heart failure-related cardiogenic shock has BP 78/52 mmHg, lactate 6.8 mmol/L, ALT 620 U/L, and remains hypotensive despite norepinephrine plus dobutamine and an IABP. Which SCAI-CSWG stage is this (eFig. 38.1), and what LV MCS escalation is suggested?",
+        options: [
+          "SCAI-CSWG Stage D (failure to stabilize, lactate 5–10, ALT >500, ≥2 drugs/devices); escalate to Impella 5.5, TandemHeart, VA-ECMO + LV vent, or CentriMag",
+          "SCAI-CSWG Stage B (beginning shock without drugs/devices); manage with oral GDMT and diuretics alone",
+          "SCAI-CSWG Stage A (at risk, normotensive SBP >100, normal lactate); continue IABP without escalation",
+          "SCAI-CSWG Stage C (stable on 1 drug without hypoperfusion); discontinue inotropes immediately"
+        ],
+        answer: 0,
+        rationale: "Per eFig. 38.1: Stage A (SBP >100, normal lactate), Stage B (SBP 60–90 OR lactate 2–5, no drugs/devices), Stage C (SBP 60–90 AND lactate 2–5, or 1 drug/device), Stage D (failure to stabilize, lactate 5–10, ALT >500, 2–5 drugs/devices → Impella 5.5, TandemHeart, VA-ECMO w/ LV vent, CentriMag), Stage E (extremis: SBP <60, MAP <50, lactate >10, pH <7.2, OHCA)."
+      },
+      {
+        domain: "Durable-Polymer vs Biodegradable-Polymer DES",
+        stem: "Comparing contemporary drug-eluting stents—durable-polymer everolimus/zotarolimus stents (Xience, Promus, Resolute Onyx), biodegradable-polymer DES (Synergy, Orsiro), and polymer-free BioFreedom—which design parameter most strongly correlates with lower target-lesion failure and MI?",
+        options: [
+          "Ultrathin strut thickness (<70 µm, e.g., Orsiro 60 µm) lowers TLF and MI vs thicker-strut DES; contemporary DP-DES 1-yr ST is 0.4%–0.5%",
+          "Thick stainless-steel struts (>140 µm) maximize radial strength and cut stent thrombosis by 60%",
+          "Polymer-free BioFreedom proved superior to ultrathin BP-DES for target-lesion revascularization in SORT OUT IX",
+          "Resolute Onyx (81 µm) is contraindicated in high-bleeding-risk patients requiring 1-month DAPT"
+        ],
+        answer: 0,
+        rationale: "Ultrathin-strut DES (<70 µm, e.g., Orsiro 60 µm) show lower TLF and MI vs thicker struts. Contemporary DP-DES (Xience/Promus fluoropolymer 81 µm, Resolute Onyx 81 µm — FDA-labeled for 1-mo DAPT in HBR per ONYX ONE) have 0.4%–0.5% 1-yr ST. BioFreedom efficacy is intermediate between BMS and contemporary DES."
+      },
+      {
+        domain: "Bioresorbable Vascular Scaffolds (ABSORB)",
+        stem: "Why was the first-generation everolimus-eluting poly-L-lactide (PLLA) bioresorbable vascular scaffold (ABSORB BVS) withdrawn from North American and European markets in 2017?",
+        options: [
+          "Thick 156-µm struts (needed for radial strength) led to >3-fold higher scaffold thrombosis and target-vessel MI vs EES (especially vessels <2.25 mm)",
+          "Complete polymer degradation occurred within 7 days, causing immediate 40% acute elastic recoil",
+          "PLLA degraded into toxic cyanide metabolites causing systemic hepatic failure in ABSORB II",
+          "ABSORB BVS could not be visualized on intravascular ultrasound or optical coherence tomography"
+        ],
+        answer: 0,
+        rationale: "PLLA has lower radial strength than cobalt-chromium, requiring thick 156-µm struts. ABSORB II and III showed higher TLF, target-vessel MI, and >3-fold scaffold thrombosis vs Xience EES (especially in vessels <2.25 mm). Although ABSORB IV improved 1-yr outcomes using mandatory PSP (predilation, sizing, postdilation) + excluding <2.5 mm, the device was pulled in 2017."
+      },
+      {
+        domain: "Calcified Lesions: Rotational, Orbital (ECLIPSE) & IVL",
+        stem: "A 71-year-old man has a severely calcified mid-LAD lesion (270° calcium arc on IVUS). Comparing rotational atherectomy, orbital atherectomy (ECLIPSE 2025), and intravascular lithotripsy (DISRUPT CAD III), which statement is accurate?",
+        options: [
+          "ECLIPSE (2025) showed routine orbital atherectomy did NOT increase MSA or cut 1-yr TVF vs balloon angioplasty; IVL fractures calcium in situ (↓distal embolization)",
+          "Aggressive large-burr rotational atherectomy (>90% vessel diameter) lowers restenosis and perforation vs single 1.25–1.75 mm burr modification",
+          "Orbital atherectomy requires changing multiple different burr sizes because orbiting speed does not alter ablation diameter",
+          "Intravascular lithotripsy pulverizes calcium into 2–5 µm microparticles that wash downstream into the microcirculation"
+        ],
+        answer: 0,
+        rationale: "Rotational atherectomy (160k rpm) generates 2–5 µm microparticles (use single 1.25–1.75 mm burr to modify plaque; aggressive debulking ↑perforation/embolization). Orbital atherectomy uses a single 1.25 mm crown (80k vs 120k rpm alters orbit), and ECLIPSE (2025) showed routine orbital atherectomy did NOT improve MSA or 1-yr TVF vs balloon. IVL (Shockwave, DISRUPT CAD II/III) uses acoustic waves at low balloon pressure, keeping fractured calcium in situ."
+      },
+      {
+        domain: "Thrombectomy & Aspiration (TOTAL & CHEETAH)",
+        stem: "During primary PCI for an anterior STEMI with thrombus, the fellow asks whether routine manual syringe aspiration thrombectomy should be performed. What did the 10,732-patient TOTAL trial show, and what is the guideline Class?",
+        options: [
+          "No reduction in MACE (6.9% vs 7.0%), CV death, or ST, with significantly HIGHER stroke (0.7% vs 0.3%, P=.02) → Class III (No Benefit)",
+          "Reduced 6-month cardiovascular mortality by 25% and cut stroke in half → Class I recommended routinely",
+          "Rheolytic mechanical thrombectomy (AngioJet) proved superior to manual aspiration in reducing SPECT infarct size",
+          "Routine aspiration thrombectomy is Class I mandatory in all STEMI patients presenting within 6 hours"
+        ],
+        answer: 0,
+        rationale: "TOTAL (n=10,732) showed routine manual aspiration did not reduce MACE, CV death, or ST and significantly increased stroke (0.7% vs 0.3%, P=.02) → downgraded to Class III (No Benefit). Continuous vacuum pump aspiration (Indigo CAT RX, CHEETAH) is being studied for select high-thrombus-burden cases."
+      },
+      {
+        domain: "Drug-Coated Balloons (AGENT-IDE & BASKET-SMALL 2)",
+        stem: "A 66-year-old man presents with recurrent in-stent restenosis (ISR) inside a previously stented 2.75 mm LCx (already 2 layers of metal). What did the US randomized AGENT-IDE trial (2024) show for paclitaxel drug-coated balloons (DCBs)?",
+        options: [
+          "Paclitaxel DCB significantly cut 1-yr target-vessel failure (17.9% vs 28.7%), TV-MI (6.4% vs 12.3%), and stent thrombosis (0% vs 3.9%) vs uncoated balloon",
+          "Paclitaxel DCB increased 1-year target-vessel failure and stent thrombosis compared with plain balloon angioplasty",
+          "In BASKET-SMALL 2 (small de novo vessels 2–<3 mm), DCB caused 12% acute vessel closure requiring emergency CABG",
+          "Drug-coated balloons remain prohibited from commercial coronary use in the United States due to excess mortality"
+        ],
+        answer: 0,
+        rationale: "AGENT-IDE (2024, 2:1 paclitaxel DCB vs uncoated balloon for BMS/DES ISR) significantly lowered 1-yr TVF (17.9% vs 28.7%, P=.0063), TV-MI (6.4% vs 12.3%), and ST (0% vs 3.9%), leading to US commercial availability. BASKET-SMALL 2 showed DCB noninferiority in small de novo vessels (2–<3 mm) with 4-wk DAPT and zero acute closure."
+      },
+      {
+        domain: "Coronary Physiology: FFR, iFR & QFR",
+        stem: "A 60-year-old man has an intermediate 60% mid-LAD stenosis without prior stress testing. Compare the 1-year and 5-year outcomes of iFR (≤0.89) versus FFR (≤0.80) in DEFINE-FLAIR and iFR-SWEDEHEART, and the FAVOR III China QFR trial:",
+        options: [
+          "iFR was noninferior at 1 yr, but 5-yr pooled data showed more deferrals and higher MACE (HR 1.18) and all-cause death (HR 1.34) vs FFR; QFR-guided PCI beat angio (FAVOR III China)",
+          "iFR reduced 5-year all-cause mortality by 34% compared with FFR by deferring fewer functionally significant lesions",
+          "FFR >0.80 lesions still require Class IIa prophylactic stenting to prevent spontaneous myocardial infarction",
+          "Quantitative flow ratio (QFR) requires intracoronary adenosine infusion and a dedicated pressure wire"
+        ],
+        answer: 0,
+        rationale: "FFR ≤0.80 is Class I for intermediate lesions (Class III No Benefit if FFR >0.80 or iFR >0.89). While iFR ≤0.89 was noninferior to FFR at 1 yr, pooled 5-yr data of DEFINE-FLAIR + iFR-SWEDEHEART showed higher deferral (50.0% vs 45.2%), MACE (HR 1.18), and all-cause death (HR 1.34) with iFR—keeping FFR the gold standard. Angiography-based QFR beat angio-guidance in FAVOR III China."
+      },
+      {
+        domain: "FFR-Guided Nonculprit STEMI Trials (Table 38.1)",
+        stem: "Compare the randomized trials of FFR-guided complete revascularization of nonculprit lesions in STEMI—FLOWER-MI versus FIRE (age ≥75 years):",
+        options: [
+          "FLOWER-MI showed no difference between FFR-guided vs angiography-guided complete PCI at 1 and 3 yr; FIRE (age ≥75) proved physiology-guided complete PCI cut death/MI/stroke/revasc (15.7% vs 21%)",
+          "FLOWER-MI proved FFR-guided PCI reduced 1-year death and MI by 50% compared with angiography-guided PCI",
+          "FIRE showed complete revascularization in patients ≥75 years increased death and MI compared with culprit-only PCI",
+          "2023 ESC Guidelines recommend Class I invasive FFR assessment of nonculprit segments of the infarct-related artery during index STEMI PCI"
+        ],
+        answer: 0,
+        rationale: "Per Table 38.1: DANAMI-3-PRIMULTI & COMPARE-ACUTE beat culprit-only; FLOWER-MI showed FFR-guided = angiography-guided complete PCI at 1 and 3 yr (5.5% vs 4.2%); FIRE (n=1445, age ≥75 yr) proved physiology-guided complete PCI significantly reduced 1-yr death/MI/stroke/revasc (15.7% vs 21%) and death/MI."
+      },
+      {
+        domain: "IVUS vs OCT Clinical Selection (eTable 38.2)",
+        stem: "Match the optimal intravascular imaging modality (IVUS vs. OCT) to two complex PCI scenarios: (1) aorto-ostial left main stenosis in a patient with Stage 4 CKD (eGFR 20); (2) thick circumferential calcium assessment and ambiguous acute coronary syndrome culprit (plaque erosion/SCAD) with normal renal function.",
+        options: [
+          "(1) IVUS (no contrast clearance needed, deep 3–8 mm penetration, best for LM/ostial/CKD); (2) OCT (15–20 µm resolution, sees calcium thickness & cap/erosion)",
+          "(1) OCT (requires zero contrast and penetrates 10 mm into ostial left main); (2) IVUS (measures calcium thickness accurately without acoustic shadowing)",
+          "(1) Neither IVUS nor OCT can measure minimal lumen area in the left main; (2) IVUS has 10-fold higher axial resolution than OCT",
+          "ILUMIEN IV proved OCT reduced 2-year target-vessel failure by 50% despite achieving a smaller minimum stent area than angiography"
+        ],
+        answer: 0,
+        rationale: "Per eTable 38.2: IVUS uses ultrasound (3–8 mm penetration, no blood clearance, acoustic dropout behind calcium → angle only) and excels in LM (MLA <6 mm²), aorto-ostial, CTO, and CKD. OCT uses near-IR light (15–20 µm resolution, 1–2 mm depth, requires contrast blood clearance) and excels in calcium thickness+angle, ISR, cap thickness, and ambiguous ACS culprit. In ILUMIEN IV, OCT achieved larger MSA with similar 2-yr TVF."
+      },
+      {
+        domain: "Mechanical Circulatory Support Devices (Fig. 38.6)",
+        stem: "A 61-year-old man with massive anterior STEMI in SCAI Stage E shock is placed on peripheral venoarterial ECMO (VA-ECMO, 5.5 L/min). Shortly afterward, his pulse pressure narrows to 5 mmHg, PCWP rises to 32 mmHg, and LV distension develops. Why does peripheral VA-ECMO cause this, and how is it managed?",
+        options: [
+          "Retrograde aortic arterial return increases LV afterload and impairs LV unloading; add LV venting (e.g., Impella/'ECPELLA', IABP, or atrial septostomy)",
+          "Peripheral VA-ECMO excessively unloads the LV causing cavity collapse; infuse 3 liters of saline to restore preload",
+          "VA-ECMO provides zero right ventricular unloading and only oxygenates blood without systemic arterial flow",
+          "Switch immediately to an Impella RP via the femoral vein to decompress the distended left ventricle"
+        ],
+        answer: 0,
+        rationale: "Peripheral VA-ECMO delivers up to 7 L/min biventricular support + oxygenation, but retrograde arterial outflow raises LV afterload and can cause severe LV distension/pulmonary edema—requiring LV venting via Impella ('ECPELLA'), IABP, or atrial septostomy. Impella RP and ProtekDuo provide RV support."
+      },
+      {
+        domain: "Vascular Access & Femoral Complication Anatomy",
+        stem: "During transfemoral PCI, if the arterial puncture occurs (1) ABOVE the inguinal ligament versus (2) DISTAL to the common femoral artery bifurcation, what specific vascular complications are classically precipitated (eFig. 38.6)?",
+        options: [
+          "(1) Retroperitoneal hemorrhage (0.4%, 2–10× 30-d mortality); (2) Pseudoaneurysm (0.4%) and arteriovenous fistula (0.2%)",
+          "(1) Distal limb pseudoaneurysm only; (2) Retroperitoneal hemorrhage requiring urgent laparotomy",
+          "Routine modified Allen/Barbeau testing is Class I mandatory before radial access; vascular closure devices halve all vascular complications vs manual compression",
+          "Brachial artery access has the lowest ischemic hand complication rate because it has extensive dual collateral circulation"
+        ],
+        answer: 0,
+        rationale: "Ultrasound-guided CFA access reduces complications. Puncture ABOVE the inguinal ligament risks retroperitoneal hemorrhage (0.4%, 2–10× 30-d death); puncture BELOW the CFA bifurcation risks pseudoaneurysm (0.4%) and AVF (0.2%). Radial access is Class I (↓bleeding/death; Allen/Barbeau largely out of favor). Closure devices speed ambulation but do NOT lower vascular complications vs manual hemostasis."
+      },
+      {
+        domain: "Enoxaparin-to-UFH Crossover Trap in PCI",
+        stem: "A 65-year-old man with NSTEMI received his third dose of therapeutic subcutaneous enoxaparin (1 mg/kg) 6 hours ago and is now brought to the cath lab for PCI. What is the correct intraprocedural anticoagulation rule per Chapter 38 and 2021 ACC/AHA Guidelines?",
+        options: [
+          "Administer NO additional antithrombin (<8h since last SC dose); giving UFH within 12h of SC enoxaparin is Class III (Harm — ↑bleeding)",
+          "Administer a full 100 IU/kg bolus of IV unfractionated heparin to achieve an ACT of 350 seconds during PCI",
+          "Administer a 0.3 mg/kg IV enoxaparin booster immediately because last SC dose was 6 hours ago",
+          "Reverse enoxaparin with full-dose protamine sulfate and switch to subcutaneous fondaparinux monotherapy"
+        ],
+        answer: 0,
+        rationale: "Upstream enoxaparin PCI dosing rule: if last SC dose <8h → NO additional antithrombin; if 8–12h (or <2 SC doses) → 0.3 mg/kg IV enoxaparin bolus; if >12h → conventional anticoagulation. Switching to UFH within 12h of therapeutic SC enoxaparin is Class III (Harm) due to excess bleeding."
+      },
+      {
+        domain: "Bivalirudin & BRIGHT-4 Trial",
+        stem: "Earlier primary PCI trials (EUROMAX, HEAT-PPCI, 2014 meta-analysis) raised concern that bivalirudin increased acute stent thrombosis compared with UFH. How did the 6016-patient BRIGHT-4 trial in STEMI overcome this acute stent thrombosis hazard?",
+        options: [
+          "Administered a high-dose post-PCI bivalirudin infusion for 2–4 hours, significantly lowering 30-d death/BARC 3–5 bleeding (3.1% vs 4.4%), death, and ST (0.4% vs 1.1%)",
+          "Combined bivalirudin with routine full-dose abciximab infusion for 24 hours after primary PCI",
+          "Stopped bivalirudin immediately before balloon inflation and switched to oral warfarin on the cath table",
+          "Used bivalirudin exclusively via femoral access without any oral P2Y12 loading dose"
+        ],
+        answer: 0,
+        rationale: "Because bivalirudin has a very short half-life (25 min), stopping it immediately after PCI left a prothrombotic gap before oral P2Y12 inhibitors took effect. In BRIGHT-4 (n=6016 STEMI), bivalirudin + a 2–4 hour high-dose post-PCI infusion beat UFH for 30-d death/major bleeding (3.1% vs 4.4%), all-cause death (3.0% vs 3.9%), AND stent thrombosis (0.4% vs 1.1%)."
+      },
+      {
+        domain: "Glycoprotein IIb/IIIa Inhibitors in PCI",
+        stem: "A 67-year-old man with Stage 3b CKD (CrCl 34 mL/min) undergoing NSTEMI PCI develops massive intracoronary thrombus and slow flow requiring bailout GP IIb/IIIa inhibition. How do abciximab, eptifibatide, and tirofiban differ in renal dosing and platelet-transfusion reversibility?",
+        options: [
+          "Abciximab is safe in CKD & reversed by platelet transfusion; eptifibatide halves infusion if CrCl <50 (not reversed by platelets); tirofiban halves infusion if CrCl <30",
+          "Eptifibatide requires no renal dose adjustment and is immediately reversed by 1 unit of platelets; abciximab is contraindicated if CrCl <60",
+          "Routine GP IIb/IIIa inhibitor administration is Class I recommended for all elective SIHD PCI procedures",
+          "When a GP IIb/IIIa inhibitor is added to UFH during PCI, target ACT should be raised to >375 seconds"
+        ],
+        answer: 0,
+        rationale: "Bailout GP IIb/IIIa is Class 2a in ACS PCI with large thrombus/no-reflow (Class 3 Harm routinely in SIHD). Lower target ACT to 200–250s with GPI. Abciximab (irreversible mAb) is safe in renal failure and reversible with platelets; eptifibatide (halve infusion if CrCl <50) is NOT reversed by platelets (safe for CABG 4h post-stop); tirofiban halves infusion if CrCl <30."
+      },
+      {
+        domain: "Periprocedural MI: 4th UDMI vs SCAI vs ARC-2",
+        stem: "Twelve hours after a complex elective DES PCI in a patient with normal baseline troponin, hs-cTnI rises to 45× the 99th percentile URL, accompanied by a new flow-limiting side-branch occlusion on final angiography (no new Q waves). Does this meet 4th UDMI, ARC-2, and SCAI periprocedural MI criteria?",
+        options: [
+          "Meets 4th UDMI (>5× URL + angio complication) AND ARC-2 (≥35× URL + angio complication), but does NOT meet SCAI (needs cTn ≥70× alone or ≥35× + Q waves/LBBB)",
+          "Meets SCAI criteria solely because any cTn >5× URL without Q waves satisfies the SCAI definition",
+          "Fails all three definitions because periprocedural MI requires CK-MB >20× URL in every consensus document",
+          "Meets ARC-2 significant periprocedural myocardial injury alone (which requires cTn ≥70× URL without angiographic findings)"
+        ],
+        answer: 0,
+        rationale: "4th UDMI = cTn >5× URL + ≥1 ischemic/angio criterion. ARC-2 (eTable 38.4) = cTn ≥35× URL + Q waves/angio complication/new imaging loss (or ≥70× alone = significant injury). SCAI = CK-MB ≥10× or cTn ≥70× URL alone (or CK-MB ≥5× / cTn ≥35× + new Q waves/LBBB). Spontaneous MI carries far worse prognosis than periprocedural enzyme rise."
+      },
+      {
+        domain: "Stent Thrombosis, PARIS & Neoatherosclerosis",
+        stem: "A 64-year-old man who underwent DES PCI 8 months ago stops his DAPT abruptly for dental work without physician guidance (disruption) and presents 4 days later with acute anterior STEMI from stent thrombosis. Which temporal category is this, what did PARIS show, and what late pathology is best detected by OCT?",
+        options: [
+          "Late stent thrombosis (30d–1yr); PARIS showed disruption (noncompliance/bleeding) has highest ST/MACE risk in first 7d; OCT best detects neoatherosclerosis",
+          "Subacute stent thrombosis (24h–30d); PARIS showed physician-guided brief interruption carried higher risk than abrupt disruption",
+          "Very late stent thrombosis (>1 yr); clinical restenosis after DES typically peaks at 5–7 years due to negative remodeling",
+          "Acute stent thrombosis (<24h); neoatherosclerosis refers to acute fibrin deposition within 24 hours of balloon inflation"
+        ],
+        answer: 0,
+        rationale: "Stent thrombosis timing: acute (<24h), subacute (24h–30d), late (30d–1yr), very late (>1yr; 0.2–0.5%/yr with modern DES). PARIS showed DAPT disruption (noncompliance/bleeding) drives the highest ST/MACE risk—especially within the first 7 days. Clinical restenosis peaks at 6–9 mo (3%–5% with DES). Neoatherosclerosis (foamy macrophages/necrotic core inside neointima) drives late ISR/ST and is best seen by OCT."
+      },
+      {
+        domain: "2025 ACS Guidelines, Arrhythmias & Operator Volumes",
+        stem: "Which combination of guideline updates and US interventional quality benchmarks from Chapter 38 (pp. 785, 788.e3, 788.e7–e8) is completely accurate?",
+        options: [
+          "2025 ACS: Class 1 ticagrelor monotherapy ≥1 mo post-PCI, Class 1 MVD nonculprit PCI in stable NSTE-ACS, Class 3 No Benefit for revasc solely for scar-mediated monomorphic VT; ≥50 PCIs/yr operator volume",
+          "2025 ACS: Class 3 Harm for ticagrelor monotherapy <12 mo; Class 1 revascularization solely for scar-mediated monomorphic VT; ≥250 PCIs/yr minimum practicing operator volume",
+          "2025 ACS: Class 1 routine VA-ECMO in cardiogenic shock; Class 3 contraindication to PCI at hospitals without on-site cardiac surgery",
+          "2025 ACS: Class 1 nonstatin therapy only if LDL-C ≥130 mg/dL; practicing operators require ≥500 diagnostic catheterizations annually"
+        ],
+        answer: 0,
+        rationale: "2025 ACC/AHA ACS updates (pp. 788.e7–e8): Class 1 ticagrelor monotherapy ≥1 mo post-PCI; Class 1 nonculprit PCI in stable NSTE-ACS MVD (no LM); Class 1 nonstatin if LDL ≥70 (Class 2a if 55–69); Class 3 routine VA-ECMO. 2021 Revasc: Class 3 No Benefit for revasc solely for scar-mediated monomorphic VT. US practicing operator volume benchmark: ≥50 PCIs/yr (training: 300 diagnostic, >250 PCI); offsite PCI without surgical backup is safe with high-volume operators."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 38.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['imaging', 'p2y12', 'guidelines'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch38_pci_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

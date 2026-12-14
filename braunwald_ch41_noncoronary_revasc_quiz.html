@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 41: Noncoronary Vascular Intervention (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 41</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Noncoronary Obstructive Vascular Disease</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 41: Treatment of Noncoronary Obstructive Vascular Disease</div>
+            <div class="text-xs theme-muted mt-0.5">Carotid (CEA/CAS/TCAR), Renal/Mesenteric/Subclavian, Lower-Extremity Endo &amp; Bypass, Deep Venous</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('carotid')" id="algoBtn-carotid" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">Carotid &amp; Arch</button>
+        <button onclick="switchAlgoSub('visceral')" id="algoBtn-visceral" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Renal &amp; Mesenteric</button>
+        <button onclick="switchAlgoSub('lower')" id="algoBtn-lower" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Lower Extremity &amp; Venous</button>
+      </div>
+
+      <div id="algo-carotid" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Carotid Revascularization Decision Matrix (NASCET, CREST, ROADSTER)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Scenario</th>
+                <th class="py-2 pr-3">Threshold &amp; Timing</th>
+                <th class="py-2">Modality &amp; Antithrombotic Rule</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Symptomatic ICA</td><td class="py-2 pr-3">70–99% (Class I); 50–69% (selected); within 48h–14d</td><td class="py-2">CEA preferred early/age ≥70; CAS/TCAR if hostile neck, radiation, high lesion (&gt;C2), or severe surgical risk.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Asymptomatic ICA</td><td class="py-2 pr-3">≥70% (if life exp &gt;5 yr &amp; periop risk &lt;3%)</td><td class="py-2">Intensive OMT first; consider revasc for high-risk plaque/progression (CREST-2).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Chronic Total ICA Occlusion</td><td class="py-2 pr-3">100% chronic occlusion</td><td class="py-2"><strong>Class III (No Benefit/Harm)</strong> — medical therapy only (COSS/EC-IC Bypass negative).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Periop Meds</td><td class="py-2 pr-3">CEA vs. CAS/TCAR</td><td class="py-2">CEA = ASA monotherapy + statin; CAS/TCAR = DAPT (ASA + clopidogrel ≥30d) + statin.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-visceral" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Renal, Mesenteric &amp; Subclavian Revascularization Rules</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Atherosclerotic RAS:</strong> Medical therapy first-line (CORAL/ASTRAL). Stent (balloon-expandable, 1–2 mm aortic protrusion) for flash pulmonary edema, refractory HTN, or progressive bilateral/solitary CKD after confirming gradient (≥20 mmHg systolic or Pd/Pa &lt;0.90).</li>
+          <li><strong class="theme-text">Renal FMD:</strong> Balloon angioplasty ALONE (Class I); avoid routine stenting unless flow-limiting dissection or severe recoil.</li>
+          <li><strong class="theme-text">Chronic Mesenteric Ischemia:</strong> Endo-first targeting SMA (covered balloon-expandable stents outperform BMS); NEVER stent Median Arcuate Ligament Syndrome without surgical ligament release.</li>
+          <li><strong class="theme-text">Subclavian &amp; TOS:</strong> Balloon-expandable stenting for symptomatic subclavian/coronary-subclavian steal; NEVER place stent in thoracic outlet before first-rib decompression (high stent fracture).</li>
+        </ul>
+      </div>
+
+      <div id="algo-lower" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">Lower-Extremity Level-by-Level &amp; Venous Intervention</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Aortoiliac:</strong> Covered stents beat BMS in calcified TASC C/D (COBEST); CERAB reduces radial mismatch at aortic bifurcation.</li>
+          <li><strong class="theme-text">Common Femoral (CFA):</strong> Open surgical endarterectomy + patch angioplasty remains gold standard (flexion zone, preserves profunda).</li>
+          <li><strong class="theme-text">Femoropopliteal:</strong> DCB / Eluvia DES (IMPERIAL) / IVL vessel prep (Disrupt PAD III); IVUS reduces 12-mo restenosis; bailout spot stenting.</li>
+          <li><strong class="theme-text">Infrapopliteal (CLTI Only):</strong> POBA, focal proximal DES, or resorbable everolimus scaffold (LIFE-BTK); PROMISE II deep venous arterialization (DVA) for "no-option" desert foot.</li>
+          <li><strong class="theme-text">Post-Revasc Meds:</strong> Rivaroxaban 2.5 mg BID + ASA (VOYAGER PAD Class I) ± short clopidogrel (≤1–3 mo); CO₂ angiography safe below diaphragm in CKD (strictly avoid above diaphragm!).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 41 Landmark Trials &amp; Classic Interventional Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Never Stent External Compression Zones!</span>
+          <p class="theme-subtext">Avoid primary stenting across extrinsic mechanical crush zones without surgical release: <strong>Thoracic Outlet Syndrome</strong> (subclavian compression by 1st rib) and <strong>Median Arcuate Ligament Syndrome</strong> (celiac compression) suffer catastrophic stent fracture and occlusion.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Cerebral Hyperperfusion Syndrome (CHS)</span>
+          <p class="theme-subtext">Severe throbbing ipsilateral headache, hypertension, seizures, or focal deficit hours-to-days after CEA/CAS in a tight ≥90% stenosis signals CHS (impaired autoregulation risking fatal ICH) — aggressively control BP (&lt;120–140 mmHg) immediately!</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Sudden Hypotension After Calcified Iliac Stenting</span>
+          <p class="theme-subtext">Abrupt hypotension and flank pain during/after high-pressure iliac dilation = <strong>iliac artery rupture</strong>. Immediately reinflate an occlusion balloon to tamponade bleeding while preparing a covered stent-graft!</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • CO₂ Angiography Rule</span>
+          <p class="theme-subtext">Carbon dioxide (CO₂) DSA prevents contrast-induced AKI in Stage 4–5 CKD peripheral interventions, but is <strong>strictly contraindicated above the diaphragm</strong> (cerebral/coronary gas embolism) and in known right-to-left shunts.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 41 (Treatment of Noncoronary Obstructive Vascular Disease)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Carotid Stenosis Grading: NASCET vs ECST",
+        stem: "A 68-year-old man undergoes carotid CTA showing a tight proximal internal carotid artery (ICA) stenosis with minimum lumen diameter 1.2 mm, distal normal ICA diameter 4.0 mm, and estimated original carotid bulb diameter 8.0 mm. How is percent stenosis calculated by the North American (NASCET) standard, and what duplex PSV threshold corresponds to ≥70% NASCET stenosis?",
+        options: [
+          "NASCET = [1 − (1.2 / 4.0)] = 70% (uses distal normal ICA vs ECST 85% using bulb); duplex ICA PSV >230 cm/s (and ICA/CCA PSV ratio >4.0)",
+          "NASCET = [1 − (1.2 / 8.0)] = 85% (uses carotid bulb diameter); duplex ICA PSV >125 cm/s defines ≥70% stenosis",
+          "NASCET and ECST use identical reference denominators, yielding identical numerical percentages at every stenosis grade",
+          "Duplex ultrasound velocity increases linearly even at 99% near-occlusion, never dropping to low trickle velocities"
+        ],
+        answer: 0,
+        rationale: "NASCET compares residual lumen to the normal DISTAL cervical ICA (here 70%), whereas ECST compares to the larger estimated carotid bulb (here 85%; NASCET 70% ≈ ECST 82%–85%). Consensus duplex criteria for ≥70% NASCET stenosis: ICA PSV >230 cm/s, EDV >100 cm/s, and ICA/CCA PSV ratio >4.0 (note: in 99% near-occlusion, PSV may fall paradoxically)."
+      },
+      {
+        domain: "Symptomatic Carotid Stenosis (NASCET / ECST)",
+        stem: "A 67-year-old man experiences transient left monocular blindness (amaurosis fugax) 4 days ago. CTA confirms a 78% NASCET left proximal ICA stenosis. Based on NASCET and ECST, how do the surgical benefits compare across 70%–99%, 50%–69%, and <50% symptomatic stenoses?",
+        options: [
+          "70%–99%: large Class I benefit (2-yr ipsilateral stroke 9% vs 26%, NNT ~6); 50%–69%: modest benefit (mainly men/early/ulcerated); <50%: NO benefit/harm (Class III)",
+          "70%–99% and 30%–49% symptomatic stenoses show identical 17% absolute 2-year stroke reductions after endarterectomy",
+          "50%–69% symptomatic stenosis requires surgical endarterectomy ONLY in elderly women presenting >6 months after TIA",
+          "Amaurosis fugax is classified as asymptomatic carotid disease and never qualifies as a symptomatic neurologic event"
+        ],
+        answer: 0,
+        rationale: "Ipsilateral TIA, amaurosis fugax, or nondisabling ischemic stroke within 6 months defines symptomatic carotid disease. In NASCET/ECST: ≥70% = dramatic Class I benefit (ARR 17% at 2 yr, NNT ~6); 50%–69% = modest benefit (ARR ~4.6% at 5 yr, greatest in men, early presenters, hemispheric vs ocular); <50% = Class III No Benefit/Harm."
+      },
+      {
+        domain: "Timing of Carotid Revascularization After TIA/Stroke",
+        stem: "A 69-year-old man suffered a minor nondisabling right middle cerebral artery ischemic stroke (NIHSS 3, no hemorrhagic transformation) 3 days ago with an 85% right ICA stenosis. What is the optimal timing window for carotid revascularization, and why is CEA generally favored over transfemoral CAS in the first 7–14 days?",
+        options: [
+          "Revascularize promptly within 48 hours to 14 days (highest recurrent stroke risk is in first 2 weeks); CEA has lower early periprocedural stroke than CAS during the unstable-plaque acute window",
+          "Defer all carotid revascularization strictly for 6 to 8 weeks after minor stroke to prevent surgical mortality",
+          "Transfemoral CAS reduces 30-day periprocedural stroke by 50% compared with CEA when performed within 7 days of symptom onset",
+          "Perform immediate carotid surgery within 6 hours even in patients with large malignant MCA infarction and cerebral edema"
+        ],
+        answer: 0,
+        rationale: "Recurrent stroke risk after TIA/minor stroke peaks steeply in the first 48h–14 days, and NASCET/ECST pooled analysis proved maximal benefit when surgery is performed within 2 weeks (declining sharply after 12 weeks). Early (<7–14d) transfemoral CAS carries higher periprocedural stroke than CEA due to friable ulcerated thrombus crossing."
+      },
+      {
+        domain: "Asymptomatic Carotid Stenosis & Contemporary OMT",
+        stem: "A 71-year-old asymptomatic man has an incidental 75% right ICA stenosis on duplex ultrasound. He takes rosuvastatin 40 mg (LDL 48 mg/dL), aspirin, and lisinopril (BP 122/74 mmHg). How do historical trials (ACAS, ACST-1) contrast with contemporary medical therapy (e.g., CREST-2 rationale), and what periprocedural complication ceiling is required if revascularization is chosen?",
+        options: [
+          "ACAS/ACST-1 showed ~5%–6% 5-yr ARR when periop stroke/death <3% and life expectancy >5 yr; modern OMT cut annual stroke to <1%—making intensive OMT foundational and focusing revasc on high-risk plaque features",
+          "Asymptomatic 75% carotid stenosis carries a 15% annual stroke rate despite modern statins, mandating immediate stenting even if perioperative risk is 8%",
+          "ACAS and ACST-1 proved carotid endarterectomy eliminates all contralateral and cardioembolic strokes within 6 months",
+          "Periprocedural stroke/death rates up to 6% are acceptable for asymptomatic carotid revascularization"
+        ],
+        answer: 0,
+        rationale: "Historical ACAS/ACST-1 (pre-modern statins/BP targets) showed ~5–6% 5-yr stroke reduction for ≥60–70% asymptomatic stenosis ONLY when life expectancy >5 yr and periop stroke/death <3% (vs <6% symptomatic). Modern intensive OMT lowered annual ipsilateral stroke to <0.5%–1% (being tested head-to-head in CREST-2); high-risk features (TCD microemboli, rapid progression, echolucent/ulcerated plaque, silent infarcts, impaired CVR) help identify candidates."
+      },
+      {
+        domain: "CREST & ACT I: CEA vs CAS Comparison",
+        stem: "A 76-year-old man with symptomatic 80% left ICA stenosis and standard surgical risk asks how carotid endarterectomy (CEA) compares with transfemoral carotid artery stenting (CAS) based on the landmark CREST (n=2502) and ACT I trials. What trade-off and age interaction emerged?",
+        options: [
+          "CREST primary composite was similar (7.2% CAS vs 6.8% CEA), with MORE periop minor stroke in CAS (4.1% vs 2.3%) and MORE periop MI (2.3% vs 1.1%) + cranial nerve palsy in CEA; age ≥70 strongly favored CEA",
+          "CREST proved transfemoral CAS cut periprocedural stroke in half among octogenarians while CEA caused zero perioperative MIs",
+          "Long-term 10-year post-procedural ipsilateral stroke rates were 4-fold higher after CAS than CEA in CREST",
+          "ACT I enrolled exclusively symptomatic octogenarians and proved CAS superior to CEA for 30-day stroke prevention"
+        ],
+        answer: 0,
+        rationale: "In CREST (symptomatic + asymptomatic), composite 4-yr stroke/MI/death was equal (7.2% vs 6.8%), with a classic trade-off: CAS had higher periop stroke (4.1% vs 2.3%, mostly minor), whereas CEA had higher periop MI (2.3% vs 1.1%) and cranial nerve palsy (~4.7% vs 0.3%). Age showed a strong crossover at ~70 yr (older patients fared better with CEA due to arch calcification/tortuosity). Post-procedural 10-yr durability was identical."
+      },
+      {
+        domain: "Transcarotid Artery Revascularization (TCAR)",
+        stem: "A 78-year-old man with symptomatic 85% right ICA stenosis, prior neck irradiation for laryngeal cancer, and a heavily calcified Type III aortic arch is evaluated for revascularization. Why is Transcarotid Artery Revascularization (TCAR) uniquely suited here, and how does its neuroprotection work?",
+        options: [
+          "Direct low-neck common carotid surgical access + dynamic flow reversal (arterial-to-femoral venous shunt) avoids traversing the calcified aortic arch AND protects the brain before crossing the lesion",
+          "TCAR advances a 9F guide sheath transfemorally through the Type III arch using a distal wire-mounted filter basket",
+          "TCAR has a 10% 30-day stroke rate in ROADSTER and causes twice the cranial nerve palsy of standard CEA",
+          "TCAR requires full general anesthesia and complete cross-clamping of the internal carotid artery for 45 minutes without shunting"
+        ],
+        answer: 0,
+        rationale: "TCAR (ROADSTER/ROADSTER-2, VQI registries) uses a small supraclavicular incision for direct common carotid access and establishes dynamic high-rate flow reversal via a circuit returning filtered blood to the femoral vein—completely bypassing the diseased aortic arch (major source of transfemoral CAS emboli) and protecting the brain BEFORE lesion wiring (30-d stroke ~1.4% in ROADSTER, low cranial nerve injury)."
+      },
+      {
+        domain: "Patient Selection: CAS/TCAR vs CEA",
+        stem: "Which clinical and anatomic profile specifically favors CAS or TCAR over open CEA, versus which profile favors open CEA over transfemoral CAS?",
+        options: [
+          "Favors CAS/TCAR: prior neck radiation/radical neck dissection, high bifurcation (>C2), contralateral vocal cord palsy, tracheostomy, severe CHF/COPD; Favors CEA: heavy concentric lesion calcium, severe ICA tortuosity, Type III calcified arch, intraluminal thrombus",
+          "Favors CAS: heavy circumferential circumferential calcification and floating fresh thrombus; Favors CEA: prior radical neck radiation and tracheostomy",
+          "Favors transfemoral CAS: bovine Type III aortic arch in an 83-year-old; Favors CEA: severe decompensated HFrEF with LVEF 18%",
+          "Contralateral internal carotid artery occlusion is an absolute contraindication to both CEA and CAS"
+        ],
+        answer: 0,
+        rationale: "High-surgical-risk anatomy/comorbidities favoring CAS/TCAR: hostile neck (radiation, prior CEA restenosis, radical neck dissection), tracheostomy, high lesion above C2 / low intrathoracic lesion, contralateral laryngeal nerve palsy, severe cardiopulmonary disease. High-CAS-risk anatomy favoring CEA: Type III/shaggy calcified arch, severe tortuosity, circumferential heavy lesion calcium, fresh mobile thrombus, and age ≥70–75."
+      },
+      {
+        domain: "Carotid Stenting Technique & Embolic Protection",
+        stem: "During transfemoral carotid artery stenting of a 90% eccentric ulcerated ICA plaque, which procedural principles minimize distal atheroembolization and procedural stroke?",
+        options: [
+          "Mandatory embolic protection (distal filter or proximal flow arrest/reversal), gentle predilation only if needed, self-expanding nitinol stent (closed-cell/dual-layer for soft/ulcerated plaque), and avoid aggressive postdilation (>20–30% residual acceptable)",
+          "Use balloon-expandable stainless-steel stents in the cervical ICA with 22-atmosphere postdilation to achieve 0% residual stenosis",
+          "Omit embolic protection devices in soft ulcerated plaques to shorten fluoroscopy time by 3 minutes",
+          "Perform carotid stenting without systemic heparinization or prior oral P2Y12 antiplatelet loading"
+        ],
+        answer: 0,
+        rationale: "Self-expanding nitinol stents are mandatory in the compressible cervical ICA (balloon-expandable stents crush externally!). Embolic protection (distal filter or proximal occlusion/TCAR flow reversal) is standard. Closed-cell or dual-layer mesh stents reduce plaque prolapse in soft/ulcerated lesions. Avoid aggressive postdilation (major trigger of "cheese-grating" emboli and baroreceptor hypotension; up to 20–30% residual is acceptable)."
+      },
+      {
+        domain: "Carotid Sinus Baroreceptor Reflex",
+        stem: "Immediately after postdilation of a self-expanding stent at the carotid bulb during CAS, a 70-year-old man's heart rate drops from 72 to 34 bpm and BP drops from 142/82 to 74/46 mmHg. He is awake without focal deficits or flank pain. What is the mechanism and immediate management?",
+        options: [
+          "Mechanical stretching of carotid sinus baroreceptors (glossopharyngeal IX afferent → vagal X efferent); give IV atropine/glycopyrrolate, IV crystalloid, and phenylephrine/dopamine (hold morning beta-blockers/antihypertensives pre-CAS)",
+          "Acute intracerebral hemorrhage from hyperperfusion syndrome; administer IV labetalol and nicardipine immediately",
+          "Acute anaphylaxis to nitinol alloy; administer intramuscular epinephrine and cancel stent deployment",
+          "Permanent destruction of the sinoatrial node requiring immediate surgical epicardial pacemaker implantation"
+        ],
+        answer: 0,
+        rationale: "Balloon inflation and radial force of self-expanding stents stretch carotid bulb baroreceptors (CN IX → medulla → CN X parasympathetics + sympathetic withdrawal), causing marked bradycardia and hypotension (sometimes persisting 12–24h). Treat with IV atropine (0.5–1 mg), fluids, and vasopressors (phenylephrine/dopamine); rule out retroperitoneal bleed if refractory."
+      },
+      {
+        domain: "Cerebral Hyperperfusion Syndrome (CHS)",
+        stem: "Thirty-six hours after uncomplicated CEA for a 95% left ICA stenosis with contralateral ICA occlusion, a 68-year-old man develops a severe throbbing left frontotemporal headache, BP 188/104 mmHg, confusion, and a focal right-arm motor seizure. Noncontrast head CT shows left hemispheric vasogenic edema without large ICH yet. What is the diagnosis and critical emergency intervention?",
+        options: [
+          "Cerebral hyperperfusion syndrome (impaired chronic autoregulation flooded by restored flow, risking fatal ICH); immediate strict IV BP control (target SBP <120–140 mmHg with labetalol/nicardipine) and antiseizure therapy",
+          "Acute postoperative carotid thrombosis; administer immediate IV alteplase thrombolysis and permissive hypertension to SBP 200 mmHg",
+          "Carotid sinus baroreceptor reflex; infuse 2 liters of saline and phenylephrine to raise MAP above 115 mmHg",
+          "Benign post-anesthesia tension headache; discharge with oral sumatriptan and routine outpatient neurology follow-up"
+        ],
+        answer: 0,
+        rationale: "Cerebral hyperperfusion syndrome (0.5%–3% after CEA/CAS, especially with ≥90% stenosis, contralateral occlusion, poor circle of Willis collaterals, and post-op HTN) results from maximally dilated chronically hypoperfused cerebral arterioles failing to vasoconstrict when perfusion is abruptly restored. Presents with severe ipsilateral headache, HTN, seizures, focal deficits → can progress rapidly to fatal ICH. Strict immediate BP control (labetalol/nicardipine; avoid vasodilators that raise ICP like nitroprusside) is lifesaving."
+      },
+      {
+        domain: "CEA Technique & Cranial Nerve Injury",
+        stem: "A 66-year-old man undergoes left carotid endarterectomy and awakens with tongue deviation to the LEFT when protruded, without hoarseness or facial droop. Which cranial nerve was stretched during CEA, and which arteriotomy closure technique reduces restenosis and perioperative stroke?",
+        options: [
+          "Left hypoglossal nerve (CN XII — most common motor deficit after CEA, usually transient neurapraxia); patch angioplasty (or eversion CEA) reduces restenosis and stroke vs primary linear closure",
+          "Right recurrent laryngeal nerve (CN X); primary direct suture closure without patch yields the lowest restenosis rate",
+          "Left marginal mandibular branch of facial nerve (CN VII); routine bilateral nerve resection prevents postoperative hematoma",
+          "Left glossopharyngeal nerve (CN IX); prosthetic tubular interposition grafting is mandatory for all standard CEAs"
+        ],
+        answer: 0,
+        rationale: "Cranial nerve injury occurs in ~4%–5% of CEAs (mostly transient traction neurapraxia): hypoglossal (CN XII → ipsilateral tongue deviation), vagus/recurrent laryngeal (CN X → hoarseness), marginal mandibular (CN VII → ipsilateral lower lip droop), and glossopharyngeal (CN IX → dysphagia). Patch angioplasty (bovine pericardium/vein/PTFE) or eversion CEA significantly lowers perioperative occlusion/stroke and late restenosis compared with primary closure."
+      },
+      {
+        domain: "Chronic Total ICA Occlusion vs Near-Occlusion",
+        stem: "A 70-year-old man with a prior minor stroke 4 months ago has a confirmed 100% chronic total occlusion of the left cervical internal carotid artery with no distal antegrade flow. Based on the EC-IC Bypass and COSS trials, what is the guideline recommendation regarding revascularization?",
+        options: [
+          "Class III (No Benefit/Harm) — do NOT perform CEA, CAS, or surgical EC-IC bypass for chronic total ICA occlusion; manage with intensive medical therapy",
+          "Class I indication for emergent superficial temporal-to-MCA bypass surgery to normalize hemispheric oxygen extraction",
+          "Class I indication for retrograde transcarotid recanalization and stenting of the occluded ICA trunk",
+          "Carotid near-occlusion with distal collapse ('string sign') carries a 5-fold higher stroke risk than severe stenosis without collapse"
+        ],
+        answer: 0,
+        rationale: "Both EC-IC Bypass and COSS trials showed surgical revascularization of chronic total ICA occlusion provides NO stroke reduction and causes net perioperative harm (Class III). Similarly, endovascular recanalization of chronic ICA occlusion is contraindicated. Interestingly, NASCET/ECST also showed that near-occlusion with severe distal luminal collapse ('string sign') carries LOWER stroke risk on medical therapy than severe stenosis without collapse, yielding less benefit from CEA."
+      },
+      {
+        domain: "Carotid Revascularization Antithrombotics",
+        stem: "Compare the standard perioperative and post-procedural antithrombotic regimens for (1) open Carotid Endarterectomy (CEA) versus (2) Carotid Artery Stenting (CAS or TCAR) in a patient without atrial fibrillation:",
+        options: [
+          "CEA: aspirin monotherapy (81–325 mg daily) continued perioperatively and lifelong; CAS/TCAR: DAPT (aspirin + clopidogrel) before procedure and for at least 30 days, then lifelong SAPT (plus statin for both)",
+          "CEA: mandatory 12 months of aspirin plus prasugrel; CAS: aspirin monotherapy alone without any P2Y12 inhibitor",
+          "Both CEA and CAS require 6 months of warfarin (INR 2.0–3.0) plus clopidogrel to prevent carotid thrombosis",
+          "Hold aspirin for 10 days prior to CEA to prevent neck hematoma, then restart 2 weeks postoperatively"
+        ],
+        answer: 0,
+        rationale: "For CEA, uninterrupted low-dose aspirin (81–325 mg) perioperatively reduces perioperative stroke without excessive neck hematoma (routine DAPT before CEA increases bleeding/neck hematoma unless required for recent coronary stent). For CAS/TCAR, DAPT (aspirin + clopidogrel) pre-procedurally and for ≥30 days post-stenting is mandatory to prevent acute/subacute stent thrombosis, followed by lifelong SAPT + high-intensity statin."
+      },
+      {
+        domain: "Carotid In-Stent Restenosis & Duplex Criteria",
+        stem: "One year after left ICA stenting, an asymptomatic 67-year-old man undergoes routine surveillance carotid duplex ultrasound showing an in-stent peak systolic velocity (PSV) of 245 cm/s and ICA/CCA ratio of 2.8. Why must different velocity thresholds be used for a stented ICA versus a native non-stented ICA?",
+        options: [
+          "Metallic stents stiffen the arterial wall and reduce compliance, elevating baseline velocities; ≥70% in-stent restenosis requires higher thresholds (PSV >300–330 cm/s, ICA/CCA >3.8–4.0)",
+          "Metallic stents lower blood velocity by 50%, so a PSV of 245 cm/s indicates imminent 99% stent occlusion",
+          "Surveillance duplex ultrasound cannot penetrate nitinol carotid stents, mandating annual invasive digital subtraction angiography",
+          "Asymptomatic 55% carotid in-stent restenosis requires immediate surgical stent explantation"
+        ],
+        answer: 0,
+        rationale: "Because the rigid metallic stent reduces vessel compliance, blood flow velocities are inherently higher inside a widely patent stent than in a native ICA. Therefore, standard native thresholds (>230 cm/s) overestimate ISR—modified stented criteria for ≥70%–80% ISR typically require PSV >300–330 cm/s, EDV >125–140 cm/s, and ICA/CCA ratio >3.8–4.0 (confirmed by CTA/angiography before reintervention, typically reserved for symptomatic or severe >80% progressive ISR)."
+      },
+      {
+        domain: "Intracranial Atherosclerosis (SAMMPRIS & CASSISS)",
+        stem: "A 61-year-old man with diabetes and hypertension suffers a minor right MCA stroke attributable to an 80% stenosis of the right intracranial M1 middle cerebral artery segment. Based on SAMMPRIS (n=451), VISSIT, and CASSISS, what is the Class I management?",
+        options: [
+          "Aggressive medical management (90 days DAPT aspirin + clopidogrel → SAPT, high-intensity statin LDL <70, BP <140/90, lifestyle); intracranial stenting caused 14.7% vs 5.8% 30-d stroke/death in SAMMPRIS",
+          "Immediate Wingspan self-expanding intracranial stenting within 7 days to prevent recurrent MCA infarction",
+          "Lifelong warfarin (INR 2.5–3.5) combined with balloon-expandable intracranial drug-eluting stenting",
+          "Emergent surgical external-to-internal carotid bypass grafting within 48 hours of MCA stroke"
+        ],
+        answer: 0,
+        rationale: "In SAMMPRIS (70%–99% symptomatic intracranial stenosis), Wingspan stenting was stopped early due to markedly higher 30-day stroke/death (14.7% vs 5.8%) and 3-yr primary events (23.9% vs 14.9%) vs aggressive medical therapy (DAPT × 90d, LDL <70, SBP <140, exercise/smoking cessation). VISSIT and CASSISS confirmed no benefit of routine intracranial stenting → aggressive medical therapy is Class I."
+      },
+      {
+        domain: "Vertebral Artery Ostial Stenosis (VAST / VIST)",
+        stem: "A 69-year-old man has recurrent dizziness and an incidental 75% right vertebral artery ostial stenosis with a widely patent dominant left vertebral artery and no posterior circulation stroke. What do VAST and VIST show regarding vertebral ostial stenting, and what technical challenge characterizes ostial vertebral lesions?",
+        options: [
+          "Medical therapy is first-line (VAST/VIST showed no clear superiority of routine stenting; reserve DES stenting for medically refractory symptomatic ischemia); ostial vertebral lesions have high elastic recoil and 25%–30% BMS restenosis",
+          "Prophylactic stenting of asymptomatic unilateral vertebral ostial stenosis is Class I to prevent basilar occlusion",
+          "Ostial vertebral artery lesions never restenose after plain balloon angioplasty alone",
+          "Open surgical vertebral endarterectomy via median sternotomy is first-line for all vertebral artery stenoses"
+        ],
+        answer: 0,
+        rationale: "Asymptomatic vertebral artery stenosis should NEVER be revascularized. Even in symptomatic extracranial vertebral stenosis, VAST and VIST showed medical therapy is first-line; stenting (preferring drug-eluting coronary stents to counter the high 25%–30% BMS ISR from heavy ostial elastic recoil) is reserved for recurrent vertebrobasilar TIA/stroke refractory to optimal medical therapy."
+      },
+      {
+        domain: "Subclavian & Innominate Artery Revascularization",
+        stem: "A 65-year-old man with a patent LIMA-to-LAD graft develops left arm claudication and exertional angina with a 30-mmHg lower left brachial BP due to a focal 85% proximal left subclavian artery stenosis (2 cm proximal to the vertebral and LIMA origins). What is the first-line revascularization strategy and key technical goal?",
+        options: [
+          "Endovascular balloon-expandable stenting (precise ostial placement, high radial force, >85% 5-yr patency) while preserving vertebral and LIMA ostia; reserve carotid-subclavian bypass for failed endo/flush occlusion",
+          "Plain balloon angioplasty without stenting because ostial subclavian plaques have zero elastic recoil",
+          "Immediate median sternotomy and aorto-subclavian bypass as first-line over endovascular stenting",
+          "Self-expanding nitinol stent intentionally deployed across both the vertebral and LIMA ostia"
+        ],
+        answer: 0,
+        rationale: "Symptomatic proximal subclavian/innominate stenosis (arm claudication, vertebrobasilar or coronary-subclavian LIMA steal, or bilateral stenosis masking systemic BP) is treated first-line with endovascular balloon-expandable stenting (precise ostial positioning, high radial force; 85–90% 5-yr patency), taking care not to jail the vertebral/LIMA ostia. Carotid-subclavian bypass is an excellent surgical option for flush CTOs or failed endo."
+      },
+      {
+        domain: "Thoracic Outlet Syndrome (Arterial vs Venous)",
+        stem: "Two 24-year-old competitive swimmers present with arm symptoms: Patient A has acute arm swelling and cyanosis from effort axillosubclavian DVT (Paget-Schroetter syndrome); Patient B has cold pale fingers from a cervical-rib-induced subclavian artery post-stenotic aneurysm with distal emboli. What critical interventional rule applies to BOTH?",
+        options: [
+          "Surgical thoracic outlet decompression (first-rib/cervical-rib resection + scalenectomy) is definitive; NEVER place a stent across the costoclavicular thoracic outlet before decompression (high risk of stent crush/fracture)",
+          "Primary stenting across the intact first rib without surgical decompression cures both arterial and venous TOS permanently",
+          "Paget-Schroetter syndrome is managed with aspirin monotherapy alone without anticoagulation or rib resection",
+          "Arterial TOS never causes distal digital embolization and is treated with oral nifedipine alone"
+        ],
+        answer: 0,
+        rationale: "Both venous TOS (Paget-Schroetter effort DVT → anticoagulation + early CDT + first-rib surgical decompression) and arterial TOS (cervical/anomalous 1st rib → subclavian aneurysm/thrombosis/emboli → rib resection + arterial reconstruction) involve severe extrinsic bony compression. Stenting an uncompressed thoracic outlet leads to rapid mechanical crush, fracture, and re-occlusion."
+      },
+      {
+        domain: "Renal Artery Stenosis: Hemodynamic Verification",
+        stem: "During coronary angiography in a 68-year-old woman with refractory hypertension on 4 drugs, an angiogram shows a borderline visual 60% right ostial renal artery stenosis. Before committing to renal artery stenting, what invasive translesional pressure gradient confirms hemodynamic significance?",
+        options: [
+          "Resting peak-to-peak systolic gradient ≥20 mmHg, mean/hyperemic gradient ≥10 mmHg, or renal Pd/Pa <0.90 (measured with 0.014-inch pressure wire to avoid catheter-induced occlusion)",
+          "Resting peak-to-peak systolic gradient ≥5 mmHg measured through a 6F guiding catheter wedged across the lesion",
+          "Visual angiographic estimation of 50% diameter stenosis alone has 98% correlation with renin secretion",
+          "Renal duplex peak systolic velocity <100 cm/s confirms critical >80% ostial renal artery stenosis"
+        ],
+        answer: 0,
+        rationale: "Visual angiography poorly predicts hemodynamic significance in 50%–70% RAS. Using a non-obstructive 0.014-inch pressure wire (not a bulky catheter!), hemodynamic significance is defined by resting systolic gradient ≥20 mmHg, mean/hyperemic (papaverine/dopamine) gradient ≥10 mmHg, or Pd/Pa <0.90 (correlating with renin release). Duplex criteria for ≥60% RAS: PSV >180–200 cm/s and renal-to-aortic ratio (RAR) >3.5."
+      },
+      {
+        domain: "Atherosclerotic RAS: CORAL Trial Nuances",
+        stem: "Why did the landmark CORAL trial (n=947) find NO benefit of renal artery stenting plus optimal medical therapy over medical therapy alone (35.1% vs 35.8% CV/renal events, HR 0.94), and which high-risk clinical syndromes were largely excluded or underrepresented in CORAL?",
+        options: [
+          "Modern intensive medical therapy (ARB/CCB/statin) achieved excellent BP/event control in moderate stable RAS; recurrent flash pulmonary edema, refractory HTN, and rapidly progressive bilateral/solitary CKD remain viable revasc indications",
+          "CORAL proved renal artery stenting doubled dialysis rates in patients with recurrent flash pulmonary edema",
+          "CORAL enrolled exclusively young women with fibromuscular dysplasia rather than atherosclerotic RAS",
+          "CORAL demonstrated that ARBs (candesartan) are fatal in all unilateral atherosclerotic renal artery stenoses"
+        ],
+        answer: 0,
+        rationale: "ASTRAL, STAR, and CORAL proved routine stenting of stable moderate atherosclerotic RAS does NOT outperform modern OMT (note: candesartan was safely used in CORAL). However, high-risk patients—recurrent unexplained flash pulmonary edema (Pickering syndrome), acute/refractory HF, truly refractory HTN despite maximal meds, or rapidly progressive ischemic nephropathy with bilateral/solitary-kidney severe RAS—were underrepresented and remain guideline indications for stenting."
+      },
+      {
+        domain: "Pickering Syndrome (Flash Pulmonary Edema & RAS)",
+        stem: "A 71-year-old woman with hypertension and bilateral 85% ostial atherosclerotic renal artery stenoses has been hospitalized three times in 4 months with sudden severe acute pulmonary edema ('flash pulmonary edema') despite normal LVEF (60%) and no obstructive CAD. What is the syndrome and definitive treatment?",
+        options: [
+          "Pickering syndrome (bilateral or solitary-kidney RAS impairing pressure natriuresis + RAAS surge); renal artery stenting carries Class I/IIa indication and dramatically cuts recurrent pulmonary edema",
+          "Isolated diastolic HFpEF unrelated to renal vessels; avoid renal artery revascularization per CORAL",
+          "Bilateral fibromuscular dysplasia; treat with bilateral nephrectomy and hemodialysis",
+          "Unilateral benign renovascular hypertension; initiate high-dose oral NSAIDs to blunt renin release"
+        ],
+        answer: 0,
+        rationale: "Pickering syndrome (recurrent sudden 'flash' pulmonary edema in bilateral severe RAS or severe RAS to a solitary functioning kidney) occurs because lack of a normal contralateral kidney prevents compensatory pressure natriuresis during severe hypertensive surges. Renal artery stenting is strongly indicated (Class I/IIa) and markedly reduces recurrent decompensations and mortality."
+      },
+      {
+        domain: "Renal Artery Stenting Technique & Resistive Index",
+        stem: "When performing percutaneous stenting of an ostial atherosclerotic renal artery stenosis, which technical practices optimize success and minimize atheroembolism, and what does an elevated baseline intrarenal Resistive Index (RI >0.80) predict?",
+        options: [
+          "Balloon-expandable stent protruding 1–2 mm into the aorta (covers aortic wall plaque), 'no-touch' double-wire catheter technique to minimize aortic scraping; RI >0.80 reflects parenchymal nephrosclerosis predicting lower BP/renal response",
+          "Self-expanding nitinol stent placed 10 mm distal to the ostium; RI >0.80 guarantees 100% cure of hypertension after stenting",
+          "Plain balloon angioplasty without stenting achieves 95% 5-year patency in calcified ostial atherosclerotic RAS",
+          "Advance stiff 0.035-inch hydrophilic wires deeply into the renal cortex to maximize support during ostial stenting"
+        ],
+        answer: 0,
+        rationale: "Atherosclerotic RAS is typically an extension of aortic plaque into the renal ostium → requires a high-radial-force balloon-expandable stent protruding 1–2 mm into the aortic lumen (POBA alone has high recoil/restenosis). The 'no-touch' technique uses a second wire in the aorta to keep the guide off the shaggy aortic wall. Duplex RI = (PSV − EDV)/PSV >0.80 reflects small-vessel parenchymal disease (lower likelihood of BP/eGFR improvement, though not an absolute exclusion)."
+      },
+      {
+        domain: "Renal Fibromuscular Dysplasia (FMD) Intervention",
+        stem: "A 42-year-old woman with severe hypertension has multifocal medial fibroplasia ('string-of-beads') of the mid-to-distal right renal artery with a confirmed 28-mmHg translesional systolic gradient. What is the Class I interventional treatment, and when is stenting permissible?",
+        options: [
+          "Percutaneous transluminal balloon angioplasty (PTRA) ALONE without stenting (high cure/improvement rate); reserve bailout stenting ONLY for flow-limiting dissection or refractory recoil",
+          "Primary covered stent-graft placement from the renal ostium to the hilum in all FMD patients",
+          "Open surgical aortorenal saphenous vein bypass as first-line therapy over balloon angioplasty",
+          "Balloon angioplasty is contraindicated in FMD because webs never respond to low-pressure dilation"
+        ],
+        answer: 0,
+        rationale: "In renal FMD causing hypertension (or renal atrophy/dissection), balloon angioplasty WITHOUT routine stenting is Class I (disrupts intraluminal fibrous webs with excellent durability and high BP cure/improvement, especially in younger/shorter-HTN patients). Stenting is avoided (kinking/fracture/ISR in mobile mid-distal renal artery) unless needed for bailout flow-limiting dissection or refractory stenosis."
+      },
+      {
+        domain: "Renal Intervention Complications",
+        stem: "Fifteen minutes after successful right renal artery stenting in a 68-year-old man (where a hydrophilic 0.014-inch wire migrated distally during exchanges), he develops severe right flank pain, diaphoresis, and BP 84/52 mmHg. Selective angiography shows contrast extravasation from a peripheral cortical renal branch into the subcapsular space. What is the immediate management?",
+        options: [
+          "Superselective microcatheter coil (or Gelfoam/microsphere) embolization of the perforated cortical branch + heparin reversal/resuscitation (always keep wire tip visible in main/1st-order trunk!)",
+          "Administer additional 5000 U unfractionated heparin and observe conservatively for 24 hours",
+          "Deploy a second bare-metal stent at the renal ostium to tamponade the peripheral cortical perforation",
+          "Initiate systemic thrombolysis immediately to dissolve the subcapsular renal hematoma"
+        ],
+        answer: 0,
+        rationale: "Distal wire perforation causing renal subcapsular/retroperitoneal hematoma is a classic preventable complication (avoid hydrophilic wires and keep soft wire tip strictly in the main renal trunk/proximal 1st-order branch!). Treat immediately with protamine reversal, hemodynamic support, and superselective microcatheter coil/particle embolization of the bleeding branch."
+      },
+      {
+        domain: "Chronic Mesenteric Ischemia (CMI): Covered vs Bare Stents",
+        stem: "A 69-year-old female smoker with classic chronic mesenteric ischemia (postprandial pain, food fear, 10-kg weight loss) has severe ostial stenoses of both the celiac trunk (80%) and superior mesenteric artery (90%). What is the preferred first-line intervention, target vessel, and stent type?",
+        options: [
+          "Endovascular-first targeting the SMA (single-vessel SMA revasc relieves symptoms in >85%); balloon-expandable COVERED stents (e.g., iCAST/VBX) show superior primary patency and lower ISR vs bare-metal stents",
+          "Open transabdominal aortoceliac and aortomesenteric bypass is strictly mandatory first-line in all elderly frail patients",
+          "Target the inferior mesenteric artery exclusively while leaving both the celiac and SMA untreated",
+          "Plain balloon angioplasty without stenting achieves 95% 5-year patency in calcified ostial SMA atherosclerosis"
+        ],
+        answer: 0,
+        rationale: "Endovascular revascularization is first-line for CMI (lower periop morbidity/mortality than open bypass), prioritizing the SMA (main midgut supply; adding celiac stenting is optional if SMA fails or easily accessible). Observational and randomized data (e.g., CoBaGI) show balloon-expandable COVERED stents achieve higher primary patency and lower restenosis/reintervention than bare-metal stents at calcified mesenteric ostia."
+      },
+      {
+        domain: "Median Arcuate Ligament Syndrome (MALS)",
+        stem: "A 33-year-old thin woman presents with postprandial epigastric pain and an epigastric bruit. Inspiratory-expiratory lateral CTA reveals sharp superior 'J-hook' extrinsic indentation of the proximal celiac trunk that worsens markedly during expiration, with a normal SMA. What is the critical interventional rule in MALS?",
+        options: [
+          "Surgical (laparoscopic/robotic/open) release of the median arcuate ligament ± celiac ganglionectomy first; NEVER place a primary celiac stent without ligament release (severe stent crush/fracture)",
+          "Primary balloon-expandable stenting of the celiac trunk without surgical decompression is Class I curative",
+          "Chronic anticoagulation with apixaban permanently resolves diaphragmatic crus compression of the celiac artery",
+          "MALS always worsens during deep inspiration and disappears completely during forced expiration"
+        ],
+        answer: 0,
+        rationale: "Median Arcuate Ligament Syndrome (Dunbar syndrome) is extrinsic compression of the celiac origin by the diaphragmatic crus/median arcuate ligament (worse on EXPIRATION when the diaphragm rises, creating a classic 'J-hook' deformity). Primary stenting without surgical ligament division fails catastrophically due to repetitive mechanical crushing and stent fracture!"
+      },
+      {
+        domain: "Acute Mesenteric Ischemia: Endo vs ROMS",
+        stem: "Two patients present with acute SMA thrombosis: Patient A (64 yr) has acute severe abdominal pain with a soft abdomen and NO signs of bowel necrosis/peritonitis on CTA; Patient B (72 yr) has rebound tenderness, pneumatosis intestinalis, and lactate 6.2 mmol/L. How do their interventional pathways differ?",
+        options: [
+          "Patient A: endovascular-first (aspiration thrombectomy/CDT + SMA stenting); Patient B: emergent exploratory laparotomy (bowel inspection/resection + open embolectomy or Retrograde Open Mesenteric Stenting [ROMS]) + second-look laparotomy",
+          "Patient A: observe on oral apixaban for 72 hours; Patient B: outpatient endovascular SMA stenting without laparotomy",
+          "Both Patient A and Patient B are best treated with systemic intravenous alteplase alone without angiography or surgery",
+          "Retrograde Open Mesenteric Stenting (ROMS) is contraindicated whenever bowel resection is required"
+        ],
+        answer: 0,
+        rationale: "In AMI WITHOUT peritonitis/infarction, endovascular-first (aspiration/mechanical thrombectomy ± CDT + stenting of underlying ostial plaque) achieves lower mortality and less bowel resection. With peritonitis/pneumatosis/necrosis, emergent laparotomy is mandatory to inspect/resect dead bowel—often using hybrid Retrograde Open Mesenteric Stenting (ROMS: direct surgical exposure of distal SMA with retrograde stenting of the ostium) + planned 24–48h second-look laparotomy."
+      },
+      {
+        domain: "Aortoiliac Occlusive Disease & COBEST Trial",
+        stem: "A 63-year-old man with disabling bilateral buttock/thigh claudication has heavily calcified TASC C/D bilateral common iliac artery stenoses/occlusions. Based on the randomized COBEST trial (18-month and 5-year follow-up), how do balloon-expandable covered stents compare with bare-metal stents in complex aortoiliac disease?",
+        options: [
+          "Covered stents achieved significantly higher primary patency and lower binary restenosis/TLR in complex TASC C/D lesions (and protect against arterial rupture in heavy calcium) vs bare-metal stents",
+          "Bare-metal stents outperformed covered stents in calcified TASC D lesions with half the restenosis rate at 5 years",
+          "Plain balloon angioplasty without stenting is preferred over stenting in all TASC D total iliac occlusions",
+          "Covered stents should be extended routinely across both internal iliac artery origins in every patient"
+        ],
+        answer: 0,
+        rationale: "In COBEST (and 5-yr follow-up), balloon-expandable covered stents (e.g., Atrium iCAST / Viabahn VBX) significantly improved patency and reduced restenosis compared with bare-metal stents in complex TASC C/D aortoiliac lesions (comparable in simple TASC B), while sealing potential rupture in heavily calcified iliac vessels."
+      },
+      {
+        domain: "Aortic Bifurcation: CERAB vs Kissing Stents vs Bypass",
+        stem: "A 60-year-old man has severe occlusive disease involving both the distal infrarenal aorta and both common iliac origins (Leriche syndrome). Compare Covered Endovascular Reconstruction of the Aortic Bifurcation (CERAB), traditional kissing stents, and open aortobifemoral bypass:",
+        options: [
+          "CERAB (distal aortic covered cuff + dual covered iliac limbs) reduces radial mismatch/dead space and improves patency vs kissing stents; open aortobifemoral bypass still offers ~85%–90% 5-yr patency in low-risk extensive disease",
+          "Traditional bare-metal kissing stents have zero radial mismatch and superior 5-year patency compared with aortobifemoral bypass",
+          "Axillobifemoral bypass has higher 5-year patency (95%) than anatomic aortobifemoral bypass and is first-line in healthy 55-year-olds",
+          "Endovascular reconstruction is strictly contraindicated whenever the distal infrarenal aorta is involved"
+        ],
+        answer: 0,
+        rationale: "Traditional kissing stents create radial mismatch ('dead space') between circular stents in the distal aorta, promoting thrombosis/restenosis. CERAB places a flared distal aortic covered stent first, then bilateral covered iliac limbs inside it—eliminating radial mismatch and improving patency (~82–87% at 3 yr). Open aortobifemoral bypass retains ~85–90% 5-yr patency in low-risk extensive juxtarenal disease; extra-anatomic axillobifemoral bypass (~50–70% 5-yr) is reserved for hostile abdomen/high risk."
+      },
+      {
+        domain: "Common Femoral Artery (CFA): Endarterectomy vs Endo",
+        stem: "A 67-year-old man has disabling claudication from a bulky, heavily calcified 85% common femoral artery (CFA) plaque extending into the profunda femoris origin. Why does open surgical CFA endarterectomy remain the gold standard over routine stenting?",
+        options: [
+          "CFA endarterectomy (+ patch angioplasty/profundoplasty) achieves >90% 5-yr patency, preserves profunda outflow, avoids stent fracture in the hip flexion crease, and preserves future femoral access",
+          "Endovascular self-expanding stenting across the hip joint has 98% 10-year patency with zero stent fracture risk",
+          "The profunda femoris artery provides negligible collateral circulation to the leg and can safely be jailed with covered stents",
+          "CFA endarterectomy carries a 15% 30-day operative mortality rate, making it unsuitable for claudication"
+        ],
+        answer: 0,
+        rationale: "Open CFA endarterectomy (with patch angioplasty and optional profundoplasty) is low-risk and achieves >90% 5-yr patency while avoiding metal stents across the high-flexion hip crease, preserving the critical profunda femoris collateral network, and keeping the groin accessible for future catheterization. (TECCO showed lower short-term wound morbidity with stenting in select non-bifurcation lesions, and IVL/DCB are emerging for high-surgical-risk patients)."
+      },
+      {
+        domain: "Hybrid Multilevel Lower-Extremity Revascularization",
+        stem: "A 68-year-old man with CLTI has an 80% left common iliac stenosis, a bulky calcified 90% left common femoral artery stenosis, and a 10-cm mid-SFA occlusion. What is the chief advantage of a single-stage hybrid revascularization procedure?",
+        options: [
+          "Combines open CFA endarterectomy (gold-standard groin repair) with simultaneous retrograde iliac stenting and antegrade SFA endo through the exposed CFA—cutting physiologic stress vs aortobifemoral bypass",
+          "Eliminates the need for any antiplatelet or antithrombotic therapy after multilevel intervention",
+          "Replaces CFA endarterectomy with bilateral axillobifemoral prosthetic grafting",
+          "Must be staged across three separate hospitalizations spaced 6 months apart"
+        ],
+        answer: 0,
+        rationale: "Hybrid revascularization (single-stage open CFA endarterectomy/patch + retrograde aortoiliac inflow stenting and/or antegrade infrainguinal outflow endo through the exposed femoral artery) combines the durability of surgical groin reconstruction with minimally invasive multilevel endovascular therapy, avoiding morbid laparotomy."
+      },
+      {
+        domain: "Femoropopliteal Biomechanics & Stent Selection",
+        stem: "Why are balloon-expandable stainless-steel stents strictly avoided in the superficial femoral and popliteal arteries, and what biomechanical properties distinguish interwoven helical nitinol stents (e.g., Supera)?",
+        options: [
+          "The femoropopliteal segment endures intense axial compression, torsion, bending, and flexion (crushing balloon-expandable stents); interwoven nitinol stents resist kinking/fracture in calcified distal SFA/popliteal zones",
+          "Balloon-expandable stents are too flexible for the SFA and migrate proximally into the abdominal aorta",
+          "The popliteal artery behind the knee undergoes zero mechanical bending during walking or sitting",
+          "Interwoven nitinol stents require zero vessel predilation and can be deployed directly into unprepped total occlusions"
+        ],
+        answer: 0,
+        rationale: "The SFA and popliteal artery (Hunter's adductor canal and knee flexion zone) experience severe torsion, axial shortening, and external compression—permanently crushing balloon-expandable stents. Flexible self-expanding nitinol stents, biomimetic interwoven helical nitinol stents (Supera—high radial strength, near-zero fracture, requires meticulous 1:1 vessel prep to avoid elongation!), or "leave-nothing-behind" DCBs are used."
+      },
+      {
+        domain: "Femoropopliteal DCB & DES Trials (IN.PACT, IMPERIAL)",
+        stem: "A 66-year-old man undergoes endovascular intervention for a 10-cm non-calcified mid-SFA stenosis causing refractory claudication. Comparing plain balloon angioplasty (POBA), paclitaxel drug-coated balloons (IN.PACT SFA), and paclitaxel drug-eluting stents (Zilver PTX vs Eluvia polymer-coated DES in IMPERIAL), which statement is accurate?",
+        options: [
+          "Both paclitaxel DCBs and DES markedly improve 1–5 yr primary patency and cut TLR vs POBA; in IMPERIAL, polymer-coated sustained-release Eluvia DES beat polymer-free Zilver PTX (1-yr patency 86.8% vs 81.5%)",
+          "Plain uncoated balloon angioplasty achieves identical 2-year primary patency to paclitaxel DCBs and DES in 10-cm SFA lesions",
+          "Polymer-free Zilver PTX outperformed Eluvia DES by 25% in the IMPERIAL randomized trial",
+          "Paclitaxel DCB therapy requires mandatory full-metal-jacket stenting in 100% of femoropopliteal lesions"
+        ],
+        answer: 0,
+        rationale: "Paclitaxel DCBs (IN.PACT Admiral, Stellarex, Ranger) and DES (Zilver PTX, Eluvia) consistently beat POBA/BMS for femoropopliteal primary patency and freedom from CD-TLR. In IMPERIAL, sustained-release polymer-coated Eluvia beat polymer-free Zilver PTX (1-yr primary patency 86.8% vs 81.5%, superior in post-hoc superiority test, though watch for rare late aneurysmal/halo remodeling)."
+      },
+      {
+        domain: "Vessel Preparation in Calcified SFA (Disrupt PAD III)",
+        stem: "A 70-year-old diabetic man with CLTI has a severely calcified (360° circumferential calcium) 12-cm SFA lesion. Why does severe calcification undermine drug-coated balloon efficacy, and what did the randomized Disrupt PAD III trial show for Intravascular Lithotripsy (IVL) + DCB vs. POBA + DCB?",
+        options: [
+          "Dense calcium causes elastic recoil, flow-limiting dissections, and blocks paclitaxel diffusion into the media; IVL + DCB achieved higher procedural success, fewer dissections/bailout stents, and superior 1–2 yr primary patency vs POBA + DCB",
+          "Severe calcification enhances paclitaxel uptake 3-fold, making vessel preparation completely unnecessary before DCB",
+          "IVL + DCB caused 3 times more flow-limiting dissections and bailout stenting than high-pressure POBA in Disrupt PAD III",
+          "Rotational/directional atherectomy eliminates the need for distal embolic protection in heavily calcified lesions"
+        ],
+        answer: 0,
+        rationale: "Severe concentric calcium (PACSS Grade 4) blocks antiproliferative drug diffusion into the arterial wall and causes high-pressure balloon dissection/recoil. Disrupt PAD III randomized IVL + DCB vs POBA + DCB in calcified femoropopliteal disease: IVL cut severe dissections and bailout stenting (4.6% vs 18.3%) and achieved superior 1-yr (80.5% vs 68.0%) and 2-yr (70.3% vs 51.3%) primary patency."
+      },
+      {
+        domain: "Subintimal Recanalization & Reentry Devices",
+        stem: "During endovascular recanalization of a 22-cm heavily calcified SFA chronic total occlusion, the operator intentionally advances a looped 0.035-inch hydrophilic wire through the subintimal plane past the occlusion, but the wire fails to reenter the calcified distal popliteal true lumen. Which tools resolve failed subintimal reentry?",
+        options: [
+          "Dedicated reentry catheters (fluoroscopy-guided Outback or IVUS-guided Pioneer Plus) OR retrograde tibial/pedal puncture (SAFARI technique) to rendezvous in the subintimal space",
+          "Inflate a 7-mm cutting balloon blindly inside the subintimal plane to tear open the adventitia",
+          "Abort the procedure immediately and administer 48 hours of systemic IV alteplase",
+          "Deploy a bare-metal stent blindly inside the subintimal blind pouch without true-lumen reentry"
+        ],
+        answer: 0,
+        rationale: "Subintimal angioplasty uses a J-looped hydrophilic wire to bypass heavily calcified CTO caps. If spontaneous distal true-lumen reentry fails (avoid extending dissection past major collaterals or knee!), operators use dedicated reentry catheters (Outback LTD needle, Pioneer Plus IVUS-guided needle) or retrograde tibial/pedal puncture (SAFARI: Subintimal Arterial Flossing with Antegrade-Retrograde Intervention)."
+      },
+      {
+        domain: "Covered Stents (Viabahn) in SFA & Key Pitfalls",
+        stem: "A 67-year-old man with a 24-cm TASC D SFA total occlusion receives overlapping heparin-bonded PTFE self-expanding covered stents (Viabahn). What are the key technical rules and major clinical hazard specific to long SFA covered stents?",
+        options: [
+          "Preserve profunda/genicular collaterals, avoid oversizing >10%–15% (prevents edge stenosis), ensure ≥1 good tibial runoff vessel, and maintain DAPT/DPI; acute covered-stent thrombosis can precipitate acute limb ischemia (ALI)",
+          "Oversize covered stents by 40% to maximize radial force and intentionally cover the profunda femoris origin",
+          "Covered stent thrombosis in the SFA is always asymptomatic because PTFE allows transmural collateral sprouting",
+          "Covered stents require zero antiplatelet or antithrombotic medication after deployment"
+        ],
+        answer: 0,
+        rationale: "Heparin-bonded Viabahn covered stents achieve solid patency in very long (>15–20 cm) SFA CTOs and diffuse ISR (VIASTAR, RELINE), matching above-knee PTFE bypass. Key technical rules: avoid covering major collaterals (especially profunda/geniculars), avoid >10–15% oversizing (edge stenosis/infolding), ensure adequate outflow, and give DAPT/DPI—because occlusion blocks collateral entry and can present acutely as ALI."
+      },
+      {
+        domain: "Infrapopliteal (BTK) Intervention & LIFE-BTK Trial",
+        stem: "A 68-year-old diabetic man with CLTI (nonhealing great toe ulcer, Rutherford 5) has a 4-cm proximal anterior tibial artery occlusion. Compare plain balloon angioplasty (POBA), coronary DES, and the bioresorbable everolimus-eluting scaffold (Esprit BTK) evaluated in the landmark LIFE-BTK trial (2024):",
+        options: [
+          "BTK endo is reserved for CLTI (NOT claudication); focal proximal DES outperform POBA/BMS; in LIFE-BTK, the everolimus resorbable scaffold beat POBA for 1-yr primary efficacy (74% vs 44%, freedom from amputation/occlusion/CD-TLR/restenosis)",
+          "Infrapopliteal paclitaxel-coated balloons beat POBA with lower amputation rates in IN.PACT DEEP and are Class I for claudication",
+          "In LIFE-BTK, everolimus resorbable scaffolds increased major amputation twofold compared with plain balloon angioplasty",
+          "Permanent long metallic stents (>15 cm) across the ankle joint are Class I preferred for all below-the-knee CLTI"
+        ],
+        answer: 0,
+        rationale: "Infrapopliteal intervention is reserved for CLTI (Class III/avoid for claudication alone). Prolonged low-pressure POBA is the standard workhorse; focal proximal tibial DES beat POBA/BMS (YUKON-BTX, DESTINY, ACHILLES; whereas IN.PACT DEEP paclitaxel DCB had an amputation signal). In the landmark LIFE-BTK RCT (n=261), the everolimus-eluting resorbable scaffold (Esprit BTK, FDA-approved 2024) significantly beat POBA for 1-yr efficacy (74% vs 44%, P<.001)."
+      },
+      {
+        domain: "Pedal Loop & Retrograde Tibial-Pedal Access",
+        stem: "During endovascular salvage for CLTI with an impenetrable proximal anterior tibial CTO cap, the operator performs ultrasound-guided retrograde puncture of the distal dorsalis pedis artery (pedal-plantar approach). What technical precaution protects this distal runoff artery?",
+        options: [
+          "Use micropuncture 21G needle with sheathless 0.014/0.018-inch microcatheter (or low-profile 4F slender sheath), intra-arterial nitroglycerin/heparin to prevent spasm/thrombosis, and gentle patent hemostasis",
+          "Insert an 8F standard femoral sheath directly into the dorsalis pedis artery without heparin or vasodilators",
+          "Perform surgical cutdown and permanent ligation of the dorsalis pedis artery after retrograde wire crossing",
+          "Retrograde tibial access is contraindicated whenever a chronic total occlusion has a calcified proximal cap"
+        ],
+        answer: 0,
+        rationale: "Retrograde tibial/pedal access (dorsalis pedis, posterior tibial, or distal peroneal) has >85% crossing success when antegrade crossing fails (distal CTO caps are often softer/concave). Protect the small pedal vessel with ultrasound guidance, 21G micropuncture, intra-arterial spasmolytic cocktail (NTG/verapamil) + heparin, sheathless microcatheter (avoid oversized sheaths in single-vessel runoff), and non-occlusive hemostasis."
+      },
+      {
+        domain: "Deep Venous Arterialization (DVA) & PROMISE II",
+        stem: "A 71-year-old man with diabetes, ESRD, and nonhealing gangrene of the toes has a 'desert foot' (complete obliteration of all plantar/pedal arterial arches with no surgical bypass or endo arterial target). What did the PROMISE II trial demonstrate for transcatheter Deep Venous Arterialization (DVA)?",
+        options: [
+          "Creating a covered-stent arteriovenous conduit from tibial artery to valvulotomized plantar venous arch achieved 66% 6-month amputation-free survival and 76% limb salvage in 'no-option' CLTI",
+          "Transcatheter DVA caused immediate massive gangrene in 90% of patients and was abandoned during Phase I testing",
+          "DVA is Class I first-line therapy for mild 3-block intermittent claudication before supervised walking exercise",
+          "DVA works by ligating the great saphenous vein to eliminate venous outflow from the forefoot"
+        ],
+        answer: 0,
+        rationale: "For 'no-option' CLTI patients with absent pedal arterial runoff ('desert foot'), transcatheter DVA (LimFlow system: crossing from proximal tibial artery into tibial vein, disrupting venous valves, and placing covered stents to deliver oxygenated arterial blood retrogradely to the plantar venous arch) achieved 66% 6-mo AFS and 76% limb salvage in PROMISE II (FDA-approved 2023)."
+      },
+      {
+        domain: "Surgical Bypass Conduit Hierarchy",
+        stem: "A 65-year-old man with CLTI is scheduled for femoropopliteal or femorotibial surgical bypass. Rank the available bypass conduits from HIGHEST to LOWEST 5-year primary patency, and note when prosthetic PTFE is acceptable:",
+        options: [
+          "Single-segment autologous GSV (≥3 mm, 65%–80%) > alternative autologous (arm/spliced/SSV) > prosthetic PTFE/Dacron (acceptable above-knee ~50%–60%, poor below-knee/tibial <30%–40%)",
+          "Prosthetic PTFE (90% 5-yr patency) > cadaveric cryopreserved vein > autologous great saphenous vein (40%)",
+          "Below-knee femorotibial prosthetic PTFE bypass outperforms autologous great saphenous vein by 30%",
+          "Duplex ultrasound vein mapping is unnecessary before bypass surgery because all patients have a usable GSV"
+        ],
+        answer: 0,
+        rationale: "Preoperative duplex vein mapping is mandatory. Conduit hierarchy: (1) single-segment autologous GSV (diameter ≥3 mm, free of phlebitis/varicosity — gold standard, 65–80% 5-yr patency), (2) alternative autologous vein (small saphenous, cephalic/basilic arm vein, or spliced vein), (3) prosthetic PTFE/Dacron (reasonable for above-knee femoropopliteal bypass if no GSV, ~50–60% 5-yr; poor below-knee/tibial patency <30–40%, slightly improved with heparin bonding or distal vein cuff)."
+      },
+      {
+        domain: "BEST-CLI, BASIL-2 & GLASS Staging",
+        stem: "How does the Global Limb Anatomic Staging System (GLASS) work alongside BEST-CLI and BASIL-2 to guide CLTI revascularization planning?",
+        options: [
+          "GLASS stages femoropopliteal + infrapopliteal disease into Stages I–III predicting endo technical failure & 1-yr limb-based patency (PLAN framework: Patient risk, Limb severity [WIfI], ANatomy [GLASS]); favors GSV bypass in fit patients with Stage III/GSV (BEST-CLI) vs endo in older/no-GSV/tibial-predominant (BASIL-2)",
+          "GLASS replaces WIfI by scoring foot infection depth without evaluating arterial anatomy",
+          "GLASS Stage I predicts >50% immediate endovascular technical failure, mandating open bypass in every patient",
+          "BEST-CLI proved prosthetic bypass beats endovascular therapy even when no single-segment GSV is available"
+        ],
+        answer: 0,
+        rationale: "The Global Vascular Guidelines use the PLAN framework: Patient risk, Limb severity (WIfI), and ANatomic complexity (GLASS Stages I–III along the target arterial path from groin to foot, predicting endo technical failure and 1-yr limb-based patency). Combine with BEST-CLI (bypass beats endo if fit + good single-segment GSV; equivalent without GSV) and BASIL-2 (endo-first favored in older infrapopliteal CLTI)."
+      },
+      {
+        domain: "Emergency Complication: Iliac Artery Rupture",
+        stem: "Immediately after postdilating a heavily calcified external iliac artery bare-metal stent to 8 mm at 16 atm, a 72-year-old woman develops severe left flank pain, tachycardia (HR 128 bpm), and BP 68/40 mmHg. Angiography shows massive retroperitoneal contrast extravasation. What is the IMMEDIATE life-saving sequence?",
+        options: [
+          "Immediately reinflate a low-pressure occlusion balloon at/proximal to the rupture site for immediate tamponade (keep wire access!), resuscitate/type & cross, and deploy a covered stent-graft across the tear",
+          "Remove the guidewire and sheath immediately, apply manual groin compression, and send the patient for CT scan",
+          "Infuse 10 mg IV alteplase to clear retroperitoneal clot before preparing an open surgical bypass",
+          "Administer IV metoprolol 5 mg to lower heart rate and observe for 30 minutes to see if bleeding stops spontaneously"
+        ],
+        answer: 0,
+        rationale: "Iliac artery rupture during calcified angioplasty/stenting is rapidly fatal if wire access is lost. Golden rule: NEVER lose wire access—immediately inflate a low-pressure occlusion balloon across or proximal to the tear for instant hemostatic tamponade, activate resuscitation/transfusion, and rapidly deliver and deploy a self-expanding or balloon-expandable covered stent-graft to seal the perforation."
+      },
+      {
+        domain: "Femoropopliteal In-Stent Restenosis (Tosaka Class)",
+        stem: "A 65-year-old man returns 14 months after SFA nitinol stenting with recurrent severe claudication. Angiography shows complete total occlusion throughout a 14-cm stented segment (Tosaka Class III ISR). Which Tosaka class carries the highest recurrence rate, and which endovascular modalities outperform plain balloon angioplasty (POBA) for SFA ISR?",
+        options: [
+          "Tosaka Class III (occlusive ISR) has highest recurrence (~50%+ with POBA); paclitaxel DCBs (FAIR/PACUBA), laser/atherectomy + DCB, or Viabahn covered stents (RELINE) significantly outperform POBA alone",
+          "Tosaka Class I (focal ≤50 mm) has 90% recurrence after POBA whereas Class III occlusive ISR responds best to POBA alone",
+          "Plain balloon angioplasty without drug coating or debulking achieves 90% 2-year patency in Tosaka Class III ISR",
+          "Bare-metal stent-in-stent placement is Class I preferred over drug-coated balloons for all SFA ISR"
+        ],
+        answer: 0,
+        rationale: "Tosaka femoropopliteal ISR classification: Class I = focal (≤50 mm), Class II = diffuse (>50 mm), Class III = total occlusion (highest re-occlusion/TLR risk). POBA alone yields poor durability (~50% 1-yr restenosis); paclitaxel DCBs (FAIR, PACUBA), atherectomy/excimer laser debulking + DCB (EXCITE ISR), and Viabahn covered stents (RELINE) significantly improve primary patency."
+      },
+      {
+        domain: "Post-Revascularization Antithrombotics: VOYAGER, CASPAR & Dutch BOA",
+        stem: "Synthesizing VOYAGER PAD, CASPAR, and Dutch BOA, match the evidence-based antithrombotic regimen to (1) post-endovascular or surgical PAD revascularization (low bleed risk), (2) below-knee prosthetic bypass (if not on VOYAGER regimen), and (3) infrainguinal vein bypass:",
+        options: [
+          "(1) Rivaroxaban 2.5 mg BID + ASA (VOYAGER Class I: ↓ALI/amputation/MACE 15%, ± short clopidogrel ≤1–3 mo); (2) DAPT ASA + clopidogrel benefited below-knee prosthetic grafts in CASPAR; (3) Warfarin slightly beat ASA for vein grafts in Dutch BOA (↑bleeding)",
+          "(1) Warfarin INR 3.0–4.0 + aspirin + prasugrel for 12 months; (2) Aspirin alone beat DAPT in prosthetic grafts in CASPAR",
+          "(1) Clopidogrel continued for 12 months alongside rivaroxaban 2.5 mg BID + ASA halved bleeding in VOYAGER PAD",
+          "(3) Dutch BOA proved warfarin eliminated all major bleeding while doubling prosthetic graft patency"
+        ],
+        answer: 0,
+        rationale: "VOYAGER PAD (n=6564) established rivaroxaban 2.5 mg BID + ASA as Class I post-endo and post-surgical revasc (↓ALI HR 0.67; limit adjunctive clopidogrel to ≤1–3 mo as >30d ↑bleeding). In CASPAR (bypass grafts), ASA + clopidogrel improved patency ONLY in below-knee prosthetic grafts (not vein grafts). In Dutch BOA, VKA improved vein graft patency (at cost of ↑bleeding) while ASA was better for prosthetic grafts."
+      },
+      {
+        domain: "Acute Limb Ischemia: Mechanical Thrombectomy vs CDT",
+        stem: "A 70-year-old woman with recent neurosurgery 3 weeks ago (contraindicating thrombolytics) presents with Rutherford Category IIb acute thrombotic occlusion of her SFA and popliteal artery. Why is percutaneous mechanical/aspiration thrombectomy favored over catheter-directed thrombolysis (CDT), and what specific adverse effect occurs with rheolytic AngioJet thrombectomy?",
+        options: [
+          "Single-session aspiration/mechanical thrombectomy (Indigo, Rotarex, AngioJet) achieves rapid <6h reperfusion without lytic ICH/bleeding risk; AngioJet causes hemolysis/hemoglobinuria-induced AKI and bradycardia (limit run time + hydrate)",
+          "Catheter-directed alteplase lysis is completely safe 3 weeks after intracranial neurosurgery and restores flow in 15 minutes",
+          "Mechanical aspiration thrombectomy always requires 48 hours of continuous tissue plasminogen activator infusion",
+          "AngioJet rheolytic thrombectomy never causes hemolysis or acute kidney injury regardless of activation duration"
+        ],
+        answer: 0,
+        rationale: "CDT (rtPA/TNK) takes 12–48h and carries 1–2% ICH / ~12% major bleeding (contraindicated after recent neurosurgery/stroke/GI bleed) and is often too slow for Category IIb. Aspiration/mechanical thrombectomy (Indigo/Penumbra continuous vacuum, Rotarex, AngioJet) rapidly restores flow in 1 session with zero or minimal lytic. Caution: AngioJet high-velocity saline jets cause red-cell lysis → hemoglobinuria/AKI and adenosine-mediated bradycardia/heart block (limit total activation time, hydrate/alkalinize)."
+      },
+      {
+        domain: "Popliteal Artery Aneurysm: Open vs Endovascular Repair",
+        stem: "A 76-year-old man with severe COPD and prior CABG has an asymptomatic 2.7-cm right popliteal artery aneurysm with mural thrombus, 2.5-cm proximal/distal healthy landing zones, and 3-vessel tibial runoff. How does endovascular Viabahn covered-stent exclusion compare with open surgical exclusion + GSV bypass?",
+        options: [
+          "Open exclusion + GSV bypass has superior 5-yr primary patency and fewer reinterventions (preferred in younger/low-risk or poor runoff); endovascular Viabahn is reasonable in elderly/high-risk with good landing zones (≥1.5–2 cm) & ≥2 tibial runoff vessels",
+          "Endovascular Viabahn repair has 99% 10-year primary patency and requires zero follow-up ultrasound surveillance",
+          "Open surgical repair of popliteal aneurysm has a 25% 30-day mortality rate and is abandoned worldwide",
+          "Aneurysm exclusion with a bare-metal nitinol stent permanently prevents distal thromboembolism"
+        ],
+        answer: 0,
+        rationale: "Open surgical ligation/exclusion + autologous GSV bypass remains gold standard in younger, good-risk patients or those with poor tibial runoff/compressive mass symptoms (higher primary patency, lower reintervention). Endovascular exclusion with flexible covered stent-grafts (Viabahn) offers shorter hospital stay/wound morbidity in elderly/high-risk patients with ≥1.5–2 cm landing zones and ≥2-vessel runoff (requires DAPT and surveillance for Type II genicular endoleak/fracture)."
+      },
+      {
+        domain: "Iliofemoral DVT & May-Thurner Syndrome (ATTRACT)",
+        stem: "A 32-year-old woman on oral contraceptives presents with massive acute left entire-leg swelling, tight cyanotic skin, and severe pain (phlegmasia cerulea dolens). Venography shows extensive acute left iliofemoral DVT with extrinsic compression of the left common iliac vein by the right common iliac artery against the L5 vertebral body. What is this syndrome, what did ATTRACT show, and what is indicated here?",
+        options: [
+          "May-Thurner syndrome; ATTRACT showed routine PCDT did NOT cut overall PTS vs anticoagulation alone (↑bleeding), but phlegmasia/limb-threatening or severe acute iliofemoral DVT warrants thrombectomy/CDT + dedicated venous stenting of the compressed iliac vein",
+          "Paget-Schroetter syndrome; ATTRACT proved routine CDT eliminated post-thrombotic syndrome in isolated calf DVT with zero bleeding",
+          "May-Thurner syndrome affects the right common iliac vein in 95% of cases and requires aspirin monotherapy alone",
+          "Dedicated venous stenting of the compressed left common iliac vein is strictly contraindicated in phlegmasia cerulea dolens"
+        ],
+        answer: 0,
+        rationale: "May-Thurner (Cockett) syndrome is chronic pulsatile compression of the left common iliac vein by the overriding right common iliac artery against the lumbar spine (L5), causing venous spurring and left iliofemoral DVT. ATTRACT showed routine pharmacomechanical CDT did NOT reduce overall PTS (47% vs 48%) and ↑major bleeding, though the iliofemoral subgroup had less moderate-to-severe PTS. In phlegmasia cerulea dolens (limb-threatening venous ischemia), urgent mechanical thrombectomy/CDT + dedicated self-expanding venous stenting of the May-Thurner lesion is mandatory."
+      },
+      {
+        domain: "Nutcracker Syndrome (Left Renal Vein Entrapment)",
+        stem: "A 22-year-old thin woman presents with recurrent gross hematuria, left flank pain, and left pelvic/ovarian varices. Contrast CT shows severe compression of the left renal vein between the abdominal aorta and the superior mesenteric artery ('beak sign') with a left renal-to-IVC pressure gradient of 5 mmHg. How is this managed across mild vs. severe refractory presentations?",
+        options: [
+          "Anterior Nutcracker syndrome; observe conservatively in mild/adolescent cases (often resolves with weight gain/growth); reserve left renal vein transposition (surgical gold standard) or carefully sized stenting (risk of stent migration!) for severe refractory hematuria/anemia/pain",
+          "Posterior May-Thurner syndrome; immediate renal artery embolization is first-line in all asymptomatic cases",
+          "Primary fibromuscular dysplasia of the renal artery; treat with immediate balloon angioplasty of the SMA",
+          "Renal vein stenting has zero risk of migration into the right heart and is Class I for asymptomatic incidental CT compression"
+        ],
+        answer: 0,
+        rationale: "Nutcracker syndrome is symptomatic compression of the left renal vein between the SMA and aorta (anterior) or aorta and spine (posterior) causing venous hypertension (renocaval gradient ≥3 mmHg), hematuria, left flank pain, and pelvic varices. Conservative observation (weight gain increases retroperitoneal fat/aortomesenteric angle) is first-line in young/mild cases; severe refractory symptoms warrant surgical left renal vein transposition (or select stenting—caution for migration into IVC/RA)."
+      },
+      {
+        domain: "Intravascular Ultrasound (IVUS) in Peripheral Intervention",
+        stem: "A 66-year-old man undergoes complex femoropopliteal and iliac intervention. Based on randomized peripheral IVUS trial data (e.g., Allan et al. 2022) and venous/arterial PVI standards, how does IVUS improve outcomes compared with angiography alone?",
+        options: [
+          "Angiography systematically underestimates true vessel diameter by ~15%–25% and misses dissections/calcium/venous spurs; IVUS-guided femoropopliteal intervention significantly reduced 12-month binary restenosis (especially with DCB) and is gold standard for iliac venous stent sizing",
+          "IVUS overestimates vessel calcification and increases 12-month femoropopliteal restenosis twofold compared with angiography alone",
+          "Two-dimensional venography detects May-Thurner iliac vein compression with higher accuracy than intravascular ultrasound",
+          "Peripheral IVUS requires large volumes of iodinated contrast and cannot be used in patients with chronic kidney disease"
+        ],
+        answer: 0,
+        rationale: "Because 2D angiography underestimates true luminal diameter (by ~15–25% in SFA/iliac vessels) and misses eccentric calcium, post-balloon dissections, and anteroposterior venous compression, IVUS dramatically improves vessel sizing and stent optimization without extra contrast. In a randomized trial (Allan et al., JACC Cardiovasc Interv 2022), IVUS-guided femoropopliteal intervention significantly lowered 12-month binary restenosis (27.6% vs 45.0%)."
+      },
+      {
+        domain: "CO₂ Angiography & Contrast-AKI Prevention in CKD",
+        stem: "A 71-year-old diabetic man with Stage 4 CKD (eGFR 18 mL/min, not on dialysis) requires iliac and femoropopliteal angiography/intervention for CLTI. The operator uses carbon dioxide (CO₂) digital subtraction angiography to minimize iodinated contrast. Where is CO₂ angiography strictly CONTRAINDICATED?",
+        options: [
+          "Strictly contraindicated ABOVE the diaphragm (cerebral, carotid, vertebral, subclavian, coronary, or thoracic aortic angiography — risks fatal cerebral/coronary gas embolism) and in known right-to-left intracardiac shunts",
+          "Strictly contraindicated BELOW the diaphragm in iliac, femoral, and tibial arteries due to mesenteric necrosis",
+          "CO₂ causes severe anaphylactoid allergic reactions and direct renal tubular toxicity equivalent to iodinated contrast",
+          "CO₂ is denser than blood and sinks to the posterior wall, making Trendelenburg positioning unnecessary"
+        ],
+        answer: 0,
+        rationale: "CO₂ is a buoyant, rapidly soluble, non-nephrotoxic, non-allergenic negative-contrast gas ideal for infra-diaphragmatic PVI (aortoiliac, renal, femoropopliteal) in Stage 4–5 CKD or severe contrast allergy (elevate leg slightly; wait 2–3 min between injections to avoid vapor lock). It is STRICTLY CONTRAINDICATED above the diaphragm (cerebral/coronary gas embolism) and in right-to-left shunts (e.g., PFO/ASD with venous injection)."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 41.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['carotid', 'visceral', 'lower'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch41_noncoronary_revasc_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

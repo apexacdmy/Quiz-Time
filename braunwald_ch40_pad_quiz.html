@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 40: Peripheral Artery Diseases (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html.daylight {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time + Daylight/Nightlight Toggle) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 110" class="w-full h-full" aria-label="Apex Academy Logo">
+            <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+            <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+            <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+            <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 40</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Peripheral Artery Diseases</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">☀️</span><span id="themeLabel" class="hidden md:inline">Day</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black text-[#CA8A04] dark:text-[#FACC15] leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold text-[#CA8A04] dark:text-[#FACC15]">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border text-[#CA8A04] dark:text-[#FACC15] text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+        <div id="optionsList" class="space-y-2.5"></div>
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">Source Chapter • Braunwald's Heart Disease</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 40: Peripheral Artery Diseases (Bonaca, Creager &amp; Beckman)</div>
+            <div class="text-xs theme-muted mt-0.5">ABI/TBI, WIfI, COMPASS/VOYAGER, SET/Cilostazol, CLTI (BEST-CLI/BASIL-2), ALI &amp; Non-ASCVD Vascular Beds</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Part V • ASCVD</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('abi')" id="algoBtn-abi" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">ABI / TBI &amp; ALI</button>
+        <button onclick="switchAlgoSub('gdmt')" id="algoBtn-gdmt" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Antithrombotics &amp; SET</button>
+        <button onclick="switchAlgoSub('clti')" id="algoBtn-clti" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">CLTI &amp; Non-ASCVD</button>
+      </div>
+
+      <div id="algo-abi" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">ABI Interpretation &amp; Rutherford Acute Limb Ischemia (ALI)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Parameter / Stage</th>
+                <th class="py-2 pr-3">Diagnostic Criteria</th>
+                <th class="py-2">Clinical Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Resting ABI</td><td class="py-2 pr-3">≤0.90 PAD; 0.91–0.99 borderline; 1.00–1.40 normal; &gt;1.40 noncompressible</td><td class="py-2">Exercise ABI if borderline/normal + symptoms; TBI (≤0.70 abnormal) if ABI &gt;1.40.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ALI Cat I (Viable)</td><td class="py-2 pr-3">No sensory/motor loss; Art &amp; Ven Doppler audible</td><td class="py-2">IV UFH; urgent imaging &amp; revascularization (6–24 hr).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ALI Cat IIa (Marginal)</td><td class="py-2 pr-3">Minimal toe sensory loss; no motor loss; Art often inaudible, Ven audible</td><td class="py-2">IV UFH; urgent revascularization (CDT or thrombectomy/surgery).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ALI Cat IIb (Immediate)</td><td class="py-2 pr-3">Sensory loss beyond toes + rest pain + mild/mod motor weakness; Art inaudible, Ven audible</td><td class="py-2">IV UFH; <strong>emergent</strong> revascularization (&lt;6 hr; surgery or mechanical thrombectomy).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ALI Cat III (Irreversible)</td><td class="py-2 pr-3">Profound anesthesia + paralysis (rigor); Art &amp; Ven Doppler inaudible</td><td class="py-2">Primary amputation (reperfusion risks fatal hyperkalemia/myoglobinuria).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="algo-gdmt" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">PAD Medical Therapy, Dual Pathway Inhibition &amp; Exercise</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Antithrombotics (2024 ACC/AHA Class 1):</strong> Symptomatic PAD → SAPT (clopidogrel preferred over ASA per CAPRIE) OR <strong>rivaroxaban 2.5 mg BID + ASA</strong> (COMPASS: ↓MACE 28%, ↓MALE 46%, ↓major amputation 70%; VOYAGER PAD post-revasc: ↓ALI/amputation/MACE 15%). Avoid full-dose OAC alone for PAD (WAVE Class 3 Harm).</li>
+          <li><strong class="theme-text">Lipids &amp; BP:</strong> High-intensity statin (LDL-C &lt;55–70 mg/dL; FOURIER/ODYSSEY cut both MACE &amp; MALE); ACEi/ARB (Class 1/2a); beta-blockers are <strong>NOT</strong> contraindicated in PAD.</li>
+          <li><strong class="theme-text">Exercise (Class 1 A):</strong> Supervised exercise therapy (SET) 30–45 min, ≥3×/wk, ≥12 wk, walking to moderate-to-maximum claudication pain (CLEVER).</li>
+          <li><strong class="theme-text">Cilostazol (Class 1 A):</strong> 100 mg BID improves walking distance ~40–60%; <strong>strictly contraindicated (Class 3 Harm) in ANY heart failure</strong>. Pentoxifylline &amp; chelation = Class 3 No Benefit.</li>
+        </ul>
+      </div>
+
+      <div id="algo-clti" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#CA8A04] dark:text-[#FACC15]">CLTI Revascularization &amp; Non-Atherosclerotic Vascular Pearls</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">CLTI Trials:</strong> <strong>BEST-CLI</strong> Cohort 1 (adequate single-segment GSV) favored surgical bypass over endovascular (MALE/death 42.6% vs 57.4%); Cohort 2 (no GSV) was equivalent. <strong>BASIL-2</strong> (infrapopliteal CLTI) favored endo-first for amputation-free survival (driven by fewer deaths).</li>
+          <li><strong class="theme-text">Popliteal Aneurysm:</strong> Most common peripheral aneurysm; 50% bilateral, 30–50% AAA; causes thrombosis/embolism &gt; rupture; repair ≥2.0 cm (or symptomatic/thrombus).</li>
+          <li><strong class="theme-text">Buerger Disease (TAO):</strong> Young heavy smokers; distal small/medium vessels + corkscrew collaterals + migratory superficial thrombophlebitis; complete tobacco cessation is the ONLY effective therapy.</li>
+          <li><strong class="theme-text">RAS &amp; Mesenteric:</strong> Atherosclerotic RAS = medical therapy first-line (CORAL/ASTRAL); revasc for flash pulmonary edema/refractory HTN/progressive CKD. Chronic mesenteric ischemia needs ≥2 of 3 vessels; acute = pain out of proportion to exam.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#CA8A04] dark:text-[#FACC15]">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 40 Landmark Trials &amp; Classic Board Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Most PAD Patients Lack Classic Claudication</span>
+          <p class="theme-subtext">Only <strong>10%–30%</strong> of PAD patients present with classic Rose intermittent claudication; ~50% have atypical leg symptoms and 20%–40% are asymptomatic (often self-limiting activity).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Cilostazol + Heart Failure = Class 3 Harm</span>
+          <p class="theme-subtext">Cilostazol (PDE-3 inhibitor) carries an FDA black-box warning and <strong>Class 3 Harm</strong> contraindication in patients with heart failure of <em>any</em> severity or LVEF (like milrinone, PDE-3 inhibitors increase mortality in HF).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Never Revascularize Asymptomatic PAD</span>
+          <p class="theme-subtext">Prophylactic endovascular or surgical revascularization in asymptomatic PAD is <strong>Class 3 (Harm)</strong>—it does not prevent CLTI progression and introduces acute thrombosis, restenosis, and amputation hazards.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Coronary-Subclavian Steal Syndrome</span>
+          <p class="theme-subtext">In a post-CABG patient with a LIMA-to-LAD graft, severe proximal left subclavian stenosis (arm BP differential &gt;15 mmHg) causes <strong>retrograde flow down the LIMA into the left arm</strong> during left arm exercise, provoking myocardial angina!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 110" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 22,24 60,40 98,24" fill="#000000"/>
+          <path d="M38,33 L38,44 C38,51 82,51 82,44 L82,33 L60,43 Z" fill="#000000"/>
+          <line x1="90" y1="27" x2="90" y2="45" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="87.5" y="43" width="5" height="7" rx="1" fill="#000000"/>
+          <polygon points="60,52 20,98 37,98 60,64 83,98 100,98" fill="#000000"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy - Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 40 (Peripheral Artery Diseases)
+    const RAW_QUESTIONS = [
+      {
+        domain: "PAD Epidemiology & Polyvascular Risk",
+        stem: "A 67-year-old man is newly diagnosed with lower-extremity PAD (ABI 0.72) without known coronary or cerebrovascular disease. Based on the REACH registry and PAD epidemiology in Chapter 40, what is his approximate prevalence of concomitant CAD/CVD and comparative 5-year MACE risk?",
+        options: [
+          "Over 50%–60% harbor concomitant CAD or CVD; PAD carries equal or HIGHER MACE and CV mortality than isolated CAD, rising steeply with polyvascular disease",
+          "Fewer than 10% of PAD patients have coronary atherosclerosis; isolated PAD carries half the CV mortality of stable CAD",
+          "PAD affects <5% of adults over age 70 and predominantly progresses to major amputation rather than MI or stroke",
+          "Asymptomatic PAD (ABI <0.90) confers zero excess cardiovascular mortality compared with ABI 1.10"
+        ],
+        answer: 0,
+        rationale: "PAD affects >230 million people globally (~15%–20% of adults >70 yr) and is a potent marker of systemic polyvascular atherosclerosis (>50%–60% have concomitant CAD or cerebrovascular disease). Even asymptomatic PAD markedly increases CV death, MI, and stroke—and polyvascular disease (PAD + CAD/CVD) confers the highest MACE risk."
+      },
+      {
+        domain: "PAD Risk Factors & Pathobiology",
+        stem: "Which two traditional risk factors confer the strongest odds ratios (3- to 4-fold) for developing lower-extremity PAD, and how does diabetes specifically alter the anatomic distribution and calcification pattern of PAD?",
+        options: [
+          "Cigarette smoking and diabetes mellitus; diabetes preferentially affects infrapopliteal tibial/peroneal arteries with heavy medial (Mönckeberg) calcification",
+          "Hypertriglyceridemia and obesity; diabetes preferentially spares tibial vessels and causes isolated infrarenal aortic lesions",
+          "Hypertension and low HDL; smoking preferentially causes pure inframalleolar microvascular disease without aortoiliac involvement",
+          "Lipoprotein(a) is unrelated to PAD risk, whereas smoking affects exclusively upper-extremity radial arteries"
+        ],
+        answer: 0,
+        rationale: "Smoking and diabetes are the two strongest PAD risk factors (3–4× risk each), alongside age, HTN, dyslipidemia, CKD, and elevated Lp(a). Diabetes characteristically causes diffuse infrapopliteal (tibial/peroneal) atherosclerosis and medial arterial calcification (Mönckeberg sclerosis, leading to ABI >1.40) and increases amputation risk 5–10-fold."
+      },
+      {
+        domain: "Natural History of Intermittent Claudication",
+        stem: "A 64-year-old man with newly diagnosed stable calf claudication (ABI 0.68) fears he is likely to lose his leg within 5 years. How should you counsel him on his 5-year limb prognosis versus his 5-year cardiovascular prognosis?",
+        options: [
+          "Over 5 years, ~70%–80% stay stable/improve, only 1%–4% require major amputation, whereas ~15%–30% die (predominantly from CV causes—MI/stroke)",
+          "Over 5 years, >40% of stable claudication patients progress to major above-knee amputation unless urgently stented",
+          "Over 5 years, <2% suffer MI or stroke, making limb-preservation surgery far more urgent than statin therapy",
+          "Once chronic limb-threatening ischemia (CLTI) develops, 1-year amputation and mortality rates remain below 5%"
+        ],
+        answer: 0,
+        rationale: "In stable intermittent claudication, 5-year limb outcomes are relatively benign (~70–80% stable/improved, 10–20% worsen, only 1–4% undergo amputation), whereas 5-year all-cause mortality is 15%–30% (75% CV death). Conversely, once CLTI develops, 1-year major amputation is ~20–30% and 1-year mortality is ~20–25%."
+      },
+      {
+        domain: "Pathophysiology of Claudication & Myopathy",
+        stem: "Why does the severity of walking impairment in intermittent claudication correlate only modestly with resting ankle-brachial index (ABI), and why does supervised exercise improve walking distance without raising ABI?",
+        options: [
+          "Repetitive ischemia-reperfusion induces skeletal muscle mitochondrial dysfunction, Type II fiber denervation/atrophy, and impaired endothelial vasodilation—reversed by exercise conditioning",
+          "Claudication pain is caused solely by acute venous stasis, which exercise eliminates by recanalizing occluded iliac veins",
+          "Exercise permanently doubles resting ABI within 4 weeks by dissolving calcified superficial femoral artery plaques",
+          "Resting ABI directly measures peak gastrocnemius oxidative enzyme capacity during maximal treadmill walking"
+        ],
+        answer: 0,
+        rationale: "Beyond hemodynamic flow limitation, PAD induces a chronic skeletal muscle myopathy (mitochondrial respiratory chain dysfunction, ROS/acylcarnitine accumulation, Type II fiber atrophy, endothelial dysfunction). Supervised exercise improves walking economy, mitochondrial function, angiogenesis, and endothelial dilation without necessarily increasing resting ABI."
+      },
+      {
+        domain: "Clinical Presentation & Anatomic Localization",
+        stem: "A 66-year-old woman reports reproducible aching pain in her right calf after walking 2 blocks that resolves reliably within 3 minutes of standing still. What proportion of PAD patients present with this classic claudication versus atypical symptoms, and which arterial segment is most likely diseased?",
+        options: [
+          "Only 10%–30% have classic claudication (~50% atypical, 20%–40% asymptomatic); calf claudication localizes most commonly to superficial femoral–popliteal disease",
+          "Over 90% of PAD patients present with classic Rose claudication; calf pain localizes strictly to plantar pedal arches",
+          "Buttock and thigh claudication localizes to isolated anterior tibial artery disease below the knee",
+          "Classic claudication worsens while standing still and requires sitting down or leaning forward for 20 minutes to resolve"
+        ],
+        answer: 0,
+        rationale: "Only 10%–30% of PAD patients have classic claudication (~50% have atypical exertional leg symptoms; 20%–40% are asymptomatic). Symptoms occur one anatomic level distal to the stenosis: buttock/hip/thigh = aortoiliac; calf (most common) = femoropopliteal; foot = infrapopliteal tibial/peroneal."
+      },
+      {
+        domain: "Leriche Syndrome",
+        stem: "A 61-year-old male heavy smoker presents with bilateral buttock and thigh claudication, new-onset erectile dysfunction, and diminished bilateral femoral pulses with lower-extremity muscle atrophy. What syndrome is this and what is its exact anatomic site?",
+        options: [
+          "Leriche syndrome caused by atherosclerotic occlusion/severe stenosis of the distal infrarenal aorta and common iliac bifurcation",
+          "Leriche syndrome caused by bilateral popliteal artery aneurysms with distal tibial microembolization",
+          "May-Thurner syndrome caused by right common iliac artery compression of the left common iliac vein",
+          "Buerger syndrome caused by distal digital arterial thrombosis sparing the femoral pulses"
+        ],
+        answer: 0,
+        rationale: "Leriche syndrome is the classic triad of (1) bilateral buttock/hip/thigh claudication, (2) erectile dysfunction (impaired internal iliac/pudendal perfusion), and (3) absent/diminished femoral pulses caused by aortoiliac occlusive disease."
+      },
+      {
+        domain: "Differential Diagnosis: Pseudoclaudication",
+        stem: "Compare vascular intermittent claudication with neurogenic pseudoclaudication (lumbar spinal stenosis) and venous claudication:",
+        options: [
+          "Vascular: consistent walking distance, relieved rapidly (<5–10 min) by standing still; Neurogenic: provoked by standing/extension, relieved by sitting/leaning forward ('shopping cart sign'); Venous: tight bursting leg pain relieved slowly by leg elevation",
+          "Vascular: provoked immediately by standing upright without walking and relieved only by flexing the lumbar spine",
+          "Neurogenic: relieved immediately by standing completely straight upright without bending forward",
+          "Venous: relieved within 60 seconds of standing still and accompanied by normal calf circumference and absent pulses"
+        ],
+        answer: 0,
+        rationale: "Vascular claudication occurs at a consistent walking distance and resolves within minutes of standing still. Neurogenic pseudoclaudication (lumbar spinal stenosis) is triggered by standing/lumbar extension and relieved by sitting or flexing forward (shopping cart sign, riding a bicycle well). Venous claudication (iliofemoral DVT obstruction) causes bursting thigh/leg fullness relieved slowly by leg elevation."
+      },
+      {
+        domain: "Physical Exam: Buerger Test & Ulcer Characteristics",
+        stem: "A 68-year-old smoker with rest foot pain exhibits marked foot pallor when the leg is elevated 45° for 60 seconds, followed by intense dusky erythema (dependent rubor) when dangled over the bed edge, plus a painful 'punched-out' dry ulcer on the lateral malleolus/toes. How does this contrast with venous and neuropathic ulcers?",
+        options: [
+          "Positive Buerger sign (elevation pallor/dependent rubor) + dry painful distal/lateral 'punched-out' arterial ulcer vs wet painless medial-malleolar gaiter venous ulcer vs painless plantar metatarsal callus neuropathic ulcer",
+          "Dependent rubor indicates acute cellulitis rather than severe arterial ischemia; arterial ulcers occur classically over the medial malleolus with hemosiderin staining",
+          "Venous stasis ulcers are characteristically dry, deeply punched-out on the toe tips, and severely painful with leg elevation",
+          "Presence of palpable dorsalis pedis and posterior tibial pulses has a 50% false-negative rate for severe PAD"
+        ],
+        answer: 0,
+        rationale: "Elevation pallor followed by dependent rubor (Buerger test) indicates severe ischemia/CLTI (reactive hyperemia of maximally dilated microvessels). Arterial ulcers: painful, dry, pale/necrotic, punched-out on toes/heels/lateral malleolus. Venous ulcers: moist, shallow, irregular, medial malleolus ('gaiter' area) with hemosiderin/lipodermatosclerosis. Neuropathic ulcers: painless, punched-out under pressure points (plantar metatarsal heads) with surrounding callus."
+      },
+      {
+        domain: "Resting ABI Measurement & Diagnostic Cutoffs",
+        stem: "A 63-year-old man has bilateral arm systolic pressures of 138 mmHg (right) and 144 mmHg (left). In the right leg, dorsalis pedis systolic pressure is 110 mmHg and posterior tibial pressure is 100 mmHg. How is the right resting ABI calculated, and what are the official ACC/AHA ABI diagnostic categories?",
+        options: [
+          "Right ABI = 110 / 144 = 0.76 (higher leg artery ÷ higher of BOTH arms); ≤0.90 abnormal PAD, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible",
+          "Right ABI = 100 / 138 = 0.72 (lower leg artery ÷ ipsilateral arm); <0.80 abnormal PAD, 0.80–1.20 normal",
+          "Right ABI = 105 / 141 = 0.74 (average leg pressure ÷ average arm pressure); <0.95 abnormal PAD",
+          "Right ABI = 110 / 138 = 0.80 (higher leg artery ÷ ipsilateral arm only); >1.20 indicates severe medial calcification"
+        ],
+        answer: 0,
+        rationale: "Resting ABI for each leg = HIGHER of that leg's dorsalis pedis or posterior tibial systolic pressure divided by the HIGHER of the right or left brachial systolic pressures (avoiding underestimation from unilateral subclavian stenosis). Cutoffs: ≤0.90 abnormal (PAD; sens ~80%, spec >95%), 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible."
+      },
+      {
+        domain: "Noncompressible Arteries (ABI >1.40) & TBI",
+        stem: "A 70-year-old man with long-standing diabetes and Stage 4 CKD has exertional calf pain and a resting ABI of 1.56 in both legs. What pathophysiologic process explains this ABI, and what is the Class 1 next diagnostic test?",
+        options: [
+          "Medial arterial calcification (Mönckeberg sclerosis) causing noncompressible tibial arteries; obtain a Toe-Brachial Index (TBI ≤0.70 diagnoses PAD)",
+          "Normal supranormal arterial compliance ruling out PAD; reassure the patient without further vascular testing",
+          "Severe aortic regurgitation causing wide pulse pressure; proceed directly to invasive digital subtraction angiography",
+          "Subclavian artery stenosis lowering brachial pressures; repeat resting ABI after 10 minutes of supine rest"
+        ],
+        answer: 0,
+        rationale: "Resting ABI >1.40 reflects noncompressible calcified tibial arteries (Mönckeberg medial sclerosis, common in DM, CKD, and advanced age). Because digital arteries are typically spared from medial calcification, a Toe-Brachial Index (TBI; Class 1 recommendation) is performed—TBI ≤0.70 confirms PAD. Note: ABI >1.40 itself predicts increased CV mortality."
+      },
+      {
+        domain: "Exercise Treadmill ABI Testing",
+        stem: "A 59-year-old smoker has classic left calf claudication after 3 blocks, but his resting left ABI is borderline at 0.94. He undergoes a standard treadmill exercise ABI test. Which post-exercise finding confirms hemodynamically significant PAD?",
+        options: [
+          "A post-exercise decrease in ABI >20% (or drop in ankle systolic pressure >30 mmHg, or post-exercise ABI <0.90)",
+          "A post-exercise rise in ankle systolic pressure of 15 mmHg with stable ABI of 0.96",
+          "A post-exercise decrease in ABI of 5% lasting <15 seconds with rapid pulse normalization",
+          "Exercise ABI testing is contraindicated whenever resting ABI lies between 0.91 and 1.40"
+        ],
+        answer: 0,
+        rationale: "In patients with exertional leg symptoms and normal or borderline resting ABI (0.91–1.40), exercise treadmill ABI testing is Class 1 recommended. Exercise vasodilation lowers distal vascular resistance across a stenosis, causing a diagnostic post-exercise ABI drop >20% (or ankle pressure drop >30 mmHg, or post-exercise ABI <0.90)."
+      },
+      {
+        domain: "Segmental Pressures, PVR & Duplex Ultrasound",
+        stem: "During a noninvasive vascular lab workup, a patient has a 26-mmHg systolic pressure drop between the high-thigh and above-knee cuffs, blunted monophasic pulse volume recording (PVR) waveforms distally, and a duplex ultrasound focal peak systolic velocity (PSV) ratio of 2.6 across the mid-SFA. What do these three findings signify?",
+        options: [
+          "Segmental gradient >20 mmHg localizes significant inflow/SFA disease; monophasic PVR confirms proximal obstruction (unaffected by calcification); duplex PSV ratio >2.0 indicates >50% stenosis",
+          "Segmental gradient >20 mmHg is normal between thigh cuffs; monophasic PVR waveforms represent normal triphasic elasticity",
+          "Duplex PSV ratio >2.0 indicates <20% trivial plaque; PVR waveforms become uninterpretable whenever ABI exceeds 1.40",
+          "Triphasic Doppler waveforms indicate complete total arterial occlusion requiring immediate catheter thrombolysis"
+        ],
+        answer: 0,
+        rationale: "Normal arterial Doppler/PVR waveforms are triphasic (forward systole, early diastolic reversal, late diastolic forward); distal to significant stenosis they become dampened/monophasic (and PVR is NOT confounded by medial calcification!). A segmental pressure drop >20 mmHg between adjacent cuffs localizes disease; duplex PSV ratio >2.0 (V2/V1) indicates >50% stenosis (>4.0 indicates >75%)."
+      },
+      {
+        domain: "Anatomic Imaging: CTA, MRA & Invasive Angiography",
+        stem: "A 65-year-old man with mild stable claudication (ABI 0.78) has not yet tried supervised exercise or cilostazol. His primary physician proposes ordering a runoff CT angiogram 'to map his vessels.' What is the guideline recommendation regarding anatomic imaging (CTA/MRA/invasive angiography) in PAD?",
+        options: [
+          "Reserve CTA, MRA, and invasive angiography strictly for patients with symptomatic PAD in whom revascularization is being considered (Class 3 No Benefit in asymptomatic or non-revasc candidates)",
+          "Perform routine CTA runoff in every patient with an abnormal ABI ≤0.90 regardless of symptoms or treatment plan",
+          "Invasive digital subtraction angiography is the Class 1 initial screening test of choice before measuring resting ABI",
+          "CTA has zero blooming artifact from heavy tibial calcification and requires no iodinated contrast"
+        ],
+        answer: 0,
+        rationale: "Anatomic imaging (duplex, CTA, MRA, or DSA) is Class 1 ONLY for symptomatic PAD patients in whom revascularization is considered—it is Class 3 (No Benefit/Harm) in asymptomatic PAD or claudication not being considered for revascularization. Heavy tibial calcification limits CTA; metallic implants/pacemakers and severe CKD (older gadolinium NSF risk) limit MRA."
+      },
+      {
+        domain: "PAD Staging: Fontaine vs Rutherford vs WIfI",
+        stem: "A 69-year-old diabetic man presents with ischemic nocturnal foot rest pain relieved by dangling his leg off the bed, without any skin ulceration or gangrene. How is this classified under Fontaine and Rutherford chronic limb ischemia scales?",
+        options: [
+          "Fontaine Stage III and Rutherford Category 4 (ischemic rest pain without tissue loss)",
+          "Fontaine Stage IIb and Rutherford Category 3 (severe claudication without rest pain)",
+          "Fontaine Stage IV and Rutherford Category 5 (minor focal tissue loss/ulceration)",
+          "Fontaine Stage I and Rutherford Category 0 (asymptomatic peripheral artery disease)"
+        ],
+        answer: 0,
+        rationale: "Fontaine: I asymptomatic, IIa mild claudication (>200 m), IIb mod-severe claudication (<200 m), III ischemic rest pain, IV ulceration/gangrene. Rutherford chronic: 0 asymptomatic, 1 mild, 2 moderate, 3 severe claudication, 4 ischemic rest pain, 5 minor tissue loss, 6 major tissue loss. Categories 4–6 (Fontaine III–IV) constitute CLTI."
+      },
+      {
+        domain: "WIfI Classification System in CLTI",
+        stem: "A 66-year-old diabetic man with a deep forefoot ulcer exposing tendon (Wound grade 2), toe pressure 26 mmHg / ABI 0.42 (Ischemia grade 3), and surrounding 3-cm cellulitis with purulent drainage (foot Infection grade 2) is evaluated by the limb salvage team. What does the SVS WIfI system predict?",
+        options: [
+          "Both the 1-year risk of major limb amputation AND the predicted likelihood of benefit from revascularization (here Stage 4 — high amputation risk and high revasc benefit)",
+          "Solely the 10-year risk of myocardial infarction without evaluating wound depth or infection severity",
+          "Whether supervised treadmill exercise alone will heal a deep infected diabetic foot ulcer without revascularization",
+          "WIfI uses resting ABI alone and cannot incorporate toe pressure or transcutaneous oximetry (TcPO₂)"
+        ],
+        answer: 0,
+        rationale: "The SVS WIfI (Wound 0–3, Ischemia 0–3 [via ABI, ankle pressure, toe pressure, or TcPO₂], foot Infection 0–3) system stages CLTI limbs (Clinical Stages 1–4) to predict both 1-year major amputation risk AND likely benefit from revascularization, integrating infection and tissue loss rather than ischemia alone."
+      },
+      {
+        domain: "Smoking Cessation in PAD",
+        stem: "A 58-year-old man with femoropopliteal claudication smokes 1 pack/day and asks which pharmacologic cessation aids are proven safe and effective in cardiovascular/PAD patients. What is the Class 1 strategy?",
+        options: [
+          "Structured counseling at every visit plus pharmacotherapy—varenicline, bupropion, or combination nicotine replacement therapy (safe in stable CVD/PAD); cuts amputation and mortality",
+          "Advise abrupt cessation without pharmacotherapy because varenicline and NRT are strictly contraindicated in PAD",
+          "Recommend switching to electronic cigarettes (vaping) as the Class 1 preferred long-term cessation therapy",
+          "Defer smoking cessation until after femoropopliteal stenting because smoking does not affect stent or bypass graft patency"
+        ],
+        answer: 0,
+        rationale: "Smoking cessation is the single most impactful lifestyle intervention in PAD (dramatically lowering amputation, graft/stent failure, and mortality). Guidelines give Class 1 recommendations for counseling at every encounter plus pharmacotherapy (varenicline, bupropion, and/or NRT—proven CV-safe in EAGLES)."
+      },
+      {
+        domain: "Lipid Lowering in PAD: Statins & PCSK9i (FOURIER/ODYSSEY)",
+        stem: "A 64-year-old man with symptomatic PAD (no prior MI) has LDL-C 82 mg/dL on atorvastatin 80 mg daily. Based on the FOURIER (evolocumab) and ODYSSEY OUTCOMES (alirocumab) PAD subgroups, what dual clinical benefit does intensive LDL lowering (<55–70 mg/dL) provide in PAD?",
+        options: [
+          "Reduces BOTH major adverse cardiovascular events (MACE) AND major adverse limb events (MALE: ALI, major amputation, urgent revasc — HR 0.58 in FOURIER)",
+          "Reduces coronary MACE slightly but has zero effect on major adverse limb events or acute limb ischemia",
+          "Statins are indicated in PAD only when concomitant coronary artery disease or prior stroke is documented",
+          "Target LDL-C in symptomatic PAD without CAD is <100 mg/dL using moderate-intensity statin monotherapy"
+        ],
+        answer: 0,
+        rationale: "High-intensity statin is Class 1 for all PAD patients (Heart Protection Study, 2024 ACC/AHA PAD Guidelines; LDL-C target <70 mg/dL or <55 mg/dL in very high risk). Crucially, in FOURIER, evolocumab in PAD reduced BOTH MACE (HR 0.73, large 3.5% ARR) AND MALE by 42% (HR 0.58), mirrored by alirocumab in ODYSSEY OUTCOMES."
+      },
+      {
+        domain: "Hypertension & Beta-Blocker Myth in PAD",
+        stem: "A 67-year-old man with intermittent claudication, hypertension (BP 148/88 mmHg), and prior MI with LVEF 38% is told by a friend to stop his metoprolol succinate because 'beta-blockers worsen leg circulation.' How do the PAD guidelines address BP therapy and beta-blockers?",
+        options: [
+          "ACEi/ARB are Class 1/2a to cut CV events (HOPE/ONTARGET), and beta-blockers are NOT contraindicated in PAD and do NOT worsen claudication walking distance",
+          "Discontinue metoprolol immediately because cardioselective beta-blockers precipitate acute limb ischemia in 30% of PAD patients",
+          "Target BP <150/90 mmHg in all PAD patients because lowering SBP below 140 mmHg causes limb gangrene",
+          "Dihydropyridine calcium channel blockers are strictly contraindicated in PAD due to steal syndrome"
+        ],
+        answer: 0,
+        rationale: "Classic board pearl: beta-blockers are SAFE and NOT contraindicated in PAD (meta-analyses show no worsening of walking distance or claudication symptoms) and should be given whenever indicated (CAD, prior MI, HFrEF, HTN). ACEi/ARBs reduce CV events in PAD (HOPE, ONTARGET)."
+      },
+      {
+        domain: "Antiplatelet Monotherapy: CAPRIE & EUCLID",
+        stem: "A 65-year-old man with symptomatic calf claudication (no prior MI/stroke, low bleeding risk) starts single antiplatelet therapy. Synthesizing CAPRIE (clopidogrel vs aspirin) and EUCLID (ticagrelor vs clopidogrel, n=13,885), how do these three P2Y12/COX-1 agents compare in PAD?",
+        options: [
+          "Clopidogrel 75 mg daily beat aspirin in the CAPRIE PAD subgroup (23.8% RRR MACE); ticagrelor was NOT superior to clopidogrel in EUCLID (similar MACE, ALI, and bleeding)",
+          "Ticagrelor monotherapy reduced MACE and acute limb ischemia by 35% over clopidogrel in EUCLID",
+          "Aspirin 325 mg daily proved superior to clopidogrel 75 mg daily in the CAPRIE PAD subgroup",
+          "Routine aspirin monotherapy is Class 1 strongly recommended in completely asymptomatic PAD without CAD/CVD"
+        ],
+        answer: 0,
+        rationale: "In CAPRIE, clopidogrel 75 mg beat aspirin 325 mg overall (8.7% RRR) with the strongest benefit in the PAD subgroup (23.8% RRR). In EUCLID (13,885 symptomatic PAD patients), ticagrelor 90 mg BID was NOT superior to clopidogrel 75 mg for MACE (HR 1.02) or ALI, with more dyspnea. In symptomatic PAD, SAPT (clopidogrel or ASA) is Class 1; in asymptomatic PAD, SAPT is Class 2a/reasonable to reduce MACE (though POPADAD/AAA trials were neutral)."
+      },
+      {
+        domain: "Dual Pathway Inhibition: COMPASS PAD Trial",
+        stem: "A 66-year-old man with symptomatic femoropopliteal PAD and diabetes (no AF, low bleeding risk) is taking aspirin 81 mg daily. Based on the COMPASS PAD subgroup (n=7470) and 2024 ACC/AHA PAD Guidelines, what benefit does adding vascular-dose rivaroxaban 2.5 mg BID provide?",
+        options: [
+          "Class 1 recommendation: cut CV death/MI/stroke by 28% (HR 0.72), MALE by 46% (HR 0.54), and major amputation by 70% (HR 0.30), with ↑nonfatal major bleeding (no ↑fatal/ICH)",
+          "Class 3 Harm: increased major amputation and intracranial hemorrhage without reducing MACE",
+          "Rivaroxaban 5 mg BID monotherapy proved superior to rivaroxaban 2.5 mg BID + aspirin for both MACE and bleeding",
+          "Rivaroxaban 2.5 mg BID + aspirin is indicated exclusively for patients with concurrent atrial fibrillation"
+        ],
+        answer: 0,
+        rationale: "In COMPASS (PAD/carotid subgroup n=7470), low-dose rivaroxaban 2.5 mg BID + aspirin 100 mg reduced MACE by 28% (HR 0.72), MALE by 46% (HR 0.54), and major amputation by 70% (HR 0.30), with higher major GI bleeding (3.1% vs 1.9%) but NO significant increase in fatal or intracranial bleeding → Class 1 in 2024 ACC/AHA PAD Guidelines."
+      },
+      {
+        domain: "Post-Revascularization Antithrombotics: VOYAGER PAD",
+        stem: "A 68-year-old man undergoes successful endovascular stenting of the superficial femoral artery for severe claudication (low bleeding risk). Based on the VOYAGER PAD trial (n=6564), what antithrombotic regimen is Class 1 recommended post-revascularization, and what is the clopidogrel rule?",
+        options: [
+          "Rivaroxaban 2.5 mg BID + aspirin 100 mg (cut ALI, major amputation, MI, stroke, CV death by 15%, HR 0.85, driven by ↓ALI HR 0.67); optional short-term clopidogrel ≤1–6 months (longer ↑bleeding)",
+          "Warfarin (INR 2.5–3.5) + aspirin + clopidogrel for 12 months after every peripheral endovascular intervention",
+          "Rivaroxaban 2.5 mg BID + aspirin showed benefit ONLY after open surgical bypass and failed after endovascular PCI",
+          "Discontinue all antiplatelet therapy immediately after SFA stenting and use rivaroxaban 20 mg daily alone"
+        ],
+        answer: 0,
+        rationale: "In VOYAGER PAD (n=6564 undergoing lower-extremity surgical or endovascular revascularization), rivaroxaban 2.5 mg BID + ASA significantly reduced the 5-point composite (ALI, major amputation, MI, ischemic stroke, CV death: 17.3% vs 19.9%, HR 0.85; ALI HR 0.67), consistent across endo and surgical arms (Class 1 in 2024 guidelines). Concomitant clopidogrel was permitted for up to 6 mo (ideally ≤30–90d, as >30d ↑bleeding without extra efficacy)."
+      },
+      {
+        domain: "Vorapaxar (TRA 2°P-TIMI 50) & Full-Dose OAC (WAVE)",
+        stem: "Compare the clinical trial evidence and guideline roles of (1) full-dose oral anticoagulation (warfarin INR 2–3 + antiplatelet, WAVE trial) versus (2) PAR-1 antagonist vorapaxar (TRA 2°P-TIMI 50) in PAD:",
+        options: [
+          "WAVE: full-dose OAC + antiplatelet did NOT cut MACE and tripled life-threatening bleeding (Class 3 Harm for PAD alone); Vorapaxar: cut ALI/peripheral revasc (Class 2b, contraindicated in prior stroke/TIA/ICH)",
+          "WAVE proved warfarin (INR 2–3) + aspirin halves major amputation without bleeding (Class 1); Vorapaxar is first-line in patients with prior ischemic stroke",
+          "Both full-dose warfarin and vorapaxar are Class 1 preferred over COMPASS low-dose rivaroxaban in all PAD patients",
+          "Vorapaxar reduced fatal intracranial hemorrhage in patients with prior stroke and requires no bleeding precautions"
+        ],
+        answer: 0,
+        rationale: "In WAVE, full-dose VKA (INR 2–3) + antiplatelet failed to reduce MACE while increasing life-threatening bleeding >3-fold → full-dose OAC is Class 3 (Harm) solely to reduce CV events in PAD without another indication (like AF/VTE). Vorapaxar (TRA 2°P-TIMI 50) cut ALI and peripheral revasc (Class 2b) but caused excess ICH and is strictly contraindicated in prior stroke, TIA, or ICH."
+      },
+      {
+        domain: "Diabetes, SGLT2i & GLP-1RA (STRIDE) in PAD",
+        stem: "A 63-year-old woman with type 2 diabetes and symptomatic PAD (ABI 0.68) asks about adding an SGLT2 inhibitor or GLP-1 receptor agonist. What cardiovascular, limb, and functional evidence guides these two classes in PAD?",
+        options: [
+          "Both SGLT2i (empagliflozin/dapagliflozin — note early canagliflozin amputation signal in CANVAS, not seen in CREDENCE) and GLP-1RA (liraglutide/semaglutide; STRIDE showed semaglutide improves walking distance in PAD) cut CV risk",
+          "All SGLT2 inhibitors and GLP-1 receptor agonists are strictly contraindicated in PAD due to a 5-fold amputation risk",
+          "Intensive HbA1c <5.5% eliminates progression to diabetic foot ulceration and CLTI without needing foot care",
+          "GLP-1 receptor agonists worsen intermittent claudication walking distance via peripheral vasoconstriction"
+        ],
+        answer: 0,
+        rationale: "GLP-1RAs (liraglutide, semaglutide—with semaglutide also showing improved walking distance in diabetic PAD in STRIDE) and SGLT2is (empagliflozin, dapagliflozin) reduce MACE/HF/CKD in T2DM with PAD. Note the classic board nuance: canagliflozin showed an excess lower-extremity amputation signal in CANVAS (not replicated in CREDENCE or with empa/dapa); inspect diabetic feet at every visit and avoid barefoot walking."
+      },
+      {
+        domain: "Supervised Exercise Therapy (SET) & CLEVER Trial",
+        stem: "A 61-year-old man with lifestyle-limiting aortoiliac claudication (no CLTI) asks whether iliac artery stenting gives better walking endurance than supervised exercise therapy (SET). What is the Class 1 SET prescription and what did the randomized CLEVER trial show at 6 and 18 months?",
+        options: [
+          "SET (Class 1 A): 30–45 min/session, ≥3×/wk, ≥12 wk, walking to moderate-to-maximum claudication pain; in CLEVER, SET achieved greater peak walking time at 6 mo (stenting better QoL) and equivalent durable gains at 18 mo",
+          "SET: 10 minutes once weekly stopping immediately before any leg discomfort begins; CLEVER showed SET had zero benefit vs optimal medical care",
+          "In CLEVER, iliac stenting doubled peak walking time over SET at 6 months while SET patients deteriorated",
+          "Supervised exercise is contraindicated in aortoiliac PAD because walking provokes acute iliac thrombosis"
+        ],
+        answer: 0,
+        rationale: "SET is Class 1 (LOE A) first-line therapy for claudication: 30–45 min/session, ≥3×/wk for ≥12 weeks, intermittent walking to moderate-to-maximum claudication pain followed by brief rest. In CLEVER (aortoiliac PAD), SET produced the greatest 6-month peak walking time improvement (+5.8 vs +3.7 min stenting vs +1.2 min OMT), with durable equivalent walking benefit at 18 mo."
+      },
+      {
+        domain: "Structured Home-Based Exercise Therapy (HBET)",
+        stem: "A 68-year-old woman with calf claudication lives 60 miles from the nearest supervised exercise facility and asks if simply being told 'go home and walk more' works as well as a structured home-based exercise program. What do RCTs (e.g., LITE / GOALS) show?",
+        options: [
+          "Structured home-based exercise (with behavioral coaching, activity monitors/logs, and walking at a pace eliciting ischemic leg pain) is Class 1/2a effective, whereas unstructured 'go walk' advice is ineffective",
+          "Walking strictly at a slow, pain-free pace at home produces greater 6-minute walk gains than walking to ischemic leg discomfort",
+          "Unstructured verbal advice to walk more at home produces identical walking gains to hospital-based SET",
+          "Home-based exercise is Class 3 contraindicated due to a 15% risk of exertional myocardial rupture"
+        ],
+        answer: 0,
+        rationale: "Structured home-based exercise therapy (HBET) incorporating coaching, goal-setting, wearable/log monitoring, and walking at a pace inducing ischemic leg pain improves walking performance (Class 1/2a when SET unavailable; LITE showed low-intensity pain-free home walking was NOT effective, whereas higher-intensity ischemic-pain home walking significantly improved 6-min walk)."
+      },
+      {
+        domain: "Claudication Pharmacotherapy: Cilostazol & Pentoxifylline",
+        stem: "A 66-year-old man with calf claudication (ABI 0.65) and a history of HFpEF (LVEF 55%, prior HF hospitalization) asks for a medication to improve his walking distance. How should you advise him regarding cilostazol and pentoxifylline?",
+        options: [
+          "Cilostazol (PDE-3 inhibitor, 100 mg BID, Class 1 A) is STRICTLY CONTRAINDICATED (Class 3 Harm) in heart failure of ANY severity/LVEF; pentoxifylline is Class 3 (No Benefit)",
+          "Prescribe cilostazol 100 mg BID safely because its heart failure contraindication applies only when LVEF is <35%",
+          "Prescribe pentoxifylline 400 mg TID as a Class 1 equivalent alternative to cilostazol in patients with heart failure",
+          "Prescribe oral beraprost or intravenous EDTA chelation therapy (Class 1 A) to improve claudication distance"
+        ],
+        answer: 0,
+        rationale: "Cilostazol (100 mg BID, PDE-3 inhibitor with vasodilatory/antiplatelet effects) is the ONLY Class 1 A drug improving claudication walking distance (~40–60%; side effects: headache, diarrhea, palpitations). However, it carries an FDA black-box warning and Class 3 Harm contraindication in heart failure of ANY severity (HFrEF or HFpEF). Pentoxifylline and chelation therapy are Class 3 (No Benefit)."
+      },
+      {
+        domain: "Unproven & Contraindicated PAD Therapies",
+        stem: "Which combination of therapies is explicitly designated Class 3 (No Benefit or Harm) in ACC/AHA Lower Extremity PAD Guidelines?",
+        options: [
+          "Pentoxifylline, EDTA chelation therapy, B-complex/folate homocysteine lowering, oral prostanoids, and cilostazol in heart failure",
+          "Supervised exercise therapy, high-intensity statins, and low-dose rivaroxaban 2.5 mg BID + aspirin",
+          "Clopidogrel monotherapy, varenicline smoking cessation, and autologous saphenous vein bypass for CLTI",
+          "ACE inhibitors, toe-brachial index testing when ABI >1.40, and multidisciplinary diabetic foot offloading"
+        ],
+        answer: 0,
+        rationale: "Pentoxifylline, chelation therapy (EDTA), homocysteine-lowering B-vitamins/folate, oral prostanoids, and stem-cell/gene angiogenesis remain unproven/Class 3 No Benefit in PAD, while cilostazol in HF, full-dose OAC solely for PAD, and prophylactic revascularization in asymptomatic PAD are Class 3 Harm."
+      },
+      {
+        domain: "Revascularization in Claudication vs Asymptomatic PAD",
+        stem: "Two patients present to vascular clinic: Patient A has an incidental ABI of 0.68 with zero leg symptoms (walks 3 miles daily without pain); Patient B has severe lifestyle-limiting buttock/calf claudication (1 block) refractory to 4 months of SET and GDMT. What are the guideline recommendations for revascularization?",
+        options: [
+          "Patient A: Class 3 (Harm) — NEVER perform prophylactic revascularization in asymptomatic PAD; Patient B: revascularization is reasonable (Class 2a/1) for vocational/lifestyle-limiting refractory claudication",
+          "Patient A: perform prophylactic SFA stenting immediately to prevent future CLTI; Patient B: revascularization is contraindicated without ulceration",
+          "Both Patient A and Patient B should undergo immediate aortobifemoral bypass surgery to reduce 5-year mortality",
+          "Endovascular revascularization is preferred first-line before ever attempting statins, smoking cessation, or exercise"
+        ],
+        answer: 0,
+        rationale: "Revascularization in asymptomatic PAD is Class 3 (Harm)—it does not prevent progression to CLTI and risks thrombosis, restenosis, and amputation. In claudication, revascularization is reserved for lifestyle- or vocation-limiting symptoms that fail an adequate trial of GDMT and structured exercise (with aortoiliac disease having particularly durable endo outcomes)."
+      },
+      {
+        domain: "Anatomic Revascularization: Aortoiliac & Common Femoral",
+        stem: "Which pairing of anatomic PAD lesions and their preferred revascularization modalities reflects contemporary vascular standards in Chapter 40?",
+        options: [
+          "Aortoiliac: endovascular stenting achieves high durability (covered/balloon-expandable stents); Common femoral artery (CFA): surgical endarterectomy remains gold standard (flexion zone, preserves profunda)",
+          "Common femoral artery (CFA): routine long self-expanding stenting across the hip crease is preferred over surgical endarterectomy",
+          "Isolated infrapopliteal tibial disease in mild 4-block claudication: Class 1 indication for routine below-knee drug-eluting stenting",
+          "Bilateral diffuse aortoiliac occlusion in low-risk patients: balloon angioplasty without stenting achieves 98% 10-year patency"
+        ],
+        answer: 0,
+        rationale: "Aortoiliac endovascular intervention offers high technical success and 5-yr patency (~80–90%). In contrast, the common femoral artery (CFA) is a high-flexion, heavily calcified bifurcation zone where surgical endarterectomy (with patch angioplasty ± hybrid iliac/SFA endo) remains the gold standard (preserving profunda femoris outflow). Isolated infrapopliteal endo for claudication alone is generally avoided (Class 3/poor durability)."
+      },
+      {
+        domain: "Paclitaxel DCB/DES in Femoropopliteal PAD",
+        stem: "Following a 2018 meta-analysis that raised concern for late all-cause mortality with paclitaxel-coated balloons and stents in femoropopliteal PAD, what did subsequent large randomized trials (SWEDEPAD, SAFE-PAD, VOYAGER subanalysis) and the 2023 FDA update conclude?",
+        options: [
+          "No excess all-cause mortality with paclitaxel-coated devices (2023 FDA cleared safety concern), while paclitaxel DCB/DES significantly reduce restenosis and TLR vs plain balloon/BMS",
+          "Paclitaxel-coated balloons doubled 5-year mortality in SWEDEPAD and were permanently banned worldwide in 2023",
+          "Plain uncoated balloon angioplasty achieves lower 2-year femoropopliteal restenosis than paclitaxel drug-eluting stents",
+          "Paclitaxel devices eliminate the need for any post-procedural antiplatelet or antithrombotic medication"
+        ],
+        answer: 0,
+        rationale: "Although a 2018 summary-level meta-analysis flagged a late mortality signal, large randomized and real-world studies (SWEDEPAD, SAFE-PAD, VOYAGER PAD, FDA updated IPD analysis 2023) found NO excess mortality with paclitaxel DCBs/DES. Paclitaxel DCBs and DES significantly reduce restenosis and TLR in femoropopliteal disease."
+      },
+      {
+        domain: "Chronic Limb-Threatening Ischemia (CLTI) Criteria",
+        stem: "Which clinical presentation and objective hemodynamic cutoffs define Chronic Limb-Threatening Ischemia (CLTI, formerly critical limb ischemia)?",
+        options: [
+          "Ischemic rest pain, nonhealing ulcer (>2 wk), or gangrene attributable to objectively proven PAD (typically ABI <0.40, ankle pressure <50–70 mmHg, toe pressure <30–40 mmHg, or TcPO₂ <30 mmHg)",
+          "Reproducible calf pain after walking 3 blocks with normal skin integrity and resting ABI of 0.72",
+          "Abrupt onset (<14 days) of cold, paralyzed, pulseless limb following atrial fibrillation embolization",
+          "Chronic ankle edema with hemosiderin staining, palpable dorsalis pedis pulse, and resting ABI of 1.08"
+        ],
+        answer: 0,
+        rationale: "CLTI represents the chronic (>2 weeks) end-stage of PAD characterized by ischemic rest pain, nonhealing ulceration, or gangrene with severe objective hypoperfusion (ABI <0.40, ankle systolic pressure <50–70 mmHg, toe pressure <30–40 mmHg, or TcPO₂ <30 mmHg). Revascularization is Class 1 to prevent amputation."
+      },
+      {
+        domain: "CLTI Trials: BEST-CLI (Cohort 1 vs Cohort 2)",
+        stem: "A 65-year-old man with CLTI (nonhealing foot ulcer, infrainguinal disease) is a good surgical candidate and duplex vein mapping confirms an adequate single-segment great saphenous vein (GSV) ≥3 mm. Based on the landmark BEST-CLI trial (n=1830), how did surgical bypass compare with endovascular therapy in Cohort 1 vs. Cohort 2?",
+        options: [
+          "Cohort 1 (adequate single-segment GSV): surgical bypass significantly reduced MALE or death (42.6% vs 57.4%, HR 0.68, driven by fewer major reinterventions & amputations); Cohort 2 (no GSV): outcomes were similar (42.8% vs 47.7%)",
+          "Cohort 1 (adequate GSV): endovascular therapy reduced death and major amputation by 40% over surgical vein bypass",
+          "Cohort 2 (prosthetic/alternative conduit): prosthetic bypass strongly beat endovascular therapy for all-cause mortality",
+          "BEST-CLI proved medical therapy alone without revascularization heals 80% of CLTI ulcers"
+        ],
+        answer: 0,
+        rationale: "BEST-CLI stratified CLTI patients by conduit availability: in Cohort 1 (adequate single-segment GSV, n=1434), open surgical bypass beat endovascular therapy for MALE or all-cause death (42.6% vs 57.4%, HR 0.68, P<.001—fewer major reinterventions and above-ankle amputations, similar death). In Cohort 2 (no adequate GSV, n=396), outcomes were equivalent (HR 0.79, P=.12)."
+      },
+      {
+        domain: "CLTI Trials: BASIL-2 vs BEST-CLI Reconciliation",
+        stem: "Shortly after BEST-CLI, the UK BASIL-2 trial (n=345) randomized CLTI patients requiring INFRAPOPLITEAL revascularization to vein-bypass-first versus best-endovascular-first. How did BASIL-2 differ from BEST-CLI Cohort 1?",
+        options: [
+          "BASIL-2 favored best-endovascular-first for amputation-free survival (53% vs 63% amputation/death, HR 1.35 favoring endo, driven by fewer deaths—mainly CV/respiratory—in older infrapopliteal patients)",
+          "BASIL-2 enrolled exclusively aortoiliac claudication patients and confirmed superiority of prosthetic bypass",
+          "BASIL-2 showed surgical vein bypass halved all-cause mortality in octogenarians with isolated tibial disease",
+          "Both BEST-CLI and BASIL-2 showed identical 100% superiority for surgical bypass across every anatomic level"
+        ],
+        answer: 0,
+        rationale: "BASIL-2 focused exclusively on infrapopliteal CLTI in an older, higher-risk UK cohort and found endovascular-first yielded better amputation-free survival than vein-bypass-first (amputation/death 53% vs 63%, HR 1.35), driven primarily by lower mortality with endo. Together, BEST-CLI and BASIL-2 underscore individualized Heart/Limb Team selection based on surgical risk, life expectancy, anatomy, and GSV availability."
+      },
+      {
+        domain: "Angiosome Concept & Multidisciplinary CLTI Care",
+        stem: "A 69-year-old diabetic woman with CLTI has an ischemic heel ulcer supplied primarily by the posterior tibial artery angiosome, and both anterior and posterior tibial arteries are occluded. What is the angiosome principle and the essential companion care required for wound healing?",
+        options: [
+          "Revascularizing the specific tibial artery feeding the ulcer's anatomic territory (direct angiosome perfusion) improves wound healing (unless strong pedal arch collaterals exist), paired with debridement, offloading, infection control, and GDMT",
+          "Angiosome-directed therapy mandates bypassing exclusively to the peroneal artery regardless of ulcer location on the foot",
+          "Once tibial angioplasty restores pulse, wound offloading, podiatry, and antibiotic management are unnecessary",
+          "Direct angiosome perfusion requires sacrificing the pedal arch to prevent distal steal"
+        ],
+        answer: 0,
+        rationale: "The foot comprises 6 angiosomes (3 posterior tibial, 1 anterior tibial/dorsalis pedis, 2 peroneal). Direct angiosome revascularization improves wound healing and limb salvage, particularly when pedal arch collaterals are poor. Multidisciplinary CLTI care (revasc + wound care + offloading + infection treatment + GDMT) is Class 1."
+      },
+      {
+        domain: "Acute Limb Ischemia (ALI): Etiology & Presentation",
+        stem: "Compare the classic clinical presentation and angiographic appearance of embolic Acute Limb Ischemia (e.g., atrial fibrillation) versus acute-on-chronic thrombotic ALI (e.g., plaque rupture or occluded bypass graft):",
+        options: [
+          "Embolic: abrupt dramatic onset, severe ischemia (few collaterals), normal contralateral pulses, sharp 'meniscus' cutoff at bifurcations (CFA/popliteal); Thrombotic: subacute/stuttering onset, existing collaterals, diminished contralateral pulses, diffuse plaque",
+          "Embolic: gradual onset over weeks with extensive collaterals and absent pulses in both limbs",
+          "Thrombotic: occurs exclusively in young patients without atherosclerosis and always shows a normal contralateral ABI",
+          "Presence of '6 Ps' (pain, pallor, pulselessness, poikilothermia, paresthesia, paralysis) occurs only after 30 days of ischemia"
+        ],
+        answer: 0,
+        rationale: "Embolic ALI (cardiac source like AF, LV thrombus, endocarditis, or proximal aneurysm) lodges at bifurcations (CFA most common, aortic, popliteal), presents abruptly with severe ischemia (no preformed collaterals), normal contralateral pulses, and sharp angiographic meniscus. Thrombotic ALI (in situ plaque rupture, bypass graft/stent thrombosis, hypercoagulable state) occurs in preexisting PAD with collaterals and abnormal contralateral pulses."
+      },
+      {
+        domain: "Rutherford Acute Limb Ischemia Triage (Category IIb)",
+        stem: "A 71-year-old man with atrial fibrillation presents 4 hours after sudden right leg pain. Exam shows a cold pale foot, sensory loss extending above the ankle, mild weakness of toe dorsiflexion, inaudible pedal arterial Doppler signals, and an AUDIBLE venous Doppler signal. What Rutherford ALI category is this, and what is the immediate management?",
+        options: [
+          "Category IIb (Immediately threatened: sensory loss beyond toes + mild/mod motor deficit, Art inaudible, Ven audible); immediate IV unfractionated heparin + EMERGENT revascularization (<6 hours; surgical or mechanical thrombectomy)",
+          "Category I (Viable); discharge on oral apixaban and schedule elective outpatient duplex ultrasound in 1 week",
+          "Category III (Irreversible); proceed immediately to primary above-knee amputation without attempting limb salvage",
+          "Category IIa (Marginally threatened); perform 48-hour slow catheter-directed thrombolysis without systemic heparin"
+        ],
+        answer: 0,
+        rationale: "Rutherford ALI: I (Viable: no neuro deficit, Art+/Ven+) → urgent 6–24h; IIa (Marginal: minimal toe sensory loss, no motor deficit, Art±/Ven+) → urgent (CDT or surgery); IIb (Immediate: rest pain, sensory loss >toes, mild/mod motor weakness, Art−/Ven+) → immediate IV UFH (Class 1) + EMERGENT <6h revasc (surgery or rapid mechanical thrombectomy, as slow CDT alone may take too long); III (Irreversible: profound anesthesia/paralysis/rigor, Art−/Ven−) → primary amputation."
+      },
+      {
+        domain: "ALI Trials: STILE & TOPAS (CDT vs Surgery)",
+        stem: "What key principles emerged from the STILE and TOPAS randomized trials comparing catheter-directed thrombolysis (CDT) versus open surgical revascularization in Acute Limb Ischemia?",
+        options: [
+          "Comparable 1-year amputation-free survival overall; CDT is most effective in acute (<14 days) thrombosis and occluded bypass grafts/stents (revealing culprit lesions, ↓surgical morbidity), whereas surgery/mechanical thrombectomy is favored in Category IIb or >14-day occlusion (CDT ↑bleeding/ICH)",
+          "Systemic intravenous thrombolysis proved superior to both CDT and surgical thromboembolectomy in STILE and TOPAS",
+          "Catheter-directed thrombolysis eliminated all major hemorrhage and intracranial bleeding compared with open surgery",
+          "Open surgery was inferior to CDT in patients presenting with >14 days of chronic native vessel thrombosis"
+        ],
+        answer: 0,
+        rationale: "In STILE and TOPAS, CDT and surgery achieved similar amputation-free survival overall: CDT excelled in acute (<14d) thrombotic/graft occlusions (unmasking underlying stenoses for endo repair) at the cost of higher major bleeding (~12%) and ICH (~1–2%), whereas surgery beat CDT in symptoms >14d and remains vital in Category IIb rapid limb threat (alongside modern mechanical/aspiration thrombectomy). Systemic IV lysis is NOT recommended."
+      },
+      {
+        domain: "Reperfusion Injury & Compartment Syndrome",
+        stem: "Six hours after emergent surgical thromboembolectomy for a Category IIb acute femoral artery occlusion, a 69-year-old man develops severe tense calf swelling, excruciating pain with passive dorsiflexion of the toes, rising serum potassium (6.1 mEq/L), CK 28,000 U/L, and dark urine. What are the two complications and immediate treatments?",
+        options: [
+          "Acute compartment syndrome (urgent 4-compartment fasciotomy — do NOT wait for pulse loss!) and myonephropathic reperfusion syndrome (IV fluids/alkalinization, treat hyperkalemia/acidosis)",
+          "Post-reperfusion deep vein thrombosis alone; apply tight elastic compression stockings and elevate leg above head",
+          "Benign postoperative muscle soreness; administer IV morphine and check compartment pressures in 24 hours",
+          "Acute stent thrombosis; return to cath lab for repeat thrombolysis without evaluating calf compartments"
+        ],
+        answer: 0,
+        rationale: "Reperfusion of severely ischemic skeletal muscle triggers capillary leak/edema → acute compartment syndrome (pain out of proportion, tense calf, pain on passive stretch, paresthesias; compartment pressure >30 mmHg; pulse loss is a LATE sign → urgent 4-compartment fasciotomy!) plus washout of K⁺, H⁺, and myoglobin (hyperkalemia, metabolic acidosis, rhabdomyolysis/AKI)."
+      },
+      {
+        domain: "Atheroembolism (Cholesterol Crystal / Blue Toe)",
+        stem: "Ten days after transfemoral coronary angiography, a 73-year-old man with severe aortic atherosclerosis develops painful violaceous discoloration of three toes despite PALPABLE dorsalis pedis pulses, livedo reticularis on both thighs, serum creatinine rising from 1.2 to 2.9 mg/dL, eosinophilia, and low complement. What is the diagnosis and critical management rule?",
+        options: [
+          "Cholesterol crystal atheroembolism ('blue toe syndrome'); treat with high-intensity statins and supportive care — AVOID routine anticoagulation or thrombolytics (may destabilize plaque and worsen showering)",
+          "Acute macroembolic ALI from atrial fibrillation; initiate high-dose systemic thrombolysis immediately",
+          "Primary Raynaud phenomenon; start immediate-release nifedipine and reassure the patient of benign course",
+          "Contrast-induced nephropathy alone (never causes eosinophilia, livedo reticularis, or painful blue toes)"
+        ],
+        answer: 0,
+        rationale: "Cholesterol crystal atheroembolism (often triggered by angiography/vascular surgery/anticoagulation in severe aortic plaque) causes painful cyanotic toes WITH intact pedal pulses ('blue toe syndrome'), livedo reticularis, Hollenhorst retinal plaques, subacute AKI, eosinophilia, and hypocomplementemia. Management: high-intensity statin, avoid further arterial instrumentation, and AVOID initiating anticoagulation/thrombolysis unless strictly required for another indication."
+      },
+      {
+        domain: "Popliteal Artery Aneurysm",
+        stem: "A 71-year-old man has a prominent pulsatile mass behind his right knee. Duplex ultrasound confirms a 2.4-cm right popliteal artery aneurysm with mural thrombus. What are the classic epidemiologic associations, most frequent complication, and elective repair threshold?",
+        options: [
+          "Most common peripheral aneurysm (70%–80%); ~50% bilateral and 30%–50% have an AAA (screen contralateral knee & aorta!); most common complication is thrombosis/distal embolism (NOT rupture); repair ≥2.0 cm",
+          "Ruptures in >60% of cases while almost never causing distal thromboembolism; repair only at ≥5.5 cm",
+          "Occurs predominantly in young women under 40 years and has zero association with abdominal aortic aneurysm",
+          "Always presents with a completely normal contralateral popliteal artery and never requires ultrasound screening"
+        ],
+        answer: 0,
+        rationale: "Popliteal aneurysms account for 70%–80% of peripheral arterial aneurysms (predominantly older men): ~50% are bilateral and 30%–50% coexist with AAA (always screen both popliteal arteries and abdominal aorta!). Unlike AAA, their chief threat is acute thrombosis/distal embolization (high amputation risk) rather than rupture. Repair is indicated if symptomatic or asymptomatic ≥2.0 cm (especially with mural thrombus)."
+      },
+      {
+        domain: "Popliteal Artery Entrapment vs Cystic Adventitial Disease",
+        stem: "Two healthy 28-year-old athletic nonsmokers present with unilateral calf claudication: Patient A loses his pedal pulses during active plantar flexion/passive dorsiflexion (MRI shows medial head of gastrocnemius compressing the popliteal artery); Patient B has a smooth concentric 'hourglass' or 'scimitar' luminal narrowing on MRA from mucinous cysts within the arterial adventitia. Identify both conditions and treatments:",
+        options: [
+          "Patient A: Popliteal artery entrapment syndrome (PAES — surgical myotomy/release ± bypass); Patient B: Cystic adventitial disease (surgical cyst excision/resection; avoid balloon angioplasty/stenting — high recurrence)",
+          "Patient A: Thromboangiitis obliterans; Patient B: Fibromuscular dysplasia — both treated with balloon angioplasty",
+          "Both patients have premature atherosclerotic PAD best treated with popliteal drug-eluting stents and warfarin",
+          "Patient A: Baker cyst compression; Patient B: Popliteal aneurysm — both observed with cilostazol alone"
+        ],
+        answer: 0,
+        rationale: "In young athletic nonsmokers with calf claudication, suspect non-atherosclerotic popliteal disease: (1) PAES (anomalous gastrocnemius/popliteus compression → dynamic pulse loss with active plantar flexion/passive dorsiflexion → surgical release ± interposition vein graft); (2) Cystic adventitial disease (mucin-filled adventitial cysts causing 'scimitar' or 'hourglass' sign → surgical resection/excision; endo stenting fails)."
+      },
+      {
+        domain: "Thromboangiitis Obliterans (Buerger Disease)",
+        stem: "A 34-year-old man who smokes 2 packs/day presents with painful ischemic ulcerations of his right index finger and left great toe, migratory superficial nodular thrombophlebitis, and normal proximal femoral/brachial pulses. Angiography shows abrupt distal tibial/radial occlusions with classic 'corkscrew' collaterals and normal proximal vessels. What is the diagnosis and ONLY definitively effective treatment?",
+        options: [
+          "Thromboangiitis obliterans (Buerger disease — inflammatory panarteritis of small/medium vessels); complete permanent cessation of ALL tobacco/nicotine products is the only proven therapy to halt progression",
+          "Polyarteritis nodosa; high-dose cyclophosphamide and corticosteroids cure arterial occlusions even with continued smoking",
+          "Atherosclerotic CLTI; immediate distal radial and tibial drug-eluting stenting eliminates digital ulcer recurrence",
+          "Systemic lupus erythematosus; lifelong warfarin (INR 3.0–4.0) reverses corkscrew collateral remodeling"
+        ],
+        answer: 0,
+        rationale: "Buerger disease (thromboangiitis obliterans) is a segmental non-atherosclerotic inflammatory occlusive disease of small- and medium-sized distal arteries and veins (upper and lower limbs) in young (<45 yr) heavy smokers, featuring migratory superficial thrombophlebitis, Raynaud, and angiographic 'corkscrew' collaterals (vasa vasorum). Complete cessation of ALL tobacco/nicotine is the ONLY treatment that prevents amputation (steroids/immunosuppressants do NOT work)."
+      },
+      {
+        domain: "Raynaud Phenomenon (Primary vs Secondary)",
+        stem: "Compare Primary Raynaud phenomenon versus Secondary Raynaud phenomenon (e.g., systemic sclerosis) and their first-line pharmacotherapy:",
+        options: [
+          "Primary: young females (<30), symmetric, NO digital ulcers/necrosis, normal nailfold capillaries, negative ANA; Secondary: older onset (>30–40), asymmetric, digital ulcers, abnormal nailfold capillaries, positive autoantibodies; first-line drug = dihydropyridine CCB (nifedipine/amlodipine)",
+          "Primary Raynaud classically causes digital gangrene, dilated nailfold capillary loops, and high-titer anti-centromere antibodies",
+          "Nonselective beta-blockers and ergotamine are first-line therapies to suppress episodic digital vasospasm",
+          "Secondary Raynaud is unaffected by cold avoidance and responds best to intravenous unfractionated heparin"
+        ],
+        answer: 0,
+        rationale: "Raynaud causes triphasic color changes (white ischemia → blue cyanosis → red hyperemia). Primary (<30 yr, symmetric, normal nailfold capillaroscopy, no ulcers, negative ANA) vs Secondary (scleroderma/SLE/Buerger/vibration: older, asymmetric, abnormal nailfold capillaries, digital pits/ulcers). Treatment: cold avoidance, smoking cessation, avoid vasoconstrictors (ergots/decongestants/beta-blockers), DHP-CCB first-line (then PDE-5i, topical nitrates, ARB, IV prostacyclin for severe ulcers)."
+      },
+      {
+        domain: "Subclavian Stenosis & Coronary-Subclavian Steal",
+        stem: "A 67-year-old man who underwent LIMA-to-LAD CABG 5 years ago develops exertional chest angina AND dizziness whenever he paints overhead with his left arm. Exam shows right arm BP 142/84 mmHg and left arm BP 114/70 mmHg (28-mmHg differential) with a left supraclavicular bruit. What is the diagnosis and treatment?",
+        options: [
+          "Proximal left subclavian artery stenosis causing both vertebrobasilar subclavian steal AND coronary-subclavian steal (retrograde flow down the LIMA); treat with left subclavian stenting (or carotid-subclavian bypass)",
+          "Asymptomatic normal inter-arm blood pressure variation (<30 mmHg); reassure without vascular imaging",
+          "Acute LIMA graft occlusion requiring immediate redo median sternotomy and right internal mammary grafting",
+          "Isolated right carotid artery stenosis; perform right carotid endarterectomy to relieve left arm symptoms"
+        ],
+        answer: 0,
+        rationale: "Inter-arm SBP differential >15 mmHg strongly suggests subclavian/innominate stenosis (also an independent CV mortality marker). Proximal left subclavian stenosis causes retrograde flow down the ipsilateral vertebral artery (vertebrobasilar symptoms) AND—in LIMA-CABG patients—retrograde flow down the LIMA into the left arm during arm exercise ('coronary-subclavian steal' → angina/MI). Treat symptomatic/LIMA steal with endovascular stenting or carotid-subclavian bypass."
+      },
+      {
+        domain: "Fibromuscular Dysplasia (FMD)",
+        stem: "A 46-year-old nonsmoking woman with new-onset severe hypertension and pulsatile tinnitus undergoes renal and carotid CTA, showing a 'string-of-beads' appearance in the mid-to-distal right renal artery and both internal carotid arteries. What FMD subtype is this, what systemic screening is mandatory, and what is the preferred renal intervention?",
+        options: [
+          "Multifocal FMD (medial fibroplasia, 80%–90% of FMD); perform one-time head-to-pelvis CTA/MRA (high prevalence of occult aneurysms/dissections, ~20%–25%); treat symptomatic renal FMD with balloon angioplasty ALONE (avoid routine stenting)",
+          "Focal FMD (intimal fibroplasia); stenting is mandatory for all renal FMD lesions without prior balloon angioplasty",
+          "Atherosclerotic ostial renal artery stenosis; screen only the infrarenal aorta without cerebrovascular imaging",
+          "FMD occurs predominantly in elderly male smokers and never causes carotid dissection or SCAD"
+        ],
+        answer: 0,
+        rationale: "FMD (80%–90% women, non-atherosclerotic, non-inflammatory) presents as multifocal ('string-of-beads', >80%, mid/distal renal & carotid) or focal stenosis. Because FMD is systemic with ~20%–25% occult aneurysms/dissections (and strong SCAD overlap), ALL patients need one-time head-to-pelvis CTA/MRA. For renal FMD causing HTN, percutaneous transluminal balloon angioplasty WITHOUT routine stenting is Class 1 (high cure/improvement rates)."
+      },
+      {
+        domain: "Atherosclerotic Renal Artery Stenosis (CORAL & ASTRAL)",
+        stem: "A 72-year-old man with coronary artery disease, hypertension (BP 132/76 mmHg on amlodipine, chlorthalidone, and losartan), and stable eGFR 54 mL/min is incidentally found to have a 75% ostial left atherosclerotic renal artery stenosis. Based on CORAL and ASTRAL, what is recommended, and what clinical syndromes WOULD justify renal artery stenting?",
+        options: [
+          "Continue optimal medical therapy (CORAL/ASTRAL showed NO benefit of routine stenting on BP, CKD, or CV events); reserve stenting for recurrent flash pulmonary edema, refractory HTN, or rapidly declining CKD in bilateral/solitary RAS",
+          "Perform immediate ostial renal artery stenting because CORAL proved stenting reduces dialysis and CV death by 40%",
+          "Discontinue losartan permanently in unilateral RAS because ARBs are strictly contraindicated in all unilateral stenoses",
+          "Perform open surgical aortorenal bypass first-line over both medical therapy and endovascular stenting"
+        ],
+        answer: 0,
+        rationale: "Both ASTRAL and CORAL (n=947) demonstrated NO reduction in CV/renal events, BP, or mortality from routine stenting of atherosclerotic RAS vs optimal medical therapy (ACEi/ARB are safe and beneficial in unilateral RAS and often tolerated with close monitoring in bilateral RAS). Revascularization is reserved for recurrent 'flash' pulmonary edema (Pickering syndrome), refractory HTN despite maximal meds, or progressive ischemic nephropathy with bilateral/solitary-kidney RAS."
+      },
+      {
+        domain: "Chronic Mesenteric Ischemia",
+        stem: "A 68-year-old female smoker presents with severe cramping mid-abdominal pain beginning 20–30 minutes after every meal, 'food fear' (sitophobia), and a 12-kg unintentional weight loss over 6 months. How many of the three mesenteric arteries are typically diseased to cause symptoms, and what is first-line revascularization?",
+        options: [
+          "Typically ≥2 of the 3 splanchnic vessels (celiac, SMA, IMA) due to rich collaterals (arc of Riolan / meandering mesenteric); endovascular angioplasty/stenting (primarily targeting SMA) is first-line over open bypass",
+          "Isolated 50% stenosis of the inferior mesenteric artery alone routinely produces severe food fear and weight loss",
+          "Manage conservatively with supervised walking exercise and cilostazol because revascularization is contraindicated",
+          "Symptoms begin strictly 4 hours after fasting and are relieved immediately by consuming a large high-fat meal"
+        ],
+        answer: 0,
+        rationale: "Because of rich splanchnic collaterals (pancreaticoduodenal arcades, marginal artery of Drummond, arc of Riolan), chronic mesenteric ischemia almost always requires severe stenosis/occlusion of ≥2 of the 3 vessels (celiac, SMA, IMA). Classic triad: postprandial angina (15–30 min after eating), sitophobia (food fear), and weight loss. Endovascular stenting (targeting SMA first) is preferred first-line over open surgical bypass."
+      },
+      {
+        domain: "Acute Mesenteric Ischemia (AMI)",
+        stem: "A 75-year-old man with atrial fibrillation develops sudden, excruciating periumbilical pain completely out of proportion to a soft, nontender abdominal exam, accompanied by nausea and serum lactate 4.8 mmol/L. What is the most common etiology of acute mesenteric ischemia, the diagnostic test of choice, and how does Nonocclusive Mesenteric Ischemia (NOMI) differ?",
+        options: [
+          "SMA embolism (40%–50%, most common); biphasic CTA abdomen/pelvis is diagnostic test of choice; NOMI (~20%) results from severe low-flow/vasopressor-induced splanchnic vasospasm (treat underlying shock + intra-arterial papaverine)",
+          "Mesenteric venous thrombosis accounts for 85% of AMI; upright abdominal radiograph excludes early bowel ischemia with 98% sensitivity",
+          "Normal serum lactate and soft abdominal exam reliably rule out acute SMA embolism within the first 6 hours",
+          "NOMI is treated with emergent surgical embolectomy rather than reversing low cardiac output and vasopressors"
+        ],
+        answer: 0,
+        rationale: "Acute mesenteric ischemia (mortality 50%–70%) classically presents with 'pain out of proportion to exam.' Etiologies: SMA embolism (40%–50%, most common), SMA thrombosis (20%–35%), NOMI (~20%, low-output shock/vasopressors/digoxin → splanchnic vasoconstriction), and mesenteric venous thrombosis (5%–15%, anticoagulate). Order immediate biphasic CTA (don't wait for peritonitis or high lactate); initiate IV UFH + resuscitation + urgent revasc/laparotomy."
+      },
+      {
+        domain: "Post-Revascularization Surveillance",
+        stem: "A 66-year-old man underwent femoropopliteal bypass using an autologous great saphenous vein (GSV) graft for CLTI. How does the utility of routine duplex ultrasound surveillance differ for autologous vein bypass grafts versus prosthetic bypass grafts or peripheral stents?",
+        options: [
+          "Routine duplex surveillance (e.g., 1, 3, 6, 12 mo then annually) is Class 1/2a for autologous vein grafts to detect asymptomatic high-grade stenoses (PSV >300 cm/s or ratio >3.5) before thrombosis; less proven for prosthetic grafts",
+          "Autologous vein grafts never develop intimal hyperplasia so duplex surveillance is unnecessary after hospital discharge",
+          "Prosthetic PTFE grafts show slow progressive stenoses easily rescued by routine monthly duplex surveillance",
+          "Resting ABI changes alone detect >95% of impending vein graft failures prior to complete occlusion"
+        ],
+        answer: 0,
+        rationale: "Autologous vein bypass grafts develop focal intimal hyperplastic stenoses (especially in year 1) that can be preemptively revised before catastrophic thrombosis—making periodic clinical + ABI + duplex ultrasound surveillance valuable (PSV >300 cm/s, Vr >3.5, or low graft velocity <45 cm/s signals threatened graft). Prosthetic grafts tend to thrombose abruptly with less benefit from routine duplex surveillance."
+      },
+      {
+        domain: "Primary Amputation & Post-Amputation Prognosis",
+        stem: "A 78-year-old nonambulatory nursing home resident with advanced dementia, severe knee contractures, and extensive unreconstructable wet forefoot/heel gangrene (Rutherford Category 6 / ALI Category III) presents to the limb salvage team. When is primary amputation preferred over attempted revascularization, and what is the 1-year mortality after major amputation?",
+        options: [
+          "Primary amputation is indicated for nonviable/unsalvageable tissue, overwhelming life-threatening sepsis/gangrene, or nonambulatory patients with fixed contractures/no realistic functional goal; 1-yr mortality after major amputation is very high (~30%–50%)",
+          "Primary amputation is strictly contraindicated in all patients regardless of sepsis, fixed contractures, or irreversible Category III rigor",
+          "Above-knee amputation has lower energy expenditure for prosthetic walking and lower mortality than below-knee amputation",
+          "Major amputation eliminates excess cardiovascular mortality in PAD, reducing 1-year death rates to <5%"
+        ],
+        answer: 0,
+        rationale: "Primary amputation (without prior revascularization) is appropriate for irreversible Category III ischemia, overwhelming life-threatening infection/gangrene, extensive unreconstructable tissue necrosis, or nonambulatory patients with fixed flexion contractures. Preserving the knee joint (below-knee vs above-knee) drastically reduces walking energy cost and improves rehabilitation. Major amputation carries devastating 1-year mortality (~30%–50%)."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'daylight') {
+        htmlEl.classList.add('daylight');
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      } else {
+        htmlEl.classList.remove('daylight');
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDay = document.documentElement.classList.contains('daylight');
+      applyTheme(isDay ? 'nightlight' : 'daylight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'nightlight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'nightlight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 40.'
+          : 'Review the red navigator items and Board Pearls tab to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['abi', 'gdmt', 'clti'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch40_pad_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

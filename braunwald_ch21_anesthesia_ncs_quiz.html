@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en" class="daylight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 21: Anesthesia &amp; Noncardiac Surgery (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Theme Tokens: Daylight (Default) & Nightlight (@apex_quiz_time) */
+    :root {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-strong: #B45309;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html.dark {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-strong: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-accent-text { color: var(--accent-strong); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time — Daylight Default + Nightlight Switch) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <!-- Left: Official Apex Academy Cardiology Emblem & Chapter Title -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 112" class="w-full h-full" aria-label="Apex Academy Cardiology Logo">
+            <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+            <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+            <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+            <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+            <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+            <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 21</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Anesthesia &amp; Noncardiac Surgery</h1>
+        </div>
+      </div>
+
+      <!-- Right: Back to Menu, Theme Switch, Live Score, One-Tap .HTML Export, Reset -->
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">🌙</span><span id="themeLabel" class="hidden md:inline">Night</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black theme-accent-text leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset All Questions" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Column Tab Navigation Bar -->
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          PDF Algorithms
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <!-- Horizontally Scrollable Question Navigator (1 to 50) -->
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold theme-accent-text">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <!-- Completion Summary Banner -->
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <!-- Clinical Vignette Card -->
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border theme-accent-text text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+
+        <!-- 4 Touch-Friendly Options (A–D) -->
+        <div id="optionsList" class="space-y-2.5"></div>
+
+        <!-- Immediate Rationale Feedback Box -->
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <!-- Previous / Clear / Next Controls -->
+      <div class="flex items-center justify-between gap-2 sm:gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-3.5 sm:px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="clearBtn" onclick="clearCurrentAnswer()" title="Clear selected answer for this question to answer again" class="px-3.5 sm:px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition flex items-center justify-center gap-1.5">
+          <span>↺</span><span>Clear</span>
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-4 sm:px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PDF ALGORITHMS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest theme-accent-text">Source Chapter • Braunwald's Heart Disease (2026)</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 21: Anesthesia &amp; Noncardiac Surgery in Patients With Heart Disease (Fleisher &amp; Beckman)</div>
+            <div class="text-xs theme-muted mt-0.5">2024 AHA/ACC &amp; 2022 ESC Algorithms, Risk Calculators, DASI, Stent Timing &amp; Perioperative Trials</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Ch. 21</span>
+        </div>
+      </div>
+
+      <!-- Interactive Sub-Tabs -->
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('stepwise')" id="algoBtn-stepwise" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">2024 ACC/AHA &amp; ESC</button>
+        <button onclick="switchAlgoSub('calculators')" id="algoBtn-calculators" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Risk Scores &amp; DASI</button>
+        <button onclick="switchAlgoSub('stents')" id="algoBtn-stents" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Stents &amp; Meds</button>
+      </div>
+
+      <!-- Sub-panel: 2024 ACC/AHA & 2022 ESC Algorithms -->
+      <div id="algo-stepwise" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">2024 AHA/ACC Stepwise Perioperative Pathway (Fig. 21.1) vs. 2022 ESC (Fig. 21.2)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl theme-inset border space-y-1.5">
+            <div class="font-black theme-accent-text">2024 AHA/ACC Steps (Fig. 21.1)</div>
+            <ul class="list-disc pl-4 space-y-1 theme-subtext">
+              <li><strong>Emergency NCS?</strong> Proceed immediately to surgery.</li>
+              <li><strong>Active Acute Condition?</strong> (ACS, unstable arrhythmia, decompensated HF) → Stabilize / multidisciplinary deferral.</li>
+              <li><strong>Risk Modifiers?</strong> Severe VHD, severe PH, elevated-risk CHD, prior stents/CABG, recent stroke, CIED, frailty → Team consult + ECG (2a) + Echo if suspected VHD/HF (1/2a).</li>
+              <li><strong>Calculator (2a):</strong> Low risk (&lt;1% / RCRI ≤1) → Proceed. Elevated (&gt;1% / RCRI &gt;1) → Assess DASI (≤34 / &lt;4 METs = poor, 2a).</li>
+              <li><strong>Biomarkers (if testing changes care):</strong> BNP (&gt;92 ng/L) / NT-proBNP (≥300 ng/L) [2a] or Troponin (&gt;99th% URL) [2b]. Normal → Proceed. Abnormal → Multidisciplinary review → consider Echo / Stress (2b) / CCTA (2b) / Postop Tn surveillance (2b).</li>
+            </ul>
+          </div>
+          <div class="p-3.5 rounded-xl theme-inset border space-y-1.5">
+            <div class="font-black theme-accent-text">2022 ESC Algorithm (Fig. 21.2)</div>
+            <ul class="list-disc pl-4 space-y-1 theme-subtext">
+              <li><strong>&lt;65 yr, no CVD/risk factors:</strong> Low/Interm NCS → None; High-risk NCS (&gt;45 yr) → consider ECG + biomarkers (Class IIa).</li>
+              <li><strong>≥65 yr or CV risk factors:</strong> Low-risk NCS → None; Interm &amp; High-risk NCS → ECG + biomarkers (Class I) + functional capacity (Class IIa).</li>
+              <li><strong>Established CVD:</strong> Low-risk → None; Interm → ECG + biomarkers (Class I) + functional capacity (Class IIa); High-risk → add Cardiology consultation + multidisciplinary decision.</li>
+              <li><strong>CCS Approach:</strong> RCRI + BNP/NT-proBNP to direct postoperative troponin monitoring rather than preoperative stress testing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-panel: Risk Calculators & DASI -->
+      <div id="algo-calculators" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">Perioperative Risk Calculators (Table 21.1) &amp; DASI (Table 21.2)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Calculator</th>
+                <th class="py-2 pr-3">Key Predictors</th>
+                <th class="py-2 pr-3">Elevated Cutoff</th>
+                <th class="py-2">Validation ROC</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">RCRI (Lee 1999)</td><td class="py-2 pr-3">High-risk surg, IHD, HF, CVD, insulin DM, Cr ≥2.0</td><td class="py-2 pr-3">RCRI &gt;1</td><td class="py-2">0.81 (0.75*)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">MICA (Gupta 2011)</td><td class="py-2 pr-3">Age, ASA, functional status, Cr, procedure type</td><td class="py-2 pr-3">&gt;1%</td><td class="py-2">0.87</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">ACS-NSQIP (2013)</td><td class="py-2 pr-3">21 preop factors + 1557 CPT codes (1.41M pts)</td><td class="py-2 pr-3">&gt;1%</td><td class="py-2">0.88 MI/0.94 death</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">AUB-HAS2 (2019)</td><td class="py-2 pr-3">Heart dz, Angina/dyspnea, Age ≥75, Hb &lt;12, Vascular, Emerg</td><td class="py-2 pr-3">Score ≥2</td><td class="py-2">0.82 (beat RCRI)</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">SORT (UK 2014)</td><td class="py-2 pr-3">ASA, urgency, high-risk, severity, malignancy, age &gt;65</td><td class="py-2 pr-3">&gt;1%</td><td class="py-2">0.91</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">DASI Formula</td><td class="py-2 pr-3" colspan="3">12-item weighted score (max 58.2); <strong>DASI ≤34 ≈ &lt;4 METs</strong>. Only functional metric linked to 30-d death/MI in METS study.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Sub-panel: Stents & Perioperative Meds -->
+      <div id="algo-stents" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">Post-PCI Timing (Fig. 21.3) &amp; Perioperative Pharmacotherapy</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">Balloon Angioplasty Only:</strong> Delay NCS <strong>&gt;14 days</strong> (Class 1).</li>
+          <li><strong class="theme-text">Bare-Metal Stent (BMS):</strong> Delay NCS <strong>&gt;30 days</strong> (Class 1).</li>
+          <li><strong class="theme-text">DES for ACS:</strong> Delay <strong>≥12 months</strong> (Class 1); ≥3 months if time-sensitive (Class 2b); ≤1 month = <strong>Class 3 Harm</strong>.</li>
+          <li><strong class="theme-text">DES for CCD:</strong> Delay <strong>≥6 months</strong> (Class 2a); ≥3 months if time-sensitive (Class 2b); ≤1 month = <strong>Class 3 Harm</strong>.</li>
+          <li><strong class="theme-text">Beta-Blockers (Table 21.3):</strong> Continue chronic BBs (Class 1); new indication start optimally &gt;7d preop (Class 2b); day-of-surgery initiation = <strong>Class 3 Harm</strong> (POISE ↑stroke/death).</li>
+          <li><strong class="theme-text">Statins / Clonidine / ASA / Colchicine / TXA:</strong> Continue statins (and reload in CAD emergency surgery); POISE-2 showed clonidine ↑hypotension/arrest and ASA ↑bleeding without MI cut; COP-AF colchicine neutral; TXA cut bleeding 24% (noninferiority for CV not established).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest theme-accent-text">High-Yield Board Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 21 Landmark Trials &amp; Classic Perioperative Traps</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • HF &amp; AF Eclipse CAD in 30-Day Mortality</span>
+          <p class="theme-subtext">In the Alberta cohort (van Diepen et al., n=38,047), 30-day postoperative mortality was <strong>9.3%</strong> in nonischemic HF, <strong>9.2%</strong> in ischemic HF, and <strong>6.4%</strong> in preoperative AF—dramatically higher than <strong>2.9%</strong> in stable CAD.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Secular Shift: Non-CV Death &amp; Type 2 MI</span>
+          <p class="theme-subtext">Perioperative Type 1 MI requiring revascularization is rare (0.14%–0.5%; only 2 of 7521 patients in POISE!). Type 2 supply-demand MI accounts for ~40% of periop MIs, and <strong>non-CV death now exceeds CV death</strong> after noncardiac surgery (even when troponin is elevated in VISION).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • METS Study &amp; Why Stress Testing Was Downgraded</span>
+          <p class="theme-subtext">Subjective clinician/patient MET estimates fail to predict MACE; in METS, <strong>only the structured DASI questionnaire</strong> predicted 30-day death/MI (CPET did not improve cardiac discrimination). Because preoperative revascularization fails to cut MI/death (except unprotected left main), stress testing and CCTA are now <strong>Class 2b</strong> only after abnormal biomarkers when results will alter care.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • No Single "Cardiac Anesthetic" &amp; REGAIN Hip Trial</span>
+          <p class="theme-subtext">High-dose opioids showed no advantage over balanced inhalational anesthesia; extubation may pose greater ischemic stress than intubation. In REGAIN, spinal anesthesia was <strong>not superior</strong> to general anesthesia for survival or ambulation in hip fracture surgery (and had more postoperative pain).</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 5 • AI Governance (FAVES &amp; HTI-1)</span>
+          <p class="theme-subtext">Machine learning models outperform traditional calculators (ROC 0.95 for in-hospital mortality; 0.91 vs 0.58–0.74 for CEA MACE), governed under the 2023 Executive Order <strong>FAVES</strong> criteria (Fair, Appropriate, Valid, Effective, Safe), ONC <strong>HTI-1</strong> transparency rule, and assurance laboratories.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Standardized Apex Academy Footer -->
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 112" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+          <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+          <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+          <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+          <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+          <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy Cardiology — Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <!-- Custom Reset Confirmation Modal (#resetModal) -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Entire Quiz?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset All</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 50 High-Yield Cardiology Board-Level Questions: Braunwald Ch. 21 (Anesthesia & Noncardiac Surgery)
+    const RAW_QUESTIONS = [
+      {
+        domain: "Epidemiology & Secular Trends",
+        stem: "A hospital quality committee is auditing surgical outcomes across major inpatient noncardiac procedures. Based on secular trends summarized in Braunwald Chapter 21 (NSQIP & global surgical data), which statement accurately characterizes contemporary perioperative mortality and myocardial injury?",
+        options: [
+          "Perioperative MI and CV death rates are declining (NSQIP 0.37% MI, 1.04% death), non-CV death is now the leading cause of mortality, and myocardial injury adds ~6.8 days to length of stay",
+          "Perioperative Type 1 STEMI has doubled over the past decade and now accounts for >80% of all 30-day noncardiac surgical mortality",
+          "Increasing ambulatory surgery volume has lowered the average cardiovascular risk profile of remaining surgical inpatients",
+          "Perioperative myocardial injury increases hospital length of stay by <1 day and carries no long-term readmission or mortality impact"
+        ],
+        answer: 0,
+        rationale: "Over 14M inpatient and 19M ambulatory surgeries occur annually in the US (>300M globally). Shifting lower-risk cases to outpatient centers raises inpatient CV risk. Perioperative myocardial injury adds an average of 6.8 days to LOS and worsens long-term survival, yet overall MI/CV death rates are falling (NSQIP 3.85M: 0.37% MI, 1.04% death) and non-CV death is now the leading cause of perioperative mortality."
+      },
+      {
+        domain: "Type 1 vs Type 2 Perioperative MI",
+        stem: "A 71-year-old man develops postoperative troponin elevation with subtle T-wave inversions after prolonged intraoperative hypotension (SBP 72 mmHg) during colectomy. Based on contemporary NIS analyses cited in Chapter 21, how does Type 2 perioperative MI compare with Type 1 perioperative MI?",
+        options: [
+          "Type 2 MI accounts for ~40% of perioperative MIs, reflects subendocardial hemodynamic supply-demand mismatch, is less often managed invasively, and has lower mortality than Type 1 MI",
+          "Type 2 MI accounts for <5% of perioperative MIs, requires emergent fibrinolysis, and carries twofold higher mortality than Type 1 MI",
+          "Type 1 plaque-rupture MI requiring invasive coronary intervention occurs in >10% of all hospitalized noncardiac surgery patients",
+          "Only Type 1 perioperative MI increases 30-day mortality, whereas Type 2 perioperative MI carries a completely benign prognosis"
+        ],
+        answer: 0,
+        rationale: "Both Type 1 and Type 2 perioperative MIs elevate troponin and increase mortality, but Type 1 frequency is declining while Type 2 MI (hemodynamic supply-demand subendocardial ischemia) accounts for ~40% of perioperative MIs, is less likely to undergo invasive management, and has lower mortality than Type 1 MI. In the NIS (~5M pts), overall MI was 0.82% and only 0.14% had invasive management for Type 1 MI."
+      },
+      {
+        domain: "Timing of Surgery After Prior MI",
+        stem: "A 66-year-old man suffered an NSTEMI 6 weeks ago (medically stabilized without stenting) and now requires an elective ventral hernia repair. Based on the UK 21-million-patient surgical cohort (Chalitsios et al.) and AHA/ACC Task Force guidance, how does post-MI surgical mortality evolve over time?",
+        options: [
+          "Adjusted 30-day mortality is ~6-fold higher in the first 2 months, normalizes by 11 months (not significantly elevated >6 mo), and AHA/ACC defines the highest-risk window as within 30 days",
+          "Adjusted 30-day mortality remains elevated 10-fold permanently for 5 years after any myocardial infarction regardless of stability",
+          "Elective noncardiac surgery carries zero excess mortality once 72 hours have elapsed after an acute myocardial infarction",
+          "Prior coronary revascularization lowers perioperative MACCE below that of patients without any history of coronary artery disease"
+        ],
+        answer: 0,
+        rationale: "In the UK cohort (>21M surgeries), adjusted 30-day death fell stepwise from 6-fold in the first 2 months after a CV event to normalizing at 11 months (not significantly higher >6 mo). The AHA/ACC Task Force identifies the first 30 days post-MI (plaque/myocardial healing) as highest risk, after which risk depends on active ischemia. Note: in NIS, prior revasc (8% of cohort) marked higher baseline CAD risk (MACCE 4% vs 2.6%)."
+      },
+      {
+        domain: "Coronary Calcium & Preop CAD Philosophy",
+        stem: "A 64-year-old asymptomatic man scheduled for colectomy had an incidental finding of moderate coronary artery calcification on a nongated staging chest CT. Based on ENCORES and Chapter 21 principles, how should this finding be interpreted?",
+        options: [
+          "Coronary calcium on nongated noncardiac chest CT is associated with perioperative MACE, and should guide GDMT/risk-factor optimization without prompting routine testing unless management changes",
+          "Incidental coronary calcium on nongated chest CT has zero association with perioperative cardiovascular events",
+          "Any coronary calcium on staging CT mandates immediate preoperative invasive coronary angiography and prophylactic stenting",
+          "Preoperative medications for stable CAD should be markedly more aggressive than nonsurgical guidelines solely for the day of surgery"
+        ],
+        answer: 0,
+        rationale: "ENCORES (Choi et al.) demonstrated that even coronary calcium identified on nongated chest CT for noncardiac indications associates with perioperative MACE. However, Chapter 21 emphasizes that preoperative testing should NOT be done unless results alter management, and medical therapy should mirror nonsurgical guideline-directed therapy."
+      },
+      {
+        domain: "Perioperative Hypertension & Crisis",
+        stem: "A 69-year-old man scheduled for elective knee arthroplasty has a preoperative BP of 162/96 mmHg on amlodipine and hydrochlorothiazide with no end-organ symptoms. What do large prospective studies show about mild-to-moderate chronic hypertension, and what defines a postoperative hypertensive crisis?",
+        options: [
+          "Mild-to-moderate chronic HTN is NOT an independent predictor of postop cardiac complications (continue meds, do not delay even at DBP >110 absent urgency/emergency); crisis = DBP >120 + end-organ damage",
+          "Mild-to-moderate chronic HTN triples perioperative MI and mandates canceling surgery whenever SBP exceeds 150 mmHg",
+          "All chronic antihypertensive medications should be discontinued 5 days before surgery to prevent intraoperative hypotension",
+          "Abrupt preoperative withdrawal of clonidine or beta-blockers prevents postoperative hypertensive crises"
+        ],
+        answer: 0,
+        rationale: "Prospective trials have NOT established mild-to-moderate chronic HTN as an independent predictor of postop MI, death, or HF. Continue chronic antihypertensives (abrupt withdrawal of clonidine or beta-blockers, or MAOIs + sympathomimetics, precipitates hypertensive crisis = DBP >120 + impending/actual end-organ damage). Little evidence supports delaying surgery for DBP >110 absent hypertensive urgency/emergency."
+      },
+      {
+        domain: "Perioperative ACEi/ARB & BP Trials (INPRESS / POISE-3)",
+        stem: "A 67-year-old man taking lisinopril 20 mg daily for hypertension is scheduled for major abdominal surgery. Regarding day-of-surgery ACEi/ARB management and perioperative BP targets (INPRESS & POISE-3), which statement is accurate?",
+        options: [
+          "Evidence supports either holding or continuing ACEi/ARB (continuation may need vasopressin for refractory hypotension; restart ASAP postop); POISE-3 showed no vascular outcome difference between hypotension- and hypertension-avoidance",
+          "Continuing ACE inhibitors on the day of surgery permanently prevents intraoperative hypotension and eliminates vasopressor need",
+          "POISE-3 proved that strictly avoiding hypotension reduced 30-day vascular death and myocardial injury by 45%",
+          "Once withheld on the morning of surgery, ACE inhibitors and ARBs should remain discontinued for at least 30 days postoperatively"
+        ],
+        answer: 0,
+        rationale: "Debate persists on holding vs. continuing ACEi/ARBs on the day of surgery (continuation may provoke refractory hypotension responsive to vasopressin; always restart as soon as possible postop). While INPRESS tested individualized SBP within 10% of resting BP, POISE-3 showed neither a hypotension-avoidance nor hypertension-avoidance strategy reduced major vascular outcomes—though maintaining controlled BP remains essential."
+      },
+      {
+        domain: "Heart Failure vs CAD Perioperative Mortality",
+        stem: "In the landmark Alberta population-based cohort of 38,047 surgical patients (van Diepen et al.) cited in Chapter 21, how did 30-day postoperative mortality compare among nonischemic heart failure, ischemic heart failure, preoperative atrial fibrillation, and coronary artery disease?",
+        options: [
+          "Nonischemic HF (9.3%), ischemic HF (9.2%), and preoperative AF (6.4%) all carried markedly HIGHER 30-day mortality than stable CAD (2.9%)",
+          "Stable CAD (9.5%) carried threefold higher 30-day postoperative mortality than nonischemic HF (2.8%) and AF (2.5%)",
+          "Only ischemic HF with reduced LVEF carried elevated mortality, whereas nonischemic HF had mortality identical to healthy controls",
+          "Preoperative atrial fibrillation conferred lower 30-day mortality (1.1%) than coronary artery disease"
+        ],
+        answer: 0,
+        rationale: "Heart failure now eclipses CAD as a driver of perioperative adverse events: van Diepen et al. reported 30-day mortality of 9.3% in nonischemic HF, 9.2% in ischemic HF, and 6.4% in preoperative AF, versus 2.9% in CAD! Patients with HF must be optimized to a euvolemic, stable state before elective surgery."
+      },
+      {
+        domain: "Natriuretic Peptides: VISION & STOP-HF",
+        stem: "A 70-year-old man with hypertension and diabetes (no known HF) undergoes preoperative NT-proBNP measurement before major vascular surgery. Based on the VISION cohort (10,402 patients) and STOP-HF trial (Ledwidge et al.), what prognostic risk does NT-proBNP ≥1500 pg/mL confer?",
+        options: [
+          "30-day vascular mortality rises stepwise from 0.2% (<100 pg/mL) to 2.1% (≥1500 pg/mL, HR 6.8; all-cause death 0.3% → 3.4%, HR 8.4) plus higher incident POAF; STOP-HF used BNP ≥50 pg/mL to cut incident LV dysfunction/HF",
+          "NT-proBNP predicts only postoperative fluid overload and shows zero correlation with 30-day vascular death or incident AF",
+          "STOP-HF proved that preoperative BNP <500 pg/mL mandates immediate coronary angiography before outpatient surgery",
+          "Preoperative NT-proBNP has a validated algorithmic medical intervention that cuts 30-day surgical mortality by 50%"
+        ],
+        answer: 0,
+        rationale: "In VISION (n=10,402), preoperative NT-proBNP correlated steeply with 30-day vascular death (0.2% at <100 → 2.1% at ≥1500 pg/mL, HR 6.8), all-cause death (0.3% → 3.4%, HR 8.4), MINS, and incident AF. In STOP-HF (nonsurgical), BNP ≥50 pg/mL screening + cardiology referral reduced incident LV dysfunction/HF—though how to modify surgical risk after abnormal BNP remains under study."
+      },
+      {
+        domain: "Hypertrophic Cardiomyopathy in Noncardiac Surgery",
+        stem: "A 58-year-old man with obstructive hypertrophic cardiomyopathy (resting LVOT gradient 45 mmHg, NYHA Class II) is scheduled for open colectomy. Based on contemporary studies cited in Chapter 21, what is his primary perioperative risk and most important risk determinant?",
+        options: [
+          "Contemporary perioperative mortality is low (most events are perioperative heart failure rather than death); major surgery and longer surgical duration—NOT anesthesia type—are the key independent risk factors",
+          "Obstructive HCM carries a 35% perioperative mortality rate under general anesthesia, mandating routine preoperative septal myectomy",
+          "General anesthesia is an independent cause of sudden death in HCM, making spinal neuraxial blockade mandatory",
+          "Perioperative fluid and vasopressor management in HCM is identical to that of dilated cardiomyopathy with severe systolic failure"
+        ],
+        answer: 0,
+        rationale: "Although obstructive HCM was historically considered extremely high risk, contemporary studies show low perioperative mortality with most complications being perioperative HF rather than death. Preop characterization guides fluid/vasopressor management (maintaining preload/afterload unlike DCM). Anesthesia type is NOT an independent risk factor; major surgery and longer operative duration are."
+      },
+      {
+        domain: "Aortic Stenosis & Noncardiac Surgery",
+        stem: "A 76-year-old woman with severe AS (AVA 0.8 cm², mean gradient 48 mmHg) has NO angina, syncope, or dyspnea and needs elective colon cancer resection. Based on the Danish and Taiwanese matched cohorts cited in Chapter 21, how does asymptomatic vs. symptomatic AS affect risk, and what is the role of balloon aortic valvuloplasty (BAV)?",
+        options: [
+          "Asymptomatic severe AS carries acceptable elective risk (no ↑MACE/death in Danish cohort; modest 1.3%→1.6% death in Taiwanese), whereas symptomatic AS and emergency surgery sharply ↑MACE/death; BAV carries substantial risk with little proven perioperative benefit",
+          "Asymptomatic severe AS carries a 25% elective surgical mortality, requiring routine preoperative balloon aortic valvuloplasty in every patient",
+          "Symptomatic critical AS (angina, syncope, HF) carries identical perioperative risk to asymptomatic AS during emergency surgery",
+          "Balloon aortic valvuloplasty is low-risk and provides durable 5-year valve durability superior to TAVR"
+        ],
+        answer: 0,
+        rationale: "Critical symptomatic AS (triad: angina, syncope, HF) and emergency surgery sharply increase perioperative MACE and death, warranting evaluation for AVR/TAVR. However, asymptomatic severe AS can undergo necessary elective NCS with acceptable risk (Danish cohort: no ↑MACE/death; Taiwanese cohort: modest 1.3%→1.6% death). BAV carries high procedural morbidity/mortality and minimal evidence of perioperative risk reduction."
+      },
+      {
+        domain: "Mitral Stenosis & Balloon Valvuloplasty",
+        stem: "A 44-year-old woman with previously undiagnosed moderate-to-severe rheumatic mitral stenosis (pliable noncalcified leaflets, no severe subvalvular fibrosis) is scheduled for elective abdominal hysterectomy. What perioperative triggers precipitate acute decompensation in MS, and how does mitral valvuloplasty compare with aortic valvuloplasty?",
+        options: [
+          "Tachycardia (e.g., uncontrolled AF) and volume loading precipitate severe left-sided HF; unlike aortic valvuloplasty, percutaneous mitral balloon valvuloplasty often provides both short- and long-term benefit",
+          "Mitral valve disease carries higher perioperative mortality than critical aortic stenosis, and mitral balloon valvuloplasty is contraindicated",
+          "Bradycardia and mild hypovolemia are the primary triggers of acute pulmonary edema in occult rheumatic mitral stenosis",
+          "Mitral balloon valvuloplasty is preferred specifically when leaflets are heavily thickened with severe subvalvular calcification"
+        ],
+        answer: 0,
+        rationale: "Mitral valve disease carries lower overall perioperative risk than AS, yet occult rheumatic MS can trigger severe pulmonary edema during tachycardia (AF shortening diastole) and volume loading. Unlike BAV for AS, percutaneous mitral balloon valvuloplasty yields durable short- and long-term benefit in suitable (pliable, non-calcified) younger patients."
+      },
+      {
+        domain: "Mechanical Prosthetic Valves & Bridging",
+        stem: "A 68-year-old man with a mechanical mitral valve and atrial fibrillation on warfarin requires elective colon resection. Regarding perioperative warfarin cessation, LMWH bridging, and high-risk valve criteria in Chapter 21, which statement is accurate?",
+        options: [
+          "Commonly stop warfarin 3–5d preop (INR <1.5) and resume POD 1; reserve heparin/LMWH bridging for high-risk valves (mechanical MV/TV, or mechanical AV + AF/prior TE/hypercoag/older-gen/EF <30%/>1 valve); note residual LMWH effect in up to 2/3 of patients",
+          "Never interrupt warfarin for major intra-abdominal surgery; proceed with open colectomy at an INR of 3.2",
+          "All patients with a modern bileaflet mechanical aortic valve and normal sinus rhythm require mandatory full-dose LMWH bridging",
+          "Mechanical valve patients do not require infective endocarditis antibiotic prophylaxis for procedures causing transient bacteremia"
+        ],
+        answer: 0,
+        rationale: "Warfarin is typically held ~3–5 days preop (INR <1.5) and resumed POD 1 (endocarditis prophylaxis is required for bacteremia-inducing procedures). Because bridging carries major bleeding (~6.7% in the 224-pt cohort, with residual LMWH effect in up to 2/3), AHA/ACC & ACCP reserve bridging for high-risk mechanical valves (mechanical MV/TV—especially with stroke risk factors—or mechanical AV with AF, prior TE, hypercoagulability, older-gen valve, EF <30%, or >1 mechanical valve)."
+      },
+      {
+        domain: "Adult Congenital Heart Disease & Eisenmenger",
+        stem: "A 32-year-old woman with repaired congenital heart disease (and a second patient with Eisenmenger syndrome) requires noncardiac surgery. What did NSQIP/Nationwide Readmissions Database analyses and the 103-case Eisenmenger review demonstrate?",
+        options: [
+          "Adults with CHD have 76% higher adjusted in-hospital mortality (+1.5d LOS); in Eisenmenger syndrome (14% mortality overall), mortality was 5% with regional vs 18% with general anesthesia (deaths driven mainly by disease/surgery), and IE prophylaxis is needed",
+          "Once childhood congenital heart surgery is completed, adult noncardiac surgical risk returns to general population baseline",
+          "Regional anesthesia doubled mortality compared with general anesthesia in the 103-case Eisenmenger surgical review",
+          "Paradoxical embolization, hypoxemia, and infective endocarditis are negligible concerns in adult CHD undergoing surgery"
+        ],
+        answer: 0,
+        rationale: "In the Nationwide Readmissions Database (5234 CHD pts), adult CHD increased adjusted in-hospital mortality by 76% and LOS by 1.5 days (NSQIP 19–39 yr prior cardiac surgery also ↑death/MI/stroke/reop). In Eisenmenger/PH (103 cases, 14% overall mortality), regional anesthesia (historically avoided for fear of R→L shunt worsening) had 5% mortality vs 18% with general—suggesting surgery/disease drive outcomes. IE prophylaxis applies."
+      },
+      {
+        domain: "Postoperative Atrial Fibrillation (POAF) & Conduction",
+        stem: "A 72-year-old man with asymptomatic baseline left bundle branch block (LBBB) and no history of syncope or advanced AV block is scheduled for colorectal surgery. Which statement accurately reflects Chapter 21 data on POAF and perioperative conduction risk?",
+        options: [
+          "Colorectal surgery carries the highest risk of POAF (overall 0.4%–15%; C-section lowest; 2/3 had prior AF; IV diltiazem/esmolol cut thoracic POAF); asymptomatic isolated LBBB/RBBB rarely progresses to complete heart block",
+          "Cesarean section carries the highest incidence of POAF (>25%), and prophylactic temporary transvenous pacing is mandatory for asymptomatic isolated LBBB",
+          "Two-thirds of patients who develop POAF have zero prior history of atrial fibrillation and zero elevated stroke risk",
+          "Frequent preoperative ventricular ectopy is the single strongest independent predictor of postoperative cardiac death"
+        ],
+        answer: 0,
+        rationale: "POAF occurs in 0.4%–15% of NCS (80M cohort: colorectal highest, C-section lowest; 2/3 had prior AF). IV diltiazem and esmolol reduced atrial arrhythmias in high-risk thoracic RCTs. Asymptomatic intraventricular conduction delays (isolated LBBB or RBBB without advanced block/symptoms) rarely progress to complete heart block, and external transthoracic pacing pads have reduced temporary transvenous pacer need."
+      },
+      {
+        domain: "2024 ACC/AHA Algorithm: Emergency & Active Conditions",
+        stem: "A 68-year-old man with known CAD presents with a strangulated, perforated bowel requiring emergency laparotomy (Patient A), while a 68-year-old man with unstable crescendo angina at rest is scheduled for elective hip replacement tomorrow (Patient B). Per Fig. 21.1 (2024 ACC/AHA), what is the immediate step for each?",
+        options: [
+          "Patient A: proceed immediately to emergency surgery (engage cardiology postoperatively); Patient B: defer elective surgery, manage ACS, and hold multidisciplinary discussion",
+          "Patient A: delay emergency laparotomy 48 hours for pharmacologic stress testing; Patient B: proceed to hip replacement on metoprolol",
+          "Both Patient A and Patient B require preoperative NT-proBNP and coronary CTA before any surgical decision",
+          "Patient A: cancel surgery for palliative care; Patient B: perform immediate elective PCI and operate on postoperative day 5"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 21.1: Step 1–2 = Emergency surgery proceeds directly to the OR without delaying for preoperative cardiac testing (consultants assist postop). Step 3 = Nonemergent surgery with an active acute cardiac condition (ACS, unstable arrhythmias, decompensated HF) mandates management of the acute condition and multidisciplinary discussion regarding deferral, noninvasive treatment, or palliation."
+      },
+      {
+        domain: "2024 ACC/AHA Risk Modifiers (Fig. 21.1)",
+        stem: "A 63-year-old man scheduled for intermediate-risk noncardiac surgery has an RCRI score of 0 (low calculated risk <1%), YET he has severe pulmonary hypertension and an implantable cardioverter-defibrillator (ICD). Per Fig. 21.1, why can he NOT simply bypass cardiac evaluation and proceed directly to surgery?",
+        options: [
+          "Severe PH and CIED (pacemaker/ICD) are explicit 2024 'risk modifiers' (alongside severe VHD, elevated-risk CHD, prior stents/CABG, recent stroke, frailty) requiring team-based consult, 12-lead ECG (2a), and targeted echo (1/2a) at ANY calculated risk",
+          "An RCRI score of 0 overrides all comorbid conditions including severe pulmonary hypertension, severe AS, and ICDs",
+          "Risk modifiers apply ONLY when the calculated MACE risk already exceeds 5% on the ACS-NSQIP calculator",
+          "Presence of an ICD automatically triggers routine preoperative coronary CTA and stress echocardiography"
+        ],
+        answer: 0,
+        rationale: "A central feature of the 2024 AHA/ACC algorithm (Fig. 21.1) is screening for 7 specific 'risk modifiers': severe VHD, severe PH, elevated-risk CHD, prior coronary stents/CABG, recent stroke, CIED (pacemaker/ICD), and frailty. If ANY modifier is present—regardless of calculated risk—team-based consultation, ECG (2a), and targeted echocardiography for suspected VHD/new dyspnea/LV dysfunction (1/2a) are indicated."
+      },
+      {
+        domain: "2024 ACC/AHA Biomarker Cutoffs & Downstream Testing",
+        stem: "A 69-year-old man with elevated calculated surgical risk (RCRI 2, no risk modifiers) has poor functional capacity (DASI 26, <4 METs) before major elective abdominal surgery, and testing would alter surgical planning. Per Fig. 21.1, what is the next gatekeeper step and its exact abnormal thresholds?",
+        options: [
+          "Preoperative biomarkers: BNP >92 ng/L or NT-proBNP ≥300 ng/L (Class 2a) or Troponin >99th percentile URL (Class 2b); if NORMAL → proceed to surgery; if ABNORMAL → multidisciplinary discussion (consider Echo, Stress [2b], or CCTA [2b])",
+          "Immediate Class 1 invasive coronary angiography without checking biomarkers or noninvasive stress imaging",
+          "Preoperative BNP >500 ng/L or NT-proBNP >2000 ng/L (Class 1) followed by mandatory Class 1 dobutamine stress echo",
+          "Proceed directly to Class 1 coronary CTA whenever DASI is ≤34 without measuring natriuretic peptides"
+        ],
+        answer: 0,
+        rationale: "In the 2024 ACC/AHA algorithm (Fig. 21.1), for elevated-risk patients with poor/unknown functional capacity (DASI ≤34, METs <4) where testing will change care, preoperative BNP (>92 ng/L) / NT-proBNP (≥300 ng/L) [Class 2a] or troponin (>99th% URL) [Class 2b] act as gatekeepers: normal biomarkers → proceed to surgery; abnormal → multidisciplinary discussion to weigh echo, stress testing (downgraded to Class 2b), CCTA (Class 2b), or postop troponin surveillance (Class 2b)."
+      },
+      {
+        domain: "2022 ESC vs 2024 ACC/AHA vs CCS Guidelines",
+        stem: "Compare how the 2022 ESC Guidelines (Fig. 21.2), 2024 ACC/AHA Guidelines (Fig. 21.1), and Canadian Cardiovascular Society (CCS) Guidelines integrate preoperative biomarkers and testing in a 68-year-old patient with hypertension scheduled for elective intermediate-risk surgery:",
+        options: [
+          "2022 ESC gives Class I for preop ECG + biomarkers in ≥65 yr or CV risk factors for interm/high-risk NCS; 2024 ACC/AHA reserves biomarkers (Class 2a/2b) for elevated calculated risk + poor functional capacity (DASI ≤34); CCS uses RCRI + BNP to guide postop surveillance rather than preop stress testing",
+          "2022 ESC recommends zero ECG or biomarker testing in patients ≥65 years undergoing high-risk noncardiac surgery",
+          "CCS guidelines advocate routine preoperative invasive coronary angiography in all patients with RCRI ≥1",
+          "All three societies mandate routine preoperative stress testing before low-risk cataract and outpatient surgery"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 21.2, 2022 ESC assigns Class I for ECG + biomarkers (and Class IIa functional capacity) in patients ≥65 yr, with CV risk factors, or established CVD undergoing intermediate- or high-risk NCS (plus cardiology consult for CVD + high-risk NCS). 2024 ACC/AHA gates biomarkers behind elevated calculated risk + DASI ≤34. CCS combines RCRI + BNP/NT-proBNP specifically to trigger postop monitoring rather than preop stress testing."
+      },
+      {
+        domain: "Functional Capacity: METS Study & DASI (Table 21.2)",
+        stem: "In the international prospective METS study (Wijeysundera et al.) comparing (1) anesthesiologist subjective assessment, (2) self-reported questionnaire estimates (15,406 cohort), (3) cardiopulmonary exercise testing (CPET), and (4) the Duke Activity Status Index (DASI), which metric showed a significant adjusted association with 30-day death or MI?",
+        options: [
+          "ONLY the structured DASI score (Table 21.2; cutoff ≤34 ≈ <4 METs) predicted 30-day death or MI; subjective clinician/patient MET estimates and CPET did NOT improve cardiac risk discrimination",
+          "Subjective estimation by the attending anesthesiologist outperformed DASI, NT-proBNP, and CPET for 30-day MI",
+          "CPET peak VO₂ alone predicted 30-day MI with an ROC of 0.96 while DASI failed completely",
+          "Asking patients how many flights of stairs they climb subjectively improved MACE discrimination across all 15,406 patients"
+        ],
+        answer: 0,
+        rationale: "A landmark perioperative shift: subjective clinician estimates (METS) and self-reported fitness/floors climbed (15,406-patient study) do NOT improve MACE discrimination. In METS, ONLY the structured 12-item DASI questionnaire showed significant adjusted association with 30-day death/MI (cutoff ≤34 ≈ <4 METs). CPET anaerobic threshold (~10 mL O₂/kg/min) predicted noncardiac complications and is being studied for prehabilitation."
+      },
+      {
+        domain: "Calculating the Duke Activity Status Index (Table 21.2)",
+        stem: "A 66-year-old man scheduled for colectomy reports he can take care of himself (2.75), walk indoors (1.75), walk 1–2 blocks on level ground (2.75), climb a flight of stairs (5.50), do light housework (2.70), and do moderate housework (3.50), but cannot run, do heavy housework, yard work, sexual relations, or sports. What is his DASI score and 2024 ACC/AHA functional status?",
+        options: [
+          "DASI = 18.95 (≤34, indicating poor functional capacity <4 METs → proceed to biomarker assessment if testing alters care)",
+          "DASI = 38.5 (>34, indicating good functional capacity ≥4 METs → proceed directly to surgery)",
+          "DASI = 58.2 (maximal functional capacity → no further risk evaluation required)",
+          "DASI cannot be scored without performing a formal cardiopulmonary exercise treadmill test"
+        ],
+        answer: 0,
+        rationale: "Summing the weights from Table 21.2: 2.75 + 1.75 + 2.75 + 5.50 + 2.70 + 3.50 = 18.95. Since DASI ≤34 corresponds to poor functional capacity (<4 METs; estimated METs = [18.95 × 0.43 + 9.6] / 3.5 = 5.07 on raw linear equation, with validated surgical cutoff DASI ≤34 in Fig. 21.1), he qualifies as poor functional capacity."
+      },
+      {
+        domain: "Revised Cardiac Risk Index (RCRI) Criteria",
+        stem: "A 73-year-old man with a history of ischemic heart disease, type 2 diabetes managed with metformin alone (no insulin), serum creatinine 1.6 mg/dL, and prior TIA is scheduled for elective laparoscopic cholecystectomy. What is his Revised Cardiac Risk Index (RCRI, Table 21.1) score?",
+        options: [
+          "RCRI = 2 (IHD + cerebrovascular disease; laparoscopic/non-high-risk? Wait: intraperitoneal = +1 if counted as high-risk → RCRI 3; notably neither metformin-only DM nor Cr 1.6 nor age 73 scores points!)",
+          "RCRI = 5 (age >70, IHD, TIA, metformin-treated diabetes, and creatinine >1.5 mg/dL all score 1 point each)",
+          "RCRI = 0 (only active myocardial infarction within 30 days and dialysis score points on the RCRI)",
+          "RCRI = 1 (cerebrovascular disease is excluded from the RCRI predictors)"
+        ],
+        answer: 0,
+        rationale: "The 6 exact RCRI (Lee 1999) criteria (1 point each, Table 21.1) are: (1) high-risk surgery (intraperitoneal, intrathoracic, or suprainguinal vascular), (2) history of IHD, (3) history of HF, (4) history of cerebrovascular disease, (5) preoperative INSULIN therapy for diabetes (oral agents do NOT count), and (6) preoperative serum Cr ≥2.0 mg/dL. Age is NOT in the RCRI! Here IHD + TIA (+ intraperitoneal if high-risk) gives ≥2 (elevated risk >1), while age 73, metformin, and Cr 1.6 contribute 0 points."
+      },
+      {
+        domain: "Risk Calculators Comparison (Table 21.1)",
+        stem: "Compare the discriminatory performance (validation ROC) and derivation populations of the major perioperative risk calculators in Table 21.1 (Goldman, RCRI, MICA, ACS-NSQIP, AUB-HAS2, SORT):",
+        options: [
+          "Universal ACS-NSQIP (1.41M pts, 21 factors, 1557 CPTs) achieved validation ROC 0.88 (MI/arrest) & 0.94 (mortality); AUB-HAS2 (6 items) outperformed RCRI across all 9 surgical specialties in 1.17M NSQIP surgeries; Goldman (1977) had lowest ROC (0.70)",
+          "Goldman Index (1977) achieved the highest validation ROC (0.96) and remains the sole calculator endorsed by the 2024 ACC/AHA guidelines",
+          "RCRI outperformed both ACS-NSQIP and AUB-HAS2 across every vascular and nonvascular surgical subspecialty",
+          "SORT (UK) requires invasive pulmonary artery catheterization data and achieved an ROC of 0.58"
+        ],
+        answer: 0,
+        rationale: "Per Table 21.1 & p. 416: Universal ACS-NSQIP (1,414,006 pts, 21 factors, 1557 CPTs) had outstanding ROC (0.88 cardiac arrest/MI, 0.94 mortality) and was favored by Glance et al. MICA (Gupta) ROC = 0.87. SORT (UK) ROC = 0.91. AUB-HAS2 (History of heart disease, Angina/dyspnea, Age ≥75, Hb <12, Vascular, Emergency) beat RCRI across all 9 specialties (P<.001) in 1.17M NSQIP patients. Goldman (1977) ROC = 0.61/0.70."
+      },
+      {
+        domain: "AUB-HAS2 Cardiovascular Risk Index",
+        stem: "Which six clinical and procedural predictors make up the AUB-HAS2 preoperative cardiovascular risk index (Dakik et al., Table 21.1), and what score threshold denotes elevated risk?",
+        options: [
+          "History of heart disease, symptoms of Angina/dyspnea, Age ≥75 yr, Anemia (Hb <12 g/dL), Vascular surgery, and Emergency surgery; elevated risk = score ≥2",
+          "Hypertension, Hyperlipidemia, HbA1c >8%, Active smoking, Stroke, and Serum creatinine >2.0 mg/dL; elevated risk = score ≥4",
+          "Heart failure, Atrial fibrillation, Aortic stenosis, BMI >35, Steroid use, and Sepsis; elevated risk = score ≥3",
+          "History of CABG, Abnormal ECG, Age >65 yr, Albumin <3.0, Thoracic surgery, and Urgent case; elevated risk = score ≥1"
+        ],
+        answer: 0,
+        rationale: "AUB-HAS2 (Table 21.1 & p. 416) stands for: History of heart disease, Heart symptoms (angina/dyspnea), Age ≥75 yr, Anemia (Hb <12 g/dL), Vascular surgery, and Emergency surgery. Score ≥2 denotes elevated risk for 30-day death, MI, or stroke."
+      },
+      {
+        domain: "Procedure Risk, Outpatient & Center Volume",
+        stem: "A 70-year-old man with stable CAD and RCRI 2 is scheduled for outpatient cataract surgery (Patient A), while a second similar patient needs open abdominal aortic aneurysm repair at a low-volume rural hospital (Patient B). What do Chapter 21 data show regarding outpatient surgery, endovascular vs open vascular risk, and surgical volume?",
+        options: [
+          "Outpatient procedures carry minimal risk (30-d mortality may be LOWER than nonsurgical expected rate); open vascular is high risk while endovascular is intermediate risk (similar long-term survival); higher volume/proper care systems lower mortality",
+          "Outpatient cataract surgery requires mandatory preoperative stress echocardiography whenever RCRI ≥1",
+          "Endovascular vascular repair eliminates all perioperative cardiac risk and is classified as a low-risk ambulatory procedure",
+          "Hospital surgical volume and institutional care systems have zero influence on vascular or cancer surgical mortality"
+        ],
+        answer: 0,
+        rationale: "Outpatient procedures carry minimal morbidity/mortality (30-d mortality may even be lower than expected without surgery) and rarely warrant testing unless unstable angina or overt HF is present. Open vascular surgery is high risk; endovascular is intermediate risk (similar long-term survival). Higher center volume—or structured care systems at lower-volume centers—lowers surgical mortality."
+      },
+      {
+        domain: "Value of Preoperative Medical & Anesthesia Consults",
+        stem: "In two large administrative population studies from Ontario, Canada (Beckerleg et al. n=530,000; Engel et al.) cited in Chapter 21, what was the observed association between routine preoperative medical or anesthesia consultations and 30-day outcomes?",
+        options: [
+          "Preoperative medical consultation was associated with a 19% excess 30-day mortality (0.9% vs 0.7%), while anesthesia consultation showed no gain in days alive at home (though 30-d mortality was 0.6% vs 0.7%)",
+          "Routine preoperative internal medicine consultation reduced 30-day postoperative mortality by 50% across all low-risk surgeries",
+          "Preoperative anesthesia consultation doubled days alive at home at 30 days and eliminated postoperative atrial fibrillation",
+          "Both medical and anesthesia consultations increased hospital length of stay by 10 days with zero mortality difference"
+        ],
+        answer: 0,
+        rationale: "In the Ontario retrospective administrative study (530,000 pts), preop medical consult correlated with 0.9% vs 0.7% 30-day mortality (19% excess mortality, highlighting potential confounding/unnecessary downstream cascades). Preop anesthesia consult did not improve days alive at home, though 30-day mortality was 0.6% vs 0.7%."
+      },
+      {
+        domain: "Downgrading of Preoperative Stress Testing",
+        stem: "Why have recent guidelines downgraded preoperative stress testing (Class 2b even in elevated-risk surgery with poor functional capacity), and what did Rubin et al.'s study of >800,000 total hip/knee arthroplasty patients demonstrate?",
+        options: [
+          "Stress testing has modest PPV beyond calculators/biomarkers and preop revasc does NOT cut MI/death (except LM); in >800,000 arthroplasties (half RCRI 0), stress testing produced NO difference in MI or cardiac arrest even when RCRI ≥1",
+          "Preoperative dobutamine stress echocardiography reduced 30-day arthroplasty cardiac arrest by 60% in RCRI ≥1 patients",
+          "Routine preoperative invasive coronary angiography replaced stress testing as Class 1 in orthopedic surgery",
+          "Stress nuclear perfusion imaging has higher specificity and fewer false positives than stress echocardiography"
+        ],
+        answer: 0,
+        rationale: "In >800,000 hip/knee arthroplasties (Rubin et al.), half had RCRI 0 and stress testing made NO difference in MI/cardiac arrest even in RCRI ≥1. Stress testing is downgraded to individualized Class 2b (only to detect LM/high-risk CAD if management will truly change). Stress echo has higher specificity (and evaluates valves/wall thickness), whereas nuclear has slightly higher sensitivity."
+      },
+      {
+        domain: "Preoperative Troponin Timing & Mortality",
+        stem: "In Maile et al.'s analysis of 6030 patients who had cardiac troponin measured within 30 days BEFORE nonemergent noncardiac surgery, how did baseline elevation and draw timing relate to 30-day postoperative mortality?",
+        options: [
+          "30-day mortality jumped from 4.7% (undetectable troponin) to 12.7% (highest tercile), and the CLOSER the elevated troponin was drawn to the date of surgery, the higher the mortality risk",
+          "Preoperative troponin elevation predicted lower postoperative mortality because it reflected ischemic preconditioning",
+          "Elevated troponin drawn 28 days before surgery carried threefold higher risk than troponin drawn 2 days before surgery",
+          "Only postoperative—never preoperative—troponin elevation correlates with 30-day surgical mortality"
+        ],
+        answer: 0,
+        rationale: "Maile et al. (6030 pts) showed 30-day mortality was 4.7% with undetectable preop troponin vs 12.7% in the highest tercile, with risk rising the closer the elevated draw was to the surgical date—supporting its selective preoperative inclusion (Class 2b in 2024 ACC/AHA)."
+      },
+      {
+        domain: "General Anesthesia: Intubation vs Extubation & LMA",
+        stem: "A 69-year-old man with stable multivessel CAD undergoes general anesthesia for peripheral vascular surgery. Which statement regarding airway instrumentation and the components of general anesthesia is highlighted in Chapter 21?",
+        options: [
+          "While laryngoscopy/intubation was classically viewed as peak ischemic stress, EXTUBATION may engender even greater risk; a laryngeal mask airway (LMA) fits above the epiglottis and avoids laryngoscopy/intubation",
+          "Endotracheal intubation is strictly mandatory for every patient receiving general anesthesia",
+          "Extubation carries zero sympathetic surge or ischemic risk compared with anesthetic induction",
+          "General anesthesia is defined solely as analgesia without unconsciousness, amnesia, or autonomic attenuation"
+        ],
+        answer: 0,
+        rationale: "General anesthesia combines unconsciousness, amnesia, analgesia, immobility, and autonomic attenuation. Traditionally intubation was feared most, yet extubation may actually provoke even greater hemodynamic stress and myocardial ischemia. Using a mask or LMA (sitting above the epiglottis) avoids laryngoscopy/intubation when appropriate."
+      },
+      {
+        domain: "Volatile Inhalational Anesthetics Comparison",
+        stem: "Compare the three modern volatile inhalational anesthetics—isoflurane, sevoflurane, and desflurane—regarding their cardiovascular and clinical profiles in Chapter 21:",
+        options: [
+          "All are reversible myocardial depressants (↓MVO₂): isoflurane causes potent vasodilation with minimal baroreceptor effect; desflurane has fastest onset (outpatient, environmental concern); sevoflurane has intermediate kinetics and pleasant smell (children)",
+          "All volatile anesthetics increase myocardial contractility and markedly elevate myocardial oxygen demand",
+          "Desflurane has the slowest onset/offset and is preferred in pediatric mask induction due to its sweet odor",
+          "Isoflurane abolishes baroreceptor reflexes completely while causing intense systemic arterial vasoconstriction"
+        ],
+        answer: 0,
+        rationale: "Isoflurane, sevoflurane, and desflurane all reversibly depress myocardium and reduce MVO₂. Isoflurane = negative inotrope + potent vascular smooth muscle relaxation + minimal baroreceptor blunting; Desflurane = fastest onset/outpatient use (recent environmental/greenhouse concerns); Sevoflurane = intermediate onset/offset + pleasant smell (agent of choice in children)."
+      },
+      {
+        domain: "Opioids, Propofol & Abandonment of 'Cardiac Anesthesia'",
+        stem: "A surgical resident asks whether high-dose opioid 'cardiac anesthesia' should be requested over balanced inhalational anesthesia or propofol/remifentanil TIVA for a patient with stable CAD undergoing colectomy. What does Chapter 21 conclude?",
+        options: [
+          "Large CABG RCTs showed NO survival/morbidity edge for high-dose opioids over inhalational anesthesia (abandoning the 'cardiac anesthetic' concept); remifentanil avoids prolonged ventilation, and propofol causes hypotension via ↓arterial tone without HR change",
+          "High-dose fentanyl monotherapy reduces 30-day mortality by 35% in noncardiac surgery without requiring postoperative mechanical ventilation",
+          "Propofol preserves arterial tone while causing severe reflex tachycardia and prolonged 12-hour sedation",
+          "Total intravenous anesthesia (propofol + remifentanil) is strictly contraindicated in all patients with coronary artery disease"
+        ],
+        answer: 0,
+        rationale: "High-dose opioids give hemodynamic stability without myocardial depression but require postoperative ventilation—and large CABG RCTs showed no survival/morbidity superiority over inhalational agents, ending the 'cardiac anesthetic' dogma in favor of balanced techniques. Ultrashort-acting remifentanil permits early extubation; propofol (alkyl phenol) causes hypotension via ↓arterial tone with NO HR change and clears rapidly (often paired as TIVA)."
+      },
+      {
+        domain: "Regional Anesthesia: Peripheral vs Neuraxial & REGAIN",
+        stem: "A 79-year-old woman with CAD sustains an acute hip fracture. Her family asks whether spinal anesthesia is safer for survival and walking recovery than general anesthesia. Based on Chapter 21 and the large randomized REGAIN trial (Neuman & Vail et al.), what is the evidence?",
+        options: [
+          "Spinal anesthesia was NOT superior to general anesthesia for 60-day or 1-year survival or ambulation recovery (and spinal patients had MORE postoperative pain); peripheral nerve blocks cause minimal hemodynamic effects unlike neuraxial sympathectomy",
+          "Spinal anesthesia reduced 1-year mortality by 40% and eliminated postoperative pain completely in the REGAIN trial",
+          "Epidural anesthesia has faster autonomic onset than spinal anesthesia and cannot be titrated via a catheter",
+          "Neuraxial blockade completely prevents reflex sympathetic activation above the sensory block level"
+        ],
+        answer: 0,
+        rationale: "Peripheral nerve blocks (brachial, femoral, Bier) produce minimal/no hemodynamic changes. Spinal (single-dose, faster autonomic onset) and epidural (catheter-titratable, postop analgesia, ↓platelet aggregability) cause sympathetic blockade and can trigger reflex sympathetic activation ABOVE the block. Although older meta-analyses favored neuraxial, the large REGAIN RCT showed spinal anesthesia was NOT superior to general for 60d/1yr survival or ambulation—and actually had more pain."
+      },
+      {
+        domain: "Monitored Anesthesia Care (MAC)",
+        stem: "A 72-year-old man with CAD undergoes a peripheral vascular procedure under Monitored Anesthesia Care (MAC: local anesthesia + sedation). What two clinical caveats regarding MAC are emphasized in Chapter 21?",
+        options: [
+          "MAC may inadequately block the surgical stress response (causing ischemia-inducing tachycardia) and closed insurance claims reveal a high incidence of respiratory complications; univariate ↑30-d mortality disappeared after comorbidity adjustment",
+          "MAC eliminates respiratory depression completely and reduced 30-day mortality by 50% vs general anesthesia in multivariate analyses",
+          "MAC provides complete sympathetic autonomic blockade equivalent to thoracic epidural anesthesia",
+          "Short-acting IV agents have made MAC completely obsolete in ambulatory outpatient surgery"
+        ],
+        answer: 0,
+        rationale: "In cohort data, higher univariate 30-day mortality with MAC disappeared on multivariate comorbidity adjustment. Two key MAC hazards: (1) inadequate analgesia/stress blockade causing tachycardia that may be worse than general/regional anesthesia, and (2) high incidence of respiratory complications in closed insurance claims."
+      },
+      {
+        domain: "Intraoperative Hemodynamics (VISION Analysis)",
+        stem: "In the largest prospective secondary analysis of intraoperative hemodynamics from the VISION study (Abbott et al.) cited in Chapter 21, how did intraoperative tachycardia (HR >100), bradycardia, hypotension (SBP <100), and hypertension (SBP >160) associate with myocardial injury, MI, and mortality?",
+        options: [
+          "HR >100 ↑injury, MI, & death (bradycardia ↓all three); SBP <100 ↑injury & death (not MI); SBP >160 ↑injury & MI, yet was associated with REDUCED mortality",
+          "Bradycardia doubled perioperative MI and mortality, whereas HR >100 was protective against myocardial injury",
+          "SBP <100 mmHg was associated with reduced mortality whereas SBP >160 mmHg tripled all-cause mortality",
+          "Neither intraoperative heart rate nor blood pressure showed any statistical association with postoperative troponin elevation"
+        ],
+        answer: 0,
+        rationale: "Classic board-level nuance from VISION (p. 418): HR >100 bpm → ↑myocardial injury, MI, and death; bradycardia → LOWER injury, MI, and death; SBP <100 mmHg → ↑myocardial injury and death (not MI); SBP >160 mmHg → ↑myocardial injury and MI, but REDUCED mortality. Note also that intraoperative hypotension confers a 4-fold ↑risk of troponin elevation (p. 419)."
+      },
+      {
+        domain: "Pathophysiology of Perioperative MI (POISE & Autopsy)",
+        stem: "Autopsy and post-infarction angiography studies of fatal perioperative MI reveal an important paradox explaining why preoperative stress testing often fails to predict the exact culprit artery. What is this paradox?",
+        options: [
+          "Fatal perioperative MI occurs mainly in multivessel CAD, YET the severity of preexisting stenosis does NOT predict the infarct territory—plaque rupture often occurs in a mild/moderate noncritical segment lacking collaterals",
+          "Fatal perioperative MI occurs exclusively in single-vessel >95% critical stenoses with well-developed collaterals",
+          "Noncritical plaques (<50%) never rupture during the hypercoagulable, tachycardic perioperative state",
+          "In POISE, 40% of high-risk patients with postoperative troponin elevation required emergent coronary stenting"
+        ],
+        answer: 0,
+        rationale: "Both supply-demand mismatch (fixed critical stenoses) and plaque rupture (hypercoagulable + tachycardic stress) cause perioperative MI. Crucially, fatal events often occur in multivessel CAD where plaque rupture strikes a mild/moderate noncritical stenosis lacking collaterals—explaining why preoperative stress tests miss them. In POISE, 8.3% had isolated troponin rise, 5% had confirmatory MI, and only 0.04% (2 of 7521!) underwent coronary revascularization."
+      },
+      {
+        domain: "High-Intensity ICU Staffing (Pronovost Review)",
+        stem: "A surgical hospital is deciding whether to transition its postoperative surgical ICU from an open 'low-intensity' model (optional consults) to a closed/mandatory 'high-intensity' intensivist-staffed model. What did Pronovost et al.'s systematic review demonstrate?",
+        options: [
+          "High-intensity intensivist staffing lowered hospital mortality in 16 of 17 studies (pooled RR 0.71) and reduced both hospital LOS (10/13 studies) and ICU LOS (14/18 studies)",
+          "High-intensity ICU staffing showed no mortality difference and prolonged ICU length of stay by 4 days",
+          "Low-intensity open ICUs lowered mortality by 29% compared with intensivist-directed closed ICUs",
+          "High-intensity staffing improved survival exclusively in outpatient orthopedic surgery clinics"
+        ],
+        answer: 0,
+        rationale: "Pronovost et al. showed high-intensity ICU physician staffing (mandatory intensivist consult or closed ICU) reduced hospital mortality in 16 of 17 studies (94%, pooled RR 0.71, 95% CI 0.62–0.82), reduced hospital LOS (10/13), and reduced ICU LOS (14/18), making intensivist-led critical care a core patient safety goal."
+      },
+      {
+        domain: "Postoperative Analgesia & Platelet Effects",
+        stem: "Beyond patient comfort, how does effective postoperative analgesia—particularly epidural analgesia—potentially lower perioperative cardiac complications according to Chapter 21?",
+        options: [
+          "Blunts pain-driven tachycardia, catecholamine surges, and hypercoagulability; epidural anesthesia may decrease platelet aggregability and associated with lower 7-day mortality in Medicare claims",
+          "Increases sympathetic catecholamine surges to preserve postoperative blood pressure and platelet aggregation",
+          "Eliminates the need for postoperative cardiac monitoring in patients with unstable angina",
+          "Epidural analgesia increases 7-day mortality in Medicare analyses due to severe hypercoagulability"
+        ],
+        answer: 0,
+        rationale: "Pain drives postoperative tachycardia and catecholamine surges that promote ischemia/plaque rupture and hypercoagulability. Effective analgesia mitigates these responses; epidural anesthesia may reduce platelet aggregability vs general anesthesia and correlated with reduced 7-day mortality in Medicare claims (note: in REGAIN hip fracture, spinal anesthesia had more pain than general)."
+      },
+      {
+        domain: "Postoperative Troponin Surveillance (VISION Study)",
+        stem: "In the 15,133-patient VISION study measuring postoperative troponin T (6–12h and POD 1–3), how did troponin T levels stratify 30-day mortality, and what critical caveat do Fleisher & Beckman emphasize regarding routine troponin screening?",
+        options: [
+          "TnT 0.02 ng/mL >2× death and ≥0.3 ng/mL >10× death (16.9% vs 1%), BUT >50% of deaths were NONVASCULAR and remote from the rise—so authors advise avoiding routine troponin in asymptomatic patients without instability/ECG changes (guidelines = Class 2b)",
+          "Postoperative troponin T ≥0.3 ng/mL predicted 100% Type 1 STEMI requiring immediate emergent cardiac catheterization",
+          "Troponin T levels of 0.02 ng/mL carried zero excess 30-day mortality compared with undetectable troponin",
+          "Over 95% of perioperative MIs present with dramatic crushing chest pain and diagnostic ST-segment elevation"
+        ],
+        answer: 0,
+        rationale: "Postop MIs are usually silent and non-STE. In VISION (15,133 pts), TnT 0.02 ng/mL >2× mortality and ≥0.3 ng/mL >10× mortality (16.9% vs 1%), yet BOTH vascular and nonvascular deaths rose similarly (>50% nonvascular) and deaths were remote from the rise—marking general clinical instability. Authors recommend individualized testing (avoid in asymptomatic stable patients without ECG changes; 2024 guideline = Class 2b in high-risk)."
+      },
+      {
+        domain: "MANAGE Trial & Postoperative BNP / Anemia",
+        stem: "A 71-year-old man develops asymptomatic postoperative troponin elevation (MINS) after major orthopedic surgery. Based on Chapter 21, what did the MANAGE trial (dabigatran), postoperative BNP meta-analysis, acute surgical anemia data, and Oberweis 3-year orthopedic study show?",
+        options: [
+          "MANAGE (dabigatran 110 mg BID) suggested event reduction but had mid-trial sample/endpoint changes & high discontinuation (not yet definitive); postop BNP ↑death/MI 3.7-fold (NRI 20%); >35% Hb drop ↑coronary morbidity; 3-yr mortality 16.8% vs 5.8%",
+          "MANAGE definitively established Class 1 lifelong dabigatran 150 mg BID for all asymptomatic postoperative troponin elevations",
+          "Postoperative BNP elevation has zero net reclassification value beyond preoperative clinical risk scores",
+          "Acute surgical hemoglobin drops of >35% have no effect on major acute coronary morbidity"
+        ],
+        answer: 0,
+        rationale: "MANAGE (n=1754 MINS pts) randomized dabigatran 110 mg BID vs placebo; mid-trial sample reduction, endpoint modification, and high drug discontinuation tempered its reported benefit, requiring further trials. Postop BNP adds 20% NRI and increases 30-d death/MI 3.7-fold (Rodseth). >35% acute Hb drop ↑coronary morbidity, and biomarker rise tripled 3-yr orthopedic mortality (16.8% vs 5.8%, Oberweis)."
+      },
+      {
+        domain: "Preoperative Coronary Revascularization",
+        stem: "A 67-year-old man with stable 2-vessel CAD (mid-LAD and mid-RCA, normal left main, LVEF 55%, CCS Class I angina on GDMT) is scheduled for elective abdominal aortic aneurysm repair. Based on randomized vascular surgery trials and ISCHEMIA cited in Chapter 21, which statement is accurate?",
+        options: [
+          "Preoperative CABG or PCI in stable CAD does NOT prevent perioperative MI or death (except in unprotected LEFT MAIN CAD) and should NOT be pursued solely to reduce surgical risk",
+          "Prophylactic preoperative multivessel PCI reduces 30-day perioperative MI by 50% in all patients undergoing AAA repair",
+          "ISCHEMIA proved that preemptive coronary revascularization eliminates postoperative myocardial injury in advanced CKD",
+          "Retrospective 1978–1981 CASS registry data supersede modern randomized controlled trials in directing preoperative CABG"
+        ],
+        answer: 0,
+        rationale: "Randomized trials in major vascular surgery (CARP) and ISCHEMIA uniformly show that coronary revascularization in stable CAD does NOT reduce perioperative MI or death—EXCEPT in the subset with unprotected left main CAD (and some medium/high-risk PAD trials showed long-term, not short-term, gains). Do NOT pursue prophylactic PCI/CABG solely for noncardiac surgery."
+      },
+      {
+        domain: "Coronary Stents & Surgical Timing (Fig. 21.3)",
+        stem: "Four patients with recent PCI require noncardiac surgery requiring P2Y12 interruption: (1) Balloon angioplasty alone; (2) BMS; (3) DES for acute coronary syndrome (elective surgery); (4) DES for chronic coronary disease (elective surgery). What are the 2024 AHA/ACC recommended delay windows (Fig. 21.3)?",
+        options: [
+          "(1) >14 days (Class 1); (2) >30 days (Class 1); (3) ≥12 months for ACS-DES (Class 1); (4) ≥6 months for CCD-DES (Class 2a); ≥3 months may be considered for time-sensitive surgery (Class 2b); ≤1 month after ANY DES is Class 3 Harm",
+          "(1) >6 months; (2) >12 months; (3) >30 days for ACS-DES; (4) >14 days for CCD-DES",
+          "(1) No delay; (2) >14 days; (3) ≥3 months Class 1 for all elective ACS-DES surgeries; (4) ≤1 month is Class 2a",
+          "All four procedures require a mandatory 12-month delay regardless of stent type or surgical urgency"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 21.3 (2024 AHA/ACC): Balloon angioplasty >14d (Class 1); BMS >30d (Class 1); DES-ACS ≥12 mo (Class 1) or ≥3 mo if time-sensitive (Class 2b); DES-CCD ≥6 mo (Class 2a) or ≥3 mo if time-sensitive (Class 2b); DES ≤1 month = DO NOT perform NCS (Class 3 Harm). Note: IV eptifibatide/tirofiban antiplatelet bridging lacks rigorous outcomes data."
+      },
+      {
+        domain: "Stent Registry Data: EVENT, Ontario & Massachusetts",
+        stem: "Synthesizing the three major observational stent-surgery registries cited in Chapter 21 (EVENT, Ontario Wijeysundera, Massachusetts Bangalore, and VHA), which key finding overturned the older belief that BMS was safer than modern DES before surgery?",
+        options: [
+          "In EVENT, relative risk jumped 27-fold in week 1 postop (absolute 1.9%); in Ontario, DES risk normalized >180d (20.2% if <45d); in propensity-matched Massachusetts data, death/MI was HIGHER with BMS than DES, and VHA showed ~6-mo risk window worst after MI-PCI",
+          "In Massachusetts propensity-matched data, BMS cut perioperative death and MI by 75% compared with DES",
+          "In the EVENT registry, the absolute cardiovascular event rate in the week after surgery exceeded 35%",
+          "In the Ontario cohort, DES perioperative risk remained at 20% even when surgery was delayed beyond 180 days"
+        ],
+        answer: 0,
+        rationale: "Key registry milestones (p. 420): EVENT (27-fold relative risk week 1 postop, absolute only 1.9%); Ontario Wijeysundera (DES <45d = 20.2% CV events, normalizing to non-stented rate >180d; BMS <45d = 6.7%, 45–180d = 2.6%); Massachusetts Bangalore (8.6% <30d → 5.2% >90d, and propensity-matched BMS had HIGHER death/MI than DES!); VHA (6-mo high-risk window, most pronounced when PCI was for MI)."
+      },
+      {
+        domain: "Perioperative Beta-Blockers: POISE & Table 21.3",
+        stem: "A 68-year-old beta-blocker-naive man (RCRI 2) is scheduled for colon surgery tomorrow morning. Should extended-release metoprolol succinate 200 mg be initiated on the morning of surgery to prevent perioperative MI? What do POISE, the >10,000-patient meta-analysis, and Table 21.3 dictate?",
+        options: [
+          "NO — day-of-surgery initiation is Class 3 Harm (meta-analysis: 75 nonfatal MIs prevented at the cost of 19 strokes and 35 deaths; POISE high-dose metoprolol ↑stroke/death); continue chronic BBs (Class 1) and start new indications optimally >7 days preop (Class 2b)",
+          "YES — POISE proved that starting metoprolol succinate 200 mg on the morning of surgery cuts 30-day mortality and stroke by 30%",
+          "Discontinue chronic beta-blockers 48 hours before surgery to prevent intraoperative hypotension and bradycardia",
+          "Beta-blockers should be titrated strictly to a validated target heart rate <45 bpm in all surgical patients"
+        ],
+        answer: 0,
+        rationale: "Per Table 21.3 & p. 421: Continue chronic beta-blockers (Class 1 — abrupt withdrawal causes rebound sympathetic surge, HTN, tachycardia, death); if a new indication exists, start optimally >7 days preop to assess tolerability/titration (Class 2b); starting on the day of surgery is Class 3 Harm (POISE & meta-analysis of >10,000 pts: 75 nonfatal MIs prevented vs 19 strokes and 35 deaths caused). In-hospital, short-acting titratable BBs (BP <140/90, HR 60–80 reasonable) are preferred."
+      },
+      {
+        domain: "Perioperative Statin Therapy & Reloading",
+        stem: "A 64-year-old man with stable CAD taking chronic atorvastatin 40 mg daily presents for emergency abdominal surgery. Based on Chapter 21 (NSQIP 7777-patient study & Xia et al. 500-patient RCT), what are the cardiovascular and pleiotropic effects of perioperative statins and acute statin reloading?",
+        options: [
+          "Continue statins (stopping ↑troponin in vascular surgery); NSQIP showed ↓47% respiratory, ↓59% VTE, & ↓35% infectious complications; in stable CAD undergoing emergency surgery, atorvastatin 80 mg reload 2h preop cut MACE from 8% to 2.4%",
+          "Hold statins 72 hours before all surgeries to eliminate a 20% risk of postoperative rhabdomyolysis",
+          "Statins reduce LDL cholesterol over months but have zero acute antiinflammatory or noncardiac pleiotropic surgical benefits",
+          "Preoperative atorvastatin reloading tripled postoperative myocardial infarction in emergency noncardiac surgery"
+        ],
+        answer: 0,
+        rationale: "Perioperative statin continuation reduces troponin release (withdrawal increases troponin in vascular surgery). Beyond lipid lowering, NSQIP (7777 pts) showed pleiotropic noncardiac reductions: −47% respiratory, −59% VTE, −35% infections. In an RCT of 500 chronic-statin CAD patients undergoing emergency surgery, an 80-mg atorvastatin reload 2h preop cut CV death/MI/unplanned revasc from 8% to 2.4%."
+      },
+      {
+        domain: "POISE-2: Perioperative Clonidine & Aspirin",
+        stem: "In the landmark 2×2 factorial POISE-2 trial (n=10,010 patients with or at risk for atherosclerotic disease undergoing noncardiac surgery, excluding recent stents), what were the independent effects of (1) low-dose clonidine and (2) low-dose aspirin?",
+        options: [
+          "Clonidine: NO cut in death/MI, but ↑clinically important hypotension and nonfatal cardiac arrest; Aspirin: NO cut in death/MI, but ↑major bleeding",
+          "Clonidine cut perioperative MI by 30% without hypotension; Aspirin cut death by 25% without excess bleeding",
+          "Both low-dose clonidine and low-dose aspirin reduced 30-day nonfatal MI by 40% and are Class 1 mandatory for all surgical patients",
+          "Clonidine reduced cardiac arrest by 50%, whereas aspirin reduced postoperative surgical bleeding"
+        ],
+        answer: 0,
+        rationale: "POISE-2 (10,010 pts) definitively showed that neither low-dose clonidine nor low-dose aspirin (in non-stented patients) reduced 30-day death or nonfatal MI: clonidine increased clinically important hypotension and nonfatal cardiac arrest, while aspirin increased major bleeding."
+      },
+      {
+        domain: "Other Perioperative Drugs: NTG, COP-AF & Tranexamic Acid",
+        stem: "Which trial-based summary accurately matches (1) prophylactic nitroglycerin, (2) colchicine in thoracic surgery (COP-AF), and (3) tranexamic acid (POISE-3, n=9535) in noncardiac surgery?",
+        options: [
+          "Prophylactic NTG: no MI/death benefit (not supported); COP-AF: colchicine cut neither POAF nor MINS; TXA: cut composite bleeding 24% with similar CV events, though CV noninferiority was NOT formally established",
+          "Prophylactic IV nitroglycerin cuts perioperative MI by 45%; COP-AF proved colchicine eliminates 80% of thoracic POAF",
+          "Tranexamic acid doubled perioperative thromboembolic stroke and failed to reduce surgical bleeding in POISE-3",
+          "Colchicine reduced postoperative myocardial injury by 50% in major thoracic surgery and is now Class 1 standard"
+        ],
+        answer: 0,
+        rationale: "Two small RCTs showed no benefit for prophylactic nitroglycerin (and significant hemodynamic swings). COP-AF proved antiinflammatory colchicine reduced NEITHER POAF nor myocardial injury in major thoracic surgery. In POISE-3 (9535 pts), tranexamic acid reduced the primary bleeding composite by 24% with no difference in composite CV outcome, although formal noninferiority for CV safety was not established."
+      },
+      {
+        domain: "Nonpharmacologic: ST Monitoring & PA Catheters",
+        stem: "Compare the evidence for (1) intraoperative/ICU ST-segment monitoring and (2) routine pulmonary artery (PA) catheterization in high-risk noncardiac surgery (Polanczyk et al. & 1994-patient RCT):",
+        options: [
+          "Cumulative ST-change duration predicts MACE (standard in OR/ICU for high-risk, though low/mod-risk patients have false positives & ward stays are unmonitored); routine PA catheters showed NO survival benefit and ↑pulmonary embolism & HF",
+          "Routine PA catheter-guided goal-directed therapy reduced 30-day mortality by 35% in the 1994-patient RCT with zero PE risk",
+          "Intraoperative ST-segment changes have 100% specificity for Type 1 MI even in low-risk healthy patients",
+          "Continuous ST telemetry on general surgical wards is proven by large RCTs to halve postoperative cardiac arrest"
+        ],
+        answer: 0,
+        rationale: "Cumulative/continuous perioperative ST-segment changes predict MACE (making OR/ICU ST monitoring standard in high-risk patients, while recognizing false positives in low/mod risk and unmonitored ward risk). Routine PA catheterization showed NO survival benefit in aortic RCTs, Polanczyk propensity cohort (↑HF/noncardiac harm), or the 1994-pt RCT (no survival gain, ↑PE)."
+      },
+      {
+        domain: "Perioperative Transfusion Thresholds",
+        stem: "A 71-year-old man undergoes orthopedic surgery and has a postoperative hemoglobin of 9.6 g/dL without active bleeding. Based on the ICU restrictive-threshold trial and Smilowitz et al.'s 3050-patient orthopedic cohort cited in Chapter 21, how does baseline anemia modify the mortality hazard of RBC transfusion?",
+        options: [
+          "Restrictive transfusion (e.g., Hb <7 g/dL ICU, watching trends in IHD) is generally favored; in Smilowitz et al., transfusion ↑long-term mortality 4.4-fold with no anemia and 2.3-fold with mild anemia, showing benefit (HR 0.81) only in mod/severe anemia (Hb <11 g/dL)",
+          "Liberal transfusion keeping Hb >12 g/dL in non-anemic patients lowered 3-year mortality by 50% in Smilowitz et al.",
+          "Transfusion carries an identical mortality hazard regardless of whether preoperative hemoglobin is 14 g/dL or 8 g/dL",
+          "ICU trials proved that a restrictive Hb <7 g/dL trigger significantly worsened survival across all noncardiac surgical patients"
+        ],
+        answer: 0,
+        rationale: "In the ICU transfusion trigger RCT, Hb <7 g/dL did not increase overall morbidity/mortality (though trends toward higher morbidity emerged in IHD). In Smilowitz et al. (3050 orthopedic pts), transfusion's effect depended steeply on anemia severity: HR 4.4 (no anemia), HR 2.3 (mild anemia), shifting to benefit (HR 0.81) only in moderate/severe anemia (Hb <11 g/dL)—supporting a restrictive policy."
+      },
+      {
+        domain: "Artificial Intelligence: Global Mortality & MINS Models",
+        stem: "Machine learning models increasingly outperform legacy perioperative risk scores. In Graessner et al. (66,846 elective NCS patients, ROC 0.95 for in-hospital mortality) and Oh et al. (6800 patients predicting postoperative myocardial injury), which top predictive features emerged?",
+        options: [
+          "Graessner mortality top 3: ordered packed RBCs, age, and C-reactive protein (201 features); Oh MINS top 6: preop cardiac troponin, intraop inotrope infusion, operation duration, emergency status, operation type, and age",
+          "Graessner mortality top 3: resting QRS duration, serum HDL, and patient height; Oh MINS top predictor was body mass index alone",
+          "Both machine learning models had lower ROC discrimination (0.62) than the 1977 Goldman Cardiac Risk Index",
+          "Machine learning models eliminated the predictive importance of age, emergency surgery, and preoperative troponin"
+        ],
+        answer: 0,
+        rationale: "Graessner et al. (66,846 pts, 201 features, ROC 0.95) found ordered packed RBCs, age, and CRP were the strongest contributors to in-hospital mortality prediction. Oh et al. (6800 pts) identified the top 6 predictors of postop myocardial injury: preop cTn, intraop inotropic infusion, operation duration, emergency operation, operation type, and age."
+      },
+      {
+        domain: "AI Procedure-Specific Models (Open AAA, EVAR, CEA)",
+        stem: "In Li et al.'s procedure-specific machine learning studies cited in Chapter 21, how did the top MACE predictors differ between open AAA repair, endovascular AAA repair (EVAR), and carotid endarterectomy (CEA, n=38,853)?",
+        options: [
+          "Open AAA: CAD, ASA class, proximal clamp site; EVAR: unfitness for open AAA, poor functional status, preop dialysis; CEA (ROC 0.91 vs 0.58–0.74 traditional): symptomatic carotid stenosis, CHF, and ASA class",
+          "Open AAA and EVAR shared identical top predictors (smoking and hyperlipidemia only), while CEA ML ROC was 0.60",
+          "Preoperative dialysis and poor functional status predicted events only in open AAA and never in EVAR",
+          "In CEA, asymptomatic stenosis carried higher ML-predicted 30-day MACE than symptomatic stenosis and CHF"
+        ],
+        answer: 0,
+        rationale: "Li et al. showed distinct procedure-specific ML drivers: Open AAA MACE → CAD, ASA class, proximal clamp site; EVAR → unfitness for open AAA, poor functional status, preop dialysis; CEA (38,853 pts, ROC 0.91 vs 0.58–0.74 traditional!) → symptomatic carotid stenosis, history of CHF, and ASA class."
+      },
+      {
+        domain: "AI Governance: FAVES, HTI-1 & Assurance Labs",
+        stem: "A health system plans to deploy a machine-learning perioperative risk decision-support tool inside its electronic health record. Under the October 2023 Executive Order and Office of the National Coordinator (ONC) rule highlighted in Chapter 21, what governance framework applies?",
+        options: [
+          "Ensure algorithms are FAVES (Fair, Appropriate, Valid, Effective, Safe), meet ONC HTI-1 EHR transparency standards, validate via assurance laboratories, and integrate within human clinical decision-making",
+          "Replace physician and multidisciplinary decision-making entirely once an algorithm achieves a single-center derivation ROC >0.85",
+          "Exempt EHR-embedded clinical decision support algorithms from transparency disclosures under the ONC HTI-1 rule",
+          "FAVES stands for Fast, Automated, Virtual, Economical, and Autonomous surgical triage"
+        ],
+        answer: 0,
+        rationale: "Chapter 21 (p. 422) emphasizes ensuring perioperative AI tools meet the October 2023 Executive Order FAVES standard (Fair, Appropriate, Valid, Effective, and Safe), comply with the ONC HTI-1 rule requiring EHR decision-support transparency, utilize assurance laboratories for validation, and always operate within human clinical judgment."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    // Theme Management: Daylight is the Default Mode, synced with 'apex_quiz_theme'
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'nightlight' || theme === 'dark') {
+        htmlEl.classList.add('dark');
+        htmlEl.classList.remove('daylight');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      } else {
+        htmlEl.classList.remove('dark');
+        htmlEl.classList.add('daylight');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      }
+      try { localStorage.setItem('apex_quiz_theme', theme === 'dark' ? 'nightlight' : theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.contains('dark');
+      applyTheme(isDark ? 'daylight' : 'nightlight');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'daylight';
+      try { saved = localStorage.getItem('apex_quiz_theme') || 'daylight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    // Fisher-Yates option shuffler so correct answer is evenly distributed across A-D
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Excellent mastery of Braunwald Chapter 21.'
+          : 'Review the red navigator items, PDF Algorithms, and Board Pearls to reach the ≥75% benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Resident Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('clearBtn').disabled = chosen === null;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    // Resets only the currently active question so the user can re-answer it
+    function clearCurrentAnswer() {
+      if (userAnswers[currentIdx] === null) return;
+      userAnswers[currentIdx] = null;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['stepwise', 'calculators', 'stents'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    // One-tap .HTML export (clones DOM, removes #downloadBtn, downloads clean student .html file)
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch21_anesthesia_ncs_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>

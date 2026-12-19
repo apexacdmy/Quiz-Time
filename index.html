@@ -171,10 +171,10 @@
             <!-- Right Controls: Synced Daylight / Nightlight Toggle -->
             <div class="flex items-center gap-2 flex-shrink-0">
                 <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-900 border border-zinc-800 text-[11px] font-mono font-bold text-zinc-300">
-                    <span class="text-yellow-400 font-black">18</span>
+                    <span class="text-yellow-400 font-black">19</span>
                     <span>Exams</span>
                     <span class="text-zinc-600">•</span>
-                    <span class="text-yellow-400 font-black">760</span>
+                    <span class="text-yellow-400 font-black">810</span>
                     <span>MCQs</span>
                 </div>
                 <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-3 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-yellow-400 text-zinc-100 text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm active:scale-95">
@@ -201,7 +201,7 @@
                         Your interactive assessment hub for <strong>Braunwald's Heart Disease</strong> chapters, <strong>AHA/ACC &amp; ESC</strong> clinical guidelines, complex board-style clinical vignettes, decision algorithms, drug dosing tables, and high-yield resident pearls.
                     </p>
                     <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1 text-[11px] font-bold">
-                        <span class="px-2.5 py-1 rounded-lg bg-[#7F1020]/30 border border-[#7F1020] text-rose-200">📚 Braunwald Ch. 20 &amp; Part V (Ch. 32–42)</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-[#7F1020]/30 border border-[#7F1020] text-rose-200">📚 Braunwald Ch. 20–21 &amp; Part V (Ch. 32–42)</span>
                         <span class="px-2.5 py-1 rounded-lg bg-zinc-900 border border-zinc-700 text-yellow-300">📋 2024–2026 AHA/ACC &amp; ESC Guidelines</span>
                         <span class="px-2.5 py-1 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-200">🩺 20–50 Case Vignettes / Exam</span>
                     </div>
@@ -236,28 +236,28 @@
             <!-- Search & Category Filter Bar -->
             <div class="mt-5 pt-4 border-t border-zinc-800 space-y-3">
                 <div class="relative">
-                    <input type="text" id="quiz-search" oninput="filterQuizzes()" placeholder="Search exams by chapter, topic, trial, or guideline (e.g., Hemodynamics, Braunwald, STEMI, PCI, Aorta, PAD, Stroke, PE, AF, HF)..." class="w-full bg-zinc-900 text-white placeholder-zinc-400 text-xs sm:text-sm rounded-xl px-4 py-2.5 border border-zinc-700 focus:outline-none focus:border-yellow-400 font-medium">
+                    <input type="text" id="quiz-search" oninput="filterQuizzes()" placeholder="Search exams by chapter, topic, trial, or guideline (e.g., Hemodynamics, Anesthesia, Braunwald, STEMI, PCI, Aorta, PAD, Stroke, PE, AF, HF)..." class="w-full bg-zinc-900 text-white placeholder-zinc-400 text-xs sm:text-sm rounded-xl px-4 py-2.5 border border-zinc-700 focus:outline-none focus:border-yellow-400 font-medium">
                 </div>
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                     <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 w-full sm:w-auto">
-                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition shrink-0">All (18)</button>
-                        <button onclick="setFilter('BRAUNWALD')" id="filter-BRAUNWALD" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">Braunwald Textbook (12)</button>
+                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-2 rounded-xl text-xs font-black bg-yellow-400 text-zinc-950 transition shrink-0">All (19)</button>
+                        <button onclick="setFilter('BRAUNWALD')" id="filter-BRAUNWALD" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">Braunwald Textbook (13)</button>
                         <button onclick="setFilter('AHA')" id="filter-AHA" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">AHA/ACC Guidelines (4)</button>
                         <button onclick="setFilter('ESC')" id="filter-ESC" class="filter-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition shrink-0">ESC Guidelines (2)</button>
                     </div>
-                    <span id="visible-count" class="text-[11px] font-mono font-bold text-zinc-400">Showing 18 of 18 exams</span>
+                    <span id="visible-count" class="text-[11px] font-mono font-bold text-zinc-400">Showing 19 of 19 exams</span>
                 </div>
             </div>
         </section>
 
-        <!-- SECTION 1: BRAUNWALD'S HEART DISEASE (CHAPTER 20 & PART V: CHAPTERS 32–42) -->
+        <!-- SECTION 1: BRAUNWALD'S HEART DISEASE (CHAPTERS 20–21 & PART V: CHAPTERS 32–42) -->
         <section id="section-braunwald" class="space-y-3.5 fade-in">
             <div class="flex items-center justify-between gap-2 px-1">
                 <div class="flex items-center gap-2 flex-wrap">
                     <span class="px-2.5 py-1 rounded-lg bg-[#7F1020] text-white text-[10px] font-black uppercase tracking-widest">TEXTBOOK MASTERY</span>
-                    <h3 class="text-sm sm:text-base font-black theme-text">Braunwald's Heart Disease — Ch. 20 &amp; Part V (Ch. 32–42)</h3>
+                    <h3 class="text-sm sm:text-base font-black theme-text">Braunwald's Heart Disease — Ch. 20–21 &amp; Part V (Ch. 32–42)</h3>
                 </div>
-                <span class="text-[11px] font-mono font-bold theme-muted shrink-0">12 Chapters • 600 MCQs</span>
+                <span class="text-[11px] font-mono font-bold theme-muted shrink-0">13 Chapters • 650 MCQs</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
@@ -287,6 +287,35 @@
                     <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
                         <a href="braunwald_ch20_invasive_hemodynamics_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
                             <span>Start Chapter 20 Quiz</span><span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BRAUNWALD CH 21 (NEW): Anesthesia and Noncardiac Surgery -->
+                <div class="quiz-card theme-card rounded-2xl border-2 overflow-hidden flex flex-col justify-between shadow-sm" data-category="BRAUNWALD" data-title="Braunwald Chapter 21 Anesthesia Noncardiac Surgery NCS Perioperative 2024 AHA ACC 2022 ESC RCRI MICA NSQIP AUB-HAS2 SORT DASI METS POISE VISION REGAIN MANAGE Stents Beta-Blockers AI FAVES">
+                    <div>
+                        <div class="bg-zinc-950 text-white px-4 sm:px-5 py-3.5 border-b border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-yellow-400 text-zinc-950 font-black text-[10px] uppercase tracking-wider">NEW • CH 21</span>
+                                <span class="px-2 py-0.5 rounded bg-[#7F1020] text-white font-mono font-bold text-[10px]">BRAUNWALD</span>
+                            </div>
+                            <span class="text-[11px] font-mono font-bold text-yellow-400">50 MCQs</span>
+                        </div>
+                        <div class="p-4 sm:p-5 space-y-3">
+                            <h4 class="text-base sm:text-lg font-black theme-text leading-snug">Chapter 21: Anesthesia &amp; Noncardiac Surgery in Patients With Heart Disease</h4>
+                            <p class="text-xs theme-subtext leading-relaxed">
+                                Master 2024 AHA/ACC &amp; 2022 ESC algorithms, RCRI/NSQIP/AUB-HAS2 calculators, DASI &amp; METS, HF/VHD/ACHD perioperative risk, general vs. neuraxial anesthesia (REGAIN), VISION/POISE/MANAGE, post-PCI stent timing, and perioperative AI (FAVES/HTI-1).
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 50 Board Cases</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ 2024 ACC/AHA &amp; ESC</span>
+                                <span class="theme-chip text-[10px] font-bold px-2 py-1 rounded-md border">✓ Stents, POISE &amp; AI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 pt-3 theme-card-footer border-t flex gap-2">
+                        <a href="braunwald_ch21_anesthesia_ncs_quiz.html" class="btn-launch flex-1 py-3 px-4 rounded-xl font-black text-xs sm:text-sm text-center flex items-center justify-center gap-2 shadow-sm transition active:scale-95">
+                            <span>Start Chapter 21 Quiz</span><span>&rarr;</span>
                         </a>
                     </div>
                 </div>
@@ -835,7 +864,7 @@
         <!-- Empty Search State -->
         <div id="empty-state" class="hidden theme-card rounded-2xl border-2 p-8 text-center shadow-sm">
             <p class="text-sm font-black theme-text">No matching cardiology exams found.</p>
-            <p class="text-xs theme-muted mt-1">Try clearing your search or switching back to "All (18)".</p>
+            <p class="text-xs theme-muted mt-1">Try clearing your search or switching back to "All (19)".</p>
             <button onclick="resetFilters()" class="btn-launch mt-3 px-4 py-2 rounded-xl text-xs font-black transition">Show All Exams</button>
         </div>
 

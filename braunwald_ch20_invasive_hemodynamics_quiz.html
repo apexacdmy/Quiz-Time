@@ -1,0 +1,2737 @@
+<!DOCTYPE html>
+<html lang="en" class="daylight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Academy — Braunwald Ch. 20: Invasive Hemodynamic Diagnosis (50-MCQ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Theme Tokens: Daylight (Default) & Nightlight (@apex_quiz_time) */
+    :root {
+      --bg-page: #F4F4F5;
+      --bg-header: rgba(255, 255, 255, 0.96);
+      --bg-card: #FFFFFF;
+      --bg-inset: #F4F4F5;
+      --bg-hover: #E4E4E7;
+      --border-main: #D4D4D8;
+      --text-primary: #09090B;
+      --text-secondary: #27272A;
+      --text-muted: #52525B;
+      --accent: #FACC15;
+      --accent-strong: #B45309;
+      --accent-text: #09090B;
+      --opt-correct-bg: #ECFDF5;
+      --opt-correct-border: #059669;
+      --opt-correct-text: #064E3B;
+      --opt-wrong-bg: #FFF1F2;
+      --opt-wrong-border: #E11D48;
+      --opt-wrong-text: #881337;
+      --rat-correct-bg: #ECFDF5;
+      --rat-wrong-bg: #FFF1F2;
+      --nav-correct-bg: #D1FAE5;
+      --nav-correct-text: #065F46;
+      --nav-wrong-bg: #FFE4E6;
+      --nav-wrong-text: #9F1239;
+    }
+
+    html.dark {
+      --bg-page: #09090B;
+      --bg-header: rgba(9, 9, 11, 0.95);
+      --bg-card: #18181B;
+      --bg-inset: #09090B;
+      --bg-hover: #27272A;
+      --border-main: #27272A;
+      --text-primary: #FAFAFA;
+      --text-secondary: #D4D4D8;
+      --text-muted: #A1A1AA;
+      --accent: #FACC15;
+      --accent-strong: #FACC15;
+      --accent-text: #000000;
+      --opt-correct-bg: rgba(6, 78, 59, 0.5);
+      --opt-correct-border: #10B981;
+      --opt-correct-text: #D1FAE5;
+      --opt-wrong-bg: rgba(136, 19, 55, 0.5);
+      --opt-wrong-border: #F43F5E;
+      --opt-wrong-text: #FFE4E6;
+      --rat-correct-bg: rgba(6, 78, 59, 0.3);
+      --rat-wrong-bg: rgba(136, 19, 55, 0.3);
+      --nav-correct-bg: rgba(5, 150, 105, 0.25);
+      --nav-correct-text: #6EE7B7;
+      --nav-wrong-bg: rgba(225, 29, 72, 0.25);
+      --nav-wrong-text: #FDA4AF;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      max-width: 100vw;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .font-mono-tech { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+    .theme-header { background-color: var(--bg-header); border-color: var(--border-main); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-main); }
+    .theme-inset { background-color: var(--bg-inset); border-color: var(--border-main); }
+    .theme-border { border-color: var(--border-main); }
+    .theme-text { color: var(--text-primary); }
+    .theme-subtext { color: var(--text-secondary); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-accent-text { color: var(--accent-strong); }
+    .theme-btn-ghost {
+      background-color: var(--bg-card);
+      border-color: var(--border-main);
+      color: var(--text-secondary);
+    }
+    .theme-btn-ghost:hover { background-color: var(--bg-hover); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#FACC15] selection:text-black">
+
+  <!-- Sticky Header (@apex_quiz_time — Daylight Default + Nightlight Switch) -->
+  <header class="sticky top-0 z-40 theme-header backdrop-blur-md border-b">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <!-- Left: Official Apex Academy Cardiology Emblem & Chapter Title -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#FACC15] p-1 flex items-center justify-center shrink-0 shadow-sm">
+          <svg viewBox="0 0 120 112" class="w-full h-full" aria-label="Apex Academy Cardiology Logo">
+            <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+            <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+            <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+            <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+            <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+            <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[10px] sm:text-[11px] font-black tracking-widest uppercase theme-text">APEX ACADEMY</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#FACC15] text-black leading-none">BRAUNWALD CH 20</span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold theme-subtext truncate mt-0.5">Invasive Hemodynamic Diagnosis</h1>
+        </div>
+      </div>
+
+      <!-- Right: Back to Menu, Theme Switch, Live Score, One-Tap .HTML Export, Reset -->
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <a href="index.html" title="Back to Quiz Hub Menu" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>←</span><span class="hidden sm:inline">Menu</span>
+        </a>
+        <button id="themeToggleBtn" onclick="toggleTheme()" title="Switch Daylight / Nightlight Theme" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span id="themeIcon">🌙</span><span id="themeLabel" class="hidden md:inline">Night</span>
+        </button>
+        <div class="px-2 sm:px-2.5 py-1.5 rounded-lg theme-card border text-center">
+          <div class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider theme-muted leading-none">SCORE</div>
+          <div id="scoreCounter" class="text-xs sm:text-sm font-black theme-accent-text leading-tight mt-0.5">0 / 50</div>
+        </div>
+        <button id="downloadBtn" onclick="downloadStudentHtml()" title="Download clean student HTML file" class="px-2 sm:px-2.5 py-2 rounded-lg bg-[#FACC15] hover:bg-yellow-300 text-black text-[11px] sm:text-xs font-extrabold transition flex items-center gap-1">
+          <span>⬇</span><span class="hidden sm:inline">.HTML</span>
+        </button>
+        <button onclick="openResetModal()" title="Reset Quiz" class="px-2 sm:px-2.5 py-2 rounded-lg theme-btn-ghost border text-[11px] sm:text-xs font-bold transition">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Column Tab Navigation Bar -->
+    <nav class="max-w-3xl mx-auto px-3 sm:px-5 pb-2.5">
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl theme-card border">
+        <button id="tab-quiz" onclick="switchTab('quiz')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black">
+          50-MCQ Quiz
+        </button>
+        <button id="tab-algorithms" onclick="switchTab('algorithms')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Reference Charts
+        </button>
+        <button id="tab-pearls" onclick="switchTab('pearls')" class="py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted">
+          Board Pearls
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6">
+
+    <!-- TAB 1: 50-MCQ HEMODYNAMIC QUIZ -->
+    <section id="panel-quiz" class="space-y-4">
+      <!-- Horizontally Scrollable Question Navigator (1 to 50) -->
+      <div class="theme-card border rounded-2xl p-3 shadow-sm">
+        <div class="flex items-center justify-between mb-2 px-0.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider theme-muted">Question Navigator (1–50)</span>
+          <span id="answeredCounter" class="text-[11px] font-extrabold theme-accent-text">0 / 50 Answered</span>
+        </div>
+        <div id="questionNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"></div>
+      </div>
+
+      <!-- Completion Summary Banner -->
+      <div id="completionBanner" class="hidden theme-card border-2 border-[#FACC15] rounded-2xl p-4 sm:p-5 shadow-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider mb-1">Hemodynamics Board Assessment Complete</span>
+            <h2 id="finalScoreTitle" class="text-lg sm:text-xl font-black theme-text"></h2>
+            <p id="finalScoreMsg" class="text-xs sm:text-sm theme-muted mt-0.5"></p>
+          </div>
+          <button onclick="openResetModal()" class="px-4 py-2.5 rounded-xl bg-[#FACC15] text-black font-extrabold text-xs sm:text-sm hover:bg-yellow-300 transition shrink-0">
+            Retake &amp; Reshuffle
+          </button>
+        </div>
+      </div>
+
+      <!-- Clinical Vignette & Cath-Lab Hemodynamic Monitor Card -->
+      <article class="theme-card border rounded-2xl p-4 sm:p-6 shadow-md">
+        <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b theme-border">
+          <span id="qDomain" class="px-2.5 py-1 rounded-md theme-inset border theme-accent-text text-[11px] font-extrabold uppercase tracking-wider">Category</span>
+          <span id="qCounter" class="text-xs font-bold theme-muted">Case 1 of 50</span>
+        </div>
+
+        <!-- Cath-Lab Hemodynamic Monitor Diagram Container -->
+        <div id="diagramContainer" class="mb-4"></div>
+
+        <h2 id="qStem" class="text-sm sm:text-base font-semibold leading-relaxed theme-text mb-5"></h2>
+
+        <!-- 4 Touch-Friendly Options (A–D) -->
+        <div id="optionsList" class="space-y-2.5"></div>
+
+        <!-- Immediate Rationale Feedback Box -->
+        <div id="rationaleBox" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+      </article>
+
+      <!-- Previous / Next Controls -->
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="prevBtn" onclick="moveQuestion(-1)" class="flex-1 sm:flex-none px-4 py-3 rounded-xl theme-btn-ghost border text-xs sm:text-sm font-bold disabled:opacity-35 transition">
+          ← Previous
+        </button>
+        <button id="nextBtn" onclick="moveQuestion(1)" class="flex-1 sm:flex-none px-5 py-3 rounded-xl bg-[#FACC15] hover:bg-yellow-300 text-black text-xs sm:text-sm font-extrabold disabled:opacity-35 transition">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: HEMODYNAMIC REFERENCE CHARTS -->
+    <section id="panel-algorithms" class="hidden space-y-4">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest theme-accent-text">Source • Braunwald's Heart Disease (2026)</div>
+            <div class="text-sm font-bold theme-text mt-0.5">Chapter 20: Invasive Hemodynamic Diagnosis of Cardiac Disease (Kern &amp; Seto)</div>
+            <div class="text-xs theme-muted mt-0.5">Normal Pressures, Formulas, Valvular/Pericardial Waveforms, IABP Timing &amp; PV Loops</div>
+          </div>
+          <span class="px-2.5 py-1.5 rounded-lg bg-[#FACC15] text-black text-[11px] font-black shrink-0">Ch. 20</span>
+        </div>
+      </div>
+
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button onclick="switchAlgoSub('normals')" id="algoBtn-normals" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0">Normals &amp; Formulas</button>
+        <button onclick="switchAlgoSub('pericardial')" id="algoBtn-pericardial" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">CP vs RCM vs Tamponade</button>
+        <button onclick="switchAlgoSub('iabp')" id="algoBtn-iabp" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Valves &amp; IABP Matrix</button>
+        <button onclick="switchAlgoSub('bonus')" id="algoBtn-bonus" class="px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0">Bonus Tracings</button>
+      </div>
+
+      <!-- Sub-panel: Normals & Formulas -->
+      <div id="algo-normals" class="theme-card border rounded-2xl p-4 sm:p-5 space-y-4">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">Normal Hemodynamic Pressures (Table 20.2) &amp; Core Formulas (Table 20.1)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-3">Chamber / Metric</th>
+                <th class="py-2 pr-3">Mean (Range)</th>
+                <th class="py-2">Key Diagnostic Rule</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-3 font-bold theme-text">Right Atrium (RA)</td><td class="py-2 pr-3">3 (1–5) mmHg</td><td class="py-2">a (6) &gt; v (5); peak v occurs at end of ECG T wave.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Right Ventricle (RV)</td><td class="py-2 pr-3">25 (15–30) / 4 (1–7)</td><td class="py-2">RVSP = PASP normally; RVEDP = mean RAP.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Pulmonary Artery (PA)</td><td class="py-2 pr-3">25/9, Mean 15 (9–19)</td><td class="py-2">PADP ≈ PCWP unless PVR elevated; PAH: mPAP &gt;25, PCWP &lt;15, PVR &gt;3 WU.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">PCWP / Left Atrium</td><td class="py-2 pr-3">PCWP 9 (4–12); LA 8 (2–12)</td><td class="py-2">v (12) &gt; a (10) in LA; PCWP is delayed (~40–240 ms) &amp; damped vs LA.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">LV / Central Aorta</td><td class="py-2 pr-3">LV 130/8; Ao 130/70 (85)</td><td class="py-2">LVEDP taken at post-a R wave; peripheral FA amplifies SBP 10–20 mmHg.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Gorlin / Hakki Valve Area</td><td class="py-2 pr-3">AVA: K=44.3; MVA: K=37.7</td><td class="py-2">Hakki: Area = CO / √Gradient (differs up to 20% in brady/tachycardia).</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">Fick / Flamm / Qp:Qs</td><td class="py-2 pr-3">MvO₂ = (3×SVC + IVC)/4</td><td class="py-2">Qp/Qs = (SaO₂ − MvO₂) / (PvO₂ − PaO₂); ≥1.5 moderate, &gt;2.0 large.</td></tr>
+              <tr><td class="py-2 pr-3 font-bold theme-text">PVR / SVR / AR Index</td><td class="py-2 pr-3">1 WU = 80 dyne·s·cm⁻⁵</td><td class="py-2">TAVR AR Index = [(DBP − LVEDP)/SBP] × 100 (&lt;25 predicts ↑1-yr death).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Sub-panel: Pericardial Comparison -->
+      <div id="algo-pericardial" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">Constrictive Pericarditis vs. Restrictive CMP vs. Tamponade (Table 20.3)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b theme-border theme-muted">
+                <th class="py-2 pr-2">Feature</th>
+                <th class="py-2 pr-2">Constriction</th>
+                <th class="py-2 pr-2">Restriction</th>
+                <th class="py-2">Tamponade</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y theme-border theme-subtext">
+              <tr><td class="py-2 pr-2 font-bold theme-text">RA Waveform</td><td class="py-2 pr-2">Steep x &amp; steep y (M/W)</td><td class="py-2 pr-2">Steep y (or both)</td><td class="py-2">Preserved x, <strong>absent/blunted y</strong></td></tr>
+              <tr><td class="py-2 pr-2 font-bold theme-text">Kussmaul Sign</td><td class="py-2 pr-2">Present (RA flat/rises)</td><td class="py-2 pr-2">Variable</td><td class="py-2">Usually absent (unless effusive-CP)</td></tr>
+              <tr><td class="py-2 pr-2 font-bold theme-text">Pulsus Paradoxus</td><td class="py-2 pr-2">Mild/Occasional</td><td class="py-2 pr-2">Rare</td><td class="py-2"><strong>Prominent (&gt;10 mmHg)</strong></td></tr>
+              <tr><td class="py-2 pr-2 font-bold theme-text">Diastolic Pressures</td><td class="py-2 pr-2">Equalized (≤5 mmHg), Dip-Plateau</td><td class="py-2 pr-2">LVEDP &gt; RVEDP (&gt;5 mmHg)</td><td class="py-2">Equalized to pericardial pressure</td></tr>
+              <tr><td class="py-2 pr-2 font-bold theme-text">PASP</td><td class="py-2 pr-2">Usually &lt;55 mmHg</td><td class="py-2 pr-2">Often &gt;55 mmHg</td><td class="py-2">Low/Normal</td></tr>
+              <tr><td class="py-2 pr-2 font-bold theme-text">LV/RV Systolic Resp</td><td class="py-2 pr-2"><strong>Discordant</strong> (SAI ≥1.1)</td><td class="py-2 pr-2"><strong>Concordant</strong> (SAI &lt;1.1)</td><td class="py-2">Discordant</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Sub-panel: Valves & IABP -->
+      <div id="algo-iabp" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">High-Yield Waveform Signatures &amp; IABP Timing Errors</h3>
+        <ul class="space-y-2 theme-subtext list-disc pl-4">
+          <li><strong class="theme-text">AS vs. HOCM Post-PVC:</strong> Both ↑gradient; AS has slow upstroke + <strong>widened</strong> Ao PP; HOCM has rapid spike-and-dome + <strong>narrowed</strong> Ao PP (Brockenbrough-Braunwald-Morrow sign).</li>
+          <li><strong class="theme-text">Carabello Sign:</strong> Pullback of LV catheter across critically stenotic AV causes Ao/FA systolic pressure to jump UP ≥5–10 mmHg (AVA typically &lt;0.6–0.7 cm²).</li>
+          <li><strong class="theme-text">IABP Early Inflation (Harmful):</strong> Inflates BEFORE dicrotic notch → premature AV closure, ↑LVEDP/MVO₂, possible AR.</li>
+          <li><strong class="theme-text">IABP Late Inflation:</strong> Inflates well AFTER dicrotic notch → suboptimal diastolic coronary augmentation.</li>
+          <li><strong class="theme-text">IABP Early Deflation:</strong> Deflates mid-diastole → loss of afterload drop, retrograde coronary/carotid flow.</li>
+          <li><strong class="theme-text">IABP Late Deflation (Harmful):</strong> Assisted EDP ≥ unassisted EDP → impedes LV ejection, ↑afterload &amp; ↑MVO₂.</li>
+        </ul>
+      </div>
+
+      <!-- Sub-panel: Bonus Visual Tracings -->
+      <div id="algo-bonus" class="hidden theme-card border rounded-2xl p-4 sm:p-5 space-y-4">
+        <h3 class="text-sm sm:text-base font-extrabold theme-accent-text">Additional High-Yield Cath-Lab Waveform Diagrams</h3>
+        <div id="bonusDiagramsGrid" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOARD PEARLS -->
+    <section id="panel-pearls" class="hidden space-y-3">
+      <div class="theme-card border-2 border-[#FACC15]/70 rounded-2xl p-4">
+        <div class="text-[10px] font-extrabold uppercase tracking-widest theme-accent-text">High-Yield Hemodynamic Rounds Review</div>
+        <div class="text-sm font-bold theme-text mt-0.5">Chapter 20 Classic Board Traps &amp; Waveform Mnemonics</div>
+      </div>
+
+      <div class="space-y-2.5 text-xs sm:text-sm">
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 1 • Ventricular Interdependence Rules Constriction</span>
+          <p class="theme-subtext">Traditional criteria (dip-and-plateau, LVEDP–RVEDP ≤5, PASP &lt;55) have poor specificity (24%–57%). <strong>Respiratory LV/RV systolic discordance</strong> (100% sens / 95% spec) and <strong>Systolic Area Index ≥1.1</strong> (97% sens / 100% accuracy) are the gold-standard invasive discriminators of constrictive pericarditis vs. restrictive CMP.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 2 • Giant `v` Wave ≠ Always Mitral Regurgitation</span>
+          <p class="theme-subtext">A giant `v` wave reflects <strong>atrial compliance + regurgitant volume</strong>. Acute VSD, stiff noncompliant LA (HFpEF, MS, post-op), or retrograde P-wave junctional beats can generate huge `v` waves without MR, whereas chronic severe MR into a giant dilated compliant LA may show a modest `v` wave.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 3 • Never Trust PCWP Alone for Mitral Valve Gradients</span>
+          <p class="theme-subtext">Fluid-filled PCWP is delayed (~40–240 ms) and damped relative to direct LA pressure, frequently <strong>overestimating the transmitral gradient</strong>. Always time-shift PCWP or obtain direct transseptal LA pressure before committing to mitral intervention.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 4 • Oximetry &amp; Cardiac Output Selection</span>
+          <p class="theme-subtext">Use <strong>Fick</strong> (not thermodilution) in severe TR, low cardiac output, shunts, and arrhythmias—but avoid Fick in significant AR/MR or on supplemental O₂. Suspect L→R shunt if PA sat &gt;80% or SVC-to-PA step-up ≥8% (≥5% chamber step-up); suspect R→L shunt if SaO₂ &lt;93% despite deep breaths.</p>
+        </div>
+        <div class="theme-card border rounded-2xl p-4">
+          <span class="inline-block px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase mb-1.5">Pearl 5 • PV Loop Efficiency vs. Maximal Stroke Work</span>
+          <p class="theme-subtext">Maximal LV stroke work occurs when <strong>Ea = Emax</strong>, whereas maximal mechanical efficiency (lowest MVO₂ per unit stroke work) occurs when <strong>Ea = 0.5 × Emax</strong>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Standardized Apex Academy Footer -->
+  <footer class="border-t theme-border theme-header py-4 px-4 mt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-center gap-2.5">
+      <div class="w-6 h-6 rounded-md bg-white border border-[#FACC15] p-0.5 flex items-center justify-center shrink-0">
+        <svg viewBox="0 0 120 112" class="w-full h-full" aria-hidden="true">
+          <polygon points="60,8 14,27 60,46 106,27" fill="#09090B"/>
+          <polygon points="27,32.5 60,46 93,32.5 93,36.5 60,50 27,36.5" fill="#F5C518"/>
+          <path d="M31,37 L60,49.5 L89,37 L89,47.5 C89,55.5 31,55.5 31,47.5 Z" fill="#09090B"/>
+          <line x1="99" y1="30" x2="99" y2="48" stroke="#F5C518" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M96.5,46 L101.5,46 L103,58 L95,58 Z" fill="#F5C518"/>
+          <polygon points="60,60 12,106 32,106 60,72 88,106 108,106" fill="#09090B"/>
+          <polygon points="60,70 30,106 40,106 60,81 80,106 90,106" fill="#F5C518"/>
+        </svg>
+      </div>
+      <span class="text-xs font-semibold theme-muted">Apex Academy Cardiology — Medical Education at the Apex</span>
+    </div>
+  </footer>
+
+  <!-- Custom Reset Confirmation Modal (#resetModal) -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card border rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <h3 class="text-base font-extrabold theme-text mb-1.5">Reset Quiz Progress?</h3>
+      <p class="text-xs sm:text-sm theme-muted mb-5">This will clear your score, reset all 50 answers, and reshuffle option order A–D.</p>
+      <div class="flex justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl theme-btn-ghost border text-xs font-bold">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-[#FACC15] text-black text-xs font-extrabold hover:bg-yellow-300">Reset Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       CATH-LAB HEMODYNAMIC MONITOR INLINE SVG GENERATOR ENGINE
+       Produces authentic, medically accurate waveforms, PV loops, thermodilution
+       curves, and oximetry schematics with zero external image dependencies.
+       ========================================================================= */
+
+    function mapY(val, maxScale, yTop = 58, yBot = 242) {
+      const clamped = Math.max(-5, Math.min(maxScale * 1.06, val));
+      return yBot - (clamped / maxScale) * (yBot - yTop);
+    }
+
+    // Standard single-beat ECG Lead II waveform (u in [0, 1])
+    function ecgBeat(u, mode = 'sinus') {
+      if (mode === 'af') {
+        let v = 0.04 * Math.sin(u * 38) + 0.03 * Math.cos(u * 57);
+        if (u > 0.17 && u < 0.19) v -= 0.15;
+        else if (u >= 0.19 && u < 0.22) v += 0.95 * Math.sin(((u - 0.19) / 0.03) * Math.PI);
+        else if (u >= 0.22 && u < 0.24) v -= 0.22;
+        else if (u > 0.42 && u < 0.58) v += 0.22 * Math.sin(((u - 0.42) / 0.16) * Math.PI);
+        return v;
+      }
+      if (mode === 'pvc') {
+        let v = 0;
+        if (u > 0.12 && u < 0.26) v -= 0.85 * Math.sin(((u - 0.12) / 0.14) * Math.PI);
+        else if (u >= 0.26 && u < 0.48) v += 0.35 * Math.sin(((u - 0.26) / 0.22) * Math.PI);
+        return v;
+      }
+      if (mode === 'vvi') {
+        let v = 0;
+        if (u > 0.15 && u < 0.165) v += 0.6; // pacing spike
+        else if (u >= 0.165 && u < 0.28) v -= 0.78 * Math.sin(((u - 0.165) / 0.115) * Math.PI);
+        else if (u >= 0.28 && u < 0.48) v += 0.32 * Math.sin(((u - 0.28) / 0.20) * Math.PI);
+        return v;
+      }
+      // Normal sinus P-QRS-T
+      let v = 0;
+      if (u > 0.04 && u < 0.12) v += 0.14 * Math.sin(((u - 0.04) / 0.08) * Math.PI); // P
+      else if (u >= 0.17 && u < 0.19) v -= 0.14; // Q
+      else if (u >= 0.19 && u < 0.22) v += 0.95 * Math.sin(((u - 0.19) / 0.03) * Math.PI); // R
+      else if (u >= 0.22 && u < 0.245) v -= 0.22 * Math.sin(((u - 0.22) / 0.025) * Math.PI); // S
+      else if (u > 0.42 && u < 0.58) v += 0.22 * Math.sin(((u - 0.42) / 0.16) * Math.PI); // T
+      return v;
+    }
+
+    // Standard ventricular pressure curve (u in [0, 1])
+    function ventBeat(u, sys = 130, edp = 10, minD = 3, opts = {}) {
+      const dipPlateau = opts.dipPlateau || false;
+      const steepAr = opts.steepAr || false;
+      const underdamped = opts.underdamped || false;
+      const entrapped = opts.entrapped || false;
+      const hybrid = opts.hybrid || false;
+
+      if (u < 0.18) {
+        // Late diastole + atrial a kick
+        const base = dipPlateau ? edp : (minD + (edp - minD) * (0.45 + 0.55 * (u / 0.18)));
+        const aKick = (u > 0.08 && u < 0.18 && !opts.noA) ? (opts.aAmp || 4) * Math.sin(((u - 0.08) / 0.10) * Math.PI) : 0;
+        return hybrid ? Math.max(38, base + 25) : base + aKick;
+      }
+      if (u < 0.52) {
+        // Systole
+        const s = (u - 0.18) / 0.34;
+        let val = edp + (sys - edp) * Math.pow(Math.sin(s * Math.PI), 0.65);
+        if (underdamped && s < 0.28) {
+          val += 24 * Math.sin(s * 34) * Math.exp(-s * 5);
+        }
+        if (entrapped && s > 0.38 && s < 0.85) {
+          val += 85 * Math.pow(Math.sin(((s - 0.38) / 0.47) * Math.PI), 1.6);
+        }
+        return val;
+      }
+      // Diastole (u from 0.52 to 1.0)
+      const d = (u - 0.52) / 0.48;
+      if (hybrid) {
+        // Side-holes straddling AV: diastolic decays slowly like Ao then dips briefly
+        return 35 + 48 * Math.exp(-d * 3.2) - (d > 0.15 && d < 0.35 ? 16 * Math.sin(((d - 0.15) / 0.20) * Math.PI) : 0);
+      }
+      if (underdamped && d < 0.25) {
+        return minD - 14 * Math.sin((d / 0.25) * Math.PI);
+      }
+      if (dipPlateau) {
+        if (d < 0.16) return minD + (edp - minD) * (d / 0.16);
+        return edp + 0.5 * Math.sin(d * 10);
+      }
+      if (steepAr) {
+        return minD + (edp - minD) * Math.pow(d, 0.62);
+      }
+      if (d < 0.15) return minD;
+      return minD + (edp - minD) * ((d - 0.15) / 0.85) * 0.55;
+    }
+
+    // Standard arterial (Ao / FA / PA) pressure curve (u in [0, 1])
+    function artBeat(u, sys = 130, dia = 70, opts = {}) {
+      const delay = opts.delay || 0;
+      const slowUp = opts.slowUp || false;
+      const spikeDome = opts.spikeDome || false;
+      const overdamped = opts.overdamped || false;
+      const noNotch = opts.noNotch || false;
+      const anacrotic = opts.anacrotic || false;
+      let t = (u - delay + 1) % 1;
+
+      if (t < 0.22) {
+        // End diastole runoff
+        return dia + (sys - dia) * 0.18 * (1 - t / 0.22);
+      }
+      if (t < 0.54) {
+        const s = (t - 0.22) / 0.32;
+        if (overdamped) {
+          return dia + (sys - dia) * 0.88 * Math.sin(s * Math.PI);
+        }
+        if (spikeDome) {
+          // Rapid early spike then late blunted dome
+          const spike = Math.sin(Math.min(1, s * 2.6) * Math.PI);
+          const dome = s > 0.28 ? 0.68 * Math.sin(((s - 0.28) / 0.72) * Math.PI) : 0;
+          return dia + (sys - dia) * Math.max(spike * 1.0, dome);
+        }
+        if (slowUp) {
+          // Parvus et tardus + optional anacrotic notch
+          let p = dia + (sys - dia) * Math.pow(Math.sin(Math.pow(s, 1.45) * Math.PI), 0.9);
+          if (anacrotic && s > 0.25 && s < 0.42) p -= 6 * Math.sin(((s - 0.25) / 0.17) * Math.PI);
+          return p;
+        }
+        return dia + (sys - dia) * Math.pow(Math.sin(s * Math.PI), 0.72);
+      }
+      // Diastolic runoff + dicrotic notch
+      const d = (t - 0.54) / 0.46;
+      const startP = dia + (sys - dia) * (overdamped ? 0.45 : (noNotch ? 0.36 : 0.48));
+      let val = dia + (startP - dia) * Math.exp(-d * (noNotch ? 3.2 : 1.75));
+      if (!overdamped && !noNotch && d < 0.14) {
+        val += (sys - dia) * 0.08 * Math.sin((d / 0.14) * Math.PI) - (d < 0.05 ? (sys - dia) * 0.06 : 0);
+      }
+      return val;
+    }
+
+    // Standard atrial (RA / LA / PCWP) pressure curve (u in [0, 1])
+    function atrialBeat(u, base = 5, aH = 5, vH = 4, opts = {}) {
+      const delay = opts.delay || 0;
+      let t = (u - delay + 1) % 1;
+      const noA = opts.noA || false;
+      const steepY = opts.steepY || false;
+      const bluntedY = opts.bluntedY || false;
+      const cvFuse = opts.cvFuse || false;
+      const slowY = opts.slowY || false;
+
+      if (cvFuse) {
+        // Ventricularized severe TR c-v fusion
+        let p = base;
+        if (t > 0.18 && t < 0.62) p += vH * Math.pow(Math.sin(((t - 0.18) / 0.44) * Math.PI), 0.8);
+        else if (t >= 0.62 && t < 0.78) p -= 3.5 * Math.sin(((t - 0.62) / 0.16) * Math.PI);
+        return p;
+      }
+
+      let p = base;
+      // a wave (after P, before QRS: t ~ 0.08–0.21)
+      if (!noA && t > 0.07 && t < 0.21) {
+        p += aH * Math.sin(((t - 0.07) / 0.14) * Math.PI);
+      }
+      // c wave (early systole: t ~ 0.22–0.29)
+      if (!opts.noC && t >= 0.21 && t < 0.28) {
+        p += (opts.cH || 1.8) * Math.sin(((t - 0.21) / 0.07) * Math.PI);
+      }
+      // x descent (mid-systole: t ~ 0.28–0.44)
+      if (t >= 0.28 && t < 0.44) {
+        const xDepth = opts.xDepth !== undefined ? opts.xDepth : (steepY ? 5.5 : 2.8);
+        p -= xDepth * Math.sin(((t - 0.28) / 0.16) * Math.PI);
+      }
+      // v wave (late systole / end T: t ~ 0.44–0.65)
+      if (t >= 0.44 && t < 0.66) {
+        p += vH * Math.pow(Math.sin(((t - 0.44) / 0.22) * Math.PI), opts.sharpV ? 1.5 : 1.0);
+      }
+      // y descent (early diastole: t ~ 0.66–0.92)
+      if (t >= 0.66 && t < 0.94) {
+        const yd = (t - 0.66) / 0.28;
+        if (bluntedY) {
+          p += 1.2 * (1 - yd); // flat, no y drop (tamponade)
+        } else if (slowY) {
+          p += (vH * 0.45) * (1 - yd); // gradual slow emptying (MS/TS)
+        } else {
+          const yDepth = steepY ? 6.5 : 2.5;
+          p -= yDepth * Math.sin(Math.min(1, yd * 1.4) * Math.PI);
+        }
+      }
+      return p;
+    }
+
+    // Monitor Chrome Wrapper
+    function wrapMonitor(svgInner, meta) {
+      const legendHtml = (meta.legend || []).map(item =>
+        `<span class="inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-mono-tech font-bold" style="color:${item.color};">
+          <span class="w-2.5 h-0.5 rounded-full inline-block" style="background:${item.color};"></span>${item.label}
+        </span>`
+      ).join('');
+      return `
+        <div class="rounded-xl overflow-hidden border-2 border-zinc-800 bg-[#0A0F14] shadow-md">
+          <div class="px-3 py-1.5 bg-[#111820] border-b border-zinc-800 flex items-center justify-between gap-2 flex-wrap">
+            <div class="flex items-center gap-2.5 flex-wrap">${legendHtml}</div>
+            <span class="text-[10px] font-mono-tech font-bold text-zinc-400">${meta.scaleText || 'Scale 0–200 mmHg'}</span>
+          </div>
+          <svg viewBox="0 0 640 264" class="w-full h-auto block select-none" role="img" aria-label="Hemodynamic Monitor Tracing">
+            ${svgInner}
+          </svg>
+          ${meta.caption ? `<div class="px-3 py-1.5 bg-[#111820] border-t border-zinc-800 text-[10px] sm:text-[11px] font-medium text-zinc-300">${meta.caption}</div>` : ''}
+        </div>
+      `;
+    }
+
+    function gridSVG(maxScale, steps = 4, yTop = 58, yBot = 242, xL = 46, xR = 626) {
+      let s = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+      // Vertical time gridlines
+      for (let x = xL; x <= xR; x += 58) {
+        s += `<line x1="${x}" y1="10" x2="${x}" y2="${yBot}" stroke="#1E293B" stroke-width="0.8"/>`;
+      }
+      // Horizontal pressure gridlines
+      for (let i = 0; i <= steps; i++) {
+        const val = Math.round((maxScale / steps) * i);
+        const y = mapY(val, maxScale, yTop, yBot);
+        s += `<line x1="${xL}" y1="${y.toFixed(1)}" x2="${xR}" y2="${y.toFixed(1)}" stroke="${i === 0 ? '#334155' : '#1E293B'}" stroke-width="${i === 0 ? 1.2 : 0.9}" ${i > 0 && i < steps ? 'stroke-dasharray="4 3"' : ''}/>`;
+        s += `<text x="${xL - 6}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" fill="#94A3B8" font-size="10" font-family="JetBrains Mono, monospace">${val}</text>`;
+      }
+      s += `<text x="6" y="18" fill="#64748B" font-size="9" font-family="JetBrains Mono, monospace">ECG</text>`;
+      return s;
+    }
+
+    function polyPath(pts, color, width = 2.1, dash = '') {
+      const d = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
+      return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linejoin="round" stroke-linecap="round" ${dash ? `stroke-dasharray="${dash}"` : ''}/>`;
+    }
+
+    // Master Dispatcher for All 50 Question Diagrams
+    function buildDiagram(key) {
+      if (!key) return '';
+      const xL = 46, xR = 626, W = xR - xL, N = 340;
+      const ecgBase = 30, ecgAmp = 18;
+
+      // Helper to sample periodic tracings
+      function sampleBeats(beats, maxScale, fnMap, ecgModes = null) {
+        const ecgPts = [];
+        const series = {};
+        Object.keys(fnMap).forEach(k => { series[k] = []; });
+        for (let i = 0; i <= N; i++) {
+          const frac = i / N;
+          const x = xL + frac * W;
+          const totalT = frac * beats;
+          const bIdx = Math.min(beats - 1, Math.floor(totalT));
+          const u = totalT - bIdx;
+          const em = ecgModes ? ecgModes[bIdx] : 'sinus';
+          ecgPts.push([x, ecgBase - ecgBeat(u, em) * ecgAmp]);
+          Object.keys(fnMap).forEach(k => {
+            const val = fnMap[k](u, bIdx, frac);
+            series[k].push([x, mapY(val, maxScale)]);
+          });
+        }
+        return { ecgPts, series };
+      }
+
+      switch (key) {
+        case 'normal_ra_timing': {
+          const maxS = 20;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            ra: (u) => atrialBeat(u, 4, 3.8, 2.8, { cH: 1.6 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ra, '#FB923C', 2.4);
+          // Mark a, c, x, v, y on beat 2 (x around 239..432)
+          const b2x = (u) => xL + ((1 + u) / 3) * W;
+          inner += `<line x1="${b2x(0.55)}" y1="22" x2="${b2x(0.55)}" y2="236" stroke="#FACC15" stroke-width="1" stroke-dasharray="3 3"/>`;
+          inner += `<text x="${b2x(0.14)}" y="142" fill="#FACC15" font-size="12" font-weight="800" text-anchor="middle">a</text>`;
+          inner += `<text x="${b2x(0.25)}" y="160" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">c</text>`;
+          inner += `<text x="${b2x(0.36)}" y="232" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">x</text>`;
+          inner += `<text x="${b2x(0.55)}" y="148" fill="#FACC15" font-size="12" font-weight="800" text-anchor="middle">v?</text>`;
+          inner += `<text x="${b2x(0.77)}" y="232" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">y</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RA Pressure', color: '#FB923C' }],
+            scaleText: '0–20 mmHg • 50 mm/s',
+            caption: 'Normal right atrial pressure waveform timed to simultaneous Lead II ECG (vertical dashed line marks peak of labeled wave).'
+          });
+        }
+
+        case 'underdamped_lv': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u, b) => ventBeat(u, 140, 10, 4, { underdamped: b < 2 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="74" fill="#F43F5E" font-size="11" font-weight="800" text-anchor="middle">Recording A (Fluid-Filled)</text>`;
+          inner += `<text x="480" y="74" fill="#10B981" font-size="11" font-weight="800" text-anchor="middle">Recording B (Corrected)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (7F Pigtail)', color: '#FACC15' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Fluid-filled LV pressure tracing before (Recording A) and after (Recording B) system adjustment.'
+          });
+        }
+
+        case 'overdamped_ao': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            ao: (u, b) => artBeat(u, 150, 72, { overdamped: b < 2 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#EC4899', 2.3);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="74" fill="#F43F5E" font-size="11" font-weight="800" text-anchor="middle">Before Saline Flush</text>`;
+          inner += `<text x="480" y="74" fill="#10B981" font-size="11" font-weight="800" text-anchor="middle">After Saline Flush</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Central Ao', color: '#EC4899' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Central aortic waveform recorded via fluid-filled diagnostic catheter before and after flushing.'
+          });
+        }
+
+        case 'catheter_entrapment': {
+          const maxS = 250;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u, b) => ventBeat(u, b === 2 ? 150 : (b === 1 ? 105 : 135), 10, 4, { entrapped: b === 2 }),
+            ao: (u, b) => artBeat(u, b === 1 ? 102 : 135, 72)
+          }, ['sinus', 'pvc', 'sinus', 'sinus']);
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#38BDF8', 2.2);
+          inner += polyPath(series.ao, '#F43F5E', 2.2);
+          inner += `<text x="415" y="72" fill="#FACC15" font-size="10.5" font-weight="800">Post-PVC Extreme Narrow Spike</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (End-Hole Cath)', color: '#38BDF8' }, { label: 'Ao', color: '#F43F5E' }],
+            scaleText: '0–250 mmHg',
+            caption: 'Simultaneous LV (via end-hole catheter wedged near apex) and central Ao pressures during a PVC.'
+          });
+        }
+
+        case 'hybrid_tracing': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 138, 12, 4, { hybrid: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#E879F9', 2.4);
+          inner += `<text x="336" y="74" fill="#FACC15" font-size="11" font-weight="800" text-anchor="middle">Abnormal Diastolic Shoulder &amp; Elevated Nadir (~28 mmHg)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Pigtail Catheter Pressure', color: '#E879F9' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Single-lumen multi-side-hole pigtail catheter positioned near the left ventricular outflow tract.'
+          });
+        }
+
+        case 'peripheral_amplification': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            ao: (u) => artBeat(u, 126, 70),
+            fa: (u) => artBeat(u, 146, 65, { delay: 0.08, noNotch: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#EC4899', 2.2);
+          inner += polyPath(series.fa, '#FACC15', 2.2);
+          inner += `<text x="340" y="76" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Site B: Taller Narrow Peak (+20 mmHg), Delayed Upstroke</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Site A: Central Ao', color: '#EC4899' }, { label: 'Site B: Femoral Sheath', color: '#FACC15' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Simultaneous central ascending aortic and femoral artery sheath pressure tracings.'
+          });
+        }
+
+        case 'pcwp_vs_la': {
+          const maxS = 50;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 130, 12, 4),
+            pcw: (u, b) => b < 2
+              ? atrialBeat(u, 24, 5, 11, { delay: 0.14, slowY: true, noC: true })
+              : atrialBeat(u, 14, 4, 8, { delay: 0.0, cH: 3 })
+          });
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.1);
+          inner += polyPath(series.pcw, '#FB7185', 2.4);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#FB7185" font-size="10.5" font-weight="800" text-anchor="middle">Panel A: LV + PCWP (Mean Δ 18 mmHg)</text>`;
+          inner += `<text x="480" y="72" fill="#10B981" font-size="10.5" font-weight="800" text-anchor="middle">Panel B: LV + Direct LA (Mean Δ 5 mmHg)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'PCWP (Left) / Direct LA (Right)', color: '#FB7185' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous LV and PCWP (Panel A) vs. LV and transseptal LA pressure (Panel B) in the same patient.'
+          });
+        }
+
+        case 'wedge_artifacts': {
+          const maxS = 40;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            p: (u, b) => {
+              if (b < 2) return artBeat(u, 32, 16, { overdamped: true }); // underwedged damped PA
+              if (b < 4) return atrialBeat(u, 11, 3.5, 4.5, { delay: 0.10 }); // true PCWP
+              return 20 + (b - 4 + u) * 7.5; // overwedged balloon creeping pressure
+            }
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.p, '#38BDF8', 2.4);
+          inner += `<line x1="239" y1="54" x2="239" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<line x1="433" y1="54" x2="433" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<text x="142" y="74" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">Zone 1 (Mean 23)</text>`;
+          inner += `<text x="336" y="74" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Zone 2 (Mean 12)</text>`;
+          inner += `<text x="530" y="74" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">Zone 3 (Flat Creep)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Distal PA Catheter', color: '#38BDF8' }],
+            scaleText: '0–40 mmHg',
+            caption: 'Distal Swan-Ganz lumen tracings across three different balloon inflation / catheter wedge positions.'
+          });
+        }
+
+        case 'severe_as': {
+          const maxS = 220;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            lv: (u) => ventBeat(u, 200, 18, 6),
+            ao: (u) => artBeat(u, 122, 68, { slowUp: true, anacrotic: true, delay: 0.04 })
+          });
+          let inner = gridSVG(maxS, 4);
+          // Shade systolic gradient on beat 2
+          const shadePts = [];
+          for (let i = 0; i <= 80; i++) {
+            const u = 0.22 + (i / 80) * 0.30;
+            const x = xL + ((1 + u) / 3) * W;
+            const yLv = mapY(ventBeat(u, 200, 18, 6), maxS);
+            const yAo = mapY(artBeat(u, 122, 68, { slowUp: true, anacrotic: true, delay: 0.04 }), maxS);
+            if (yLv < yAo) shadePts.push({ x, yLv, yAo });
+          }
+          if (shadePts.length > 2) {
+            const polyD = 'M' + shadePts.map(p => `${p.x.toFixed(1)},${p.yLv.toFixed(1)}`).join(' L') +
+                          ' L' + shadePts.slice().reverse().map(p => `${p.x.toFixed(1)},${p.yAo.toFixed(1)}`).join(' L') + ' Z';
+            inner += `<path d="${polyD}" fill="rgba(250,204,21,0.22)"/>`;
+          }
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.ao, '#EC4899', 2.3);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">LV 200/18 • Ao 122/68 • Mean Δ = 58 mmHg</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Central Ao', color: '#EC4899' }],
+            scaleText: '0–220 mmHg',
+            caption: 'Simultaneous dual-lumen LV and central aortic pressure tracings showing shaded systolic gradient.'
+          });
+        }
+
+        case 'pressure_recovery': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          // Conduit schematic top
+          inner += `<path d="M40,55 L190,55 L220,76 L260,76 L310,42 L600,42" fill="none" stroke="#94A3B8" stroke-width="2.5"/>`;
+          inner += `<path d="M40,125 L190,125 L220,104 L260,104 L310,138 L600,138" fill="none" stroke="#94A3B8" stroke-width="2.5"/>`;
+          inner += `<line x1="220" y1="55" x2="220" y2="125" stroke="#FACC15" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+          inner += `<line x1="255" y1="68" x2="255" y2="112" stroke="#F43F5E" stroke-width="2"/>`;
+          inner += `<line x1="450" y1="42" x2="450" y2="138" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+          inner += `<text x="110" y="94" fill="#E2E8F0" font-size="12" font-weight="800" text-anchor="middle">LVOT</text>`;
+          inner += `<text x="220" y="32" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">AOA</text>`;
+          inner += `<text x="258" y="20" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">EOA (Vena Contracta)</text>`;
+          inner += `<text x="450" y="30" fill="#38BDF8" font-size="10" font-weight="800" text-anchor="middle">Ascending Ao (Cath Site)</text>`;
+          // Pressure profile curve below
+          inner += `<line x1="40" y1="168" x2="600" y2="168" stroke="#475569" stroke-dasharray="4 3"/>`;
+          inner += `<path d="M40,168 L175,168 C215,168 235,240 255,240 C295,240 340,206 430,206 L600,206" fill="none" stroke="#22C55E" stroke-width="3"/>`;
+          inner += `<line x1="255" y1="168" x2="255" y2="240" stroke="#F43F5E" stroke-width="2"/>`;
+          inner += `<text x="262" y="232" fill="#F43F5E" font-size="10.5" font-weight="800">ΔP max (Doppler)</text>`;
+          inner += `<line x1="450" y1="168" x2="450" y2="206" stroke="#38BDF8" stroke-width="2"/>`;
+          inner += `<text x="458" y="191" fill="#38BDF8" font-size="10.5" font-weight="800">ΔP net (Cath)</text>`;
+          inner += `<line x1="450" y1="206" x2="450" y2="240" stroke="#FACC15" stroke-width="2"/>`;
+          inner += `<text x="458" y="230" fill="#FACC15" font-size="10.5" font-weight="800">PR (Recovered)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Pressure Profile', color: '#22C55E' }, { label: 'Doppler ΔPmax', color: '#F43F5E' }, { label: 'Cath ΔPnet', color: '#38BDF8' }],
+            scaleText: 'Fluid Dynamics Profile',
+            caption: 'Static pressure drop from LVOT through anatomic/effective orifice area (vena contracta) into the ascending aorta.'
+          });
+        }
+
+        case 'carabello_sign': {
+          const maxS = 240;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            tip: (u, b) => b < 3 ? ventBeat(u, 220, 16, 4) : artBeat(u, 158, 72, { slowUp: true }),
+            fa: (u, b) => artBeat(u, b < 3 ? 132 : 158, b < 3 ? 68 : 72, { slowUp: true, delay: 0.04 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.tip, '#FACC15', 2.2);
+          inner += polyPath(series.fa, '#38BDF8', 2.3);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#F43F5E" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Cath in LV (FA 132/68)</text>`;
+          inner += `<text x="480" y="72" fill="#10B981" font-size="10.5" font-weight="800" text-anchor="middle">Pullback to Ao (FA Jumps → 158/72!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Catheter Tip (LV→Ao)', color: '#FACC15' }, { label: 'Femoral Sheath Side-Arm', color: '#38BDF8' }],
+            scaleText: '0–240 mmHg',
+            caption: 'LV-to-aorta pullback with simultaneous femoral arterial sheath pressure monitoring.'
+          });
+        }
+
+        case 'fixed_as_pvc': {
+          const maxS = 220;
+          const { ecgPts, series } = sampleBeats(5, maxS, {
+            lv: (u, b) => ventBeat(u, b === 2 ? 128 : (b === 3 ? 204 : 168), 16, 6),
+            ao: (u, b) => artBeat(u, b === 2 ? 98 : (b === 3 ? 136 : 118), b === 3 ? 56 : 68, { slowUp: true })
+          }, ['sinus', 'sinus', 'pvc', 'sinus', 'sinus']);
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.ao, '#EC4899', 2.2);
+          inner += `<text x="175" y="74" fill="#94A3B8" font-size="10" font-weight="700" text-anchor="middle">Control PP: 50 mmHg</text>`;
+          inner += `<text x="442" y="74" fill="#10B981" font-size="10.5" font-weight="800" text-anchor="middle">Post-PVC: Δ↑ &amp; PP WIDENS (80 mmHg)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Central Ao', color: '#EC4899' }],
+            scaleText: '0–220 mmHg',
+            caption: 'Simultaneous LV and central aortic tracings demonstrating beat-to-beat response after a spontaneous PVC.'
+          });
+        }
+
+        case 'lflg_true_as': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u, b) => ventBeat(u, b < 2 ? 125 : 178, 18, 6),
+            ao: (u, b) => artBeat(u, b < 2 ? 95 : 115, 58, { slowUp: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#F43F5E', 2.2);
+          inner += polyPath(series.ao, '#38BDF8', 2.2);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="70" fill="#E2E8F0" font-size="10" font-weight="800" text-anchor="middle">Baseline: Mean Δ 22 • CI 1.5 • AVA 0.65</text>`;
+          inner += `<text x="480" y="70" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">Dobutamine: Mean Δ 48 • CI 2.5 • AVA 0.68</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#F43F5E' }, { label: 'Ao', color: '#38BDF8' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Low-dose dobutamine hemodynamic challenge (up to 20 µg/kg/min) in a patient with LVEF 30%.'
+          });
+        }
+
+        case 'lflg_pseudo_as': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u, b) => ventBeat(u, b < 2 ? 116 : 154, 16, 6),
+            ao: (u, b) => artBeat(u, b < 2 ? 96 : 132, 62)
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#F43F5E', 2.2);
+          inner += polyPath(series.ao, '#FACC15', 2.2);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="70" fill="#E2E8F0" font-size="10" font-weight="800" text-anchor="middle">Base: Mean Δ 15 • CI 1.8 • AVA 0.72</text>`;
+          inner += `<text x="480" y="70" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Dobutamine: Mean Δ 19 • CI 2.9 • AVA 1.24</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#F43F5E' }, { label: 'Ao', color: '#FACC15' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Dobutamine challenge in a patient with LVEF 28% and suspected low-flow, low-gradient aortic stenosis.'
+          });
+        }
+
+        case 'paradoxical_lflg_ntp': {
+          const maxS = 220;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u, b) => ventBeat(u, b < 2 ? 198 : 170, b < 2 ? 22 : 14, 6),
+            ao: (u, b) => artBeat(u, b < 2 ? 168 : 114, b < 2 ? 94 : 64, { slowUp: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.ao, '#38BDF8', 2.2);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="70" fill="#E2E8F0" font-size="10" font-weight="800" text-anchor="middle">Base (HTN): Ao 168/94 • Mean Δ 24 • AVA 0.78</text>`;
+          inner += `<text x="480" y="70" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">Nitroprusside: Ao 114/64 • Mean Δ 44 • AVA 0.79</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (LVEF 62%)', color: '#FACC15' }, { label: 'Ao', color: '#38BDF8' }],
+            scaleText: '0–220 mmHg',
+            caption: 'Intravenous sodium nitroprusside challenge in a hypertensive patient with preserved LVEF (62%).'
+          });
+        }
+
+        case 'hocm_pullback': {
+          const maxS = 240;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            p: (u, b) => {
+              if (b < 2) return ventBeat(u, 225, 18, 5);
+              if (b < 4) return ventBeat(u, 136, 18, 5);
+              return artBeat(u, 136, 78, { spikeDome: true });
+            }
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.p, '#38BDF8', 2.4);
+          inner += `<line x1="239" y1="54" x2="239" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<line x1="433" y1="54" x2="433" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<text x="142" y="70" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">Zone 1: 225/18</text>`;
+          inner += `<text x="336" y="70" fill="#FB923C" font-size="10" font-weight="800" text-anchor="middle">Zone 2: 136/18</text>`;
+          inner += `<text x="530" y="70" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Zone 3: 136/78</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Continuous End-Hole Pullback', color: '#38BDF8' }],
+            scaleText: '0–240 mmHg',
+            caption: 'Continuous slow pullback from the distal LV apex (Zone 1) across the outflow tract (Zone 2) into the aorta (Zone 3).'
+          });
+        }
+
+        case 'brockenbrough_hocm': {
+          const maxS = 250;
+          const { ecgPts, series } = sampleBeats(5, maxS, {
+            lv: (u, b) => ventBeat(u, b === 2 ? 120 : (b === 3 ? 236 : 162), 18, 5),
+            ao: (u, b) => artBeat(u, b === 2 ? 96 : (b === 3 ? 104 : 132), b === 3 ? 72 : 76, { spikeDome: true })
+          }, ['sinus', 'sinus', 'pvc', 'sinus', 'sinus']);
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.ao, '#F43F5E', 2.3);
+          inner += `<text x="165" y="72" fill="#94A3B8" font-size="10" font-weight="700" text-anchor="middle">Control PP: 56 mmHg</text>`;
+          inner += `<text x="442" y="72" fill="#F43F5E" font-size="10.5" font-weight="800" text-anchor="middle">Post-PVC: Δ↑↑ &amp; PP NARROWS (32 mmHg!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV Apex', color: '#FACC15' }, { label: 'Ao (Spike & Dome)', color: '#F43F5E' }],
+            scaleText: '0–250 mmHg',
+            caption: 'Simultaneous LV apex and central aortic pressure tracings capturing a spontaneous PVC and post-extrasystolic beat.'
+          });
+        }
+
+        case 'hocm_valsalva': {
+          const maxS = 240;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            lv: (u, b) => ventBeat(u, b < 3 ? 195 : 225, b < 3 ? 14 : 24, 6),
+            ao: (u, b) => artBeat(u, b < 3 ? 182 : 128, b < 3 ? 84 : 74, { spikeDome: b >= 3 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.ao, '#EC4899', 2.2);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#10B981" font-size="10.5" font-weight="800" text-anchor="middle">At Rest: Minimal Gradient (13 mmHg)</text>`;
+          inner += `<text x="480" y="72" fill="#F43F5E" font-size="10.5" font-weight="800" text-anchor="middle">During Provocation: Gradient = 97 mmHg!</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Ao', color: '#EC4899' }],
+            scaleText: '0–240 mmHg',
+            caption: 'Resting LV-Ao pressure tracing (left) followed by provocative maneuver (right).'
+          });
+        }
+
+        case 'chronic_ar': {
+          const maxS = 200;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 156, 36, 4, { steepAr: true }),
+            ao: (u) => artBeat(u, 156, 40, { noNotch: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.ao, '#F43F5E', 2.2);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Ao 156/40 (PP 116) • Rapid LV Diastolic Rise → LVEDP 36</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Central Ao', color: '#F43F5E' }],
+            scaleText: '0–200 mmHg',
+            caption: 'Simultaneous LV and central aortic pressures showing widened pulse pressure and steep LV diastolic filling slope.'
+          });
+        }
+
+        case 'acute_ar': {
+          const maxS = 160;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 104, 48, 8, { steepAr: true }),
+            ao: (u) => artBeat(u, 104, 48, { noNotch: true }),
+            la: (u) => atrialBeat(u, 22, 4, 6)
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.ao, '#F43F5E', 2.3);
+          inner += polyPath(series.la, '#38BDF8', 1.8, '4 3');
+          inner += `<text x="336" y="72" fill="#F43F5E" font-size="10.5" font-weight="800" text-anchor="middle">Ao 104/48 • LVEDP = Ao DBP = 48 (&gt; LA 22!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Ao', color: '#F43F5E' }, { label: 'PCWP/LA', color: '#38BDF8' }],
+            scaleText: '0–160 mmHg',
+            caption: 'Acute hemodynamic collapse: LV diastolic pressure rapidly exceeds LA pressure and equilibrates with Ao diastolic pressure.'
+          });
+        }
+
+        case 'mixed_as_ar': {
+          const maxS = 220;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 192, 36, 4, { steepAr: true }),
+            ao: (u) => artBeat(u, 120, 44, { slowUp: true, noNotch: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.ao, '#EC4899', 2.3);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">LV 192/36 • Ao 120/44 • Systolic Δ 72 + Diastolic Convergence</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Ao', color: '#EC4899' }],
+            scaleText: '0–220 mmHg',
+            caption: 'Simultaneous LV and Ao tracings demonstrating both systolic pressure gradient and rapid diastolic equilibration.'
+          });
+        }
+
+        case 'post_tavr_ar': {
+          const maxS = 180;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 124, 28, 5, { steepAr: true }),
+            ao: (u) => artBeat(u, 120, 40, { noNotch: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.ao, '#38BDF8', 2.3);
+          inner += `<text x="336" y="72" fill="#F43F5E" font-size="10.5" font-weight="800" text-anchor="middle">Post-TAVR: Ao 120/40 • LVEDP 28 • No Residual Systolic Δ</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Ao (Post-TAVR)', color: '#38BDF8' }],
+            scaleText: '0–180 mmHg',
+            caption: 'Immediate post-TAVR simultaneous LV and aortic pressure waveforms prior to final sheath removal.'
+          });
+        }
+
+        case 'ms_sinus': {
+          const maxS = 50;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            lv: (u) => ventBeat(u, 125, 8, 3, { aAmp: 1.5 }),
+            la: (u) => atrialBeat(u, 22, 11, 7, { slowY: true })
+          });
+          let inner = gridSVG(maxS, 5);
+          // Shade diastolic transmitral gradient on beat 2
+          const shade = [];
+          for (let i = 0; i <= 90; i++) {
+            const u = 0.56 + (i / 90) * 0.44;
+            const x = xL + ((1 + u) / 3) * W;
+            const yLa = mapY(atrialBeat(u, 22, 11, 7, { slowY: true }), maxS);
+            const yLv = mapY(ventBeat(u, 125, 8, 3, { aAmp: 1.5 }), maxS);
+            if (yLa < yLv) shade.push({ x, yLa, yLv });
+          }
+          if (shade.length > 2) {
+            const polyD = 'M' + shade.map(p => `${p.x.toFixed(1)},${p.yLa.toFixed(1)}`).join(' L') +
+                          ' L' + shade.slice().reverse().map(p => `${p.x.toFixed(1)},${p.yLv.toFixed(1)}`).join(' L') + ' Z';
+            inner += `<path d="${polyD}" fill="rgba(251,146,60,0.28)"/>`;
+          }
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.la, '#FB923C', 2.4);
+          inner += `<text x="336" y="72" fill="#FB923C" font-size="10.5" font-weight="800" text-anchor="middle">Mean LA 24 • LVEDP 8 • Holodiastolic Δ 16 mmHg • Tall a, Slow y</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (0–50 Scale)', color: '#FACC15' }, { label: 'Direct LA', color: '#FB923C' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous LV and direct transseptal LA pressure waveforms in normal sinus rhythm.'
+          });
+        }
+
+        case 'ms_af_variable': {
+          const maxS = 50;
+          // Custom variable beat lengths: short beat (0.28), long pause beat (0.46), short beat (0.26)
+          const segs = [[0, 0.28], [0.28, 0.74], [0.74, 1.0]];
+          const ecgPts = [], lvPts = [], laPts = [];
+          for (let i = 0; i <= N; i++) {
+            const f = i / N, x = xL + f * W;
+            const sIdx = f < 0.28 ? 0 : (f < 0.74 ? 1 : 2);
+            const u = (f - segs[sIdx][0]) / (segs[sIdx][1] - segs[sIdx][0]);
+            ecgPts.push([x, ecgBase - ecgBeat(u, 'af') * ecgAmp]);
+            const lvV = ventBeat(u, 120, sIdx === 1 ? 12 : 9, 4, { noA: true });
+            // In long beat (sIdx===1), LA decays nearly down to LV by end diastole
+            let laV = atrialBeat(u, 22, 0, 8, { noA: true, slowY: true });
+            if (sIdx === 1 && u > 0.56) {
+              const decay = (u - 0.56) / 0.44;
+              laV = 27 - 14.5 * Math.pow(decay, 0.75);
+            }
+            lvPts.push([x, mapY(lvV, maxS)]);
+            laPts.push([x, mapY(laV, maxS)]);
+          }
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(lvPts, '#FACC15', 2.2);
+          inner += polyPath(laPts, '#F43F5E', 2.3);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Irregular Rhythm (No a Waves) • Long Diastole Equalizes Gradient</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'Direct LA', color: '#F43F5E' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous LV and LA pressures during irregular rhythm showing beat-to-beat variation in end-diastolic gradient.'
+          });
+        }
+
+        case 'acute_mr_v_wave': {
+          const maxS = 100;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 118, 18, 6),
+            la: (u) => atrialBeat(u, 22, 4, 46, { sharpV: true, steepY: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.la, '#38BDF8', 2.4);
+          inner += `<text x="336" y="72" fill="#38BDF8" font-size="10.5" font-weight="800" text-anchor="middle">Giant Systolic Wave Peaking at 68 mmHg • Rapid Downstroke</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'LA / PCWP', color: '#38BDF8' }],
+            scaleText: '0–100 mmHg',
+            caption: 'Simultaneous LV and left atrial pressure tracings in a patient with acute pulmonary edema post-inferior MI.'
+          });
+        }
+
+        case 'large_v_no_mr': {
+          const maxS = 50;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            lv: (u) => ventBeat(u, 130, 18, 5),
+            pcw: (u, b) => atrialBeat(u, 18, b === 1 ? 2 : 7, b === 1 ? 24 : 11, { delay: 0.08 })
+          }, ['sinus', 'vvi', 'sinus']);
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.1);
+          inner += polyPath(series.pcw, '#FB923C', 2.3);
+          inner += `<text x="336" y="72" fill="#FB923C" font-size="10.5" font-weight="800" text-anchor="middle">Beat 2 (Junctional / Retrograde P): Tall v = 42 mmHg (0+ MR on Echo!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'PCWP', color: '#FB923C' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous LV and PCWP tracings in a patient with stiff LA and NO mitral regurgitation on echocardiography.'
+          });
+        }
+
+        case 'post_pmbv_mr': {
+          const maxS = 60;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            lv: (u) => ventBeat(u, 120, 10, 4),
+            la: (u, b) => b < 2
+              ? atrialBeat(u, 24, 9, 6, { slowY: true })
+              : atrialBeat(u, 16, 4, 38, { sharpV: true, steepY: true })
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.1);
+          inner += polyPath(series.la, '#F43F5E', 2.4);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#64748B" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#E2E8F0" font-size="10" font-weight="800" text-anchor="middle">Pre-Balloon: Mean Δ 15 mmHg</text>`;
+          inner += `<text x="480" y="72" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">Post-Balloon: Δ 3 mmHg + New 54 mmHg Wave!</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV', color: '#FACC15' }, { label: 'LA', color: '#F43F5E' }],
+            scaleText: '0–60 mmHg',
+            caption: 'Simultaneous LV and LA pressures immediately before (left) and after (right) Inoue balloon mitral valvuloplasty.'
+          });
+        }
+
+        case 'tricuspid_stenosis': {
+          const maxS = 40;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            rv: (u) => ventBeat(u, 32, 4, 1, { aAmp: 1 }),
+            ra: (u) => atrialBeat(u, 11, 8, 4, { slowY: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.rv, '#38BDF8', 2.2);
+          inner += polyPath(series.ra, '#FB923C', 2.4);
+          inner += `<text x="336" y="72" fill="#FB923C" font-size="10.5" font-weight="800" text-anchor="middle">RA Mean 13 (Tall a = 19, Slow y) • RVEDP 4 • Diastolic Δ 7 mmHg</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RV', color: '#38BDF8' }, { label: 'RA', color: '#FB923C' }],
+            scaleText: '0–40 mmHg',
+            caption: 'Simultaneous RA and RV pressure tracings during inspiration showing a persistent holodiastolic gradient.'
+          });
+        }
+
+        case 'severe_tr_ventricularized': {
+          const maxS = 40;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            ra: (u) => atrialBeat(u, 12, 0, 18, { cvFuse: true })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ra, '#FB923C', 2.5);
+          inner += `<text x="336" y="72" fill="#FB923C" font-size="10.5" font-weight="800" text-anchor="middle">Absent x Descent • Broad Systolic c-v Fusion (Peak 30 mmHg) • Steep y</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RA Pressure', color: '#FB923C' }],
+            scaleText: '0–40 mmHg',
+            caption: 'Right atrial pressure tracing in a patient with severe hepatomegaly, ascites, and pulsatile liver.'
+          });
+        }
+
+        case 'infundibular_ps_pullback': {
+          const maxS = 100;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            p: (u, b) => {
+              if (b < 2) return artBeat(u, 24, 10); // Main PA
+              if (b < 4) return ventBeat(u, 42, 6, 2); // Infundibular chamber (RVOT)
+              return ventBeat(u, 92, 6, 2); // RV body
+            }
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.p, '#38BDF8', 2.4);
+          inner += `<line x1="239" y1="54" x2="239" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<line x1="433" y1="54" x2="433" y2="245" stroke="#64748B" stroke-dasharray="3 3"/>`;
+          inner += `<text x="142" y="72" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">PA: 24/10</text>`;
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">RVOT: 42/6</text>`;
+          inner += `<text x="530" y="72" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">RV Body: 92/6</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'PA → RVOT → RV Body Pullback', color: '#38BDF8' }],
+            scaleText: '0–100 mmHg',
+            caption: 'Continuous end-hole catheter pullback from main PA across the pulmonary valve and RV outflow tract into RV body.'
+          });
+        }
+
+        case 'severe_pr': {
+          const maxS = 50;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            rv: (u) => ventBeat(u, 38, 12, 3, { steepAr: true }),
+            pa: (u) => artBeat(u, 38, 12, { noNotch: true })
+          });
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.rv, '#38BDF8', 2.2);
+          inner += polyPath(series.pa, '#EC4899', 2.3);
+          inner += `<text x="336" y="72" fill="#EC4899" font-size="10.5" font-weight="800" text-anchor="middle">PA 38/12 (Wide PP, No Notch) = RVEDP 12 mmHg (Diastolic Equilibration)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RV', color: '#38BDF8' }, { label: 'PA', color: '#EC4899' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous PA and RV tracings in an adult with repaired Tetralogy of Fallot and RV dilation.'
+          });
+        }
+
+        case 'cp_dip_plateau': {
+          const maxS = 40;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            lv: (u) => ventBeat(u, 115, 22, 6, { dipPlateau: true, noA: true }),
+            rv: (u) => ventBeat(u, 36, 22, 6, { dipPlateau: true, noA: true }),
+            ra: (u) => atrialBeat(u, 22, 2.5, 2.5, { steepY: true, xDepth: 5.5 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += polyPath(series.rv, '#38BDF8', 2.2);
+          inner += polyPath(series.ra, '#FB923C', 1.9, '4 2');
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Equalized LVEDP = RVEDP = RA = 22 • Square-Root Dip &amp; M/W RA</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (Clipped)', color: '#FACC15' }, { label: 'RV', color: '#38BDF8' }, { label: 'RA (M/W)', color: '#FB923C' }],
+            scaleText: '0–40 mmHg',
+            caption: 'Simultaneous LV, RV, and RA pressures on a magnified 0–40 mmHg diastolic scale.'
+          });
+        }
+
+        case 'cp_discordance': {
+          const maxS = 150;
+          const lvPeaks = [132, 114, 96, 116, 134];
+          const rvPeaks = [34, 46, 56, 44, 34];
+          const { ecgPts, series } = sampleBeats(5, maxS, {
+            lv: (u, b) => ventBeat(u, lvPeaks[b], 20, 6, { dipPlateau: true }),
+            rv: (u, b) => ventBeat(u, rvPeaks[b], 20, 6, { dipPlateau: true })
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.rv, '#38BDF8', 2.3);
+          // Respiratory markers
+          inner += `<rect x="275" y="56" width="120" height="16" rx="4" fill="rgba(244,63,94,0.22)" stroke="#F43F5E" stroke-width="1"/>`;
+          inner += `<text x="335" y="67.5" fill="#FDA4AF" font-size="9.5" font-weight="800" text-anchor="middle">PEAK INSPIRATION</text>`;
+          inner += `<text x="110" y="67" fill="#94A3B8" font-size="9.5" font-weight="700" text-anchor="middle">EXP</text>`;
+          inner += `<text x="565" y="67" fill="#94A3B8" font-size="9.5" font-weight="700" text-anchor="middle">EXP</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (↓ on Insp)', color: '#FACC15' }, { label: 'RV (↑ on Insp)', color: '#38BDF8' }],
+            scaleText: '0–150 mmHg',
+            caption: 'Simultaneous LV and RV systolic pressures during deep respiration showing beat-to-beat respiratory variation.'
+          });
+        }
+
+        case 'rcm_concordance': {
+          const maxS = 150;
+          const lvPeaks = [132, 116, 108, 120, 134];
+          const rvPeaks = [68, 58, 52, 60, 70];
+          const { ecgPts, series } = sampleBeats(5, maxS, {
+            lv: (u, b) => ventBeat(u, lvPeaks[b], 28, 10, { dipPlateau: true }),
+            rv: (u, b) => ventBeat(u, rvPeaks[b], 18, 6, { dipPlateau: true })
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.3);
+          inner += polyPath(series.rv, '#38BDF8', 2.3);
+          inner += `<rect x="275" y="56" width="120" height="16" rx="4" fill="rgba(56,189,248,0.22)" stroke="#38BDF8" stroke-width="1"/>`;
+          inner += `<text x="335" y="67.5" fill="#7DD3FC" font-size="9.5" font-weight="800" text-anchor="middle">PEAK INSPIRATION</text>`;
+          inner += `<text x="520" y="68" fill="#FACC15" font-size="9.5" font-weight="700" text-anchor="middle">RVSP 68 • LVEDP 28 &gt; RVEDP 18</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (↓ on Insp)', color: '#FACC15' }, { label: 'RV (↓ on Insp)', color: '#38BDF8' }],
+            scaleText: '0–150 mmHg',
+            caption: 'Simultaneous LV and RV pressures during deep respiration in a patient with biopsy-proven infiltrative heart disease.'
+          });
+        }
+
+        case 'tamponade_tracing': {
+          const maxS = 120;
+          const sbp = [98, 86, 72, 74, 90, 100];
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ao: (u, b) => artBeat(u, sbp[b], 56),
+            ra: (u) => atrialBeat(u, 20, 3, 3, { bluntedY: true, xDepth: 5 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#F43F5E', 2.3);
+          inner += polyPath(series.ra, '#38BDF8', 2.2);
+          inner += `<rect x="260" y="56" width="110" height="16" rx="4" fill="rgba(244,63,94,0.25)" stroke="#F43F5E"/>`;
+          inner += `<text x="315" y="67.5" fill="#FDA4AF" font-size="9.5" font-weight="800" text-anchor="middle">INSP (ΔSBP 26!)</text>`;
+          inner += `<text x="505" y="196" fill="#38BDF8" font-size="10" font-weight="800" text-anchor="middle">RA = Pericardial 20 (No y Descent)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Arterial BP', color: '#F43F5E' }, { label: 'RA = Pericardial', color: '#38BDF8' }],
+            scaleText: '0–120 mmHg',
+            caption: 'Simultaneous systemic arterial and RA/pericardial tracings during quiet respiration in a hypotensive patient.'
+          });
+        }
+
+        case 'effusive_constrictive': {
+          const maxS = 40;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ra: (u, b) => b < 3
+              ? atrialBeat(u, 20, 3, 3, { bluntedY: true, xDepth: 4.5 })
+              : atrialBeat(u, 16, 3, 3, { steepY: true, xDepth: 5.5 }),
+            peri: (u, b) => b < 3 ? 20 + Math.sin(u * 6.28) * 1.5 : 1.5 + Math.sin(u * 6.28) * 0.6
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ra, '#FB923C', 2.4);
+          inner += polyPath(series.peri, '#38BDF8', 2.1, '5 3');
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#FACC15" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#E2E8F0" font-size="10" font-weight="800" text-anchor="middle">Pre-Tap: RA = Peri = 20 (Blunted y)</text>`;
+          inner += `<text x="480" y="72" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">Post-Tap: Peri → 1, RA Stays 16 (New Steep y!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RA Pressure', color: '#FB923C' }, { label: 'Pericardial Pressure', color: '#38BDF8' }],
+            scaleText: '0–40 mmHg',
+            caption: 'Simultaneous right atrial and intrapericardial pressures before (left) and after (right) draining 650 mL fluid.'
+          });
+        }
+
+        case 'coarctation_pullback': {
+          const maxS = 180;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ao: (u, b) => b < 3 ? artBeat(u, 158, 82) : artBeat(u, 110, 80, { slowUp: true })
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#EC4899', 2.4);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#FACC15" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Proximal Arch: 158/82 mmHg</text>`;
+          inner += `<text x="480" y="72" fill="#38BDF8" font-size="10.5" font-weight="800" text-anchor="middle">Descending Ao: 110/80 mmHg (Δ 48)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Aortic Pullback', color: '#EC4899' }],
+            scaleText: '0–180 mmHg',
+            caption: 'Continuous pigtail pullback from ascending aortic arch across the isthmus into the descending thoracic aorta.'
+          });
+        }
+
+        case 'pacemaker_syndrome': {
+          const maxS = 150;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ao: (u, b) => artBeat(u, b < 3 ? 122 : 92, b < 3 ? 74 : 62),
+            ra: (u, b) => b < 3 ? atrialBeat(u, 6, 4, 3) : atrialBeat(u, 8, 22, 4, { delay: 0.18 })
+          }, ['sinus', 'sinus', 'sinus', 'vvi', 'vvi', 'vvi']);
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#F43F5E', 2.3);
+          inner += polyPath(series.ra, '#38BDF8', 2.0);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#FACC15" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Sinus Rhythm: Ao 122/74</text>`;
+          inner += `<text x="480" y="72" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">VVI Pacing: Ao 92/62 + Cannon RA Waves!</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Aortic BP', color: '#F43F5E' }, { label: 'RA Pressure', color: '#38BDF8' }],
+            scaleText: '0–150 mmHg',
+            caption: 'Aortic and RA pressures during transition from native sinus rhythm (left) to ventricular pacing (right).'
+          });
+        }
+
+        case 'pulsus_alternans': {
+          const maxS = 160;
+          const peaks = [128, 94, 126, 92, 128, 94];
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ao: (u, b) => artBeat(u, peaks[b], 68)
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#FACC15', 2.4);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Regular Sinus R–R Interval • Alternating Systolic Peaks (128 / 94 mmHg)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II (Regular R–R)', color: '#22C55E' }, { label: 'Central Ao', color: '#FACC15' }],
+            scaleText: '0–160 mmHg',
+            caption: 'Central aortic waveform in a patient with severe nonischemic cardiomyopathy (LVEF 18%) in regular sinus rhythm.'
+          });
+        }
+
+        case 'iabp_optimal':
+        case 'iabp_early_inf':
+        case 'iabp_late_def': {
+          const maxS = 160;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            ao: (u, b) => {
+              // 1:2 timing: beat 1 & 3 assisted (inflation after beat 1 & 3 systole)
+              const assistedCycle = (b === 1 || b === 3);
+              const postAssisted = (b === 2);
+              if (key === 'iabp_optimal') {
+                if (assistedCycle && u >= 0.50 && u < 0.96) {
+                  const k = (u - 0.50) / 0.46;
+                  if (k < 0.72) return 76 + 68 * Math.pow(Math.sin((k / 0.72) * Math.PI), 0.75);
+                  return 76 - 28 * ((k - 0.72) / 0.28); // assisted EDP dips to 48 (< unassisted 64)
+                }
+                return artBeat(u, postAssisted ? 96 : 106, postAssisted ? 48 : 64);
+              }
+              if (key === 'iabp_early_inf') {
+                // Early inflation encroaching into systole (u=0.36 BEFORE dicrotic notch 0.52!)
+                if (assistedCycle && u >= 0.36 && u < 0.94) {
+                  const k = (u - 0.36) / 0.58;
+                  if (k < 0.75) return 86 + 56 * Math.sin((k / 0.75) * Math.PI);
+                  return 86 - 26 * ((k - 0.75) / 0.25);
+                }
+                return artBeat(u, 104, 64);
+              }
+              // iabp_late_def: widened augmentation plateau staying HIGH (76 > 64) into next systole
+              if (assistedCycle && u >= 0.52) {
+                const k = (u - 0.52) / 0.48;
+                return 78 + 56 * Math.pow(Math.sin(k * Math.PI), 0.45);
+              }
+              if (postAssisted && u < 0.22) return 76; // elevated assisted EDP > unassisted 64!
+              return artBeat(u, postAssisted ? 92 : 106, postAssisted ? 76 : 64, { slowUp: postAssisted });
+            }
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ao, '#38BDF8', 2.4);
+          const labels = {
+            iabp_optimal: '1:2 IABP • Sharp V at Dicrotic Notch • Aug 144 • Assisted EDP 48 &lt; Unassisted 64',
+            iabp_early_inf: '1:2 IABP • Inflation Begins Before Dicrotic Notch (Encroaches on Systole)',
+            iabp_late_def: '1:2 IABP • Widened Diastolic Plateau • Assisted EDP (76) &gt; Unassisted EDP (64)'
+          };
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10" font-weight="800" text-anchor="middle">${labels[key]}</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'Central Ao (1:2 IABP)', color: '#38BDF8' }],
+            scaleText: '0–160 mmHg',
+            caption: 'Arterial pressure tracing during 1:2 intra-aortic balloon pump (IABP) counterpulsation.'
+          });
+        }
+
+        case 'exercise_hfpef': {
+          const maxS = 80;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            pa: (u, b) => b < 3 ? artBeat(u, 28, 12) : artBeat(u, 64, 30),
+            pcw: (u, b) => b < 3 ? atrialBeat(u, 11, 3, 3, { delay: 0.08 }) : atrialBeat(u, 32, 6, 8, { delay: 0.08 })
+          });
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.pa, '#38BDF8', 2.3);
+          inner += polyPath(series.pcw, '#FB923C', 2.3);
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#FACC15" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Rest: PA 28/12 • PCWP 11 • CI 2.8</text>`;
+          inner += `<text x="480" y="72" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">Supine Bike (40W): PA 64/30 • PCWP 32!</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'PA Pressure', color: '#38BDF8' }, { label: 'PCWP', color: '#FB923C' }],
+            scaleText: '0–80 mmHg',
+            caption: 'Right-heart catheterization at rest (left) and during supine bicycle ergometry (right) in a patient with exertional dyspnea &amp; LVEF 60%.'
+          });
+        }
+
+        case 'pv_loop_normal': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          // Axes
+          inner += `<line x1="80" y1="225" x2="580" y2="225" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<line x1="80" y1="225" x2="80" y2="24" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<text x="330" y="252" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">LV Volume (mL)</text>`;
+          inner += `<text x="26" y="130" fill="#94A3B8" font-size="11" font-weight="700" transform="rotate(-90 26 130)" text-anchor="middle">LV Pressure (mmHg)</text>`;
+          // ESPVR & EDPVR & Ea
+          inner += `<line x1="115" y1="225" x2="310" y2="30" stroke="#22C55E" stroke-width="2" stroke-dasharray="5 3"/>`;
+          inner += `<text x="315" y="40" fill="#22C55E" font-size="11" font-weight="800">ESPVR (Slope = Emax)</text>`;
+          inner += `<path d="M115,225 Q350,222 520,175" fill="none" stroke="#38BDF8" stroke-width="2"/>`;
+          inner += `<text x="524" y="176" fill="#38BDF8" font-size="11" font-weight="800">EDPVR</text>`;
+          inner += `<line x1="410" y1="225" x2="215" y2="48" stroke="#F43F5E" stroke-width="2"/>`;
+          inner += `<text x="195" y="42" fill="#F43F5E" font-size="11" font-weight="800">Ea (Afterload)</text>`;
+          // Normal PV Loop
+          inner += `<path d="M410,208 L410,115 C410,75 335,58 250,82 L250,214 Q330,218 410,208 Z" fill="rgba(250,204,21,0.16)" stroke="#FACC15" stroke-width="3"/>`;
+          // Points a, b, c, d
+          [[410, 208, 'a (MVC)'], [410, 115, 'b (AVO)'], [250, 82, 'c (AVC / ESP)'], [250, 214, 'd (MVO)']].forEach(([x, y, lbl], idx) => {
+            inner += `<circle cx="${x}" cy="${y}" r="4.5" fill="#FACC15"/>`;
+            inner += `<text x="${idx < 2 ? x + 10 : x - 10}" y="${y + 4}" text-anchor="${idx < 2 ? 'start' : 'end'}" fill="#FAFAFA" font-size="10.5" font-weight="800">${lbl}</text>`;
+          });
+          inner += `<line x1="258" y1="150" x2="402" y2="150" stroke="#FAFAFA" stroke-width="1.5" stroke-dasharray="3 2"/>`;
+          inner += `<text x="330" y="144" fill="#FAFAFA" font-size="11" font-weight="800" text-anchor="middle">SV (Width) • SW (Area)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'PV Loop', color: '#FACC15' }, { label: 'ESPVR (Emax)', color: '#22C55E' }, { label: 'Ea', color: '#F43F5E' }],
+            scaleText: 'Pressure–Volume Loop',
+            caption: 'Normal left ventricular pressure–volume loop with ESPVR (Emax), EDPVR, and effective arterial elastance (Ea).'
+          });
+        }
+
+        case 'pv_loop_shock': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          inner += `<line x1="80" y1="225" x2="580" y2="225" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<line x1="80" y1="225" x2="80" y2="24" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<text x="330" y="252" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">LV Volume (mL)</text>`;
+          // Normal baseline dashed
+          inner += `<line x1="115" y1="225" x2="290" y2="30" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+          inner += `<text x="295" y="38" fill="#94A3B8" font-size="10" font-weight="700">Emax₁ (Normal)</text>`;
+          inner += `<path d="M320,210 L320,112 C320,75 265,64 210,85 L210,215 Q265,218 320,210 Z" fill="rgba(148,163,184,0.12)" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3"/>`;
+          // Shock loop shifted far right, tiny SV, flat Emax2, high LVEDP
+          inner += `<line x1="115" y1="225" x2="575" y2="122" stroke="#F43F5E" stroke-width="2.2" stroke-dasharray="5 3"/>`;
+          inner += `<text x="530" y="114" fill="#F43F5E" font-size="11" font-weight="800" text-anchor="middle">Emax₂ (Flat!)</text>`;
+          inner += `<path d="M115,225 Q360,220 555,168" fill="none" stroke="#38BDF8" stroke-width="2"/>`;
+          inner += `<path d="M510,180 L510,142 C510,132 490,130 468,140 L468,186 Q490,185 510,180 Z" fill="rgba(244,63,94,0.32)" stroke="#F43F5E" stroke-width="3"/>`;
+          inner += `<text x="488" y="208" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">↑↑EDV, ↑LVEDP, ↓↓SV</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Baseline Loop', color: '#94A3B8' }, { label: 'Acute Pathologic Loop', color: '#F43F5E' }],
+            scaleText: 'Pressure–Volume Shift',
+            caption: 'Acute hemodynamic shift from normal baseline PV loop (dashed) to severely decompensated state (solid red).'
+          });
+        }
+
+        case 'pv_loop_mr': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          inner += `<line x1="80" y1="225" x2="580" y2="225" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<line x1="80" y1="225" x2="80" y2="24" stroke="#64748B" stroke-width="2"/>`;
+          inner += `<text x="330" y="252" fill="#94A3B8" font-size="11" font-weight="700" text-anchor="middle">LV Volume (mL)</text>`;
+          // Normal reference
+          inner += `<path d="M360,210 L360,112 C360,76 300,66 240,86 L240,214 Q300,218 360,210 Z" fill="none" stroke="#64748B" stroke-width="1.8" stroke-dasharray="4 3"/>`;
+          // Severe MR PV loop: NO true isovolumic contraction (curves immediately left!), wide loop, low ESV, NO isovolumic relaxation
+          inner += `<path d="M485,204 C470,155 445,105 385,84 C315,62 230,72 182,102 C188,155 198,195 215,212 Q350,218 485,204 Z" fill="rgba(56,189,248,0.22)" stroke="#38BDF8" stroke-width="3"/>`;
+          inner += `<text x="485" y="132" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">No True IVC</text>`;
+          inner += `<text x="160" y="155" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="end">No True IVR</text>`;
+          inner += `<text x="335" y="150" fill="#38BDF8" font-size="11" font-weight="800" text-anchor="middle">↑↑Total SV, ↓ESV, ↑EDV</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Normal Reference', color: '#64748B' }, { label: 'Valvular Lesion Loop', color: '#38BDF8' }],
+            scaleText: 'Pressure–Volume Loop',
+            caption: 'Pressure–volume loop demonstrating absent true isovolumic contraction and relaxation phases with widened total SV.'
+          });
+        }
+
+        case 'thermodilution_curves': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          const drawBox = (x0, title, pathD, color) => {
+            let b = `<line x1="${x0}" y1="210" x2="${x0 + 175}" y2="210" stroke="#64748B" stroke-width="1.5"/>`;
+            b += `<line x1="${x0}" y1="210" x2="${x0}" y2="55" stroke="#64748B" stroke-width="1.5"/>`;
+            b += `<path d="${pathD}" fill="none" stroke="${color}" stroke-width="2.8" stroke-linecap="round"/>`;
+            b += `<text x="${x0 + 88}" y="38" fill="${color}" font-size="11.5" font-weight="800" text-anchor="middle">${title}</text>`;
+            b += `<text x="${x0 + 88}" y="232" fill="#94A3B8" font-size="10" text-anchor="middle">Time (s)</text>`;
+            return b;
+          };
+          inner += drawBox(28, 'Curve A (Small AUC)', 'M34,206 Q55,205 72,72 Q90,202 128,206 L195,206', '#22C55E');
+          inner += drawBox(232, 'Curve B (Large AUC)', 'M238,206 Q265,204 295,132 Q335,175 400,204', '#FACC15');
+          inner += drawBox(436, 'Curve C (Irregular)', 'M442,206 Q465,155 488,162 Q512,126 542,168 Q570,192 604,204', '#F43F5E');
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Curve A', color: '#22C55E' }, { label: 'Curve B', color: '#FACC15' }, { label: 'Curve C', color: '#F43F5E' }],
+            scaleText: 'ΔT vs. Time (Stewart–Hamilton)',
+            caption: 'Thermodilution temperature-change curves recorded at the distal PA thermistor following 10-mL room-temperature saline boluses.'
+          });
+        }
+
+        case 'oximetry_shunt': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          const box = (x, y, w, h, title, val, bg, stroke) =>
+            `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${bg}" stroke="${stroke}" stroke-width="2"/>` +
+            `<text x="${x + w / 2}" y="${y + 20}" fill="#E2E8F0" font-size="10.5" font-weight="700" text-anchor="middle">${title}</text>` +
+            `<text x="${x + w / 2}" y="${y + 40}" fill="#FACC15" font-size="15" font-weight="900" font-family="JetBrains Mono, monospace" text-anchor="middle">${val}</text>`;
+          inner += box(26, 26, 110, 52, 'SVC', '68%', '#1E293B', '#38BDF8');
+          inner += box(26, 184, 110, 52, 'IVC', '72%', '#1E293B', '#38BDF8');
+          inner += box(175, 105, 112, 54, 'Right Atrium', '82%', 'rgba(244,63,94,0.2)', '#F43F5E');
+          inner += box(325, 105, 112, 54, 'Right Ventricle', '82%', 'rgba(244,63,94,0.2)', '#F43F5E');
+          inner += box(475, 40, 130, 54, 'Pulm Artery (PA)', '82%', 'rgba(244,63,94,0.2)', '#F43F5E');
+          inner += box(475, 170, 130, 54, 'Aorta (SaO₂)', '98%', 'rgba(16,185,129,0.2)', '#10B981');
+          // Arrows
+          inner += `<path d="M136,52 L175,120 M136,210 L175,144 M287,132 L325,132 M437,125 L475,72" stroke="#94A3B8" stroke-width="2" fill="none"/>`;
+          inner += `<text x="231" y="92" fill="#FDA4AF" font-size="10.5" font-weight="800" text-anchor="middle">Step-Up +13%!</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Venous Baseline', color: '#38BDF8' }, { label: 'O₂ Step-Up Chambers', color: '#F43F5E' }, { label: 'Systemic Arterial', color: '#10B981' }],
+            scaleText: 'Right-Heart Oximetry Run',
+            caption: 'Diagnostic saturation run (room air) performed for unexplained RV volume overload and PA O₂ saturation >80%.'
+          });
+        }
+
+        case 'ph_vasodilator': {
+          const maxS = 90;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            pa: (u, b) => b < 3 ? artBeat(u, 82, 36) : artBeat(u, 52, 24),
+            pcw: (u) => atrialBeat(u, 10, 2.5, 3)
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.pa, '#38BDF8', 2.4);
+          inner += polyPath(series.pcw, '#FB923C', 2.0, '4 2');
+          inner += `<line x1="336" y1="54" x2="336" y2="245" stroke="#FACC15" stroke-dasharray="4 3"/>`;
+          inner += `<text x="190" y="72" fill="#F43F5E" font-size="10" font-weight="800" text-anchor="middle">Base: mPAP 52 • PCWP 10 • CO 4.2</text>`;
+          inner += `<text x="480" y="72" fill="#10B981" font-size="10" font-weight="800" text-anchor="middle">Inhaled NO (40 ppm): mPAP 34 • PCWP 10 • CO 4.6</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'PA Pressure', color: '#38BDF8' }, { label: 'PCWP (10 mmHg)', color: '#FB923C' }],
+            scaleText: '0–90 mmHg',
+            caption: 'Acute vasodilator challenge with inhaled nitric oxide in a 42-year-old woman with idiopathic PAH.'
+          });
+        }
+
+        case 'cfa_access_anatomy': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          // Femoral head circle
+          inner += `<circle cx="320" cy="145" r="56" fill="rgba(148,163,184,0.16)" stroke="#94A3B8" stroke-width="2"/>`;
+          inner += `<text x="232" y="150" fill="#CBD5E1" font-size="10.5" font-weight="700" text-anchor="end">Femoral Head</text>`;
+          // Inguinal ligament diagonal
+          inner += `<line x1="155" y1="48" x2="480" y2="112" stroke="#FACC15" stroke-width="3" stroke-dasharray="6 3"/>`;
+          inner += `<text x="160" y="40" fill="#FACC15" font-size="10.5" font-weight="800">Inguinal Ligament / Inf. Epigastric (Zone A Above)</text>`;
+          // CFA -> SFA + Profunda
+          inner += `<path d="M312,20 L312,186 L296,252 M312,186 L332,252" fill="none" stroke="#F43F5E" stroke-width="11" stroke-linecap="round"/>`;
+          inner += `<line x1="358" y1="20" x2="358" y2="252" stroke="#38BDF8" stroke-width="10"/>`;
+          // Target markers
+          inner += `<circle cx="312" cy="64" r="6" fill="#FACC15" stroke="#000" stroke-width="1.5"/>`;
+          inner += `<text x="410" y="68" fill="#F43F5E" font-size="10.5" font-weight="800">Site 1 (Above Ligament)</text>`;
+          inner += `<circle cx="312" cy="142" r="6" fill="#10B981" stroke="#000" stroke-width="1.5"/>`;
+          inner += `<text x="410" y="146" fill="#10B981" font-size="10.5" font-weight="800">Site 2 (Mid-Head CFA)</text>`;
+          inner += `<circle cx="302" cy="218" r="6" fill="#FB923C" stroke="#000" stroke-width="1.5"/>`;
+          inner += `<text x="410" y="222" fill="#FB923C" font-size="10.5" font-weight="800">Site 3 (Below Bifurcation)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'CFA / SFA / Profunda', color: '#F43F5E' }, { label: 'Femoral Vein (Medial)', color: '#38BDF8' }, { label: 'Inguinal Ligament', color: '#FACC15' }],
+            scaleText: 'Right Groin Fluoroscopic Anatomy',
+            caption: 'Three arterial puncture sites relative to the inguinal ligament, femoral head, and CFA bifurcation.'
+          });
+        }
+
+        case 'reflected_wave_htn': {
+          let inner = `<rect x="0" y="0" width="640" height="264" fill="#0A0F14"/>`;
+          const drawPanel = (x0, title, early) => {
+            let p = `<line x1="${x0}" y1="220" x2="${x0 + 260}" y2="220" stroke="#64748B" stroke-width="1.5"/>`;
+            p += `<line x1="${x0}" y1="220" x2="${x0}" y2="42" stroke="#64748B" stroke-width="1.5"/>`;
+            p += `<text x="${x0 + 130}" y="28" fill="#FACC15" font-size="11" font-weight="800" text-anchor="middle">${title}</text>`;
+            // Forward wave
+            p += `<path d="M${x0+10},195 Q${x0+55},70 ${x0+115},145 Q${x0+175},185 ${x0+245},195" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>`;
+            if (!early) {
+              // Backward arrives late systole/diastole
+              p += `<path d="M${x0+10},198 L${x0+110},198 Q${x0+145},138 ${x0+245},195" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="4 3"/>`;
+              p += `<path d="M${x0+10},194 Q${x0+55},70 ${x0+105},142 Q${x0+140},118 ${x0+245},192" fill="none" stroke="#F43F5E" stroke-width="3"/>`;
+            } else {
+              // Backward arrives EARLY systole -> augments late systolic peak!
+              p += `<path d="M${x0+10},198 Q${x0+88},102 ${x0+245},195" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="4 3"/>`;
+              p += `<path d="M${x0+10},194 Q${x0+45},100 ${x0+92},48 Q${x0+145},138 ${x0+245},192" fill="none" stroke="#F43F5E" stroke-width="3"/>`;
+            }
+            return p;
+          };
+          inner += drawPanel(35, 'Subject A: Late Reflected Wave', false);
+          inner += drawPanel(345, 'Subject B: Early Reflected Wave', true);
+          return wrapMonitor(inner, {
+            legend: [{ label: 'Composite Central Ao', color: '#F43F5E' }, { label: 'Forward Wave', color: '#38BDF8' }, { label: 'Reflected Backward Wave', color: '#10B981' }],
+            scaleText: 'Wave Reflection Physiology',
+            caption: 'Decomposition of central aortic pressure into forward and backward (reflected) waves in two individuals.'
+          });
+        }
+
+        case 'lvedp_pre_post_a': {
+          const maxS = 50;
+          const { ecgPts, series } = sampleBeats(3, maxS, {
+            lv: (u) => ventBeat(u, 140, 26, 5, { aAmp: 11 }),
+            pcw: (u) => atrialBeat(u, 15, 4, 4, { delay: 0.08 })
+          });
+          let inner = gridSVG(maxS, 5);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.lv, '#FACC15', 2.4);
+          inner += polyPath(series.pcw, '#38BDF8', 2.0, '4 2');
+          const b2 = (u) => xL + ((1 + u) / 3) * W;
+          inner += `<circle cx="${b2(0.06)}" cy="${mapY(14, maxS)}" r="4.5" fill="#10B981"/>`;
+          inner += `<text x="${b2(0.06) - 6}" y="${mapY(14, maxS) - 10}" fill="#10B981" font-size="10.5" font-weight="800" text-anchor="end">Pre-a = 14</text>`;
+          inner += `<circle cx="${b2(0.18)}" cy="${mapY(28, maxS)}" r="4.5" fill="#F43F5E"/>`;
+          inner += `<text x="${b2(0.18) + 8}" y="${mapY(28, maxS) - 8}" fill="#F43F5E" font-size="10.5" font-weight="800">Post-a = 28</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'LV (0–50 Scale)', color: '#FACC15' }, { label: 'PCWP (Mean 15)', color: '#38BDF8' }],
+            scaleText: '0–50 mmHg',
+            caption: 'Simultaneous LV and PCWP tracings in a patient with severe concentric LV hypertrophy and prominent LV a wave.'
+          });
+        }
+
+        case 'kussmaul_ra': {
+          const maxS = 30;
+          const { ecgPts, series } = sampleBeats(6, maxS, {
+            ra: (u, b) => {
+              const inspBoost = (b === 2 || b === 3) ? 5 : 0;
+              return atrialBeat(u, 14 + inspBoost, 3, 3, { steepY: true, xDepth: 4.5 });
+            }
+          });
+          let inner = gridSVG(maxS, 3);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.ra, '#FB923C', 2.4);
+          inner += `<rect x="235" y="56" width="195" height="16" rx="4" fill="rgba(244,63,94,0.22)" stroke="#F43F5E"/>`;
+          inner += `<text x="332" y="67.5" fill="#FDA4AF" font-size="9.5" font-weight="800" text-anchor="middle">INSPIRATION (Mean RA 14 → 19!)</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II', color: '#22C55E' }, { label: 'RA Pressure', color: '#FB923C' }],
+            scaleText: '0–30 mmHg',
+            caption: 'Right atrial pressure recording during spontaneous deep inspiration showing paradoxical pressure rise.'
+          });
+        }
+
+        case 'lbbb_rv_lv': {
+          const maxS = 140;
+          const { ecgPts, series } = sampleBeats(4, maxS, {
+            rv: (u) => ventBeat(u, 44, 10, 4),
+            lv: (u) => ventBeat((u - 0.08 + 1) % 1, 118, 12, 5) // delayed LV onset & relaxation
+          }, ['vvi', 'vvi', 'vvi', 'vvi']);
+          let inner = gridSVG(maxS, 4);
+          inner += polyPath(ecgPts, '#22C55E', 1.6);
+          inner += polyPath(series.rv, '#38BDF8', 2.2);
+          inner += polyPath(series.lv, '#FACC15', 2.2);
+          inner += `<text x="336" y="72" fill="#FACC15" font-size="10.5" font-weight="800" text-anchor="middle">Wide QRS • LV Upstroke &amp; Relaxation Delayed Relative to RV</text>`;
+          return wrapMonitor(inner, {
+            legend: [{ label: 'ECG II (Wide QRS)', color: '#22C55E' }, { label: 'RV', color: '#38BDF8' }, { label: 'LV (Delayed)', color: '#FACC15' }],
+            scaleText: '0–140 mmHg',
+            caption: 'Simultaneous LV and RV pressure tracings demonstrating mechanical interventricular dyssynchrony.'
+          });
+        }
+
+        default:
+          return '';
+      }
+    }
+
+    /* =========================================================================
+       50 BOARD-LEVEL CASE & HEMODYNAMIC DIAGRAM QUESTIONS
+       (Braunwald Ch. 20 + hEmodynamic.pdf + exam.pdf + Hemodynamic Rounds)
+       ========================================================================= */
+    const RAW_QUESTIONS = [
+      {
+        domain: "Waveform Timing & Atrial Physiology",
+        diagram: "normal_ra_timing",
+        stem: "Review the simultaneous Lead II ECG and right atrial pressure waveform above. Which mechanical event generates the highlighted peak ('v?'), and how do normal `a` and `v` wave amplitudes compare between the right and left atria?",
+        options: [
+          "Passive atrial venous filling peaking at the end of the T wave just before AV valve opening; normally a > v in RA whereas v > a in LA",
+          "Active atrial systole peaking immediately after the P wave; normally v > a in RA whereas a > v in LA",
+          "Tricuspid valve leaflet bulging during isovolumic contraction immediately after the R wave; a and v are always equal",
+          "Rapid early passive ventricular filling during mid-diastole; a waves are normally absent in the left atrium"
+        ],
+        answer: 0,
+        rationale: "In the atrial pressure waveform (Wiggers diagram, Figs. 20.15–20.17), the `v` wave reflects passive venous filling of the atrium against a closed AV valve, peaking at the end of the ECG T wave just before AV valve opening (`y` descent). Normally, `a > v` in the RA (decompresses easily into SVC/IVC) whereas `v > a` in the LA (constrained posteriorly by pulmonary veins)."
+      },
+      {
+        domain: "Pressure Artifacts: Underdamping",
+        diagram: "underdamped_lv",
+        stem: "An operator records LV pressure through a fluid-filled 7-Fr pigtail catheter (Recording A) and then makes a technical correction (Recording B). What artifact is shown in Recording A, and what is the primary corrective measure?",
+        options: [
+          "Underdamping (excessive resonance / 'ringing' / catheter whip); resolve with short, stiff, wide-bore, thoroughly debubbled tubing",
+          "Overdamping caused by contrast media in the lumen; resolve by adding longer compliant extension tubing",
+          "True dynamic subaortic obstruction (HOCM); resolve by administering intravenous phenylephrine",
+          "Zero-level drift below the phlebostatic axis; resolve by elevating the transducer 20 cm above the chest"
+        ],
+        answer: 0,
+        rationale: "Recording A (Fig. 20.12) demonstrates classic underdamping ('ringing'/overshoot), causing falsely high systolic peaks and exaggerated negative early-diastolic dips. It is corrected by using short, stiff, wide-bore, noncompliant, bubble-free pressure tubing directly connected to the transducer (or using a solid-state micromanometer catheter)."
+      },
+      {
+        domain: "Pressure Artifacts: Overdamping",
+        diagram: "overdamped_ao",
+        stem: "During diagnostic left-heart catheterization, the central aortic tracing abruptly converts to the blunted, rounded contour shown on the left (lacking a clear dicrotic notch). What artifact is present and what is its most common immediate cause?",
+        options: [
+          "Overdamping; most commonly caused by air bubbles, viscous contrast media, thrombus, or a catheter kink—resolved by aspiration and saline flush",
+          "Underdamping (excessive resonant amplification); caused by using tubing that is too short and rigid",
+          "Severe valvular aortic stenosis with pulsus parvus et tardus; confirm immediately by advancing a stiff wire",
+          "Severe acute aortic regurgitation; indicated by loss of the dicrotic notch and a narrowed pulse pressure"
+        ],
+        answer: 0,
+        rationale: "Overdamping (output-to-input ratio <1 from energy dissipation/friction) produces a blunted, sine-like arterial waveform lacking a dicrotic notch and underestimating systolic pressure while overestimating diastolic pressure. The most common cause in the cath lab is contrast media, blood, or air in the catheter/tubing, resolved by aspiration and saline flushing (eTable 20.4)."
+      },
+      {
+        domain: "Artifacts: Catheter Entrapment",
+        diagram: "catheter_entrapment",
+        stem: "An operator advances an end-hole diagnostic catheter deep into a small, hypertrophied left ventricle to evaluate a systolic murmur. Following a PVC, the tracing above is recorded. What phenomenon explains the extreme late-systolic LV spike while the aortic waveform remains unchanged?",
+        options: [
+          "Catheter tip entrapment in hypercontractile apical myocardium; prevent by using a multi-side-hole pigtail catheter",
+          "True severe valvular aortic stenosis; confirm by calculating Gorlin aortic valve area from this peak",
+          "True Brockenbrough-Braunwald-Morrow sign of HOCM; proceed immediately to alcohol septal ablation",
+          "Zero-calibration drift of the aortic transducer occurring exclusively during the post-PVC beat"
+        ],
+        answer: 0,
+        rationale: "An end-hole catheter wedged into apical LV trabeculae/cavity obliteration (especially post-PVC) registers extreme artifactual late-systolic pressure spikes ('catheter entrapment') without corresponding aortic pulse-pressure narrowing. Using a pigtail catheter (or withdrawing slightly from the apex) prevents entrapment."
+      },
+      {
+        domain: "Artifacts: Hybrid LV–Ao Tracing",
+        diagram: "hybrid_tracing",
+        stem: "While measuring left ventricular pressure using a 6-Fr pigtail catheter, the monitor displays the unusual tracing shown above—with normal systolic peaks (138 mmHg) but a slowly decaying diastolic shoulder that never falls below ~28 mmHg. What is the cause?",
+        options: [
+          "Hybrid LV–aortic tracing caused by the pigtail catheter's proximal shaft side-holes straddling the aortic valve into the aorta",
+          "Severe acute aortic regurgitation causing diastolic equilibration of aortic and LV pressures",
+          "Severe constrictive pericarditis with markedly elevated LV end-diastolic pressure",
+          "Catheter migration across the mitral valve into the left atrium during ventricular diastole"
+        ],
+        answer: 0,
+        rationale: "In a hybrid tracing (eFig. 20.4 right; hEmodynamic p. 51), a pigtail catheter is pulled back slightly so its tip remains in the LV while its proximal shaft side-holes sit in the aorta—mixing aortic diastolic runoff into the LV tracing, falsely raising LV diastolic pressure and obscuring a true LV–Ao gradient."
+      },
+      {
+        domain: "Artifacts: Peripheral Amplification",
+        diagram: "peripheral_amplification",
+        stem: "Simultaneous central ascending aortic (Site A) and femoral sheath side-arm (Site B) pressures are recorded above. If an operator uses the femoral sheath pressure instead of central Ao to assess aortic stenosis, what systematic error occurs?",
+        options: [
+          "Peripheral wave reflection amplifies FA systolic pressure by 10–20 mmHg (and delays upstroke), falsely UNDERESTIMATING the true LV–Ao systolic gradient",
+          "Peripheral damping lowers FA systolic pressure by 20 mmHg, falsely OVERESTIMATING aortic stenosis severity",
+          "Central Ao pressure is normally 20 mmHg higher than femoral artery pressure due to Bernoulli pressure recovery",
+          "Mean arterial pressure is 25 mmHg higher in the femoral artery than in the central ascending aorta"
+        ],
+        answer: 0,
+        rationale: "Peripheral arterial amplification (summation of reflected arterial waves) causes femoral/radial systolic pressure to exceed central aortic systolic pressure by 10–20 mmHg with a delayed upstroke (while mean pressure stays nearly identical). Using an FA sheath side-arm for AS assessment therefore underestimates the true LV–Ao gradient (Fig. 20.19, eFig. 20.4)."
+      },
+      {
+        domain: "Mitral Valve Assessment: PCWP vs Direct LA",
+        diagram: "pcwp_vs_la",
+        stem: "A 66-year-old woman with suspected mitral stenosis undergoes simultaneous LV + PCWP recording (Panel A, apparent mean gradient 18 mmHg) followed by LV + direct transseptal LA recording (Panel B, mean gradient 5 mmHg). What explains this dramatic discrepancy?",
+        options: [
+          "Fluid-filled PCWP suffers from phase delay (~40–240 ms) and damping across the pulmonary capillary bed, falsely overestimating the transmitral gradient",
+          "Transseptal puncture acutely dilated the mitral valve orifice and cured severe rheumatic mitral stenosis",
+          "Direct LA catheters underestimate left atrial pressure because they cannot detect the mitral `v` wave",
+          "PCWP always underestimates true LA pressure by 15 mmHg whenever pulmonary vascular resistance is normal"
+        ],
+        answer: 0,
+        rationale: "As shown in Fig. 20.22 and eFig. 20.2, PCWP is a damped and time-delayed reflection of LA pressure—shifting the `v` wave rightward onto the LV downstroke and often falsely inflating the apparent transmitral gradient. Before mitral valve intervention or in prosthetic MV assessment, direct transseptal LA pressure is the gold standard."
+      },
+      {
+        domain: "Right-Heart Cath: Wedge Verification",
+        diagram: "wedge_artifacts",
+        stem: "Three sequential distal Swan-Ganz pressure tracings are recorded during balloon inflation (Zones 1, 2, and 3 above). Identify the three states and the gold-standard blood test confirming Zone 2:",
+        options: [
+          "Zone 1 = underwedged (damped PA, falsely high); Zone 2 = true PCWP (confirmed by wedge O₂ sat >95% + clear a/v waves); Zone 3 = overwedged (flat creeping pressure)",
+          "Zone 1 = overwedged; Zone 2 = RV pressure; Zone 3 = true PCWP confirmed by mixed venous O₂ sat of 65%",
+          "Zone 1 = true PCWP; Zone 2 = damped RA pressure; Zone 3 = acute pulmonary embolism",
+          "Zone 1 = normal PA; Zone 2 = ventricularized PA; Zone 3 = normal LA pressure"
+        ],
+        answer: 0,
+        rationale: "Accurate PCWP requires (1) clear atrial `a` and `v` waveforms timed to ECG/LV (Zone 2) and/or (2) aspirated wedge O₂ saturation >95% (oxygenated pulmonary venous blood). Underwedging (Zone 1) yields a damped PA tracing (falsely high); overwedging (Zone 3) flattens/creeps as the balloon herniates over the distal end-hole."
+      },
+      {
+        domain: "Valvular Heart Disease: Severe Aortic Stenosis",
+        diagram: "severe_as",
+        stem: "Examine the simultaneous dual-lumen LV and central aortic pressure tracings above. What is the primary hemodynamic diagnosis, and which gradient metric is the gold standard for quantifying its severity?",
+        options: [
+          "Severe valvular aortic stenosis (pulsus parvus et tardus + anacrotic notch); quantify using the integrated MEAN systolic gradient over the systolic ejection period",
+          "Hypertrophic obstructive cardiomyopathy; quantify using the nonphysiologic peak-to-peak systolic gradient alone",
+          "Severe chronic aortic regurgitation; quantify using the peak diastolic LV–Ao pressure difference",
+          "Coarctation of the aorta; quantify using the maximum instantaneous Doppler gradient across the descending arch"
+        ],
+        answer: 0,
+        rationale: "The tracing shows a large systolic LV–Ao gradient (mean 58 mmHg), delayed blunted aortic upstroke (pulsus parvus et tardus), and anacrotic notch characteristic of severe valvular AS (Fig. 20.20). Peak-to-peak gradient is nonphysiologic (peaks occur at different times); the integrated mean systolic gradient over the SEP is the gold standard."
+      },
+      {
+        domain: "Aortic Stenosis: Pressure Recovery",
+        diagram: "pressure_recovery",
+        stem: "Based on the fluid-dynamics diagram above (eFig. 20.5), why does continuous-wave Doppler echocardiography frequently report a HIGHER aortic stenosis gradient than invasive cardiac catheterization?",
+        options: [
+          "Doppler measures maximal kinetic velocity at the vena contracta (ΔPmax), whereas cath measures ascending Ao pressure distally AFTER kinetic energy reconverts to potential pressure (pressure recovery, ΔPnet)",
+          "Cardiac catheterization always places the aortic catheter tip directly inside the vena contracta where pressure is lowest",
+          "Doppler echocardiography ignores flow acceleration and measures only the net recovered pressure in the aortic arch",
+          "Pressure recovery is maximal in hugely dilated (>5.0 cm) ascending aortas and zero in small (<3.0 cm) aortic roots"
+        ],
+        answer: 0,
+        rationale: "Downstream of the vena contracta (effective orifice area), part of kinetic energy is reconverted into static pressure (pressure recovery, PR)—most prominent in small ascending aortas (<30 mm) and small post-TAVR valves. Doppler captures ΔPmax at the vena contracta, whereas cath measures ΔPnet distally after PR has occurred."
+      },
+      {
+        domain: "Aortic Stenosis: Carabello Sign",
+        diagram: "carabello_sign",
+        stem: "During hemodynamic assessment of a 77-year-old man with aortic stenosis, a 6-Fr pigtail catheter is pulled back from the LV into the ascending aorta while simultaneously recording femoral sheath pressure (above). As the catheter exits the aortic valve, systemic arterial pressure abruptly jumps from 132/68 to 158/72 mmHg. What is this sign and its diagnostic implication?",
+        options: [
+          "Carabello sign; indicates critical severe aortic stenosis (AVA typically <0.6–0.7 cm²) where the catheter itself partially obstructed the tiny valve orifice",
+          "Brockenbrough-Braunwald-Morrow sign; confirms dynamic subaortic muscular obstruction from HOCM",
+          "Kussmaul sign; confirms impaired diastolic ventricular filling from constrictive pericarditis",
+          "Catheter whip artifact; indicates the femoral transducer drifted upward by 26 mmHg during pullback"
+        ],
+        answer: 0,
+        rationale: "A rise in systemic (aortic/femoral) systolic pressure of ≥5–10 mmHg upon withdrawing a catheter from the LV across a stenotic aortic valve is the classic Carabello sign (exam.pdf pp. 9, 11). It occurs in critically severe AS (usually AVA <0.6–0.7 cm²) because the catheter's cross-sectional area significantly reduces the already tiny orifice."
+      },
+      {
+        domain: "Fixed AS vs HOCM: Post-PVC Beat",
+        diagram: "fixed_as_pvc",
+        stem: "A 68-year-old woman with a harsh systolic ejection murmur has simultaneous LV and central aortic tracings recorded during a spontaneous PVC (above). On the post-PVC beat, the LV–Ao gradient rises AND aortic pulse pressure widens from 50 to 80 mmHg. What is the diagnosis?",
+        options: [
+          "Fixed LV outflow tract obstruction (valvular or fixed subvalvular aortic stenosis), because post-extrasystolic potentiation increases stroke volume and widens aortic pulse pressure",
+          "Hypertrophic obstructive cardiomyopathy (HOCM), which classically widens aortic pulse pressure after a PVC",
+          "Severe isolated mitral regurgitation without any left ventricular outflow tract obstruction",
+          "Normal hemodynamic tracing with zero outflow gradient because the PVC induced a compensatory pause"
+        ],
+        answer: 0,
+        rationale: "Following a PVC, increased diastolic filling and post-extrasystolic contractility increase LV systolic pressure and transvalvular gradient in BOTH AS and HOCM. However, in fixed AS (eFig. 20.7 left; exam.pdf p. 12), forward stroke volume increases and aortic pulse pressure WIDENS (whereas in dynamic HOCM, pulse pressure NARROWS)."
+      },
+      {
+        domain: "Low-Flow, Low-Gradient AS: True Severe AS",
+        diagram: "lflg_true_as",
+        stem: "A 72-year-old man with LVEF 30% has baseline mean Ao gradient 22 mmHg, CI 1.5 L/min/m², and Gorlin AVA 0.65 cm². During low-dose dobutamine infusion (right panel above), CI increases to 2.5 L/min/m², mean gradient rises to 48 mmHg, and AVA remains 0.68 cm². What is the diagnosis?",
+        options: [
+          "True severe low-flow, low-gradient aortic stenosis with preserved contractile reserve (suitable for AVR/TAVR)",
+          "Pseudo-severe aortic stenosis due to primary cardiomyopathy (manage medically without valve replacement)",
+          "Absent LV contractile reserve (indeterminate severity requiring aortic valve calcium CT scoring)",
+          "Dynamic hypertrophic obstructive cardiomyopathy unmasked by dobutamine inotropy"
+        ],
+        answer: 0,
+        rationale: "In true severe LF/LG AS with reduced EF (eFig. 20.6A), low-dose dobutamine increases stroke volume/CI (≥20% = preserved contractile reserve), causing the mean gradient to rise substantially (>40 mmHg) while the calculated AVA remains fixed and small (<1.0 cm²)."
+      },
+      {
+        domain: "Low-Flow, Low-Gradient AS: Pseudo-Severe AS",
+        diagram: "lflg_pseudo_as",
+        stem: "A 70-year-old man with ischemic cardiomyopathy (LVEF 28%) has baseline mean Ao gradient 15 mmHg, CI 1.8 L/min/m², and AVA 0.72 cm². During dobutamine infusion (right panel above), CI rises to 2.9 L/min/m², mean gradient rises slightly to 19 mmHg, and AVA increases to 1.24 cm². What is the diagnosis, and what defines 'absent contractile reserve'?",
+        options: [
+          "Pseudo-severe AS (AVA rose >0.2 cm² to >1.0 cm² with minimal gradient change); absent contractile reserve is defined as stroke volume increase <20%",
+          "True critical severe AS requiring emergent surgical AVR; absent contractile reserve is defined as heart rate <120 bpm",
+          "Paradoxical low-flow, low-gradient severe AS; absent contractile reserve requires an LVEDP drop >10 mmHg",
+          "Artifactual catheter entrapment; absent contractile reserve is defined as a rise in systemic vascular resistance"
+        ],
+        answer: 0,
+        rationale: "In pseudo-severe AS (mild/moderate leaflet disease failing to open fully due to weak LV flow), dobutamine raises cardiac output and opens the leaflets wider—increasing AVA by >0.2 cm² (often >1.0–1.2 cm²) with minimal rise in mean gradient. If stroke volume fails to increase by ≥20%, contractile reserve is absent (poor prognosis regardless of intervention)."
+      },
+      {
+        domain: "Paradoxical LF/LG AS: Nitroprusside Challenge",
+        diagram: "paradoxical_lflg_ntp",
+        stem: "A 78-year-old woman with preserved LVEF (62%), concentric LVH, and systemic hypertension (BP 168/94 mmHg) has baseline mean Ao gradient 24 mmHg and AVA 0.78 cm². Intravenous sodium nitroprusside lowers BP to 114/64 mmHg (right panel above), increasing mean gradient to 44 mmHg with unchanged AVA (0.79 cm²). What does this confirm?",
+        options: [
+          "True severe paradoxical low-flow, low-gradient aortic stenosis previously masked by high arterial afterload (hypertension)",
+          "Pseudo-severe aortic stenosis because afterload reduction lowered aortic systolic pressure",
+          "Hypertrophic obstructive cardiomyopathy provoked by systemic vasodilation",
+          "Severe aortic regurgitation unmasked by lowering systemic diastolic pressure"
+        ],
+        answer: 0,
+        rationale: "In paradoxical LF/LG severe AS (preserved EF, low SV index, impaired ventriculovascular coupling + hypertension), elevated systemic vascular resistance blunts transvalvular gradient. Reducing afterload with IV nitroprusside raises forward stroke volume and unmasks a true severe gradient (>40 mmHg) while AVA remains fixed <1.0 cm²."
+      },
+      {
+        domain: "HOCM: Subvalvular Pullback Localization",
+        diagram: "hocm_pullback",
+        stem: "An end-hole catheter is pulled back slowly from the distal LV apex (Zone 1: 225/18) to the subaortic region (Zone 2: 136/18) and then across the aortic valve into the ascending aorta (Zone 3: 136/78) as shown above. What is the exact anatomic site of obstruction?",
+        options: [
+          "Intraventricular / subvalvular LVOT obstruction (e.g., HOCM), because the 89-mmHg systolic gradient resolves WITHIN the LV while still recording LV diastolic pressure",
+          "Valvular aortic stenosis, because the systolic pressure drops precisely when diastolic pressure rises from 18 to 78 mmHg",
+          "Supravalvular aortic stenosis, because a systolic gradient persists between Zone 2 and Zone 3",
+          "Mid-arch aortic coarctation, because both systolic and diastolic pressures drop in Zone 3"
+        ],
+        answer: 0,
+        rationale: "In subvalvular/intracavitary obstruction (Fig. 20.21; exam.pdf p. 5), pulling back an end-hole catheter from LV apex to subaortic LVOT eliminates the systolic gradient (225 → 136 mmHg) while the diastolic pressure remains ventricular (18 mmHg); crossing the aortic valve into Zone 3 then raises diastolic pressure to 78 mmHg with zero systolic gradient across the valve itself."
+      },
+      {
+        domain: "HOCM: Brockenbrough-Braunwald-Morrow Sign",
+        diagram: "brockenbrough_hocm",
+        stem: "Inspect the simultaneous LV apex and central aortic tracings above following a spontaneous PVC. On the post-PVC beat, LV systolic pressure spikes to 236 mmHg, the aortic waveform assumes a sharp 'spike-and-dome' contour, and aortic pulse pressure paradoxically drops from 56 to 32 mmHg. What is this pathognomonic sign?",
+        options: [
+          "Brockenbrough-Braunwald-Morrow sign, pathognomonic for dynamic LV outflow tract obstruction in HOCM",
+          "Carabello sign, pathognomonic for fixed critical calcific valvular aortic stenosis",
+          "Square-root sign, pathognomonic for constrictive pericarditis",
+          "Hill sign, pathognomonic for chronic severe valvular aortic regurgitation"
+        ],
+        answer: 0,
+        rationale: "In HOCM (eFig. 20.7 right; hEmodynamic p. 84–86), post-PVC potentiation increases ventricular contractility, pulling the anterior mitral leaflet more violently against the hypertrophied septum (worsening SAM/LVOTO)—which dramatically increases LV pressure while REDUCING forward stroke volume and paradoxically NARROWING aortic pulse pressure (Brockenbrough-Braunwald-Morrow sign)."
+      },
+      {
+        domain: "HOCM: Dynamic Provocation Maneuvers",
+        diagram: "hocm_valsalva",
+        stem: "A 45-year-old man with asymmetric septal hypertrophy has a resting LV–Ao gradient of only 13 mmHg (left panel above), which explodes to 97 mmHg with a spike-and-dome aortic contour during a bedside maneuver (right panel). Which set of maneuvers/drugs PROVOKES this dynamic gradient versus REDUCES it?",
+        options: [
+          "Provokes: Valsalva strain, standing, amyl nitrite, nitroglycerin, isoproterenol/dobutamine; Reduces: phenylephrine, squatting, passive leg raise",
+          "Provokes: phenylephrine, squatting, and beta-blockers; Reduces: Valsalva strain, standing, and amyl nitrite",
+          "Provokes: rapid IV saline bolus and handgrip; Reduces: isoproterenol and sublingual nitroglycerin",
+          "Dynamic LVOT gradients in HOCM are fixed and unaffected by preload, afterload, or contractility"
+        ],
+        answer: 0,
+        rationale: "Dynamic LVOT obstruction in HOCM worsens when LV cavity volume shrinks (↓preload: Valsalva strain, standing, NTG), afterload falls (amyl nitrite), or contractility rises (PVC, isoproterenol, dobutamine; eFig. 20.8). Increasing afterload (phenylephrine) or preload (squatting, leg raise, fluids) or reducing contractility (beta-blockers) decreases the gradient."
+      },
+      {
+        domain: "Valvular Heart Disease: Chronic Severe AR",
+        diagram: "chronic_ar",
+        stem: "A 54-year-old man with a bicuspid aortic valve undergoes simultaneous LV and central aortic pressure recording (above), showing Ao 156/40 mmHg (pulse pressure 116 mmHg, blunted dicrotic notch) and LV 156/36 mmHg with a steep diastolic upslope. What is the diagnosis?",
+        options: [
+          "Severe chronic aortic regurgitation (wide pulse pressure, rapid LV diastolic pressure rise, near Ao–LV end-diastolic equilibration)",
+          "Severe isolated valvular aortic stenosis (pulsus parvus et tardus with narrow aortic pulse pressure)",
+          "Severe hypertrophic obstructive cardiomyopathy with spike-and-dome systolic contour",
+          "Constrictive pericarditis with early diastolic dip-and-plateau and normal aortic pulse pressure"
+        ],
+        answer: 0,
+        rationale: "The three classic hemodynamic hallmarks of severe aortic regurgitation (eFig. 20.9) are: (1) widened aortic pulse pressure with rapid diastolic runoff and blunted/absent dicrotic notch, (2) rapid upslope of LV diastolic filling pressure, and (3) near-equilibration of aortic end-diastolic pressure and LVEDP."
+      },
+      {
+        domain: "Valvular Heart Disease: Acute Severe AR",
+        diagram: "acute_ar",
+        stem: "A 48-year-old man with infective endocarditis develops sudden cardiogenic shock and pulmonary edema. Cath tracings (above) show Ao 104/48 mmHg (modest pulse pressure), LVEDP skyrocketing to 48 mmHg (equilibrating with Ao DBP), and mid-diastolic LV pressure exceeding LA pressure (22 mmHg). What is the diagnosis and unique mechanism?",
+        options: [
+          "Acute severe aortic regurgitation; the non-dilated, noncompliant LV cannot accommodate sudden regurgitant volume, causing extreme LVEDP, premature mitral valve closure, and lack of a wide pulse pressure",
+          "Chronic compensated mild aortic regurgitation; normal LV compliance prevents LVEDP from ever exceeding LA pressure",
+          "Severe mitral stenosis with acute pulmonary edema; LA pressure exceeds LV diastolic pressure throughout diastole",
+          "Cardiac tamponade with pulsus paradoxus; pericardial pressure causes aortic systolic pressure to exceed 180 mmHg"
+        ],
+        answer: 0,
+        rationale: "Unlike chronic AR (dilated compliant LV → huge stroke volume and very wide PP), acute severe AR (endocarditis, dissection, trauma) dumps massive regurgitant volume into a normal-sized stiff LV → steep diastolic LV rise to 40–50 mmHg, rapid Ao–LV diastolic equilibration (diastasis), LV pressure exceeding LA pressure (causing premature mitral valve closure), and normal/narrow pulse pressure."
+      },
+      {
+        domain: "Mixed Aortic Valve Disease (AS + AR)",
+        diagram: "mixed_as_ar",
+        stem: "Review the simultaneous LV (192/36) and central aortic (120/44) tracings above. What is the diagnosis, and how does concomitant regurgitation affect Gorlin aortic valve area calculation?",
+        options: [
+          "Combined severe aortic stenosis and aortic regurgitation; Gorlin AVA using Fick/thermodilution forward CO OVERESTIMATES stenosis severity (underestimates true AVA)",
+          "Isolated severe aortic stenosis; Gorlin AVA using thermodilution CO underestimates stenosis severity",
+          "Isolated chronic aortic regurgitation; presence of a 72-mmHg systolic gradient is purely an artifact of wide pulse pressure",
+          "Dynamic HOCM with concomitant mitral regurgitation; Gorlin AVA accurately calculates both valve areas simultaneously"
+        ],
+        answer: 0,
+        rationale: "Fig. 20.23 demonstrates mixed AS + AR: a substantial systolic LV–Ao gradient PLUS widened Ao pulse pressure, steep LV diastolic rise, and end-diastolic convergence. Because forward CO (Fick/thermodilution) is lower than total forward+regurgitant transvalvular flow across the AV, the Gorlin equation underestimates true AVA (overestimates AS severity)."
+      },
+      {
+        domain: "Post-TAVR Hemodynamics & AR Index",
+        diagram: "post_tavr_ar",
+        stem: "Immediately after transcatheter aortic valve replacement (TAVR), simultaneous LV and Ao pressures (above) show Ao 120/40 mmHg and LVEDP 28 mmHg (no residual systolic gradient). Calculate the Aortic Regurgitation (AR) Index and state its prognostic significance:",
+        options: [
+          "AR Index = [(40 − 28) / 120] × 100 = 10.0 (<25 predicts significantly higher 1-year mortality, prompting evaluation for post-dilation or valve-in-valve)",
+          "AR Index = [(120 − 40) / 28] × 100 = 285 (>25 confirms absence of clinically relevant paravalvular leak)",
+          "AR Index = [(40 + 28) / 120] × 100 = 56.7 (normal post-TAVR value requiring no further evaluation)",
+          "AR Index = (28 / 40) × 100 = 70 (>50 indicates severe prosthesis-patient mismatch rather than paravalvular leak)"
+        ],
+        answer: 0,
+        rationale: "Post-TAVR AR Index = [(Ao DBP − LVEDP) / Ao SBP] × 100. Here [(40 − 28)/120] × 100 = 10.0. An AR Index <25 indicates significant paravalvular AR and is associated with increased 1-year mortality compared with >25, guiding decisions for balloon post-dilation or valve-in-valve implantation (Sinning et al., Chapter 20 p. 399)."
+      },
+      {
+        domain: "Valvular Heart Disease: Mitral Stenosis (Sinus)",
+        diagram: "ms_sinus",
+        stem: "Examine the simultaneous LV and direct transseptal LA pressure waveforms (0–50 mmHg scale) above. Mean LA pressure is 24 mmHg, LVEDP is 8 mmHg, a prominent `a` wave and slow gradual `y` descent are present, and a 16-mmHg holodiastolic gradient persists through end-diastole. What is the diagnosis?",
+        options: [
+          "Severe mitral valve stenosis in normal sinus rhythm",
+          "Severe acute mitral regurgitation without mitral stenosis",
+          "Constrictive pericarditis with rapid early diastolic `y` descent",
+          "Heart failure with preserved ejection fraction (HFpEF) without valvular obstruction"
+        ],
+        answer: 0,
+        rationale: "Classic invasive hallmarks of severe mitral stenosis in sinus rhythm: markedly elevated LA pressure with prominent `a` wave, slow/gradual `y` descent (impaired passive LV filling across fixed narrowed orifice), low/normal LVEDP with blunted LV `a` wave, and a persistent holodiastolic LA–LV pressure gradient."
+      },
+      {
+        domain: "Mitral Stenosis in Atrial Fibrillation",
+        diagram: "ms_af_variable",
+        stem: "Simultaneous LV and direct LA tracings (above) are recorded in a patient with mitral stenosis and atrial fibrillation. Notice absent `a` waves and a large transmitral gradient on short R–R cycles that nearly equilibrates at the end of the long diastolic pause (Beat 2). Why does heart rate critically affect MS hemodynamics?",
+        options: [
+          "Shortened diastolic filling period (tachycardia) increases transvalvular flow rate squared, raising the transmitral gradient exponentially—whereas long diastole allows LA emptying",
+          "Atrial fibrillation abolishes the transmitral gradient on short beats and worsens it exclusively during bradycardia",
+          "Absence of `a` waves eliminates pulmonary venous hypertension even at ventricular rates of 150 bpm",
+          "The Hakki simplified formula (CO / √mean gradient) becomes MORE accurate than Gorlin during tachycardia and bradycardia"
+        ],
+        answer: 0,
+        rationale: "Because transmitral gradient varies with the square of transvalvular flow rate (CO ÷ [DFP × HR]), shortening diastole (tachycardia) dramatically elevates LA pressure and gradient, whereas a long R–R pause allows LA pressure to decay toward LV pressure. Note: the Hakki formula can err by ~20% in bradycardia/tachycardia because it omits DFP/SEP."
+      },
+      {
+        domain: "Valvular Heart Disease: Acute Severe MR",
+        diagram: "acute_mr_v_wave",
+        stem: "A 66-year-old man with an inferior STEMI 4 days ago suddenly develops hypotension and flash pulmonary edema. Simultaneous LV and LA/PCWP tracings (0–100 mmHg scale, above) reveal a towering 68-mmHg systolic wave on the LV downstroke with a steep `y` descent and minimal end-diastolic gradient. What is the diagnosis?",
+        options: [
+          "Acute severe mitral regurgitation (e.g., posteromedial papillary muscle rupture) producing a giant systolic `v` wave in a non-dilated, noncompliant left atrium",
+          "Severe calcific mitral stenosis producing a giant diastolic `a` wave before the QRS complex",
+          "Cardiac tamponade producing equalized diastolic pressures with an absent `y` descent",
+          "Severe aortic stenosis with a damped aortic tracing superimposed on the LV curve"
+        ],
+        answer: 0,
+        rationale: "Acute severe MR (Fig. 20.24) ejects a large regurgitant volume directly into a small, noncompliant left atrium during ventricular systole—generating a giant `v` wave (>2× mean LA/PCWP) peaking near the LV downstroke/end-T wave, followed by a steep `y` descent (and high Va/LVa area ratio per Freihage et al.)."
+      },
+      {
+        domain: "Giant v Wave Without Mitral Regurgitation",
+        diagram: "large_v_no_mr",
+        stem: "In the LV–PCWP tracing above, Beat 2 is a junctional beat with a retrograde P wave generating a prominent 42-mmHg `v` wave, yet transthoracic and transesophageal echocardiography confirm ZERO mitral regurgitation. Which principle explains large `v` waves in the absence of MR?",
+        options: [
+          "Atrial pressure waves depend heavily on chamber compliance—a stiff, noncompliant LA (HFpEF, MS, post-op, retrograde atrial contraction) or acute VSD can produce giant `v` waves without MR",
+          "Any `v` wave >30 mmHg is 100% specific for severe organic mitral regurgitation, so the echocardiogram must be false-negative",
+          "Giant `v` waves without MR occur exclusively when the Swan-Ganz balloon is underwedged in the right ventricle",
+          "A highly dilated, ultra-compliant left atrium produces the tallest `v` waves even with trivial 1+ mitral regurgitation"
+        ],
+        answer: 0,
+        rationale: "As emphasized in Fig. 20.25 and Chapter 20 p. 401, `v`-wave height is governed by BOTH volume entering the atrium AND atrial compliance. A stiff noncompliant LA (HF, MS, post-surgery), atrial contraction against a closed MV (retrograde P/junctional beat), or acute VSD (↑pulmonary venous return) can produce giant `v` waves with no MR—whereas chronic severe MR into a giant compliant LA can show modest `v` waves!"
+      },
+      {
+        domain: "Mitral Valvuloplasty Complication",
+        diagram: "post_pmbv_mr",
+        stem: "Simultaneous LV and direct LA pressures are recorded immediately before (left) and after (right) percutaneous balloon mitral valvuloplasty (PBMV) for rheumatic mitral stenosis (above). The diastolic transmitral gradient drops from 15 to 3 mmHg, but a brand-new 54-mmHg systolic `v` wave erupts. What acute complication occurred?",
+        options: [
+          "Acute severe mitral regurgitation secondary to leaflet tear or chordal/commissural disruption during balloon inflation",
+          "Acute cardiac tamponade from transseptal left atrial free-wall perforation",
+          "Expected normal immediate hemodynamic recovery following successful mitral commissurotomy",
+          "Iatrogenic acute mitral valve thrombosis obstructing diastolic LV filling"
+        ],
+        answer: 0,
+        rationale: "Chapter 20 p. 401 specifically highlights that while baseline `v` waves can be nonspecific, a NEW large `v` wave appearing immediately after percutaneous mitral balloon valvuloplasty (with simultaneous collapse of the diastolic MS gradient) is a classic, valid demonstration of iatrogenic acute severe MR."
+      },
+      {
+        domain: "Right-Sided Valve Disease: Tricuspid Stenosis",
+        diagram: "tricuspid_stenosis",
+        stem: "Simultaneous right atrial and right ventricular tracings (0–40 mmHg scale, above) are recorded in a 52-year-old woman with carcinoid heart disease. Mean RA pressure is 13 mmHg with a tall 19-mmHg `a` wave, slow blunted `y` descent, and a persistent 7-mmHg holodiastolic RA–RV gradient. What is the diagnosis?",
+        options: [
+          "Severe tricuspid valve stenosis (mean diastolic RA–RV gradient ≥5 mmHg, tall `a` wave, slow `y` descent, blunted RV `a` wave)",
+          "Severe isolated tricuspid regurgitation (ventricularized systolic c-v wave and rapid `y` descent)",
+          "Constrictive pericarditis (equalized RA and RVEDP with zero diastolic tricuspid gradient)",
+          "Severe pulmonic valve stenosis (systolic RV–PA gradient with normal diastolic RA–RV alignment)"
+        ],
+        answer: 0,
+        rationale: "Tricuspid stenosis (rheumatic, carcinoid, pacemaker-lead) produces a holodiastolic RA–RV gradient (severe if mean ≥5 mmHg, increasing on inspiration), elevated mean RA pressure, a tall prominent `a` wave, a slow gradual `y` descent, and a reduced RV end-diastolic `a` wave."
+      },
+      {
+        domain: "Right-Sided Valve Disease: Severe TR",
+        diagram: "severe_tr_ventricularized",
+        stem: "Inspect the right atrial pressure tracing above (0–40 mmHg scale): the `x` descent is obliterated, the `c` and `v` waves fuse into a broad 30-mmHg systolic wave resembling an RV contour ('ventricularization'), followed by a steep `y` descent. What is the diagnosis, and which cardiac output method must be used?",
+        options: [
+          "Severe tricuspid regurgitation; use the FICK method rather than thermodilution (which is inaccurate in severe TR due to indicator recirculation)",
+          "Severe tricuspid stenosis; use thermodilution because Fick is invalidated by right-sided stenosis",
+          "Cardiac tamponade; use thermodilution because Fick cannot be used when RA pressure exceeds 15 mmHg",
+          "Atrial septal defect with left-to-right shunt; thermodilution is the gold standard in intracardiac shunts"
+        ],
+        answer: 0,
+        rationale: "Severe TR causes systolic 'ventricularization' of the RA tracing (absent `x` descent, broad `c-v` fusion wave, steep `y` descent; note chronic RA dilation can blunt `a`/`v` amplitude). Because regurgitant cold saline bounces back and forth across the tricuspid valve, thermodilution is inaccurate in significant TR—use the Fick method instead."
+      },
+      {
+        domain: "Right-Sided Valve Disease: PS Pullback",
+        diagram: "infundibular_ps_pullback",
+        stem: "A continuous end-hole catheter pullback from the main pulmonary artery into the right ventricle (above) reveals three distinct pressure zones: PA 24/10 → RVOT 42/6 → RV body 92/6 mmHg. What anatomic diagnosis explains this two-step systolic drop?",
+        options: [
+          "Combined valvular pulmonic stenosis (18-mmHg RVOT–PA gradient) AND subvalvular/infundibular pulmonic stenosis (50-mmHg RV body–RVOT gradient)",
+          "Isolated valvular pulmonic stenosis (single pressure step occurring strictly at the pulmonic valve)",
+          "Severe pulmonary arterial hypertension without outflow obstruction (PA systolic = RV systolic)",
+          "Isolated tricuspid stenosis with normal pulmonary valve and infundibular pressures"
+        ],
+        answer: 0,
+        rationale: "A two-step pullback gradient—first between PA (24/10, arterial dicrotic notch) and RVOT infundibulum (42/6, ventricular diastolic baseline), and a second step within the RV between RVOT (42/6) and RV body (92/6)—diagnoses combined valvular and subvalvular (infundibular/double-chambered RV) pulmonic stenosis."
+      },
+      {
+        domain: "Right-Sided Valve Disease: Severe PR",
+        diagram: "severe_pr",
+        stem: "A 31-year-old man with childhood Tetralogy of Fallot repair undergoes right-heart catheterization (above), showing PA 38/12 mmHg (wide PA pulse pressure, absent dicrotic notch) with rapid diastolic runoff equilibrating with elevated RVEDP (12 mmHg). What is the diagnosis?",
+        options: [
+          "Severe pulmonary valve regurgitation ('ventricularization' of the PA waveform with low PADP equilibrating to elevated RVEDP)",
+          "Severe pulmonary arterial hypertension with elevated PVR (PADP greatly exceeding PCWP and RVEDP)",
+          "Severe valvular pulmonic stenosis (large systolic RV–PA pressure gradient with low PA pulse pressure)",
+          "Acute massive pulmonary embolism with preserved dicrotic notch and narrow PA pulse pressure"
+        ],
+        answer: 0,
+        rationale: "Severe pulmonary regurgitation (common late after TOF repair) produces low PA diastolic pressure, widened PA pulse pressure, blunted/absent dicrotic notch, elevated RVEDP, and diastolic equilibration—causing the PA waveform to mimic the RV pressure tracing ('ventricularization', Chapter 20 p. 401)."
+      },
+      {
+        domain: "Pericardial Disease: Dip-and-Plateau Sign",
+        diagram: "cp_dip_plateau",
+        stem: "Simultaneous LV, RV, and RA pressures (0–40 mmHg scale, above) show elevated equalized diastolic pressures (22 mmHg), an early diastolic 'dip-and-plateau' (square-root sign), and rapid `x` and `y` RA descents (`M`/`W` configuration). Why is this static tracing ALONE insufficient to definitively diagnose constrictive pericarditis?",
+        options: [
+          "Both constrictive pericarditis AND restrictive cardiomyopathy can produce dip-and-plateau morphology and diastolic equalization (specificity only 38%–57%); dynamic respiratory LV/RV interdependence is required",
+          "The square-root sign occurs exclusively in cardiac tamponade and never in constrictive pericarditis",
+          "The `M`/`W` RA waveform rules out constrictive pericarditis because constriction has an absent `y` descent",
+          "Equalization of LVEDP and RVEDP within 5 mmHg has 100% specificity and 100% positive predictive value for constriction"
+        ],
+        answer: 0,
+        rationale: "Per Table 20.3 (Hurrell et al.) and Fig. 20.26, traditional static criteria (LVEDP–RVEDP ≤5, RVEDP/RVSP >1/3, PASP <55, dip-and-plateau) have poor specificity (24%–57%) because restrictive cardiomyopathy shares early rapid filling termination and diastolic equalization. Dynamic respiratory LV/RV discordance is required for high specificity."
+      },
+      {
+        domain: "Pericardial Disease: Constriction Interdependence",
+        diagram: "cp_discordance",
+        stem: "Simultaneous LV and RV pressures are recorded over a deep respiratory cycle (above). During peak inspiration, RV systolic pressure RISES from 34 to 56 mmHg while LV systolic pressure SIMULTANEOUSLY FALLS from 132 to 96 mmHg. What is the diagnosis, its mechanism, and the diagnostic Systolic Area Index (SAI) cutoff?",
+        options: [
+          "Constrictive pericarditis (respiratory LV/RV systolic DISCORDANCE from fixed pericardial volume & intrathoracic-intracardiac dissociation); SAI ≥1.1 (97% sens / 100% accuracy)",
+          "Restrictive cardiomyopathy (exaggerated ventricular interdependence with discordant systolic peaks); SAI <0.85",
+          "Severe COPD without pericardial disease (concordant fall in both LV and RV systolic pressures during inspiration)",
+          "Severe mitral stenosis (isolated inspiratory rise in LV systolic pressure without septal shift)"
+        ],
+        answer: 0,
+        rationale: "Exaggerated ventricular interdependence (discordant respiratory changes in peak LV and RV systolic pressures, eFigs. 20.10–20.11, Table 20.3) has 100% sensitivity and 95% specificity for constrictive pericarditis! The Systolic Area Index (ratio of RV/LV systolic pressure-time area in inspiration vs expiration) ≥1.1 yields 97% sensitivity and 100% predictive accuracy (Talreja et al.)."
+      },
+      {
+        domain: "Cardiomyopathy: Restrictive Physiology",
+        diagram: "rcm_concordance",
+        stem: "Simultaneous LV and RV pressures during deep respiration (above) show that during peak inspiration, BOTH LV systolic pressure (132 → 108 mmHg) AND RV systolic pressure (68 → 52 mmHg) decrease together, while PASP is 68 mmHg and LVEDP (28 mmHg) exceeds RVEDP (18 mmHg) by 10 mmHg. What is the diagnosis?",
+        options: [
+          "Restrictive cardiomyopathy (respiratory LV/RV systolic CONCORDANCE, LVEDP − RVEDP >5 mmHg, PASP >55 mmHg, and SAI <1.1)",
+          "Constrictive pericarditis (fixed pericardial shell forcing opposite inspiratory LV and RV systolic changes)",
+          "Cardiac tamponade (equalized diastolic pressures with severe inspiratory RV systolic surge)",
+          "Isolated right ventricular myocardial infarction (RVEDP exceeding LVEDP with PASP <25 mmHg)"
+        ],
+        answer: 0,
+        rationale: "In restrictive cardiomyopathy (infiltrative amyloid/sarcoid, myocardial fibrosis), intrathoracic pressure transmits normally across the non-constricting pericardium and ventricles lack fixed-shell interdependence: LV and RV systolic pressures move CONCORDANTLY with respiration (eFig. 20.10 left & 20.11 bottom), PASP often exceeds 55 mmHg, and LVEDP typically exceeds RVEDP by >5 mmHg."
+      },
+      {
+        domain: "Pericardial Disease: Cardiac Tamponade",
+        diagram: "tamponade_tracing",
+        stem: "A 60-year-old man with lung cancer presents with hypotension, tachycardia, and JVD. Simultaneous arterial and RA/pericardial tracings (above) show an inspiratory arterial systolic pressure drop of 26 mmHg (98 → 72 mmHg) and RA = pericardial pressure = 20 mmHg with a preserved `x` descent and ABSENT `y` descent. What is the diagnosis?",
+        options: [
+          "Cardiac tamponade (pulsus paradoxus >10 mmHg, chamber-pericardial diastolic equalization, and blunted/absent `y` descent from impaired early diastolic emptying)",
+          "Pure chronic constrictive pericarditis (characterized by a prominent rapid `y` descent and rare pulsus paradoxus)",
+          "Restrictive cardiomyopathy (characterized by concordant ventricular pressures and normal pericardial pressure)",
+          "Massive pulmonary embolism (characterized by PA systolic pressure >70 mmHg and low PCWP)"
+        ],
+        answer: 0,
+        rationale: "Cardiac tamponade (Fig. 20.27A) elevates intrapericardial pressure, equalizing diastolic pressures across chambers, producing prominent pulsus paradoxus (>10 mmHg inspiratory SBP drop via exaggerated septal shift into LV), and characteristically preserving the `x` descent (systolic ejection briefly lowers total cardiac volume/pericardial pressure) while OBLITERATING the `y` descent (no room for rapid early diastolic inflow)."
+      },
+      {
+        domain: "Pericardial Disease: Effusive-Constrictive Pericarditis",
+        diagram: "effusive_constrictive",
+        stem: "A 55-year-old man with tamponade undergoes pericardiocentesis draining 650 mL of serosanguinous fluid (above). Intrapericardial pressure falls from 20 to 1 mmHg, YET right atrial pressure fails to normalize (remains 16 mmHg) and transforms from a blunted `y` descent into a steep `W`-shaped `y` descent. What is the diagnosis and contemporary outlook?",
+        options: [
+          "Effusive-constrictive pericarditis (visceral pericardial constriction unmasked after drainage); occurs in up to 16% of tamponade cases and often resolves with anti-inflammatory therapy without requiring pericardiectomy",
+          "Incomplete pericardiocentesis with loculated fluid; immediately advance needle deeper into the RV cavity",
+          "Iatrogenic acute severe tricuspid regurgitation; indicated by a sudden drop in intrapericardial pressure to 1 mmHg",
+          "Permanent calcific end-stage constriction; mandates emergent surgical pericardiectomy in 100% of patients"
+        ],
+        answer: 0,
+        rationale: "Effusive-constrictive pericarditis (Fig. 20.27B) is defined by failure of RA pressure to fall by ≥50% or below 10 mmHg after intrapericardial pressure is reduced near zero, unmasking classic constrictive physiology (new steep `y` descent). Recent Mayo Clinic series (Kim et al., Chapter 20 p. 405) show it occurs in up to 16% of pericardiocentesis cases and often resolves with anti-inflammatory treatment rather than mandatory pericardiectomy."
+      },
+      {
+        domain: "Aortic Pathology: Coarctation Pullback",
+        diagram: "coarctation_pullback",
+        stem: "A 27-year-old man with resistant upper-extremity hypertension undergoes diagnostic catheterization. Pulling a pigtail catheter back from the aortic arch into the descending thoracic aorta yields the pressure tracing above (158/82 → 110/80 mmHg, delayed blunted descending upstroke). What is the diagnosis?",
+        options: [
+          "Coarctation of the aorta (48-mmHg systolic gradient across the aortic isthmus with dampened distal descending aortic upstroke)",
+          "Valvular aortic stenosis (systolic gradient across the aortic valve with LV diastolic pressure dropping to 10 mmHg)",
+          "Supravalvular mitral ring (diastolic pressure gradient across the left ventricular inflow tract)",
+          "Normal peripheral arterial pressure attenuation (distal descending aortic systolic pressure is normally 50 mmHg lower than arch)"
+        ],
+        answer: 0,
+        rationale: "A sharp systolic pressure drop (here 48 mmHg; ≥20 mmHg is hemodynamically significant) with delayed/dampened systolic upstroke occurring between the proximal aortic arch and descending thoracic aorta—while diastolic pressure remains arterial (~80 mmHg throughout)—is diagnostic of aortic coarctation (exam.pdf p. 1)."
+      },
+      {
+        domain: "Arrhythmias: Pacemaker Syndrome & Cannon a Waves",
+        diagram: "pacemaker_syndrome",
+        stem: "A 74-year-old man with a recently implanted single-chamber VVI pacemaker reports lightheadedness and neck pulsations. In the simultaneous aortic and RA tracing above, onset of ventricular pacing (Beat 4) drops aortic BP from 122/74 to 92/62 mmHg while giant intermittent systolic waves erupt in the RA. What is the diagnosis and mechanism?",
+        options: [
+          "Pacemaker syndrome with cannon `a` waves; loss of AV synchrony causes atrial contraction against a closed tricuspid/mitral valve (retrograde VA conduction / AV dissociation) and loss of atrial kick",
+          "Acute pericardial tamponade triggered by RV lead perforation; characterized by absent `a` waves",
+          "Pulsus alternans from acute anterior STEMI; characterized by regular narrow QRS complexes",
+          "Underdamped aortic transducer artifact; corrected by flushing the arterial manifold with saline"
+        ],
+        answer: 0,
+        rationale: "Loss of AV synchrony during VVI pacing (exam.pdf p. 10) eliminates the atrial kick (~20%–35% of stroke volume in stiff ventricles), abruptly dropping systemic BP, while retrograde VA conduction or AV dissociation causes atrial contraction against closed AV valves—generating huge cannon `a` waves in the RA/JVP (also seen in complete heart block, VT, and junctional rhythms)."
+      },
+      {
+        domain: "Ventricular Mechanics: Pulsus Alternans",
+        diagram: "pulsus_alternans",
+        stem: "Examine the ECG and central aortic tracing above recorded in a 63-year-old man with LVEF 18%. Despite a completely regular sinus R–R interval, arterial systolic pressure strictly alternates beat-to-beat between 128/68 and 94/68 mmHg. What is this hemodynamic sign?",
+        options: [
+          "Pulsus alternans (mechanical beat-to-beat alternation from severe LV systolic failure / impaired Ca²⁺ handling & Frank-Starling cycling)",
+          "Pulsus bigeminus (caused by alternating premature ventricular contractions with variable R–R intervals)",
+          "Pulsus paradoxus (respiratory-dependent fall in systolic pressure >10 mmHg over 4–5 beats during inspiration)",
+          "Pulsus bisferiens (double systolic peak within a single cardiac beat seen in AR or HOCM)"
+        ],
+        answer: 0,
+        rationale: "Pulsus alternans (also noted in eFig. 20.6C during dobutamine stress in severe LV dysfunction) is regular beat-to-beat alternation of strong and weak systolic pressure peaks at a CONSTANT R–R interval (distinguishing it from pulsus bigeminus, where R–R intervals alternate due to PVCs). It signals severe myocardial systolic dysfunction."
+      },
+      {
+        domain: "IABP Hemodynamics: Optimal 1:2 Timing",
+        diagram: "iabp_optimal",
+        stem: "A 65-year-old man in cardiogenic shock is supported on 1:2 intra-aortic balloon pump (IABP) counterpulsation (tracing above). Which combination of waveform landmarks confirms OPTIMAL IABP timing?",
+        options: [
+          "Sharp V-shaped inflation exactly at the dicrotic notch, augmented diastolic peak > unassisted SBP, assisted end-diastolic BP LOWER than unassisted EDP (48 vs 64), and slightly lower assisted SBP",
+          "Inflation beginning well before the dicrotic notch, obliterating the V-notch, with assisted EDP higher than unassisted EDP",
+          "Inflation delayed 150 ms after the dicrotic notch so diastolic augmentation equals half of unassisted systolic pressure",
+          "Assisted systolic pressure 30 mmHg higher than unassisted systolic pressure with a flat diastolic runoff"
+        ],
+        answer: 0,
+        rationale: "Optimal 1:2 IABP timing demonstrates: (1) inflation precisely at the dicrotic notch forming a crisp 'V' (maximizing diastolic coronary perfusion), (2) peak diastolic augmentation exceeding unassisted SBP (144 vs 106 mmHg), (3) rapid deflation just before isovolumic contraction dropping assisted end-diastolic BP BELOW unassisted EDP (48 vs 64 mmHg = afterload reduction), and (4) slightly lower assisted SBP (96 vs 106 mmHg = ↓MVO₂)."
+      },
+      {
+        domain: "IABP Timing Error: Early Inflation",
+        diagram: "iabp_early_inf",
+        stem: "Inspect the 1:2 IABP arterial waveform above: balloon inflation begins BEFORE the dicrotic notch, encroaching onto the systolic downstroke and obliterating the sharp V-notch. What timing error is present, and what is its major hemodynamic harm?",
+        options: [
+          "Early inflation; causes premature aortic valve closure, impaired LV emptying, ↑LVEDV/LVEDP/PCWP, ↑MVO₂, and potential aortic regurgitation (fix: delay inflation to dicrotic notch)",
+          "Late inflation; causes suboptimal diastolic coronary augmentation without impairing LV systolic emptying",
+          "Early deflation; causes retrograde coronary and carotid suction during mid-diastole",
+          "Late deflation; impedes the subsequent systolic ejection by keeping the balloon inflated after AV opening"
+        ],
+        answer: 0,
+        rationale: "Early IABP inflation (one of the two actively HARMFUL timing errors, along with late deflation) inflates the balloon while the aortic valve is still open—prematurely slamming the AV shut, obstructing LV emptying, elevating LVEDP/PCWP and myocardial O₂ demand, and potentially inducing AR. Fix by delaying inflation to the dicrotic notch."
+      },
+      {
+        domain: "IABP Timing Error: Late Deflation",
+        diagram: "iabp_late_def",
+        stem: "Inspect the 1:2 IABP arterial tracing above: the diastolic augmentation wave is abnormally wide, assisted end-diastolic pressure (76 mmHg) is HIGHER than unassisted end-diastolic pressure (64 mmHg), and the subsequent assisted systolic upstroke is slowed and reduced. What timing error is present and how is it corrected?",
+        options: [
+          "Late deflation (balloon still inflated as LV ejects → ↑afterload, prolonged isovolumic contraction, ↑↑MVO₂); fix by shortening inflation duration (earlier deflation)",
+          "Early deflation (balloon deflates too early in mid-diastole); fix by prolonging inflation duration",
+          "Late inflation (inflation occurs after the dicrotic notch); fix by advancing inflation earlier",
+          "Optimal 1:2 timing demonstrating ideal systolic afterload unloading and coronary perfusion"
+        ],
+        answer: 0,
+        rationale: "Late IABP deflation is the most hazardous deflation error: the still-inflated balloon obstructs LV ejection during early systole, raising assisted end-diastolic BP ≥ unassisted EDP, prolonging isovolumic contraction (highest MVO₂ phase), and increasing afterload. Correct by setting deflation earlier (shortening inflation time)."
+      },
+      {
+        domain: "Exercise Hemodynamics: Occult HFpEF",
+        diagram: "exercise_hfpef",
+        stem: "A 69-year-old obese woman with unexplained exertional dyspnea (LVEF 60%, normal resting echo) undergoes invasive supine bicycle exercise right-heart catheterization (above). Resting PA is 28/12 and PCWP is 11 mmHg; at 40 W exercise, PA jumps to 64/30 and PCWP rockets to 32 mmHg (with no transmitral gradient). What is the diagnosis, and what define normal Dexter Index and Exercise Factor?",
+        options: [
+          "Heart failure with preserved ejection fraction (HFpEF — exercise PCWP ≥25 mmHg); normal Dexter Index ≥0.8 and normal Exercise Factor ≥6 (≥600 mL/min CO rise per 100 mL/min ↑VO₂)",
+          "Normal physiologic response to supine bicycle exercise; normal Dexter Index <0.5 and Exercise Factor <3",
+          "Isolated pre-capillary Group 1 pulmonary arterial hypertension (normal exercise PCWP <15 mmHg)",
+          "Severe rheumatic mitral stenosis (confirmed by normal resting PCWP and zero transmitral gradient)"
+        ],
+        answer: 0,
+        rationale: "Many HFpEF patients have normal resting filling pressures (PCWP <15 mmHg) that unmask dramatically during supine exercise (PCWP ≥25 mmHg with steep PA rise; Borlaug et al., Chapter 20 p. 406). Normal exercise CO reserve metrics: Dexter (exercise) index (observed/predicted CI) ≥0.8, and Exercise Factor (ΔCO/ΔVO₂) ≥6."
+      },
+      {
+        domain: "Pressure–Volume Loops: Normal Mechanics",
+        diagram: "pv_loop_normal",
+        stem: "Examine the normal left ventricular pressure–volume (PV) loop above (Fig. 20.28). Which statement accurately matches loop geometry, load-independent contractility, maximal stroke work, and optimal mechanical efficiency?",
+        options: [
+          "Width = SV, Area = stroke work, ESPVR slope (Emax) = load-independent contractility; maximal stroke work occurs at Ea = Emax, while maximal efficiency (lowest MVO₂/SW) occurs at Ea = 0.5 Emax",
+          "Height = SV, EDPVR slope = load-independent contractility; maximal efficiency occurs at Ea = 2.0 Emax",
+          "Point `a` represents aortic valve closure and Point `c` represents mitral valve closure; dP/dtmax is completely load-independent",
+          "Increasing systemic peripheral resistance (Ea) increases stroke volume while lowering end-systolic LV pressure"
+        ],
+        answer: 0,
+        rationale: "Per Fig. 20.28 and Chapter 20 p. 407: `a` = end-diastole/MVC, `b` = AVO, `c` = AVC/ESPV, `d` = MVO. Loop width = SV (EDV − ESV); enclosed area = stroke work; ESPVR slope (`Emax` or `Ees`) = load-independent contractility; EDPVR slope = reciprocal of compliance (stiffness). Max stroke work occurs when `Ea = Emax`; optimal efficiency occurs when `Ea = 0.5 × Emax`."
+      },
+      {
+        domain: "Pressure–Volume Loops: Cardiogenic Shock",
+        diagram: "pv_loop_shock",
+        stem: "Review the pressure–volume loop transition from baseline (dashed) to acute decompensation (solid red) above (eFig. 20.13). What clinical syndrome is depicted by the flattened `Emax₂` slope, rightward shift to massive EDV/LVEDP, and severely narrowed loop width?",
+        options: [
+          "Cardiogenic shock following massive acute myocardial infarction (severely reduced Emax, markedly elevated LVEDV/LVEDP, collapsed stroke volume and stroke work)",
+          "Hyperdynamic septic vasodilatory shock (steeply increased Emax, low LVEDV, and markedly widened stroke volume)",
+          "Acute hypovolemic hemorrhagic shock (normal Emax, leftward shift to tiny LVEDV, and low LVEDP)",
+          "Chronic compensated severe aortic stenosis (markedly elevated LVSP with preserved Emax and normal LVEDV)"
+        ],
+        answer: 0,
+        rationale: "In AMI progressing to cardiogenic shock (eFig. 20.13), profound loss of contractility flattens `Emax` (`Emax₁ → Emax₂`), shifting the PV loop far rightward and downward—producing severe increases in LVEDV and LVEDP, markedly reduced SV and LVSP, acute diastolic dysfunction, and high MVO₂."
+      },
+      {
+        domain: "Pressure–Volume Loops: Valvular Lesions",
+        diagram: "pv_loop_mr",
+        stem: "Examine the abnormal pressure–volume loop (blue) superimposed on a normal reference loop (dashed gray) above. Note the complete absence of true vertical isovolumic contraction (volume begins falling immediately as pressure rises), absent true isovolumic relaxation, markedly widened total SV, and reduced ESV. Which valvular lesion creates this exact PV loop?",
+        options: [
+          "Severe mitral regurgitation (early systolic unloading into the low-pressure left atrium abolishes true isovolumic contraction and widens total SV)",
+          "Severe valvular aortic stenosis (produces a tall, narrow rectangular loop with markedly elevated peak LV pressure and intact vertical IVC/IVR)",
+          "Severe mitral stenosis (produces a small, leftward-shifted loop with reduced EDV and reduced stroke volume)",
+          "Severe chronic hypertension (increases afterload Ea, producing a taller, narrower loop with higher ESV)"
+        ],
+        answer: 0,
+        rationale: "In severe MR, because the incompetent mitral valve lets blood escape immediately into the low-pressure LA as soon as LV contraction starts, true isovolumic contraction disappears (right side of loop curves leftward immediately!), ESV drops due to low-impedance unloading, total SV widens, and early diastolic refilling eliminates true isovolumic relaxation."
+      },
+      {
+        domain: "Cardiac Output: Thermodilution vs Fick",
+        diagram: "thermodilution_curves",
+        stem: "Inspect the three thermodilution temperature-time curves above (Fig. 20.13). Which pairing accurately identifies Curves A, B, and C, and lists the conditions in which the FICK method should NOT be used?",
+        options: [
+          "Curve A = high CO (small AUC), Curve B = low CO (large AUC), Curve C = improper injection; avoid Fick in significant AR/MR, rapid flow changes, or supplemental O₂",
+          "Curve A = low CO, Curve B = high CO, Curve C = normal CO; Fick is strictly contraindicated in low cardiac output and severe TR",
+          "Cardiac output is directly proportional to the area under the temperature curve; assumed Fick (125 mL/min/m²) never differs >5% from measured VO₂",
+          "Thermodilution retains highest accuracy in severe tricuspid regurgitation, intracardiac shunts, and atrial fibrillation"
+        ],
+        answer: 0,
+        rationale: "By Stewart-Hamilton, CO is INVERSELY proportional to the area under the temperature-time curve: high CO clears cold saline fast (Curve A, small AUC); low CO clears slowly (Curve B, large AUC); bumpy Curve C = improper injection. Assumed Fick (3 mL O₂/kg or 125 mL/min/m²) can err up to 40% vs measured VO₂; Fick stays accurate in low CO and TR, but should NOT be used in significant AR/MR, rapid flow shifts, or during supplemental O₂ (Chapter 20 p. 393)."
+      },
+      {
+        domain: "Shunt Evaluation: Oximetry Run & Qp/Qs",
+        diagram: "oximetry_shunt",
+        stem: "A 44-year-old woman with unexplained RV dilation undergoes a room-air oximetry run (diagram above: SVC 68%, IVC 72%, RA 82%, RV 82%, PA 82%, Ao 98%). Using Flamm's formula for mixed venous saturation (MvO₂), what is the shunt location, exact Qp/Qs ratio, and clinical severity?",
+        options: [
+          "Atrial-level left-to-right shunt (ASD; step-up in RA); Flamm MvO₂ = 69%, Qp/Qs = (98 − 69) / (98 − 82) = 1.81 (moderate shunt, 1.5–2.0)",
+          "Ventricular-level left-to-right shunt (VSD; step-up in RV); MvO₂ = 70%, Qp/Qs = 2.80 (large shunt)",
+          "Patent ductus arteriosus (step-up in PA); MvO₂ = 82%, Qp/Qs = 1.15 (trivial shunt <1.5)",
+          "Eisenmenger right-to-left shunt (net Qp/Qs <1.0); indicated by systemic arterial saturation of 98%"
+        ],
+        answer: 0,
+        rationale: "Step-up ≥5% at RA (and PA sat >80% / SVC-to-PA ≥8%) localizes a left-to-right shunt to the atrial level (ASD; keep catheter away from low-sat coronary sinus!). Flamm's formula: MvO₂ = (3 × SVC + 1 × IVC) / 4 = (204 + 72)/4 = 69%. Substituting SaO₂ (98%, since ≥95%) for PvO₂: Qp/Qs = (SaO₂ − MvO₂) / (PvO₂ − PaO₂) = (98 − 69) / (98 − 82) = 29 / 16 = 1.81 (1.5–2.0 = moderate; >2.0 = large)."
+      },
+      {
+        domain: "Pulmonary Hypertension & Heart Transplant Eval",
+        diagram: "ph_vasodilator",
+        stem: "A 42-year-old woman with idiopathic PAH undergoes acute vasodilator testing with inhaled nitric oxide (above): mPAP drops from 52 to 34 mmHg, PCWP stays 10 mmHg, and CO rises from 4.2 to 4.6 L/min. Does she meet positive vasodilator criteria, and why must inhaled NO be used cautiously in patients with ELEVATED baseline PCWP?",
+        options: [
+          "YES (↓mPAP ≥10 mmHg to ≤40 mmHg without ↓CO → CCB responder); in elevated PCWP, iNO drops PVR and floods a stiff LV causing acute pulmonary edema (prefer nitroprusside)",
+          "NO (positive response requires mPAP to drop to <20 mmHg); inhaled NO is first-line to lower PCWP in decompensated HFrEF",
+          "YES (defined as any 5% drop in PASP regardless of CO); OHTx relative contraindications are PVR ≥2 and TPG ≥8 mmHg",
+          "NO (inhaled NO causes severe sustained systemic hypotension requiring norepinephrine in >60% of PAH patients)"
+        ],
+        answer: 0,
+        rationale: "Positive acute vasodilator response = ↓mPAP ≥10 mmHg to absolute mPAP ≤40 mmHg without ↓CO (identifying potential CCB responders). In elevated PCWP, inhaled NO can precipitate acute pulmonary edema by dilating pulmonary arterioles and flooding a noncompliant LV—use IV nitroprusside instead (positive response ≥20% PVR drop). OHTx relative contraindications: PVR ≥5 WU, PVRI ≥6, TPG ≥16, PASP ≥60 mmHg (Chapter 20 p. 407)."
+      },
+      {
+        domain: "Vascular Access Anatomy & Complications",
+        diagram: "cfa_access_anatomy",
+        stem: "Review the fluoroscopic right groin vascular anatomy above (Figs. 20.3–20.5). Which pairing accurately matches puncture sites 1, 2, and 3 with their outcomes, plus contemporary transradial best practices (SCAI Guidelines Summary)?",
+        options: [
+          "Site 1 (above inguinal ligament/inf. epigastric) → retroperitoneal bleed; Site 2 → ideal CFA over femoral head; Site 3 (below bifurcation) → pseudoaneurysm/AVF; radial needs heparin ≥5000 U + patent hemostasis (Allen/Barbeau no longer required)",
+          "Site 1 → ideal CFA entry site; Site 2 → retroperitoneal hemorrhage; Site 3 → zero risk of pseudoaneurysm; radial access requires mandatory normal Barbeau D before puncture",
+          "Site 1 → pseudoaneurysm only; Site 2 → guaranteed AV fistula; Site 3 → ideal site for large-bore TAVR closure; femoral sheaths may be removed at ACT 260 s without closure device",
+          "Radial access has higher major bleeding and mortality than femoral access in STEMI; femoral vascular closure devices are strictly superior to manual compression after multiple needle sticks"
+        ],
+        answer: 0,
+        rationale: "Optimal femoral access (Site 2, Figs. 20.3–20.5) targets the CFA over the femoral head (allowing manual compression) below the inferior epigastric artery/inguinal ligament (Site 1 risks retroperitoneal hematoma) and above the SFA/profunda bifurcation (Site 3 risks pseudoaneurysm/AVF). Remove femoral sheaths when ACT <160–180 s (unless VCD). Transradial access reduces bleeding and STEMI mortality (HR 0.77, eFig. 20G.6), no longer requires Allen/Barbeau triage, and prevents RAO with ≥5000 U (or 50 U/kg) heparin + patent hemostasis."
+      }
+    ];
+
+    let questions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+
+    // Theme Management: Daylight is the Default Mode, with Nightlight Toggle
+    function applyTheme(theme) {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('themeIcon');
+      const labelEl = document.getElementById('themeLabel');
+      if (theme === 'dark') {
+        htmlEl.classList.add('dark');
+        htmlEl.classList.remove('daylight');
+        if (iconEl) iconEl.textContent = '☀️';
+        if (labelEl) labelEl.textContent = 'Day';
+      } else {
+        htmlEl.classList.remove('dark');
+        htmlEl.classList.add('daylight');
+        if (iconEl) iconEl.textContent = '🌙';
+        if (labelEl) labelEl.textContent = 'Night';
+      }
+      try { localStorage.setItem('apex_ch20_theme', theme); } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.contains('dark');
+      applyTheme(isDark ? 'daylight' : 'dark');
+      renderAll();
+    }
+
+    function initTheme() {
+      let saved = 'daylight';
+      try { saved = localStorage.getItem('apex_ch20_theme') || 'daylight'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    // Fisher-Yates option shuffler preserving diagram keys and evenly distributing A–D
+    function buildShuffledQuestions() {
+      return RAW_QUESTIONS.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        return {
+          domain: q.domain,
+          diagram: q.diagram || null,
+          stem: q.stem,
+          options: indexed.map(item => item.text),
+          answer: indexed.findIndex(item => item.isCorrect),
+          rationale: q.rationale
+        };
+      });
+    }
+
+    // Render Bonus Visual Tracings inside Reference Charts Tab
+    function renderBonusDiagrams() {
+      const container = document.getElementById('bonusDiagramsGrid');
+      if (!container) return;
+      const items = [
+        {
+          key: 'lvedp_pre_post_a',
+          title: 'Pre-a vs. Post-a LVEDP in Stiff LVH (Fig. 20.19 Concept)',
+          note: 'Post-a LVEDP (at the ECG R wave, 28 mmHg) represents true preload exerted on the ventricle, whereas PCWP (mean 15 mmHg) correlates better with pre-a LVEDP (14 mmHg).'
+        },
+        {
+          key: 'kussmaul_ra',
+          title: "Kussmaul's Sign in Right Atrial Tracing (Constriction / RV Failure)",
+          note: 'Paradoxical lack of fall—or inspiratory rise (14 → 19 mmHg)—in mean RA pressure during spontaneous inspiration due to rigid pericardial or RV filling restriction.'
+        },
+        {
+          key: 'reflected_wave_htn',
+          title: 'Central Aortic Wave Reflections in Hypertension (eFig. 20.3)',
+          note: 'In stiff hypertensive arteries (Subject B), the backward-traveling reflected wave returns in early systole rather than diastole, augmenting late systolic pressure and raising LV afterload.'
+        },
+        {
+          key: 'lbbb_rv_lv',
+          title: 'Interventricular Mechanical Dyssynchrony in LBBB',
+          note: 'Left bundle branch block delays LV pressure upstroke, peak ejection, and relaxation relative to the RV—remember to inspect simultaneous ECG timing before diagnosing valve or pericardial lesions!'
+        }
+      ];
+      container.innerHTML = items.map(item => `
+        <div class="space-y-2 pb-4 border-b theme-border last:border-b-0 last:pb-0">
+          <div class="text-xs sm:text-sm font-extrabold theme-text">${item.title}</div>
+          ${buildDiagram(item.key)}
+          <p class="text-xs theme-subtext leading-relaxed">${item.note}</p>
+        </div>
+      `).join('');
+    }
+
+    function initQuiz() {
+      initTheme();
+      questions = buildShuffledQuestions();
+      currentIdx = 0;
+      userAnswers = new Array(questions.length).fill(null);
+      document.getElementById('completionBanner').classList.add('hidden');
+      renderBonusDiagrams();
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderNavigator();
+      renderQuestion();
+    }
+
+    function renderHeaderStats() {
+      let score = 0;
+      let answered = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === questions[idx].answer) score++;
+        }
+      });
+      document.getElementById('scoreCounter').textContent = `${score} / ${questions.length}`;
+      document.getElementById('answeredCounter').textContent = `${answered} / ${questions.length} Answered`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answered === questions.length) {
+        const pct = Math.round((score / questions.length) * 100);
+        document.getElementById('finalScoreTitle').textContent = `Final Score: ${score} / ${questions.length} (${pct}%)`;
+        document.getElementById('finalScoreMsg').textContent = pct >= 75
+          ? 'Board pass benchmark achieved (≥75%). Outstanding mastery of invasive hemodynamic diagnosis!'
+          : 'Review the red navigator cases, Reference Charts, and Board Pearls to reach the ≥75% board benchmark.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById('questionNav');
+      nav.innerHTML = '';
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.className = 'w-8 h-8 rounded-lg text-xs font-extrabold shrink-0 transition flex items-center justify-center border';
+
+        if (userAnswers[idx] === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-secondary)';
+        } else if (userAnswers[idx] === q.answer) {
+          btn.style.backgroundColor = 'var(--nav-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--nav-correct-text)';
+        } else {
+          btn.style.backgroundColor = 'var(--nav-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--nav-wrong-text)';
+        }
+        if (idx === currentIdx) {
+          btn.classList.add('ring-2', 'ring-[#FACC15]');
+          btn.style.borderColor = '#FACC15';
+        }
+        btn.onclick = () => { currentIdx = idx; renderAll(); };
+        nav.appendChild(btn);
+      });
+      const activeBtn = nav.children[currentIdx];
+      if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function renderQuestion() {
+      const q = questions[currentIdx];
+      document.getElementById('qDomain').textContent = q.domain;
+      document.getElementById('qCounter').textContent = `Case ${currentIdx + 1} of ${questions.length}`;
+      document.getElementById('qStem').textContent = q.stem;
+
+      // Render Cath-Lab Hemodynamic SVG Diagram
+      const diagBox = document.getElementById('diagramContainer');
+      if (q.diagram) {
+        diagBox.innerHTML = buildDiagram(q.diagram);
+        diagBox.classList.remove('hidden');
+      } else {
+        diagBox.innerHTML = '';
+        diagBox.classList.add('hidden');
+      }
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3';
+
+        let badgeBg = 'var(--bg-card)';
+        let badgeColor = 'var(--text-secondary)';
+        let badgeBorder = 'var(--border-main)';
+
+        if (chosen === null) {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-primary)';
+        } else if (i === q.answer) {
+          btn.style.backgroundColor = 'var(--opt-correct-bg)';
+          btn.style.borderColor = 'var(--opt-correct-border)';
+          btn.style.color = 'var(--opt-correct-text)';
+          badgeBg = '#10B981';
+          badgeColor = '#000000';
+          badgeBorder = '#10B981';
+        } else if (i === chosen && i !== q.answer) {
+          btn.style.backgroundColor = 'var(--opt-wrong-bg)';
+          btn.style.borderColor = 'var(--opt-wrong-border)';
+          btn.style.color = 'var(--opt-wrong-text)';
+          badgeBg = '#F43F5E';
+          badgeColor = '#FFFFFF';
+          badgeBorder = '#F43F5E';
+        } else {
+          btn.style.backgroundColor = 'var(--bg-inset)';
+          btn.style.borderColor = 'var(--border-main)';
+          btn.style.color = 'var(--text-muted)';
+          btn.style.opacity = '0.5';
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 border" style="background:${badgeBg};color:${badgeColor};border-color:${badgeBorder};">${letters[i]}</span>
+          <span class="text-xs sm:text-sm font-medium leading-snug pt-0.5">${optText}</span>
+        `;
+        btn.onclick = () => selectAnswer(i);
+        list.appendChild(btn);
+      });
+
+      const ratBox = document.getElementById('rationaleBox');
+      if (chosen !== null) {
+        const isCorrect = chosen === q.answer;
+        ratBox.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed';
+        ratBox.style.backgroundColor = isCorrect ? 'var(--rat-correct-bg)' : 'var(--rat-wrong-bg)';
+        ratBox.style.borderColor = isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)';
+        ratBox.style.color = 'var(--text-primary)';
+        ratBox.innerHTML = `
+          <div class="flex items-center flex-wrap gap-2 mb-2">
+            <span class="px-2 py-0.5 rounded bg-[#FACC15] text-black text-[10px] font-black uppercase tracking-wider">Hemodynamic Pearl</span>
+            <span class="font-extrabold" style="color:${isCorrect ? 'var(--opt-correct-border)' : 'var(--opt-wrong-border)'};">
+              ${isCorrect ? '✓ Correct Answer' : '✕ Incorrect — Correct Option: ' + letters[q.answer]}
+            </span>
+          </div>
+          <p style="color:var(--text-secondary);">${q.rationale}</p>
+        `;
+      } else {
+        ratBox.className = 'hidden';
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').disabled = currentIdx === questions.length - 1;
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      userAnswers[currentIdx] = optIdx;
+      renderAll();
+    }
+
+    function moveQuestion(delta) {
+      const next = currentIdx + delta;
+      if (next >= 0 && next < questions.length) {
+        currentIdx = next;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function switchTab(tabName) {
+      ['quiz', 'algorithms', 'pearls'].forEach(t => {
+        document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tabName);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tabName
+          ? 'py-2 px-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-[#FACC15] text-black'
+          : 'py-2 px-2 rounded-lg text-xs sm:text-sm font-bold transition theme-muted';
+      });
+    }
+
+    function switchAlgoSub(sub) {
+      ['normals', 'pericardial', 'iabp', 'bonus'].forEach(s => {
+        document.getElementById(`algo-${s}`).classList.toggle('hidden', s !== sub);
+        const btn = document.getElementById(`algoBtn-${s}`);
+        btn.className = s === sub
+          ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#FACC15] text-black shrink-0'
+          : 'px-3.5 py-2 rounded-xl text-xs font-bold theme-btn-ghost border shrink-0';
+      });
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmReset() { closeResetModal(); initQuiz(); }
+
+    // One-tap .HTML export (clones DOM, removes #downloadBtn, downloads clean student .html file)
+    function downloadStudentHtml() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const dlBtn = clone.querySelector('#downloadBtn');
+        if (dlBtn) dlBtn.remove();
+        const modal = clone.querySelector('#resetModal');
+        if (modal) modal.classList.add('hidden');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'braunwald_ch20_invasive_hemodynamics_quiz.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('Export failed:', err);
+      }
+    }
+
+    window.onload = initQuiz;
+  </script>
+</body>
+</html>
